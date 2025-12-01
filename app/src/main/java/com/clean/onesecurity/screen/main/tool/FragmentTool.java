@@ -62,11 +62,11 @@ public class FragmentTool extends BaseFragment implements FunctionAdapter.ClickI
         return mView;
     }
 
-    @BindView(R.id.native_ad_layout)
-    FrameLayout native_ad_layout;
-
-    @BindView(R.id.main_native_framelayout)
-    FrameLayout main_native_framelayout;
+//    @BindView(R.id.native_ad_layout)
+//    FrameLayout native_ad_layout;
+//
+//    @BindView(R.id.main_native_framelayout)
+//    FrameLayout main_native_framelayout;
 
 //    MyCommon myCommon = new MyCommon();
     public void onPageVisible(){
@@ -74,23 +74,23 @@ public class FragmentTool extends BaseFragment implements FunctionAdapter.ClickI
     }
 
     private void loadNative(){
-        if(main_native_framelayout != null && main_native_framelayout.getChildCount() <= 0){
-//            myCommon.loadBigNative(getActivity(), main_native_framelayout, native_ad_layout, AdUnit.ADUNIT_NATIVE_2);
-
-            NativeCacheHelper.bindNativeFunctionPage(getActivity(), main_native_framelayout, new NativeCacheHelper.NativeAdCallback() {
-                @Override
-                public void onBindSuccess() {
-                    main_native_framelayout.setVisibility(View.VISIBLE);
-                    native_ad_layout.setVisibility(View.VISIBLE);
-                }
-
-                @Override
-                public void onBindFail() {
-                    main_native_framelayout.setVisibility(View.GONE);
-                    native_ad_layout.setVisibility(View.GONE);
-                }
-            });
-        }
+//        if(main_native_framelayout != null && main_native_framelayout.getChildCount() <= 0){
+////            myCommon.loadBigNative(getActivity(), main_native_framelayout, native_ad_layout, AdUnit.ADUNIT_NATIVE_2);
+//
+//            NativeCacheHelper.bindNativeFunctionPage(getActivity(), main_native_framelayout, new NativeCacheHelper.NativeAdCallback() {
+//                @Override
+//                public void onBindSuccess() {
+//                    main_native_framelayout.setVisibility(View.VISIBLE);
+//                    native_ad_layout.setVisibility(View.VISIBLE);
+//                }
+//
+//                @Override
+//                public void onBindFail() {
+//                    main_native_framelayout.setVisibility(View.GONE);
+//                    native_ad_layout.setVisibility(View.GONE);
+//                }
+//            });
+//        }
     }
 
     @Override

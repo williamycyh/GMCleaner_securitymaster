@@ -95,6 +95,11 @@
     <string name="grant_app_permission">授予应用使用权限，实现全面手机扫描效果</string>
     <string name="permission_needed">需要权限</string>
 
+    <!-- 工具页：系统信息卡片 -->
+    <string name="tools_system_info">系统信息</string>
+    <string name="tools_battery_info">电池信息</string>
+    <string name="tools_storage_info">存储空间</string>
+
     <!--应用锁定-->
     <string name="lockscreen_access_pattern_cell_added">已添加单元格</string>
     <string name="lockscreen_access_pattern_start">绘制解锁图案</string>
