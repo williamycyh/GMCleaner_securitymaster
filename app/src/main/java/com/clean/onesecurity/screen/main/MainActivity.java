@@ -25,7 +25,6 @@ import com.clean.onesecurity.rereads.InterstitialAdPool;
 //import com.clean.onesecurity.service.ServiceManager;
 import com.clean.onesecurity.screen.antivirus.ScanAppUninstallActivityWithAd;
 import com.clean.onesecurity.screen.antivirus.ScanAppInstallActivityWithAd;
-import com.clean.onesecurity.screen.main.personal.FragmentPersional;
 import com.clean.onesecurity.screen.main.tool.FragmentTool;
 import com.clean.onesecurity.screen.setting.SettingActivity;
 import com.clean.onesecurity.utils.ShortcutIconHelper;
@@ -124,7 +123,6 @@ public class MainActivity extends BaseActivity implements ObserverInterface {
         mFragmentHome = FragmentMainPage.getInstance();
         mCustomFragmentPagerAdapter.addFragment(mFragmentHome, getString(R.string.title_home));
         mCustomFragmentPagerAdapter.addFragment(FragmentTool.getInstance(), getString(R.string.title_tool));
-        mCustomFragmentPagerAdapter.addFragment(FragmentPersional.getInstance(), getString(R.string.title_persional_1));
         mViewPagerHome.setPagingEnabled(true);
         mViewPagerHome.setOffscreenPageLimit(mCustomFragmentPagerAdapter.getCount());
         mViewPagerHome.setAdapter(mCustomFragmentPagerAdapter);
@@ -142,8 +140,6 @@ public class MainActivity extends BaseActivity implements ObserverInterface {
                     ((FragmentMainPage) fragment).onPageVisible();
                 } else if (fragment instanceof FragmentTool) {
                     ((FragmentTool) fragment).onPageVisible();
-                } else if(fragment instanceof FragmentPersional){
-                    ((FragmentPersional) fragment).onPageVisible();
                 }
             }
 
@@ -223,10 +219,6 @@ public class MainActivity extends BaseActivity implements ObserverInterface {
                 case R.id.navigation_tools:
                     tvTitleToolbar.setText(getString(R.string.title_tool));
                     mViewPagerHome.setCurrentItem(1);
-                    return true;
-                case R.id.navigation_persional:
-                    tvTitleToolbar.setText("");
-                    mViewPagerHome.setCurrentItem(2);
                     return true;
             }
             return false;

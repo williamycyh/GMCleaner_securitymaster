@@ -17,7 +17,7 @@
             android:layout_width="0dp"
             android:layout_height="match_parent"
             card:card_name="@string/antivirus"
-            card:card_image="@drawable/anti_virus_2" />
+            card:card_image="@drawable/ic_antivirus" />
 
 
         <com.clean.onesecurity.ui.widget.ItemCardView
@@ -26,7 +26,7 @@
             android:layout_width="0dp"
             android:layout_height="match_parent"
             card:card_name="@string/clean_up"
-            card:card_image="@drawable/main_icon_clean" />
+            card:card_image="@drawable/ic_broom_main" />
 
 
 <!--        <com.clean.onesecurity.ui.widget.ItemCardView-->
@@ -53,6 +53,6 @@
             android:layout_width="0dp"
             android:layout_height="match_parent"
             card:card_name="@string/notification_manager"
-            card:card_image="@drawable/ic_notification_manager" />
+            card:card_image="@drawable/ic_mute_notification" />
     </LinearLayout>
 </FrameLayout>

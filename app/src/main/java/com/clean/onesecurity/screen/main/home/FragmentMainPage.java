@@ -92,9 +92,10 @@ public class FragmentMainPage extends BaseFragment {
         mContext = getActivity();
         initViewHolder(view);
 //        getTempC();
-        initSwitch(sw_protection_real_time,  tools_real_time_view,
-                sw_automatic_junk,  tools_junk_view,
-                sw_lock_apps,  tools_applock_view);
+        // PRO 开关区域已移除，不再初始化对应的开关视图
+//        initSwitch(sw_protection_real_time,  tools_real_time_view,
+//                sw_automatic_junk,  tools_junk_view,
+//                sw_lock_apps,  tools_applock_view);
         return view;
     }
 
@@ -407,22 +408,5 @@ public class FragmentMainPage extends BaseFragment {
         }
         super.onDestroy();
     }
-
-
-    @BindView(R.id.sw_protection_real_time)
-    SwitchCompat sw_protection_real_time;
-    @BindView(R.id.tools_real_time_view)
-    View tools_real_time_view;
-
-    @BindView(R.id.sw_automatic_junk)
-    SwitchCompat sw_automatic_junk;
-    @BindView(R.id.tools_junk_view)
-    View tools_junk_view;
-
-    @BindView(R.id.ad_free_exp)
-    SwitchCompat sw_lock_apps;
-    @BindView(R.id.tools_adfree_view)
-    View tools_applock_view;
-
-
+    // PRO 相关开关视图已从布局中移除，对应绑定字段删除
 }

@@ -11,9 +11,4 @@
         android:icon="@drawable/tools_nav"
         android:title="@string/title_tool"
         app:showAsAction="ifRoom" />
-    <item
-        android:id="@+id/navigation_persional"
-        android:icon="@drawable/ic_nav_persional"
-        android:title="@string/title_persional"
-        app:showAsAction="ifRoom" />
 </menu>
