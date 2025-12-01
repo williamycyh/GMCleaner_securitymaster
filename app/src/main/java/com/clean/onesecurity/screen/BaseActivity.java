@@ -33,7 +33,6 @@ import com.clean.onesecurity.pro.ProActivity;
 import com.clean.onesecurity.rereads.MyCommon;
 import com.clean.onesecurity.rereads.NativeCacheHelper;
 import com.clean.onesecurity.rereads.RewardVideoAdManager;
-import com.clean.onesecurity.screen.antivirus.trust.AntivirusActivityTrust;
 import com.clean.onesecurity.screen.wifi.WifiSafeActivity;
 import com.clean.onesecurity.speed.SpeedMainActivity;
 import com.clean.onesecurity.ui.dialog.DialogAskPermission;
@@ -141,26 +140,14 @@ public class BaseActivity extends AppCompatActivity {
                 }
                 break;
             case ANTIVIRUS:
-                if(MyCommon.useTrustlook()){
-                    try {
-                        askPermissionStorage(() -> {
-                            startActivity(new Intent(this, AntivirusActivityTrust.class));
-                            return null;
-                        });
-                    } catch (Exception e) {
-                        startActivity(new Intent(this, AntivirusActivityTrust.class));
-                    }
-                } else {
-                    try {
-                        askPermissionStorage(() -> {
+                try {
+                    askPermissionStorage(() -> {
                         startActivity(new Intent(this, AntivirusActivity.class));
-                            return null;
-                        });
-                    } catch (Exception e) {
-                        startActivity(new Intent(this, AntivirusActivity.class));
-                    }
+                        return null;
+                    });
+                } catch (Exception e) {
+                    startActivity(new Intent(this, AntivirusActivity.class));
                 }
-
                 break;
 
 

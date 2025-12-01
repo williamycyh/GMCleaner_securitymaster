@@ -37,6 +37,7 @@
 <!--            card:card_name="@string/app_uninstall"-->
 <!--            card:card_image="@drawable/app_manager_1" />-->
 
+        <!-- Data Monitor 功能已移除
         <com.clean.onesecurity.ui.widget.ItemCardView
             android:layout_weight="1"
             android:id="@+id/card_data_monitor"
@@ -44,6 +45,7 @@
             android:layout_height="match_parent"
             card:card_name="@string/data_app_name"
             card:card_image="@drawable/ic_mobile_data" />
+        -->
 
         <com.clean.onesecurity.ui.widget.ItemCardView
             android:layout_weight="1"

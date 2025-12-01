@@ -95,7 +95,6 @@ dependencies {
     implementation fileTree(dir: 'libs', include: ['*.jar'])
     implementation files('libs/github.jar')
     implementation files('libs/layoutlib.jar')
-    implementation files('libs/cloudscan_sdk_5.0.5.20250213.aar')
 
     implementation 'androidx.appcompat:appcompat:1.1.0'
     implementation 'androidx.constraintlayout:constraintlayout:1.1.3'

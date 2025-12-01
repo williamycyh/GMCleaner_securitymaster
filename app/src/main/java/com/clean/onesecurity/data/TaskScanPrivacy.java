@@ -10,7 +10,6 @@ import android.os.AsyncTask;
 import android.text.TextUtils;
 
 import com.clean.onesecurity.model.TaskInfo;
-import com.clean.onesecurity.screen.antivirus.trust.AntivirusActivityTrust;
 import com.clean.onesecurity.screen.devicesafe.SecurityStatus;
 import com.clean.onesecurity.utils.Config;
 import com.clean.onesecurity.utils.PreferenceUtils;

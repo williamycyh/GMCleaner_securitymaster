@@ -34,7 +34,6 @@ import com.clean.onesecurity.rereads.InterstitialAdPool;
 import com.clean.onesecurity.rereads.InterstitialHelper;
 import com.clean.onesecurity.rereads.NativeCacheHelper;
 import com.clean.onesecurity.screen.BaseActivity;
-import com.clean.onesecurity.screen.antivirus.trust.AntivirusActivityTrust;
 import com.clean.onesecurity.screen.main.MainActivity;
 import com.clean.onesecurity.utils.Config;
 import com.clean.onesecurity.utils.PreferenceUtils;

@@ -61,7 +61,6 @@ public class AppOpenAdManager implements LifecycleObserver, Application.Activity
                     "com.lib.duplicatefileremover.DuplicateActivity",
                     "com.lib.duplicatefileremover.DuMainActivity",
                     "se.arctosoft.vault.FileMainActivity"
-//                    "com.clean.onesecurity.screen.antivirus.trust.AntivirusActivityTrust"
             )
     );
 

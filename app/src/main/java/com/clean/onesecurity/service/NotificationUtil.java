@@ -20,7 +20,6 @@ import com.clean.onesecurity.R;
 import com.clean.onesecurity.pro.BillCommon;
 import com.clean.onesecurity.rereads.MyCommon;
 import com.clean.onesecurity.screen.antivirus.ScanAppInstallActivity;
-import com.clean.onesecurity.screen.antivirus.ScanAppInstallActivityTrust;
 import com.clean.onesecurity.screen.antivirus.ScanAppUninstallActivity;
 import com.clean.onesecurity.screen.main.MainActivity;
 import com.clean.onesecurity.utils.Config;
@@ -221,11 +220,7 @@ public class NotificationUtil {
             remoteViews.setTextViewText(R.id.tv_action, mContext.getString(R.string.clean_up));
         } else if (notificationID == ID_NOTIFICATTION_INSTALL) {
             if(BillCommon.isProVersion()){
-                if(MyCommon.useTrustlook()){
-                    resultIntent = new Intent(mContext, ScanAppInstallActivityTrust.class);
-                } else {
-                    resultIntent = new Intent(mContext, ScanAppInstallActivity.class);
-                }
+                resultIntent = new Intent(mContext, ScanAppInstallActivity.class);
                 resultIntent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
             } else {
                 resultIntent = new Intent(mContext, MainActivity.class);

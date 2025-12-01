@@ -48,7 +48,7 @@ import com.clean.onesecurity.lock.utils.SpUtil;
 import com.clean.onesecurity.pro.BillCommon;
 import com.clean.onesecurity.rereads.MyCommon;
 import com.clean.onesecurity.screen.antivirus.AntivirusActivity;
-import com.clean.onesecurity.screen.antivirus.ScanAppInstallActivityTrust;
+import com.clean.onesecurity.screen.antivirus.ScanAppInstallActivity;
 import com.clean.onesecurity.screen.appManager.AppManagerActivity;
 import com.clean.onesecurity.screen.cleanNotification.NotificationCleanActivity;
 import com.clean.onesecurity.screen.junkfile.JunkFileActivity;
@@ -56,10 +56,6 @@ import com.clean.onesecurity.screen.main.MainActivity;
 import com.clean.onesecurity.utils.Config;
 import com.clean.onesecurity.utils.PreferenceUtils;
 import com.clean.onesecurity.utils.Toolbox;
-import com.trustlook.sdk.cloudscan.CloudScanClient;
-import com.trustlook.sdk.cloudscan.CloudScanListener;
-import com.trustlook.sdk.data.AppInfo;
-import com.trustlook.sdk.data.Region;
 //import com.clean.onesecurity.lock.receiver.LockRestarterBroadcastReceiver;
 import java.util.ArrayList;
 import java.util.List;
@@ -467,123 +463,8 @@ public class LockService extends MyIntentService {
     public void startInstall(String pkgName) {
 //        if (PreferenceUtils.isProtectionRealTime() ) {}
         // 不能后台启动了activity
-        if(BillCommon.isProVersion() && MyCommon.useTrustlook()){
-            startCheckPkg(pkgName);
-        } else {
 //            NativeAdPool.loadNativeFunctionPage(this);
-            com.clean.onesecurity.service.NotificationUtil.getInstance().showNotificationInstallUninstallApk(this, pkgName, com.clean.onesecurity.service.NotificationUtil.ID_NOTIFICATTION_INSTALL);
-        }
-    }
-
-    public void startCheckPkg(String pkgName){
-        CloudScanClient cloudScanClient = new CloudScanClient.Builder(this)
-                // 设置服务地区，
-                // 海外地区设置：Region.INTL，百度用户设置：Region.BAIDU
-                .setRegion(Region.INTL)
-                // 设置连接超时时长，单位为毫秒
-                .setConnectionTimeout(30000)
-                //设置传输超时时长，单位为毫秒
-                .setSocketTimeout(30000)
-                .build();
-        List plist = new ArrayList();
-        plist.add(pkgName);
-        cloudScanClient.startQuickScan(plist, new CloudScanListener() {
-            @Override
-            public void onScanStarted() {
-            }
-
-            @Override
-            public void onScanProgress(int curr, int total, AppInfo result) {
-            }
-
-            @Override
-            public void onScanError(int errCode, String message) {
-            }
-
-            @Override
-            public void onScanCanceled() {
-            }
-
-            @Override
-            public void onScanInterrupt() {
-            }
-
-            @Override
-            public void onScanFinished(List<AppInfo> results) {
-                if(results == null || results.isEmpty()){
-                    return;
-                }
-
-                showNotificationInstallApk(LockService.this, pkgName,com.clean.onesecurity.service.NotificationUtil.ID_NOTIFICATTION_INSTALL, results);
-            }
-        });
-    }
-
-    public void showNotificationInstallApk(Context mContext, String pkgName, int notificationID, List<AppInfo> results) {
-        AppInfo riskAppInfo = null;
-        for(AppInfo appInfo: results){
-            if(appInfo.getPackageName().equals(pkgName)){
-                if(appInfo.getScore() >= 6){
-                    riskAppInfo = appInfo;
-                }
-            }
-        }
-
-        NotificationManager manager = (NotificationManager) mContext.getSystemService(Context.NOTIFICATION_SERVICE);
-        RemoteViews remoteViews = new RemoteViews(mContext.getPackageName(), R.layout.layout_notification_alarm);
-        int smallIcon = 0;
-        Intent resultIntent = null;
-
-        try {
-            ApplicationInfo appInfo = getPackageManager().getApplicationInfo(pkgName, 0);
-
-            PackageManager mPackageManager = getPackageManager();
-
-            resultIntent = new Intent(mContext, ScanAppInstallActivityTrust.class);
-            resultIntent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
-            resultIntent.putExtra(Config.PKG_RECERVER_DATA, pkgName);
-            smallIcon = R.drawable.logo_small;
-            remoteViews.setTextViewText(R.id.tv_content, mContext.getString(R.string.dectect_apk_install_1, appInfo.loadLabel(mPackageManager).toString()));
-
-            if(riskAppInfo != null){
-                if(riskAppInfo.getScore() >= 8){
-                    remoteViews.setTextViewText(R.id.tv_title, mContext.getString(R.string.this_high_risk));
-                } else if(riskAppInfo.getScore() >= 6){
-                    remoteViews.setTextViewText(R.id.tv_title, mContext.getString(R.string.this_suspicious));
-                }
-            } else {
-                remoteViews.setTextViewText(R.id.tv_title, mContext.getString(R.string.app_safe));
-            }
-
-            remoteViews.setImageViewBitmap(R.id.im_icon, Toolbox.drawableToBitmap(mContext, mContext.getResources().getDrawable(R.drawable.logo_small)));
-//            remoteViews.setViewVisibility(R.id.tv_action, View.GONE);
-            remoteViews.setTextViewText(R.id.tv_action, getString(R.string.check));
-
-            int flags;
-            if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.S) {
-                flags = PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE;
-            } else
-                flags = PendingIntent.FLAG_UPDATE_CURRENT;
-
-            PendingIntent resultPendingIntent = PendingIntent.getActivity(mContext, notificationID, resultIntent, flags);
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-                CharSequence name = mContext.getString(R.string.app_name);
-                int importance = NotificationManager.IMPORTANCE_HIGH;
-                NotificationChannel mChannel = new NotificationChannel(notificationID + "", name, importance);
-                manager.createNotificationChannel(mChannel);
-            }
-            Notification
-                    notification = new NotificationCompat.Builder(mContext, notificationID + "")
-                    .setVisibility(NotificationCompat.VISIBILITY_PUBLIC)
-                    .setCustomContentView(remoteViews)
-                    .setContentIntent(resultPendingIntent)
-                    .setSmallIcon(smallIcon)
-                    .build();
-            manager.notify(notificationID, notification);
-        } catch (PackageManager.NameNotFoundException e) {
-
-        }
-
+        com.clean.onesecurity.service.NotificationUtil.getInstance().showNotificationInstallUninstallApk(this, pkgName, com.clean.onesecurity.service.NotificationUtil.ID_NOTIFICATTION_INSTALL);
     }
 
     View lockView;

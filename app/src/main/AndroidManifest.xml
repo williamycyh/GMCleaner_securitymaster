@@ -85,9 +85,6 @@
         android:networkSecurityConfig="@xml/network_security_config"
         android:theme="@style/Theme.AppCompat.Translucent"
         tools:replace="android:theme">
-        <meta-data
-            android:value="89537df0c705c75038bc0bf1e0f979265f42203d7e38148e43b2e3a4"
-            android:name="com.trustlook.ApiKey" />
 
         <meta-data android:name="applovin.sdk.key"
             android:value="4H_0TsIcexuKDttqHWKNaZq2FUgDWF9wRulnqw5T42I8N6m3Hc_1ngS2i_aGfsZb_OgCq3PvA8sQBTqlNCJ7ET"/>
@@ -137,15 +134,12 @@
         <activity android:name="com.clean.onesecurity.screen.antivirus.AntivirusActivity" />
         <activity android:name="com.clean.onesecurity.screen.ExitActivity" />
         <activity android:name="com.clean.onesecurity.screen.antivirus.ScanAppInstallActivity" />
-        <activity android:name="com.clean.onesecurity.screen.antivirus.ScanAppInstallActivityTrust" />
         <activity android:name="com.clean.onesecurity.screen.antivirus.ScanAppInstallActivityWithAd" />
-        <activity android:name="com.clean.onesecurity.screen.antivirus.ScanAppInstallActivityTrustWithAd" />
         <activity android:name="com.clean.onesecurity.screen.antivirus.ScanAppUninstallActivity" />
         <activity android:name="com.clean.onesecurity.screen.antivirus.ScanAppUninstallActivityWithAd" />
         <activity android:name="com.clean.onesecurity.screen.notDissturb.NotDissturbActivity" />
 
         <activity android:name="com.clean.onesecurity.screen.wifi.WifiSafeActivity" />
-        <activity android:name=".screen.antivirus.trust.AntivirusActivityTrust"/>
 
 
 <!--        <service

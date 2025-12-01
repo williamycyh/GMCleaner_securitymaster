@@ -20,7 +20,6 @@ import androidx.core.graphics.drawable.DrawableCompat;
 import com.clean.onesecurity.R;
 import com.clean.onesecurity.rereads.MyCommon;
 import com.clean.onesecurity.screen.antivirus.AntivirusActivity;
-import com.clean.onesecurity.screen.antivirus.trust.AntivirusActivityTrust;
 import com.clean.onesecurity.screen.appManager.AppManagerActivity;
 import com.clean.onesecurity.screen.junkfile.JunkFileActivity;
 import com.clean.onesecurity.screen.main.MainActivity;
@@ -75,22 +74,12 @@ public class ShortcutIconHelper {
 
             ShortcutManager shortcutManager = context.getSystemService(ShortcutManager.class);
 
-            ShortcutInfo scanShortcut;
-            if(MyCommon.useTrustlook()){
-                scanShortcut = new ShortcutInfo.Builder(context, "scan_id")
-                        .setShortLabel(context.getString(R.string.antivirus))
+            ShortcutInfo scanShortcut = new ShortcutInfo.Builder(context, "scan_id")
+                    .setShortLabel(context.getString(R.string.antivirus))
 //                    .setLongLabel("快速病毒扫描")
-                        .setIcon(ShortcutIconHelper.getTintedIcon(context, R.drawable.anti_virus_2, R.color.colorPrimaryDark))
-                        .setIntent(getIntent(context, Config.FUNCTION.ANTIVIRUS))
-                        .build();
-            } else {
-                scanShortcut = new ShortcutInfo.Builder(context, "scan_id")
-                        .setShortLabel(context.getString(R.string.antivirus))
-//                    .setLongLabel("快速病毒扫描")
-                        .setIcon(ShortcutIconHelper.getTintedIcon(context, R.drawable.anti_virus_2, R.color.colorPrimaryDark))
-                        .setIntent(getIntent(context, Config.FUNCTION.ANTIVIRUS))
-                        .build();
-            }
+                    .setIcon(ShortcutIconHelper.getTintedIcon(context, R.drawable.anti_virus_2, R.color.colorPrimaryDark))
+                    .setIntent(getIntent(context, Config.FUNCTION.ANTIVIRUS))
+                    .build();
 
             ShortcutInfo cleanShortcut = new ShortcutInfo.Builder(context, "clean_id")
                     .setShortLabel(context.getString(R.string.clean_up))

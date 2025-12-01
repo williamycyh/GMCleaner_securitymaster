@@ -226,7 +226,4 @@
 }
 -keep class android.content.pm.** { *; }
 -keep class com.clean.onesecurity.lock.model.** { *; }
--keep class com.trustlook.** {
-    *;
-}
 

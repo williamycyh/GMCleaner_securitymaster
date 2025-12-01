@@ -23,8 +23,8 @@ import com.clean.onesecurity.rereads.ASharePreferenceUtils;
 import com.clean.onesecurity.rereads.AdUnit;
 import com.clean.onesecurity.rereads.InterstitialAdPool;
 //import com.clean.onesecurity.service.ServiceManager;
-import com.clean.onesecurity.screen.antivirus.ScanAppInstallActivityTrustWithAd;
 import com.clean.onesecurity.screen.antivirus.ScanAppUninstallActivityWithAd;
+import com.clean.onesecurity.screen.antivirus.ScanAppInstallActivityWithAd;
 import com.clean.onesecurity.screen.main.personal.FragmentPersional;
 import com.clean.onesecurity.screen.main.tool.FragmentTool;
 import com.clean.onesecurity.screen.setting.SettingActivity;
@@ -253,7 +253,7 @@ public class MainActivity extends BaseActivity implements ObserverInterface {
             toOtherPage = true;
             if(openOtherPage == Config.DATA_OPEN_OTHER_INSTALL_AD){
                 String pkgName = getIntent().getStringExtra(Config.PKG_RECERVER_DATA);
-                Intent resultIntent = new Intent(this, ScanAppInstallActivityTrustWithAd.class);
+                Intent resultIntent = new Intent(this, ScanAppInstallActivityWithAd.class);
                 resultIntent.putExtra(Config.PKG_RECERVER_DATA, pkgName);
                 startActivity(resultIntent);
             } else if(openOtherPage == Config.DATA_OPEN_OTHER_UNINSTALL_AD){
