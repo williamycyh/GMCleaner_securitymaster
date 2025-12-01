@@ -64,9 +64,6 @@ public class FragmentMainPage extends BaseFragment {
     @BindView(R.id.card_applock)
     View cardApplock;
 
-    @BindView(R.id.card_file_vault)
-    View cardFileVault;
-
     private InfoViewHolder cpuViewholder;
 
     Context mContext;
@@ -129,11 +126,13 @@ public class FragmentMainPage extends BaseFragment {
                 View icon = cardApplock.findViewById(R.id.pro_icon);
                 icon.setVisibility(View.VISIBLE);
             }
-            if(cardFileVault != null){
-                View icon = cardFileVault.findViewById(R.id.pro_icon);
-                icon.setVisibility(View.VISIBLE);
-            }
         }
+    }
+
+    @OnClick(R.id.btn_one_key_check)
+    void onOneKeyCheck(){
+        // 体检入口，复用现有的病毒扫描功能
+        openScreenFunction(Config.FUNCTION.ANTIVIRUS);
     }
 
     private void getInfoView(View view, InfoViewHolder infoViewHolder){
@@ -368,10 +367,10 @@ public class FragmentMainPage extends BaseFragment {
 //        openScreenFunction(Config.FUNCTION.SPEED_TEST);
 //    }
 
-    @OnClick({R.id.card_file_vault})
-    void fileVault(){
-        openScreenFunction(Config.FUNCTION.FILE_VAULT);
-    }
+//    @OnClick({R.id.card_file_vault})
+//    void fileVault(){
+//        openScreenFunction(Config.FUNCTION.FILE_VAULT);
+//    }
 //    @OnClick(R.id.app_lock_card)
 //    void appLock(){
 //        openScreenFunction(Config.FUNCTION.APP_LOCK);

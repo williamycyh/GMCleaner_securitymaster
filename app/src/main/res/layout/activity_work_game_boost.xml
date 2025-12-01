@@ -205,6 +205,6 @@
             android:layout_width="@dimen/_35sdp"
             android:layout_height="@dimen/_35sdp"
             android:layout_centerInParent="true"
-            android:src="@drawable/logo" />
+            android:src="@drawable/logo_small" />
     </RelativeLayout>
 </RelativeLayout>

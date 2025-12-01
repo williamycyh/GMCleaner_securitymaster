@@ -51,8 +51,7 @@ public class Config {
         DEEP_CLEAN_PHOTO(13, R.drawable.md_photos, R.string.duplicate_photos, R.string.duplicate_photos_desc, R.drawable.bg_func_deep_clean, R.color.color_ff7674, R.string.try_it, "heart.json",R.string.deep_clean_result),
         DEEP_CLEAN_VIDEO(14, R.drawable.bxs_videos, R.string.duplicate_videos, R.string.duplicate_videos_desc, R.drawable.bg_func_deep_clean, R.color.color_ff7674, R.string.try_it, "heart.json",R.string.deep_clean_result),
         WIFI_SAFE(15, R.drawable.icon_grant_wifi, R.string.wifi_security, R.string.wifi_security_desc, R.drawable.bg_func_deep_clean, R.color.color_ff7674, R.string.try_it, "heart.json",R.string.wifi_security_good),
-        SPEED_TEST(16, R.drawable.setting_speed_test, R.string.speed_test, R.string.speed_test_desc, R.drawable.bg_func_deep_clean, R.color.color_ff7674, R.string.try_it, "heart.json",R.string.deep_clean_result),
-        FILE_VAULT(17, R.drawable.file_vault_icon, R.string.file_vault, R.string.file_vault_desc, R.drawable.bg_func_deep_clean, R.color.color_ff7674, R.string.try_it, "heart.json",R.string.deep_clean_result);
+        SPEED_TEST(16, R.drawable.setting_speed_test, R.string.speed_test, R.string.speed_test_desc, R.drawable.bg_func_deep_clean, R.color.color_ff7674, R.string.try_it, "heart.json",R.string.deep_clean_result);
 
         public int id;
         public int icon;
@@ -92,7 +91,7 @@ public class Config {
     };
 
     public static final FUNCTION[] LST_TOOL_SECURITY = new FUNCTION[]{
-            FUNCTION.ANTIVIRUS, FUNCTION.APP_LOCK, FUNCTION.WIFI_SAFE, FUNCTION.FILE_VAULT
+        FUNCTION.ANTIVIRUS, FUNCTION.APP_LOCK, FUNCTION.WIFI_SAFE
     };
 
     public static final FUNCTION[] LST_TOOL_TOOLS = new FUNCTION[]{

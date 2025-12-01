@@ -105,8 +105,7 @@ public class FunctionAdapter extends RecyclerView.Adapter<FunctionAdapter.ViewHo
                 }
                 if(MyCommon.isLockFunction()){
                     if(proIcon != null){
-                        if(mFunction.id == Config.FUNCTION.APP_LOCK.id
-                                || mFunction.id == Config.FUNCTION.FILE_VAULT.id){
+                        if(mFunction.id == Config.FUNCTION.APP_LOCK.id){
                             proIcon.setVisibility(View.VISIBLE);
                         } else {
                             proIcon.setVisibility(View.GONE);

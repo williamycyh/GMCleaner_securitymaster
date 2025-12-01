@@ -61,7 +61,7 @@
                 android:layout_width="@dimen/_30sdp"
                 android:layout_height="@dimen/_30sdp"
                 android:layout_centerVertical="true"
-                android:src="@drawable/logo" />
+                android:src="@drawable/logo_small" />
 
             <TextView
                 android:layout_width="wrap_content"

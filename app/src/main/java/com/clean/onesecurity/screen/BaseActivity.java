@@ -57,7 +57,6 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.concurrent.Callable;
 
-import se.arctosoft.vault.FileMainActivity;
 
 public class BaseActivity extends AppCompatActivity {
 
@@ -298,26 +297,6 @@ public class BaseActivity extends AppCompatActivity {
                     SpeedMainActivity.startMe(this);
                 }
                 break;
-            case FILE_VAULT:
-                if(!BillCommon.isProVersion()
-                        && MyCommon.isLockFunction()
-                        && !RewardVideoAdManager.getInstance().areAllFeaturesUnlocked()
-                        && RewardVideoAdManager.getInstance().isReady()){
-                    RewardVideoAdManager.getInstance().tryAccessPremiumFeature(BaseActivity.this, new RewardVideoAdManager.AdUnlockListener() {
-                        @Override
-                        public void onFunctionUnlocked(int type) {
-                            startFileLock();
-                        }
-                        @Override
-                        public void onAdFailedToLoad() {
-                            startFileLock();
-                        }
-                    });
-                } else {
-                    startFileLock();
-                }
-                PreferenceUtils.setFunNotifyShowTime(System.currentTimeMillis(), "filelock");
-                break;
         }
     }
 
@@ -336,31 +315,6 @@ public class BaseActivity extends AppCompatActivity {
         startActivity(mIntent);
     }
 
-    public void startFileLock(){
-        FileMainActivity.startMe(this, new FileMainActivity.iBackInterface() {
-            @Override
-            public void showFullscreen() {
-                com.clean.onesecurity.screen.main.MainActivity.setCanMainFullShow(true);
-            }
-
-            @Override
-            public void onLoadNative(Activity activity, FrameLayout containner, FrameLayout containerParent) {
-                NativeCacheHelper.bindNativeFunctionPage(activity, containner, new NativeCacheHelper.NativeAdCallback() {
-                    @Override
-                    public void onBindSuccess() {
-                        containner.setVisibility(View.VISIBLE);
-                        containerParent.setVisibility(View.VISIBLE);
-                    }
-
-                    @Override
-                    public void onBindFail() {
-                        containner.setVisibility(View.GONE);
-                        containerParent.setVisibility(View.GONE);
-                    }
-                });
-            }
-        });
-    }
     public void startDeepFun(int type){
         DuMainActivity.startMe(this, type, new DuMainActivity.iBackInterface() {
             @Override

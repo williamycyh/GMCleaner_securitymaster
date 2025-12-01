@@ -21,7 +21,7 @@
             android:layout_height="@dimen/_40sdp"
             android:layout_marginLeft="@dimen/_5sdp"
             android:contentDescription="@string/app_name"
-            android:src="@drawable/logo" />
+            android:src="@drawable/logo_small" />
 
         <LinearLayout
             android:layout_width="0dp"

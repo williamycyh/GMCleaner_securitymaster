@@ -9,43 +9,77 @@
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:orientation="vertical">
+        <!-- 顶部大圆风险视图 -->
         <RelativeLayout
-            android:paddingTop="10dp"
-            android:paddingBottom="30dp"
+            android:paddingTop="32dp"
+            android:paddingBottom="24dp"
             android:layout_width="match_parent"
             android:gravity="center_horizontal"
             android:layout_height="wrap_content">
 
             <FrameLayout
                 android:id="@+id/frame_storage"
-                android:layout_width="200dp"
-                android:layout_height="200dp"
+                android:layout_width="220dp"
+                android:layout_height="220dp"
                 android:layout_alignParentTop="true">
                 <com.clean.onesecurity.ui.widget.circleprogress.ColorfulRingProgressView
                     xmlns:app="http://schemas.android.com/apk/res-auto"
                     android:id="@+id/crpv_storage"
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
-                    app:bgColor="#e1e1e1"
-                    app:fgColorEnd="#FF31D7CC"
-                    app:fgColorStart="#23d2c6"
+                    app:bgColor="#332222ff"
+                    app:fgColorEnd="#FFff7b7b"
+                    app:fgColorStart="#FFff9f7b"
                     app:percent="75"
                     app:startAngle="180"
-                    app:strokeWidth="10dp" />
+                    app:strokeWidth="8dp" />
+
+                <!-- 原来的存储信息，仍然保留给 Java 使用，但对用户隐藏 -->
                 <include layout="@layout/main_info_layout"
                     android:id="@+id/storage_info"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_gravity="center"/>
+                    android:layout_gravity="center"
+                    android:visibility="gone"/>
+
+                <!-- 新的风险文案 -->
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:gravity="center">
+
+                    <TextView
+                        android:id="@+id/tv_home_risk_title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/home_risk_title"
+                        android:textColor="@android:color/white"
+                        android:textSize="26sp"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:id="@+id/tv_home_risk_subtitle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:text="@string/home_risk_subtitle"
+                        android:textColor="@android:color/white"
+                        android:textSize="14sp"/>
+                </LinearLayout>
 
             </FrameLayout>
+
+            <!-- 右侧原 memory 圈先隐藏，保留 id 以兼容代码 -->
             <FrameLayout
                 android:id="@+id/frame_memory"
                 android:layout_width="120dp"
                 android:layout_height="120dp"
                 android:layout_toEndOf="@id/frame_storage"
                 android:layout_alignBottom="@id/frame_storage"
-                android:layout_marginStart="20dp">
+                android:layout_marginStart="20dp"
+                android:visibility="gone">
                 <com.clean.onesecurity.ui.widget.circleprogress.ColorfulRingProgressView
                     xmlns:app="http://schemas.android.com/apk/res-auto"
                     android:id="@+id/crpv_memory"
@@ -63,43 +97,22 @@
                     android:layout_height="wrap_content"
                     android:layout_gravity="center"/>
             </FrameLayout>
-           <!-- <FrameLayout
-                android:id="@+id/frame_cpu"
-                android:layout_width="120dp"
-                android:layout_height="120dp"
-                android:layout_marginTop="180dp"
-                android:layout_alignParentRight="true"
-                android:layout_marginRight="20dp"
-                android:layout_marginBottom="20dp">
-                <com.clean.onesecurity.ui.widget.circleprogress.ColorfulRingProgressView
-                    xmlns:app="http://schemas.android.com/apk/res-auto"
-                    android:id="@+id/crpv_cpu"
-                    android:layout_width="match_parent"
-                    android:layout_height="match_parent"
-                    app:bgColor="#e1e1e1"
-                    app:fgColorEnd="#fcc944"
-                    app:fgColorStart="#fcc944"
-                    app:percent="75"
-                    app:startAngle="180"
-                    app:strokeWidth="10dp" />
-                <include layout="@layout/main_info_layout"
-                    android:id="@+id/cpu_info"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_gravity="center"/>
-            </FrameLayout>-->
 
-            <!--<TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:gravity="center"
-                android:text="@string/cumulative_clean_str"
-                android:textColor="#6db3e1"
-                android:textSize="16sp"
-                android:id="@+id/main_info_tv"
-                android:layout_marginTop="310dp"
-                android:layout_marginBottom="20dp"/>-->
         </RelativeLayout>
+
+        <!-- 一键体检按钮 -->
+        <Button
+            android:id="@+id/btn_one_key_check"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginStart="40dp"
+            android:layout_marginEnd="40dp"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/btn_primary_round_pro"
+            android:text="@string/home_one_key_check"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            android:textStyle="bold"/>
 
 <!--        <View-->
 <!--            android:layout_width="match_parent"-->

@@ -200,7 +200,5 @@ dependencies {
 
     implementation files('libs/achartengine-1.2.0.jar')
 
-    implementation project(':file_valut')
-
     implementation 'com.google.android.gms:play-services-oss-licenses:17.1.0'
 }

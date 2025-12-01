@@ -53,7 +53,7 @@ public class NotificationUtil {
 
     public static final int ID_NOTIFICATTION_DEEP_CLEAN = 10020;
 
-    public static final int ID_NOTIFICATTION_PHOTO_LOCK = 10022;
+    // public static final int ID_NOTIFICATTION_PHOTO_LOCK = 10022;
 
     public static final int ID_NOTIFICATTION_PHOTO_SIMILAR = 10024;
 
@@ -145,13 +145,6 @@ public class NotificationUtil {
                 remoteViews.setImageViewBitmap(R.id.im_icon, Toolbox.drawableToBitmap(mContext, mContext.getResources().getDrawable(R.drawable.logo_small)));
                 remoteViews.setTextViewText(R.id.tv_action, mContext.getString(R.string.notification_button_deep_clean_now));
                 resultIntent.putExtra(Config.ALARM_OPEN_FUNTION, Config.FUNCTION.DEEP_CLEAN.id);
-            } else if(notificationID == ID_NOTIFICATTION_PHOTO_LOCK){
-                smallIcon = R.drawable.file_vault_icon;
-                remoteViews.setTextViewText(R.id.tv_title, mContext.getString(R.string.notification_title_photo_lock_secure_photos));
-                remoteViews.setTextViewText(R.id.tv_content, mContext.getString(R.string.notification_desc_photo_lock_hide_photos));
-                remoteViews.setImageViewBitmap(R.id.im_icon, Toolbox.drawableToBitmap(mContext, mContext.getResources().getDrawable(R.drawable.logo_small)));
-                remoteViews.setTextViewText(R.id.tv_action, mContext.getString(R.string.notification_button_lock_now));
-                resultIntent.putExtra(Config.ALARM_OPEN_FUNTION, Config.FUNCTION.FILE_VAULT.id);
             } else if(notificationID == ID_NOTIFICATTION_PHOTO_SIMILAR){
                 smallIcon = R.drawable.ic_deep_clean;
                 remoteViews.setTextViewText(R.id.tv_title, mContext.getString(R.string.notification_title_similar_photos_low_space));

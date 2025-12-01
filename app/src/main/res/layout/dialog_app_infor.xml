@@ -17,7 +17,7 @@
             android:id="@+id/im_iconApp"
             android:layout_width="@dimen/_30sdp"
             android:layout_height="@dimen/_30sdp"
-            android:src="@drawable/logo" />
+            android:src="@drawable/logo_small" />
 
         <TextView
             android:id="@+id/tv_appname"

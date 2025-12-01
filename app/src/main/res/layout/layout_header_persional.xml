@@ -25,5 +25,5 @@
         android:layout_height="@dimen/_80sdp"
         android:layout_above="@+id/tv_header_persional"
         android:layout_centerHorizontal="true"
-        android:src="@drawable/logo" />
+        android:src="@drawable/logo_small" />
 </RelativeLayout>

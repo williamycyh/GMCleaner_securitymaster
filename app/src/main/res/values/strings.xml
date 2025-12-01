@@ -448,6 +448,11 @@
 
     <string name="unlock_all_features">Unlock all features</string>
 
+    <!-- Home new UI -->
+    <string name="home_risk_title">Risk</string>
+    <string name="home_risk_subtitle">Not scanned yet</string>
+    <string name="home_one_key_check">One-tap Checkup</string>
+
     <string name="file_vault">Photo Vault</string>
     <string name="file_vault_desc">Keep your photos &amp; videos safe</string>
 

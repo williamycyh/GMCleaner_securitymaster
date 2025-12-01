@@ -36,7 +36,7 @@
                 <ImageView
                     android:layout_width="@dimen/_20sdp"
                     android:layout_height="20dp"
-                    android:src="@drawable/logo" />
+                    android:src="@drawable/logo_small" />
 
                 <TextView
                     android:layout_width="wrap_content"
@@ -167,7 +167,7 @@
                     android:layout_height="@dimen/_25sdp"
                     android:layout_centerInParent="true"
                     android:layout_gravity="center"
-                    android:src="@drawable/logo" />
+                    android:src="@drawable/logo_small" />
 
             </RelativeLayout>
 

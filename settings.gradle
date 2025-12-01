@@ -31,4 +31,3 @@ rootProject.name = "GMPhoneCleaner_lab"
 include ':app'
 include ':dupicate_file'
 include ':ads'
-include ':file_valut'

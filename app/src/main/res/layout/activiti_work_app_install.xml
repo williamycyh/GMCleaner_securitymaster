@@ -28,7 +28,7 @@
             <ImageView
                 android:layout_width="@dimen/_20sdp"
                 android:layout_height="20dp"
-                android:src="@drawable/logo" />
+                android:src="@drawable/logo_small" />
 
             <TextView
                 android:layout_width="wrap_content"
@@ -60,7 +60,7 @@
                 android:layout_width="@dimen/_30sdp"
                 android:layout_height="@dimen/_30sdp"
                 android:layout_centerInParent="true"
-                android:src="@drawable/logo" />
+                android:src="@drawable/logo_small" />
 
             <TextView
                 android:layout_width="wrap_content"
@@ -88,7 +88,7 @@
                 android:id="@+id/im_iconApp2"
                 android:layout_width="@dimen/_40sdp"
                 android:layout_height="@dimen/_40sdp"
-                android:src="@drawable/logo" />
+                android:src="@drawable/logo_small" />
 
             <TextView
                 android:id="@+id/tv_appname"

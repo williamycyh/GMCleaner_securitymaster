@@ -47,7 +47,7 @@
             android:layout_width="@dimen/_10sdp"
             android:layout_height="@dimen/_10sdp"
             android:layout_marginTop="@dimen/_3sdp"
-            android:src="@drawable/logo" />
+            android:src="@drawable/logo_small" />
     </LinearLayout>
 
     <TextView

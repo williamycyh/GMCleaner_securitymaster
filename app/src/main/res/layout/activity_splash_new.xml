@@ -49,7 +49,7 @@
             android:id="@+id/loBattery"
             android:layout_width="match_parent"
             android:layout_height="@dimen/_80sdp"
-            android:src="@drawable/logo" />
+            android:src="@drawable/logo_small" />
 
         <TextView
             android:layout_weight="1"

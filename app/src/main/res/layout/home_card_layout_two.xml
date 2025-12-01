@@ -35,6 +35,7 @@
             card:card_name="@string/deep_clean"
             card:card_image="@drawable/icon_deepclean_1" />
 
+        <!-- File Vault 功能已移除
         <com.clean.onesecurity.ui.widget.ItemCardView
             android:layout_weight="1"
             android:id="@+id/card_file_vault"
@@ -42,6 +43,7 @@
             android:layout_height="match_parent"
             card:card_name="@string/file_vault"
             card:card_image="@drawable/file_vault_icon" />
+        -->
 <!--        <com.clean.onesecurity.ui.widget.ItemCardView-->
 <!--            android:layout_weight="1"-->
 <!--            android:id="@+id/card_speed_test"-->

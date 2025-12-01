@@ -111,8 +111,7 @@ public class ScanWorker extends Worker {
                 case "deepclean":
                     notificationId = NotificationUtil.ID_NOTIFICATTION_DEEP_CLEAN;
                     break;
-                case "filelock": // 对应 Photo Lock
-                    notificationId = NotificationUtil.ID_NOTIFICATTION_PHOTO_LOCK;
+                case "filelock": // 对应 Photo Lock（已移除功能，不再发送通知）
                     break;
                 case "similarphoto":
                     notificationId = NotificationUtil.ID_NOTIFICATTION_PHOTO_SIMILAR;
@@ -161,9 +160,7 @@ public class ScanWorker extends Worker {
         }
 
         if(System.currentTimeMillis() - PreferenceUtils.getFunNotifyShowTime("filelock") > ONE_DAY_MILLI){
-//            PreferenceUtils.setFunNotifyShowTime(System.currentTimeMillis(), "filelock");
-//            NotificationUtil.getInstance().showNotificationAlarm(mContext, NotificationUtil.ID_NOTIFICATTION_PHOTO_LOCK, 0);
-            eligibleNotificationKeys.add("filelock");
+            // File Vault 功能已移除，这里不再加入推荐通知列表
         }
 
         if(System.currentTimeMillis() - PreferenceUtils.getFunNotifyShowTime("similarphoto") > ONE_DAY_MILLI){
