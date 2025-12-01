@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal"
+    android:background="?android:attr/selectableItemBackground"
+    android:padding="@dimen/_10sdp">
+
+    <ImageView
+        android:id="@+id/im_icon"
+        android:layout_width="@dimen/_35sdp"
+        android:layout_height="@dimen/_35sdp"
+        android:layout_centerVertical="true"
+        app:tint="@color/colorPrimary"
+        android:padding="@dimen/_7sdp"
+        android:src="@drawable/anti_virus_2" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="@dimen/_10sdp"
+        android:layout_toEndOf="@+id/im_icon"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tv_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:fontFamily="@font/rubik_regular"
+            android:singleLine="true"
+            android:textColor="#333333"
+            android:textSize="@dimen/_12sdp"
+            tools:text="App lock" />
+
+        <TextView
+            android:id="@+id/tv_description"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_3sdp"
+            android:maxLines="2"
+            android:fontFamily="@font/rubik_regular"
+            android:textColor="#a6a6a6"
+            android:textSize="@dimen/_10sdp"
+            tools:text="App lock" />
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/pro_icon_id"
+        android:visibility="gone"
+        android:layout_centerVertical="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="4dp"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:src="@drawable/pro_icon_1"/>
+</RelativeLayout>

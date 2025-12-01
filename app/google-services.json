@@ -1,0 +1,97 @@
+{
+  "project_info": {
+    "project_number": "904148982581",
+    "project_id": "qian-22172",
+    "storage_bucket": "qian-22172.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:904148982581:android:d82fc674ac7d2c7edd4a7c",
+        "android_client_info": {
+          "package_name": "all.tube.video.downloader.vidmate.tube.player"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "904148982581-cad64ogs5b8ntaa7p5nmdf0ol2qk6sbf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-NemifgzQvmiiSmh62bBh6lzbxsfBaMU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "904148982581-cad64ogs5b8ntaa7p5nmdf0ol2qk6sbf.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:904148982581:android:a8ac62b184ae5d15dd4a7c",
+        "android_client_info": {
+          "package_name": "com.cleanteam.onesecurity.oneboost"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "904148982581-cad64ogs5b8ntaa7p5nmdf0ol2qk6sbf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-NemifgzQvmiiSmh62bBh6lzbxsfBaMU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "904148982581-cad64ogs5b8ntaa7p5nmdf0ol2qk6sbf.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:904148982581:android:c12c5170ec4b8a78dd4a7c",
+        "android_client_info": {
+          "package_name": "com.rustapps.media.tubevideodownload.videotube"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "904148982581-cad64ogs5b8ntaa7p5nmdf0ol2qk6sbf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-NemifgzQvmiiSmh62bBh6lzbxsfBaMU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "904148982581-cad64ogs5b8ntaa7p5nmdf0ol2qk6sbf.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

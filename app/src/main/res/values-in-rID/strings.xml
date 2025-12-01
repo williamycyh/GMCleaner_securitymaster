@@ -1,0 +1,495 @@
+<resources>
+    <!--main-->
+    <string name="title_home">Rumah</string>
+    <string name="title_tool">Peralatan</string>
+    <string name="title_persional">Pribadi</string>
+    <string name="junk_files">File sampah</string>
+    <string name="cpu_cooler">Pendingin CPU</string>
+    <string name="phone_booster">Peningkatan telepon</string>
+    <string name="antivirus">Anti Virus</string>
+    <string name="power_saving">Hemat Daya</string>
+    <string name="data_manager">Manajer data</string>
+    <string name="app_lock">Kunci Aplikasi</string>
+    <string name="smart_charge">Biaya cerdas</string>
+    <string name="message_security">Keamanan pesan</string>
+    <string name="smart_cleanup">Pembersihan cerdas</string>
+    <string name="deep_clean">Sangat bersih</string>
+    <string name="app_uninstall">App Manager</string>
+    <string name="game_booster">Penguat Permainan</string>
+    <string name="game">Permainan</string>
+
+
+    <string name="main_circle_memory">Ingatan</string>
+    <string name="main_circle_storage">Penyimpanan</string>
+    <string name="main_circle_cpu">CPU</string>
+    <string name="main_category_clean">Bersihkan Sampah</string>
+    <string name="main_category_speedup">Bunuh Aplikasi</string>
+    <string name="main_category_batterysaver">Penghemat Baterai</string>
+    <string name="favorite_tools_title">Alat Favorit</string>
+    <string name="app_manager_title">Manajer APLIKASI</string>
+    <string name="app_manager_desc">Kelola aplikasi Anda</string>
+    <string name="cpu_cooler_title">Pendingin CPU</string>
+    <string name="cpu_cooler_desc">Dinginkan ponsel Anda</string>
+
+
+    <string name="notification_manager">Manajer Pemberitahuan</string>
+    <string name="harassment_fillter">pengisi pelecehan</string>
+    <string name="speend_protector">Habiskan pelindung</string>
+    <string name="payment_safe">Pembayaran Aman</string>
+    <string name="file_move">Pemindahan Berkas</string>
+    <string name="app_lock_des_lock">Lindungi privasi Anda</string>
+    <string name="app_lock_des">Lindungi data privasi dan properti</string>
+    <string name="smart_charge_des">Mengingatkan Anda status pengisian daya untuk menghindari pengisian daya yang berlebihan</string>
+    <string name="message_security_des">Pesan pribadi akan dilindungi dan disimpan di sini</string>
+    <string name="smart_cleanup_des">bersihkan ponsel Anda secara otomatis agar ponsel Anda selalu berfungsi dengan baik</string>
+    <string name="deep_clean_des">Bersihkan file lebih dalam untuk mengosongkan lebih banyak ruang</string>
+    <string name="app_uninstall_des">Hapus instalan aplikasi yang tidak berguna dengan cepat</string>
+    <string name="game_booster_des">Memberi Anda pengalaman bermain yang lebih cepat dan lebih baik</string>
+    <string name="notification_manager_des">Jadikan bilah notifikasi yang berantakan menjadi segar kembali</string>
+    <string name="harassment_fillter_des">Jauh dari pelecehan</string>
+    <string name="speend_protector_des">Lebih cepat dari 99% pengguna</string>
+    <string name="payment_safe_des">Lindungi keamanan pembayaran Anda sepenuhnya</string>
+    <string name="file_move_des">Pindahkan file ke kartu SD dengan satu ketukan. Kosongkan lebih banyak ruang</string>
+    <string name="junk_files_des">Hapus data yang tidak perlu, file cache, redundansi, iklan</string>
+    <string name="cpu_cooler_des">Kurangi suhu perangkat untuk menghemat baterai</string>
+    <string name="phone_booster_des">Tingkatkan kinerja, bebaskan memori</string>
+    <string name="antivirus_des">Pindai dan lindungi ponsel Anda secara real time</string>
+    <string name="power_saving_des">Hentikan aplikasi yang tidak digunakan untuk menghemat baterai</string>
+    <string name="data_manager_des">Copot pemasangan, kelola aplikasi</string>
+    <string name="memory_used">Memori yang digunakan</string>
+    <string name="storage_used">Penyimpanan yang digunakan</string>
+    <string name="deep_clean_des_deep">Bebaskan lebih banyak ruang</string>
+    <string name="percent">%</string>
+    <string name="clean_and_boost"><![CDATA[Tingkatkan & Bersihkan]]></string>
+    <string name="security_and_privacy"><![CDATA[Keamanan & Privasi]]></string>
+    <string name="has_protected_your_phone">%s telah melindungi ponsel Anda %s hari</string>
+    <string name="settings">Pengaturan</string>
+    <string name="feedback">Masukan</string>
+    <string name="upgrade">Meningkatkan</string>
+    <string name="share">Membagikan</string>
+    <string name="like_facebook">Sukai kami di Facebook</string>
+    <string name="scaning">Memindai……</string>
+    <string name="apps">Aplikasi</string>
+    <string name="memory_kill_found">Pembunuh memori ditemukan</string>
+    <string name="boost">Mendorong</string>
+    <string name="running_app">Aplikasi yang Berjalan</string>
+    <string name="empty_item_select">Anda harus memilih setidaknya 1 item</string>
+    <string name="sm_edge_device_optimized">Besar! Memecahkan masalah daya.</string>
+    <string name="clean">Membersihkan</string>
+    <string name="cooling">Pendinginan</string>
+    <string name="try_it">Mencoba</string>
+
+    <string name="done">Selesai</string>
+    <string name="protect_now">Lindungi sekarang</string>
+    <string name="save_now">Simpan sekarang</string>
+    <string name="further_optimize_cpu">Untuk lebih mengoptimalkan CPU Anda</string>
+    <string name="cpu_heating_app">CPU - Aplikasi Pemanas</string>
+    <string name="cool_down">Dinginkan</string>
+    <string name="scaning_cpu">Memindai CPU...</string>
+    <string name="secretly_consuming_battery">Diam-diam menghabiskan baterai Anda</string>
+    <string name="extend_battery_life">Perpanjang file baterai</string>
+    <string name="battery_draining_app">Baterai - menguras Aplikasi</string>
+    <string name="analyzing_battery_usage">Menganalisis Penggunaan Baterai</string>
+    <string name="hibernation">\"Hibernasi.....\"</string>
+    <string name="find_and_grant">Temukan %s dan berikan %s</string>
+    <string name="deep_boost">Simpan dalam-dalam</string>
+    <string name="content_permission_1">Harap berikan Aksesibilitas untuk menutup aplikasi yang memulai otomatis. Akselerasi dapat ditingkatkan sebesar 50%</string>
+    <string name="normal_boost">Penyimpanan biasa</string>
+    <string name="grant_now">Berikan Sekarang</string>
+    <string name="grant_app_permission">Berikan Izin Penggunaan Aplikasi untuk efek pemindaian telepon yang komprehensif</string>
+    <string name="permission_needed">Diperlukan Izin</string>
+
+    <!--App lock-->
+    <string name="lockscreen_access_pattern_cell_added">Sel yang ditambahkan</string>
+    <string name="lockscreen_access_pattern_start">Gambar pola buka kunci</string>
+    <string name="lockscreen_access_pattern_detected">Pola telah disimpan</string>
+    <string name="lockscreen_access_pattern_cleared">Pola telah dihapus</string>
+    <string name="lock_recording_intro_header">Atur pola buka kunci Aplikasi</string>
+    <string name="lock_settings_help_how_to_record">Cara menggambar pola buka kunci</string>
+    <string name="lock_recording_incorrect_too_short">Anda harus menghubungkan setidaknya 4 titik.</string>
+    
+    <string name="lock_pattern_entered_header">Pola rekaman</string>
+    <string name="lock_need_to_confirm">Gambar polanya lagi untuk mengonfirmasi</string>
+    <string name="lock_need_to_unlock_wrong">Polanya tidak cocok. Silakan coba lagi.</string>
+    
+    <string name="password_gestrue_tips">Gambar pola untuk membuka kunci</string>
+
+    <string name="password_question_01">Apa hal yang paling berkesan bagimu?</string>
+    <string name="password_question_02">"Siapa nama hewan peliharaan favoritmu?"</string>
+    <string name="password_question_03">Siapa pacarmu?</string>
+    <string name="password_question_04">Apa impianmu saat masih kecil?</string>
+    <string name="password_question_05">Jika kamu jatuh cinta pada seseorang yang berjenis kelamin sama, siapa dia?</string>
+    <string name="password_question_06">"Siapa nama guru favoritmu di sekolah menengah?"</string>
+    <string name="password_question_07">Ke mana kamu ingin pergi saat masih kecil?</string>
+    <string name="password_question_08">Jika kamu bisa kembali ke masa lalu, kapan kamu ingin pergi?</string>
+    <string name="password_question_09">Siapa pacarmu?</string>
+
+    <string name="security_settings">Pengaturan Keamanan</string>
+    <string name="sercurity_question">Pertanyaan Keamanan:</string>
+    <string name="answer">Jawaban:</string>
+    <string name="input_your_answer">Masukkan jawabanmu</string>
+    <string name="answer_blank">Jawaban tidak dapat dikosongkan</string>
+    <string name="password_answer_set_toast">Pertanyaan Keamanan dan Jawaban telah ditetapkan.</string>
+    <string name="forgot_gesture">Lupa Gestur</string>
+    <string name="answer_question_error">Kesalahan pertanyaan jawaban keamanan</string>
+    <string name="not_setup_answer_question">Anda tidak mengatur keamanan pertanyaan jawaban</string>
+
+    <string-array name="lock_time_array">
+        <item>15 detik</item>
+        <item>30 detik</item>
+        <item>1 menit</item>
+        <item>3 menit</item>
+        <item>5 menit</item>
+        <item>10 menit</item>
+        <item>30 menit</item>
+        <item>Segera </item>
+    </string-array>
+
+    <string name="welcome_to_the_app_lock">Selamat datang di kunci Aplikasi</string>
+    <string name="reset">Atur Ulang</string>
+    <string name="search_application">Cari Aplikasi</string>
+    <string name="lock_settings">Pengaturan Kunci</string>
+    <string name="lock_immediately_after_locking_the_screen">Kunci aplikasi segera mengunci ponsel</string>
+    <string name="change_the_password">Ubah pola</string>
+    <string name="hide_pattern">Sembunyikan pola</string>
+    <string name="search_applications">Cari Aplikasi&#8230;</string>
+    <string name="search_for">Cari Untuk&#8230;</string>
+    <string name="_1_minute">1 menit</string>
+
+    <string name="intruder_selfie">Selfie Penyusup</string>
+    <string name="vibrate">Getaran</string>
+    <string name="app_runing_background">Aplikasi berjalan di latar belakang</string>
+    <string name="app_background_task">Tugas latar belakang aplikasi ini</string>
+    <string name="create_password">Buat Kata Sandi</string>
+    <string name="create_pattern_lock">Buat kunci pola</string>
+    <string name="on_off">AKTIF / NONAKTIF</string>
+    <string name="skip_app_title">Aplikasi yang dipilih tidak akan dibatalkan selama pembersihan</string>
+    <string name="app_protect">Aplikasi dilindungi</string>
+    <string name="list_app_skip">Abaikan Daftar</string>
+    <string name="ram">Ram</string>
+    <string name="ready_boost">Siap percepat</string>
+    <string name="create_shortcut">Buat pintasan</string>
+    <string name="notification_created_shortcut">Pintasan %s dibuat</string>
+    <string name="list_game">Daftar permainan</string>
+    <string name="select_game_to_boost">Pilih permainan untuk dipercepat</string>
+    <string name="app_not_exist">Aplikasi tidak ada</string>
+    <string name="game_add">Permainan yang Ditambahkan: %s</string>
+    <string name="not_distub">Jangan distub</string>
+    <string name="hide_notification_all">Sembunyikan pemberitahuan dari semua aplikasi saat bermain game</string>
+    <string name="smart_charger_can_help">Pengisi daya pintar dapat membantu Anda</string>
+    <string name="optimize_chargin_progress">Optimalkan proses pengisian daya Anda</string>
+    <string name="remind_charger">Pengingat waktu nyata untuk membantu Anda menghindari pengisian daya berlebih</string>
+    <string name="turn_on">Nyalakan sekarang</string>
+    <string name="wifi">Wifi</string>
+
+    <string name="on">Hidup</string>
+    <string name="brightness">Kecerahan</string>
+    <string name="auto">Otomatis</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="off">Mati</string>
+    <string name="synchronize">Disinkronkan</string>
+    <string name="charging_finished">Pengisian Selesai</string>
+    <string name="auto_optimized">Dioptimalkan secara otomatis</string>
+    <string name="clean_up">Bersihkan</string>
+    <string name="pin">Pin</string>
+    <string name="data">Data</string>
+    <string name="power_full">Baterai penuh</string>
+    <string name="battery_full_des">Pengisian berakhir. Harap cabut sumbernya.</string>
+    <string name="uninstall">Copot</string>
+    <string name="system_app">Aplikasi Sistem</string>
+    <string name="user_app">Aplikasi Pengguna</string>
+    <string name="other_app">Aplikasi lain</string>
+    <string name="clean_notifi">Bersihkan notifikasi</string>
+    <string name="social_app">Aplikasi jejaring sosial</string>
+    <string name="third_app">Aplikasi pihak ketiga</string>
+    <string name="spam_notification">Spam notifikasi: </string>
+    <string name="no_data">Tidak ada data</string>
+    <string name="just_now_time">baru saja</string>
+    <string name="minute_ago">%s menit yang lalu</string>
+    <string name="Notificationbar_Spamnotification">Notifikasi spam:</string>
+    <string name="Notificationbarcleanup_Guide1">Pilah notifikasi spam dan hapus dalam satu ketukan</string>
+    <string name="Notificationbarcleanup_RightNow">Aktifkan sekarang</string>
+    <string name="safety_scanning">Pemindaian Keamanan</string>
+    <string name="security">Keamanan</string>
+
+    <string name="per_read_phone_title">Data telepon dibagikan</string>
+    <string name="per_access_location_title">Lokasi dibagikan</string>
+    <string name="per_read_sms_title">Dapat membaca SMS Anda</string>
+    <string name="per_send_sms_title">Dapat mengirim SMS</string>
+    <string name="per_call_phone_title">Dapat melakukan panggilan</string>
+    <string name="per_outgoing_call_title">Dapat mengontrol panggilan keluar</string>
+    <string name="per_record_audio_title">Dapat merekam audio</string>
+    <string name="per_camera_title">Dapat mengakses kamera</string>
+
+    <string name="per_read_phone_des">Aplikasi ini mengumpulkan dan mengirim detail kartu SIM, termasuk buku alamat, PIN seluler, dan riwayat panggilan. Ini dapat menambah biaya paket data dan merupakan risiko privasi yang TINGGI.</string>
+    <string name="per_access_location_des">Aplikasi ini dapat mengakses posisi persisnya dan merupakan risiko bagi privasi Anda.</string>
+    <string name="per_read_sms_des">Aplikasi ini dapat membaca SMS pribadi Anda dan merupakan risiko bagi privasi Anda.</string>
+    <string name="per_send_sms_des">Aplikasi ini dapat mengirim SMS. Ini dapat menambah biaya paket data dan merupakan risiko privasi yang TINGGI.</string>
+    <string name="per_call_phone_des">Aplikasi ini dapat memulai panggilan telepon tanpa melalui antarmuka pengguna Dialer agar pengguna dapat mengonfirmasi panggilan. Ini dapat menambah biaya paket data dan merupakan risiko privasi yang TINGGI.</string>
+    <string name="per_outgoing_call_des">Aplikasi ini dapat melihat nomor yang dihubungi selama panggilan keluar dengan opsi untuk mengalihkan panggilan ke nomor lain atau membatalkan panggilan sama sekali. Hal ini dapat menambah biaya paket data dan merupakan risiko privasi yang TINGGI.</string>
+    <string name="per_record_audio_des">Aplikasi ini dapat merekam audio dan merupakan risiko bagi privasi Anda.</string>
+    <string name="per_camera_des">Aplikasi ini dapat mengakses perangkat kamera dan merupakan risiko bagi privasi Anda.</string>
+
+    <string name="in_danger">Perlu Pemeriksaan Anda</string>
+    <string name="resolve_all">Atasi semua</string>
+    <string name="virus_app">aplikasi virus</string>
+    <string name="app_virus_content">Aplikasi dapat menyebabkan beberapa masalah seperti kerusakan file dan sistem atau membuat backdoor</string>
+    <string name="check">Periksa</string>
+    <string name="dangerous_app">aplikasi yang menggunakan izin sensitif</string>
+    <string name="app_dangerous_content">Periksa aplikasi yang memiliki izin sensitif pada perangkat Anda</string>
+    <string name="skip">Lewati</string>
+    <string name="issues_found">%s masalah ditemukan</string>
+    <string name="skip_all">Lewati semua</string>
+    <string name="some_app_use_permission">Beberapa aplikasi menggunakan izin sensitif</string>
+    <string name="app_dangerous">%s Aplikasi Perlu Pemeriksaan Anda</string>
+    <string name="version">Versi</string>
+    <string name="date">Tanggal : %s</string>
+    <string name="size">Ukuran : %s</string>
+    <string name="request_permission">Permintaan izin</string>
+    <string name="cancel">Batal</string>
+    <string name="security_threats">Ancaman keamanan</string>
+    <string name="ignore">Abaikan</string>
+    <string name="skip_app_virus">"Aplikasi yang dipilih akan diabaikan selama pemindaian virus"</string>
+    <string name="while_list">Saat pemindaian daftar</string>
+    <string name="no_junk">Tidak ditemukan berkas sampah</string>
+    <string name="obsolete_apk">APK yang Tidak Berguna</string>
+    <string name="system_cache">Cache Sistem</string>
+    <string name="downloader_files">Berkas yang Diunduh</string>
+    <string name="large_files">Berkas Besar</string>
+    <string name="op_clean">Bersihkan sekarang</string>
+    <string name="mb">MB</string>
+    <string name="notification_toggle">Toggle Notifikasi</string>
+    <string name="Calculating">Calculating....</string>
+    <string name="notification_setting">Pengaturan Notifikasi</string>
+    <string name="junk_reminder">Frekuensi Pengingat Sampah</string>
+    <string name="every_3days">Setiap 3 hari</string>
+    <string name="phone_boost_reminder">Pengingat Peningkatan Ponsel</string>
+    <string name="remind_when_memory">Ingatkan saat memori digunakan secara berlebihan</string>
+    <string name="cpu_cooler_reminder">Pengingat Pendingin CPU</string>
+    <string name="remind_me_when_cpu">Ingatkan saya saat CPU terlalu panas</string>
+    <string name="battery_saver">Penghemat Baterai</string>
+    <string name="remind_me_when_app_draing">Ingatkan saya saat aplikasi menguras baterai</string>
+    <string name="app_install">Instal aplikasi</string>
+    <string name="delete_the_apk">Hapus file APK setelah aplikasi diinstal</string>
+    <string name="delete_the_residual">Hapus sisa sampah setelah aplikasi dihapus</string>
+    <string name="antivirus_settings">Pengaturan Antivirus</string>
+    <string name="real_time_protection">Perlindungan Waktu Nyata</string>
+    <string name="ignore_list">Daftar Abaikan</string>
+    <string name="do_not_distub">Jangan ganggu</string>
+    <string name="general_settings">Pengaturan Umum</string>
+    <string name="create_home_shortcut">Buat pintasan layar beranda</string>
+    <string name="remove_app_unstall"> menghapus, menemukan file yang berlebihan, menghapus file untuk mengosongkan lebih banyak ruang.</string>
+    <string name="deleting">Menghapus, harap tunggu ....</string>
+    <string name="scan_virus">Memindai virus .....</string>
+    <string name="start_use">Mulai menggunakan</string>
+    <string name="ok">Oke</string>
+    <string name="app_safe">Aplikasi ini aman</string>
+    <string name="app_virus_contain">Aplikasi ini mengandung virus</string>
+    <string name="ram_going_full">RAM akan penuh</string>
+    <string name="use_phone_boost">Gunakan Phone Boost untuk mengosongkan ruang</string>
+    <string name="phone_is_hot">Ponsel panas</string>
+    <string name="use_cpu_cleaner">Gunakan pembersih CPU untuk mendinginkan</string>
+    <string name="use_save_battery">Gunakan penghemat baterai</string>
+    <string name="battery_low">Baterai lemah</string>
+    <string name="note">Catatan</string>
+    <string name="note_turn_off_notifi">Di beberapa perangkat. %s TIDAK akan stabil jika tombol notifikasi dimatikan.</string>
+    <string name="turn_off">Matikan</string>
+    <string name="junk_reminder_frequency">Frekuensi Pengingat Sampah</string>
+    <string name="every_day">Setiap hari</string>
+    <string name="every_7days">Setiap 7 hari</string>
+    <string name="never_reminder">Jangan pernah ingatkan</string>
+    <string name="start_at">Mulai di</string>
+    <string name="stop_at">Berhenti di</string>
+    <string name="detect_junk_file">Berkas sampah terdeteksi</string>
+    <string name="use_junk_file">Gunakan fungsi funk file untuk membersihkan</string>
+    <string name="fix">Perbaiki</string>
+    <string name="optimize">Optimalkan</string>
+    <string name="save">Simpan</string>
+    <string name="selcet_file_to_clean">Anda tidak memilih berkas untuk dibersihkan</string>
+
+    <string name="floatint_windown_per">Izin Jendela Mengambang</string>
+    <string name="accessibility_permission">Izin Aksesibilitas</string>
+    <string name="listener_notification_per">Izin Mendengarkan Pemberitahuan</string>
+    <string name="write_setting_per">Izin Pengaturan Penulisan</string>
+    <string name="usage_access_permission">Izin Akses Penggunaan</string>
+    <string name="external_storage_permission">Berikan akses ke memori penyimpanan eksternal di perangkat</string>
+    <string name="write_setting_permission">"Berikan izin untuk mengubah pengaturan perangkat</string>
+    <string name="listen_notification_permission">Berikan izin untuk mendengarkan pemberitahuan perangkat</string>
+    <string name="overlay_permission">Berikan izin untuk ditampilkan di aplikasi lain</string>
+    <string name="accessibility_setting_permission">Berikan izin untuk menggunakan layanan aksesibilitas</string>
+    <string name="splash_content">Ringan, Cepat, dan Cerdas</string>
+    <string name="click_back">Silakan klik KEMBALI lagi untuk keluar</string>
+
+    <string name="result_cooler">Bagus! Berhasil didinginkan.</string>
+
+    <string name="boost_result">Selesai! Ditingkatkan</string>
+
+    <string name="clean_result">Selesai! Dibersihkan</string>
+
+    <string name="fast_charger_boosted_result">Pengisian cepat ditingkatkan</string>
+
+    <string name="antivirus_result">AMAN! Semua risiko teratasi</string>
+    <string name="deep_clean_result">Selesai!</string>
+    <string name="notification_manager_result">Selesai!</string>
+    <string name="dectect_apk_install">Terdeteksi 1 apk terpasang</string>
+    <string name="conduct_scan_virus">Lakukan pemindaian virus</string>
+    <string name="dectect_apk_uninstall">Terdeteksi 1 apk terpasang</string>
+    <string name="conduct_cleanup">Lakukan pembersihan</string>
+
+
+    <string name="premium_version">Edisi Profesional</string>
+    <string name="subscription_pro_desc_01">Berlangganan Versi Premium</string>
+    <string name="subscription_pro_desc_02">Nikmati lebih banyak fitur</string>
+    <string name="purchases_now">Pembelian Sekarang</string>
+    <string name="purchases_desc">(Anda dapat membatalkan langganan berbayar Anda kapan saja)</string>
+    <string name="have_purchased">Anda Sudah membeli</string>
+    <string name="have_pending">Pembelian Anda Tertunda</string>
+    <string name="monthly">Bulanan</string>
+    <string name="monthly_billed">Ditagih Bulanan</string>
+    <string name="yearly">Tahunan</string>
+    <string name="yearly_billed">Ditagih Tahunan</string>
+    <string name="subs_now">Berlangganan Sekarang</string>
+    <string name="subs_title">Fitur Premium</string> <string name="subs_1">Pengalaman bebas iklan</string>
+    <string name="subs_2">Akses tak terbatas ke semua fungsi</string>
+    <string name="subs_3">Pemindaian virus otomatis</string>
+    <string name="subs_4">Pemantauan risiko privasi</string>
+
+    <string name="per_month_jian">bln</string>
+    <string name="pro_desc_dialog">Coba ONE Security Professional untuk melindungi ponsel Anda dengan lebih baik!</string>
+
+    <string name="pro_desc_noad">* TANPA Iklan</string>
+    <string name="pro_desc_unlimited">* Perlindungan Otomatis</string>
+    <string name="pro_desc_quality">* Peringatan Virus</string>
+
+    <string name="duplicate_photos">Foto serupa</string>
+    <string name="duplicate_photos_desc">Deteksi dan kelola foto serupa</string>
+    <string name="duplicate_videos">Video serupa</string>
+    <string name="duplicate_videos_desc">Deteksi dan kelola video serupa</string>
+
+    <string name="wifi_security">Keamanan Wi-Fi</string>
+
+    <string name="wifi_security_desc">Melindungi perangkat dan koneksi nirkabel</string>
+
+    <string name="wifi_encry_dect">Deteksi enkripsi</string>
+
+    <string name="public_wifi_dect">Deteksi WiFi Publik</string>
+
+    <string name="dns_hijack">Pemeriksaan Keamanan DNS</string>
+
+    <string name="https_check">Pemeriksaan sertifikat HTTPS</string>
+
+    <string name="grant_loacation_fine_permission">Izin lokasi diperlukan untuk mendapatkan informasi wifi. Kami tidak akan memperoleh atau mengumpulkan informasi lokasi Anda.</string>
+
+    <string name="grant_notification_permission">Untuk melindungi ponsel Anda dengan lebih baik, mohon berikan izin notifikasi dan notifikasi permanen layanan latar depan.</string>
+    <string name="deny">tolak</string>
+    <string name="change_wifi">Ubah Wifi</string>
+    <string name="unknown_wifi">WI-FI Tidak Dikenal</string>
+
+    <string name="wifi_security_excellent">Keamanan WI-FI: Luar Biasa</string>
+    <string name="wifi_security_good">Keamanan WI-FI: Baik</string>
+    <string name="wifi_security_poor">Keamanan WI-FI: Buruk</string>
+    <string name="wifi_security_fail">Keamanan WI-FI: Gagal</string>
+
+    <string name="per_query_pkg">Dapat memperoleh daftar aplikasi yang terinstal</string>
+    <string name="per_query_pkg_des">Aplikasi ini dapat memperoleh dan mengumpulkan semua daftar aplikasi yang terinstal dan merupakan risiko bagi privasi.</string>
+    <string name="per_read_contact">Dapat membaca kontak</string>
+    <string name="per_read_contact_des">Aplikasi ini dapat membaca dan mengumpulkan semua kontak dan merupakan risiko bagi privasi Anda.</string>
+
+    <string name="per_access_storage">Dapat mengakses semua file</string>
+    <string name="per_access_storage_des">Aplikasi ini dapat mengakses semua file (gambar, video, dokumen, dll.) di ponsel Anda dan merupakan risiko bagi privasi Anda.</string>
+    <string name="pro_version_title">Maksimalkan perlindungan Anda</string>
+    <string name="pro_version_desc">Buka semua fitur premium untuk perlindungan privasi dan keamanan yang maksimal.</string>
+
+    <string name="device_protection">Perlindungan Perangkat</string>
+    <string name="automatic_junk">Pemindaian Sampah Otomatis</string>
+
+    <string name="start_test">Mulai Uji</string>
+    <string name="restart_test">Mulai Ulang Uji</string>
+
+    <string name="speed_test">Uji Kecepatan</string>
+    <string name="speed_test_desc">Uji kecepatan internet</string>
+
+    <string name="unlock_all_features">Buka semua fitur</string>
+
+    <string name="file_vault">Gudang Foto</string>
+    <string name="file_vault_desc">Simpan foto &amp; video aman</string>
+
+    <string name="safe_apps">Aplikasi aman: %s</string>
+    <string name="system_app_exclude">(aplikasi sistem dikecualikan)</string>
+    <string name="high_risk_app">Aplikasi berisiko tinggi: %s</string>
+    <string name="suspicious_apps">Aplikasi mencurigakan: %s</string>
+    <string name="all_safe_found">Semua aplikasi aman</string>
+
+    <string name="this_high_risk">Aplikasi berisiko tinggi ditemukan</string>
+    <string name="this_suspicious">Aplikasi mencurigakan ditemukan</string>
+    <string name="dectect_apk_install_1">Terdeteksi %s terpasang</string>
+    <string name="dectect_apk_uninstall_1">Terdeteksi 1 apk dihapus</string>
+
+    <string name="scan_all_apps">Pindai semua aplikasi</string>
+    <string name="full_device_clean">Bersihkan perangkat sepenuhnya</string>
+    <string name="watch_ad_title">Beristirahatlah sejenak sambil menonton iklan.</string>
+
+    <string name="real_time_scan">Pemindaian Real-Time Cloud</string>
+    <string name="real_time_scan_desc">Aktifkan pemindaian cloud untuk perlindungan real-time 24/7.</string>
+
+    <string name="last_scan_virus_notify">%s hari sejak pemindaian lengkap terakhir</string>
+    <string name="last_scan_virus_notify_title">Apakah perangkat Anda terlindungi?</string>
+    <string name="last_scan_virus_notify_btn">Pindai Sekarang</string>
+
+    <string name="junk_notify_title">%s file sampah ditemukan</string>
+    <string name="junk_notify_desc">Bersihkan sekarang untuk menghemat ruang</string>
+
+    <string name="go_premium">Tingkatkan ke Premium</string>
+    <string name="use_free_with_ads">Gunakan gratis dengan iklan</string>
+
+    <string name="notification_title_virus_update">Database Virus Diperbarui!</string>
+    <string name="notification_desc_scan_threats">Ketuk untuk memindai &amp; menghapus ancaman.</string>
+    <string name="notification_button_full_scan">Pindai Penuh</string>
+
+    <string name="notification_title_data_monitor_reminder">Peringatan Penggunaan Data:</string>
+    <string name="notification_desc_save_data">Pantau data secara real-time, hindari biaya berlebih!</string>
+    <string name="notification_button_view_now">Lihat Sekarang</string>
+    <string name="notification_title_data_consumption_report">Laporan Konsumsi Data:</string>
+    <string name="notification_desc_manage_apps">Aplikasi mana yang diam-diam menggunakan data? Lihat &amp; kelola sekarang.</string>
+    <string name="notification_button_manage_now">Kelola Sekarang</string>
+
+    <string name="notification_title_manage_annoying_notifications">Ucapkan Selamat Tinggal pada Notifikasi Mengganggu!</string>
+    <string name="notification_desc_clean_notification_bar">Apakah bilah notifikasi Anda berantakan? Kelola dengan satu ketukan untuk ponsel yang lebih bersih.</string>
+<!--    <string name="notification_button_manage_now">Kelola Sekarang</string>-->
+
+    <string name="notification_title_applock_privacy_upgrade">Peningkatan Perlindungan Privasi!</string>
+    <string name="notification_desc_applock_secure_apps">Aktifkan AppLock sekarang untuk mengamankan aplikasi &amp; data pribadi Anda dari mata-mata.</string>
+    <string name="notification_button_applock_set_now">Siapkan Sekarang</string>
+
+    <string name="notification_title_wifi_security_alert">Peringatan Risiko Keamanan WiFi!</string>
+    <string name="notification_desc_check_wifi_privacy">Apakah jaringan Anda aman? Ketuk untuk memindai &amp; melindungi privasi online Anda.</string>
+    <string name="notification_button_check_now">Periksa Sekarang</string>
+
+    <string name="notification_title_deep_clean_lagging">Ponsel lambat? Pembersihan Mendalam membantu!</string>
+    <string name="notification_desc_deep_clean_storage">Bersihkan file sisa &amp; cache secara menyeluruh, bebaskan lebih banyak ruang, jadikan ponsel Anda seperti baru.</string>
+    <string name="notification_button_deep_clean_now">Bersihkan Mendalam Sekarang</string>
+
+    <string name="notification_title_photo_lock_secure_photos">Apakah foto pribadi Anda aman?</string>
+    <string name="notification_desc_photo_lock_hide_photos">Aktifkan Kunci Foto sekarang untuk menyembunyikan foto berharga, hanya terlihat oleh Anda.</string>
+    <string name="notification_button_lock_now">Kunci Sekarang</string>
+
+    <string name="notification_title_similar_photos_low_space">Ruang rendah? Bersihkan foto serupa!</string>
+    <string name="notification_desc_similar_photos_free_space">Identifikasi &amp; hapus foto duplikat, serupa secara cerdas, bebaskan banyak penyimpanan dengan mudah.</string>
+    <string name="notification_button_clean_now">Bersihkan Sekarang</string>
+
+    <string name="notification_title_app_management_easy_manage">Kelola Aplikasi Ponsel dengan Mudah!</string>
+    <string name="notification_desc_app_management_uninstall_clear">Copot pemasangan aplikasi yang tidak digunakan, bersihkan paket instalasi, buat ponsel Anda lebih ringan.</string>
+<!--    <string name="notification_button_manage_now">Kelola Sekarang</string>-->
+
+    <string name="reward_being_cache">Video sedang di-cache, silakan coba lagi nanti.</string>
+    <string name="reward_unlock_title">Buka Fitur Premium</string>
+    <string name="reward_rule_1">1. Tonton 2 video berhadiah untuk membuka semua fitur premium!</string>
+    <string name="reward_rule_2">2. Tonton 4 video berhadiah untuk membuka semua fitur premium + BEBAS IKLAN!</string>
+    <string name="reward_rule_3">3. Kedaluwarsa: 48 jam.</string>
+    <string name="reward_ad_count">Ditonton: %s</string>
+    <string name="watch_ads">Tonton Iklan</string>
+    <string name="watch_ad_unlock">Tonton video pendek untuk membuka fitur ini secara gratis!</string>
+    <string name="congra_all_unlock">Selamat! Semua fitur premium telah dibuka.</string>
+    <string name="congra_got_reward">Selamat! Anda mendapatkan hadiahnya!</string>
+    <string name="upgrade_to_premium">Tingkatkan ke Premium</string>
+</resources>

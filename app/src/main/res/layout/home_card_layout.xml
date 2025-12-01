@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:card="http://schemas.android.com/apk/res-auto">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <com.clean.onesecurity.ui.widget.ItemCardView
+            android:layout_weight="1"
+            android:id="@+id/card_antivirus"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            card:card_name="@string/antivirus"
+            card:card_image="@drawable/anti_virus_2" />
+
+
+        <com.clean.onesecurity.ui.widget.ItemCardView
+            android:id="@+id/card_clean"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            card:card_name="@string/clean_up"
+            card:card_image="@drawable/main_icon_clean" />
+
+
+<!--        <com.clean.onesecurity.ui.widget.ItemCardView-->
+<!--            android:layout_weight="1"-->
+<!--            android:id="@+id/card_app_manager"-->
+<!--            android:layout_width="0dp"-->
+<!--            android:layout_height="match_parent"-->
+<!--            card:card_name="@string/app_uninstall"-->
+<!--            card:card_image="@drawable/app_manager_1" />-->
+
+        <com.clean.onesecurity.ui.widget.ItemCardView
+            android:layout_weight="1"
+            android:id="@+id/card_data_monitor"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            card:card_name="@string/data_app_name"
+            card:card_image="@drawable/ic_mobile_data" />
+
+        <com.clean.onesecurity.ui.widget.ItemCardView
+            android:layout_weight="1"
+            android:id="@+id/card_notification"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            card:card_name="@string/notification_manager"
+            card:card_image="@drawable/ic_notification_manager" />
+    </LinearLayout>
+</FrameLayout>

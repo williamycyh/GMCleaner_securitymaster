@@ -1,0 +1,489 @@
+<resources>
+    <string name="app_name">أمن واحد</string>
+
+    <!--main-->
+    <string name="title_home">الصفحة الرئيسية</string>
+    <string name="title_tool">أدوات</string>
+    <string name="title_persional">شخصي</string>
+    <string name="junk_files">ملفات غير مرغوب فيها</string>
+    <string name="cpu_cooler">مبرد وحدة المعالجة المركزية</string>
+    <string name="phone_booster">تعزيز الهاتف</string>
+    <string name="antivirus">مكافحة الفيروسات</string>
+    <string name="power_saving">توفير الطاقة</string>
+    <string name="data_manager">مدير البيانات</string>
+    <string name="app_lock">قفل التطبيق</string>
+    <string name="smart_charge">الشحن الذكي</string>
+    <string name="message_security">أمان الرسائل</string>
+    <string name="smart_cleanup">التنظيف الذكي</string>
+    <string name="deep_clean">تنظيف عميق</string>
+    <string name="app_uninstall">مدير التطبيقات</string>
+    <string name="game_booster">معزز الألعاب</string>
+    <string name="game">الألعاب</string>
+
+    <string name="main_circle_memory">الذاكرة</string>
+    <string name="main_circle_storage">التخزين</string>
+    <string name="main_circle_cpu">وحدة المعالجة المركزية</string>
+    <string name="main_category_clean">تنظيف الملفات غير المرغوب فيها</string>
+    <string name="main_category_speedup">إيقاف التطبيقات</string>
+    <string name="main_category_batterysaver">موفر البطارية</string>
+    <string name="favorite_tools_title">الأدوات المفضلة</string>
+    <string name="app_manager_title">مدير التطبيقات</string>
+    <string name="app_manager_desc">إدارة التطبيقات</string>
+    <string name="cpu_cooler_title">مبرد وحدة المعالجة المركزية</string>
+    <string name="cpu_cooler_desc">تبريد هاتفك</string>
+
+    <string name="notification_manager">مدير الإشعارات</string>
+    <string name="harassment_fillter">مُشغل التحرش</string>
+    <string name="speend_protector">واقي السرعة</string>
+    <string name="payment_safe">آمن الدفع</string>
+    <string name="file_move">نقل الملف</string>
+    <string name="app_lock_des_lock">حماية خصوصيتك</string>
+    <string name="app_lock_des">حماية بيانات الخصوصية والممتلكات</string>
+    <string name="smart_charge_des">تذكيرك بحالة الشحن لتجنب الشحن الزائد</string>
+    <string name="message_security_des">سيتم حماية الرسائل الخاصة وتخزينها هنا</string>
+    <string name="smart_cleanup_des">تنظيف هاتفك تلقائيًا للحفاظ على تشغيله دائمًا بأفضل شكل ممكن</string>
+    <string name="deep_clean_des">تنظيف الملفات بشكل أعمق لتحرير مساحة أكبر</string>
+    <string name="app_uninstall_des">إلغاء تثبيت التطبيقات غير المفيدة بسرعة</string>
+    <string name="game_booster_des">تزويدك بتجربة لعب أسرع وأفضل</string>
+    <string name="notification_manager_des">جعل شريط الإشعارات الفوضوي جديدًا مرة أخرى</string>
+    <string name="harassment_fillter_des">بعيدًا عن المضايقات</string>
+    <string name="speend_protector_des">أسرع من 99% من المستخدمين</string>
+    <string name="payment_safe_des">حماية أمان الدفع الخاص بك على أكمل وجه</string>
+    <string name="file_move_des">نقل الملفات إلى بطاقة SD بنقرة واحدة. تحرير مساحة أكبر</string>
+    <string name="junk_files_des">حذف البيانات غير الضرورية وملفات التخزين المؤقت والتكرار والإعلانات</string>
+    <string name="cpu_cooler_des">خفض درجة حرارة الجهاز لتوفير البطارية</string>
+    <string name="phone_booster_des">تحسين الأداء وتحرير الذاكرة</string>
+    <string name="antivirus_des">فحص وحماية هاتفك في الوقت الفعلي</string>
+    <string name="power_saving_des">إيقاف التطبيقات غير المستخدمة لتوفير البطارية</string>
+    <string name="data_manager_des">إلغاء تثبيت التطبيقات وإدارتها</string>
+    <string name="memory_used">الذاكرة المستخدمة</string>
+    <string name="storage_used">التخزين المستخدم</string>
+    <string name="deep_clean_des_deep">تحرير مساحة أكبر</string>
+    <string name="percent">%</string>
+    <string name="clean_and_boost"><![CDATA[Boost & Clean]]></string>
+    <string name="security_and_privacy"><![CDATA[Security & Privacy]]></string>
+    <string name="has_protected_your_phone">%s has protected your phone %s day(s)</string>
+    <string name="settings">الإعدادات</string>
+    <string name="feedback">الملاحظات</string>
+    <string name="upgrade">الترقية</string>
+    <string name="share">مشاركة</string>
+    <string name="like_facebook">أعجب بنا على Facebook</string>
+    <string name="scaning">جارٍ المسح……</string>
+    <string name="apps">التطبيقات</string>
+    <string name="memory_kill_found">تم العثور على Memory killerier</string>
+    <string name="boost">تعزيز</string>
+    <string name="running_app">تطبيقات قيد التشغيل</string>
+    <string name="empty_item_select">يجب عليك تحديد عنصر واحد على الأقل</string>
+    <string name="sm_edge_device_optimized">رائع! تم حل مشكلة الطاقة.</string>
+    <string name="clean">نظيف</string>
+    <string name="cooling">تبريد</string>
+    <string name="try_it">جرب</string>
+
+    <string name="done">تم</string>
+    <string name="protect_now">الحماية الآن</string>
+    <string name="save_now">الحفظ الآن</string>
+    <string name="further_optimize_cpu">لمزيد من تحسين وحدة المعالجة المركزية</string>
+    <string name="cpu_heating_app">وحدة المعالجة المركزية - تطبيقات التسخين</string>
+    <string name="cool_down">تبريد</string>
+    <string name="scaning_cpu">فحص وحدة المعالجة المركزية ...</string>
+    <string name="extend_battery_life">تمديد ملف البطارية</string>
+    <string name="battery_draining_app">البطارية - تطبيقات استنزاف البطارية</string>
+    <string name="analyzing_battery_usage">تحليل استخدام البطارية</string>
+    <string name="hibernation">"Hibernation..... "</string>
+    <string name="find_and_grant">Find %s and grant %s</string>
+    <string name="deep_boost">Deep save</string>
+    <string name="content_permission_1">يرجى منح إمكانية الوصول لإغلاق تطبيقات التشغيل التلقائي التالية. يمكن زيادة التسارع بنسبة 50%</string>
+    <string name="normal_boost">حفظ عادي</string>
+    <string name="grant_now">منح الآن</string>
+    <string name="grant_app_permission">منح إذن استخدام التطبيق لتأثير مسح شامل للهاتف</string>
+    <string name="permission_needed">مطلوب إذن</string>
+
+    <!--App lock-->
+    <string name="lockscreen_access_pattern_cell_added">خلية مضافة</string>
+    <string name="lockscreen_access_pattern_start">رسم نمط إلغاء القفل</string>
+    <string name="lockscreen_access_pattern_detected">تم حفظ النمط </string>
+    <string name="lockscreen_access_pattern_cleared">تم حذف النمط </string>
+    <string name="lock_recording_intro_header">تعيين إلغاء قفل التطبيق pattern</string>
+    <string name="lock_settings_help_how_to_record">كيفية رسم نمط إلغاء القفل</string>
+    <string name="lock_recording_incorrect_too_short">يجب توصيل 4 نقاط على الأقل.</string>
+
+    <string name="lock_pattern_entered_header">تسجيل النمط</string>
+    <string name="lock_need_to_confirm">ارسم النمط مرة أخرى للتأكيد</string>
+    <string name="lock_need_to_unlock_wrong">النمط غير متطابق. يُرجى المحاولة مرة أخرى.</string>
+
+    <string name="password_gestrue_tips">ارسم النمط لإلغاء القفل</string>
+    <string name="password_error_count">النمط غير متطابق. الرجاء المحاولة مرة أخرى.</string>
+    <string name="lock_pattern_confirmed_header">نمط مؤكد</string>
+
+    <string name="password_question_01">ما هو الشيء الأكثر تذكرًا لديك؟</string>
+    <string name="password_question_02">"ما اسم حيوانك الأليف المفضل؟"</string>
+    <string name="password_question_03">من هي صديقتك؟</string>
+    <string name="password_question_04">ما هو حلمك عندما كنت طفلاً؟</string>
+    <string name="password_question_05">إذا كنت معجبًا بشخص من نفس جنسك، فمن هو؟</string>
+    <string name="password_question_06">"ما اسم معلمك المفضل في المدرسة الثانوية؟"</string>
+    <string name="password_question_07">أين كنت ترغب في زيارته عندما كنت طفلاً؟</string>
+    <string name="password_question_08">إذا كان بإمكانك السفر عبر الزمن، متى ترغب في الذهاب؟</string>
+    <string name="password_question_09">من هو صديقك؟</string>
+
+    <string name="security_settings">إعدادات الأمان</string>
+    <string name="sercurity_question">سؤال الأمان:</string>
+    <string name="answer">الإجابة:</string>
+    <string name="input_your_answer">أدخل إجابتك</string>
+    <string name="answer_blank">لا يمكن ترك الإجابة فارغة</string>
+    <string name="password_answer_set_toast">تم تعيين سؤال الأمان والإجابة.</string>
+    <string name="forgot_gesture">نسيت الإيماءة</string>
+    <string name="answer_question_error">خطأ في إجابة سؤال الأمان</string>
+    <string name="not_setup_answer_question">لم تقم بالإعداد الإجابة على سؤال الأمان</string>
+
+    <string-array name="lock_time_array">
+        <item>15 ثانية</item>
+        <item>30 ثانية</item>
+        <item>دقيقة واحدة</item>
+        <item>3 دقائق</item>
+        <item>5 دقائق</item>
+        <item>10 دقائق</item>
+        <item>30 دقيقة</item>
+        <item>فورًا</item>
+    </string-array>
+
+    <string name="welcome_to_the_app_lock">مرحبًا بك في قفل التطبيق</string>
+    <string name="reset">إعادة التعيين</string>
+    <string name="search_application">تطبيقات البحث</string>
+    <string name="lock_settings">إعدادات القفل</string>
+    <string name="lock_immediately_after_locking_the_screen">قفل التطبيق عن طريق قفل الهاتف فورًا</string>
+    <string name="change_the_password">تغيير النمط</string>
+    <string name="hide_pattern">إخفاء النمط</string>
+    <string name="search_applications">تطبيقات البحث&#8230;</string>
+    <string name="search_for">البحث عن&#8230;</string>
+    <string name="_1_minute">دقيقة واحدة</string>
+
+    <string name="intruder_selfie">صورة ذاتية للمتطفل</string>
+    <string name="vibrate">اهتزاز</string>
+    <string name="app_runing_background">التطبيق قيد التشغيل في الخلفية</string>
+    <string name="app_background_task">مهمة خلفية التطبيق هذه</string>
+    <string name="create_password">إنشاء كلمة مرور</string>
+    <string name="create_pattern_lock">إنشاء قفل نمطي</string>
+    <string name="on_off">تشغيل / إيقاف</string>
+    <string name="skip_app_title">لن يتم إلغاء التطبيقات المحددة أثناء التنظيف</string>
+    <string name="app_protect">تطبيق محمي</string>
+    <string name="list_app_skip">تجاهل القائمة</string>
+    <string name="ram">ذاكرة الوصول العشوائي</string>
+    <string name="ready_boost">تسريع الاستعداد</string>
+    <string name="create_shortcut">إنشاء اختصار</string>
+    <string name="notification_created_shortcut">تم إنشاء اختصار %s</string>
+    <string name="list_game">قائمة الألعاب</string>
+    <string name="select_game_to_boost">حدد اللعبة التي تريد تسريعها</string>
+    <string name="app_not_exist">التطبيق غير موجود</string>
+    <string name="game_add">الألعاب المضافة: %s</string>
+    <string name="not_distub">عدم التوزيع</string>
+    <string name="hide_notification_all">إخفاء الإشعارات من جميع التطبيقات عند تشغيل الألعاب</string>
+    <string name="smart_charger_can_help">يمكن أن يساعدك الشاحن الذكي</string>
+    <string name="optimize_chargin_progress">تحسين عملية الشحن</string>
+    <string name="remind_charger">تذكير في الوقت الفعلي لمساعدتك على تجنب \n الشحن الزائد</string>
+    <string name="turn_on">تشغيل الآن</string>
+    <string name="wifi">WiFi</string>
+    <string name="on">تشغيل</string>
+    <string name="brightness">السطوع</string>
+    <string name="auto">تلقائي</string>
+    <string name="bluetooth">بلوتوث</string>
+    <string name="off">إيقاف</string>
+    <string name="synchronize">متزامن</string>
+    <string name="charging_finished">انتهى الشحن</string>
+    <string name="auto_optimized">مُحسَّن تلقائيًا</string>
+    <string name="clean_up">تنظيف</string>
+    <string name="pin">دبوس</string>
+    <string name="data">البيانات</string>
+    <string name="power_full">البطارية ممتلئة</string>
+    <string name="battery_full_des">انتهى الشحن. يرجى فصل المصدر.</string>
+    <string name="uninstall">إلغاء التثبيت</string>
+    <string name="system_app">تطبيق النظام</string>
+    <string name="user_app">تطبيق المستخدم</string>
+    <string name="other_app">تطبيق آخر</string>
+    <string name="clean_notifi">تنظيف الإشعارات</string>
+    <string name="social_app">تطبيق الشبكة الاجتماعية</string>
+    <string name="third_app">تطبيق الطرف الثالث</string>
+    <string name="spam_notification">إشعارات غير مرغوب فيها: </string>
+    <string name="no_data">لا توجد بيانات</string>
+    <string name="just_now_time">الآن</string>
+    <string name="minute_ago">منذ %s دقيقة</string>
+    <string name="Notificationbar_Spamnotification">إشعارات غير مرغوب فيها:</string>
+    <string name="Notificationbarcleanup_Guide1">فرز إشعارات البريد العشوائي ومسحها بنقرة واحدة</string>
+    <string name="Notificationbarcleanup_RightNow">تمكين الآن</string>
+    <string name="safety_scanning">فحص الأمان</string>
+    <string name="security">الأمان</string>
+
+    <string name="per_read_phone_title">مشاركة بيانات الهاتف</string>
+    <string name="per_access_location_title">الموقع المشترك</string>
+    <string name="per_read_sms_title">يمكن قراءة رسائلك القصيرة</string>
+    <string name="per_send_sms_title">يمكن إرسال رسائل قصيرة</string>
+    <string name="per_call_phone_title">يمكن إجراء مكالمات</string>
+    <string name="per_outgoing_call_title">يمكن التحكم في المكالمات الصادرة</string>
+    <string name="per_record_audio_title">يمكن تسجيل الصوت</string>
+    <string name="per_camera_title">يمكن الوصول إلى الكاميرا</string>
+
+    <string name="per_read_phone_des">يقوم هذا التطبيق بجمع وإرسال تفاصيل بطاقة SIM، بما في ذلك دفتر العناوين ورقم التعريف الشخصي للجوال وسجل المكالمات. ويمكن أن يؤدي هذا إلى إضافة رسوم إلى خطة البيانات ويشكل خطرًا كبيرًا على الخصوصية.</string>
+
+    <string name="per_access_location_des">يمكن لهذا التطبيق الوصول إلى موقعه الدقيق ويشكل خطرًا على خصوصيتك.</string>
+
+    <string name="per_read_sms_des">يمكن لهذا التطبيق قراءة رسائلك القصيرة الخاصة ويشكل خطرًا على خصوصيتك.</string>
+    <string name="per_send_sms_des">يمكن لهذا التطبيق إرسال رسائل قصيرة. ويمكن أن يؤدي هذا إلى إضافة رسوم إلى خطة البيانات ويشكل خطرًا كبيرًا على الخصوصية.</string>
+    <string name="per_call_phone_des">يمكن لهذا التطبيق بدء مكالمة هاتفية دون المرور عبر واجهة مستخدم Dialer لتأكيد المكالمة. يمكن أن يؤدي هذا إلى إضافة رسوم إلى خطة البيانات ويشكل خطرًا كبيرًا على الخصوصية.</string>
+    <string name="per_outgoing_call_des">يمكن لهذا التطبيق رؤية الرقم الذي يتم الاتصال به أثناء مكالمة صادرة مع خيار إعادة توجيه المكالمة إلى رقم مختلف أو إلغاء المكالمة تمامًا. يمكن أن يؤدي هذا إلى إضافة رسوم إلى خطة البيانات ويشكل خطرًا كبيرًا على الخصوصية.</string>
+    <string name="per_record_audio_des">يمكن لهذا التطبيق تسجيل الصوت ويشكل خطرًا على خصوصيتك.</string>
+    <string name="per_camera_des">يمكن لهذا التطبيق الوصول إلى جهاز الكاميرا ويشكل خطرًا على خصوصيتك.</string>
+    <string name="in_danger">تحتاج إلى فحص</string>
+    <string name="resolve_all">حل الكل</string>
+    <string name="virus_app">تطبيق فيروس</string>
+    <string name="app_virus_content">يمكن أن يتسبب التطبيق في حدوث مشكلات متعددة مثل تلف الملفات والنظام أو إنشاء باب خلفي</string>
+    <string name="check">فحص</string>
+    <string name="dangerous_app">تطبيقات تستخدم أذونات حساسة</string>
+    <string name="app_dangerous_content">تحقق من التطبيقات التي تحتوي على أذونات حساسة على جهازك</string>
+    <string name="skip">تخطي</string>
+    <string name="issues_found">تم العثور على %s من المشكلات</string>
+    <string name="skip_all">تخطي الكل</string>
+
+    <string name="some_app_use_permission">تستخدم بعض التطبيقات أذونات حساسة</string>
+    <string name="app_dangerous">%s Application Need Your Check</string>
+    <string name="version">Version</string>
+    <string name="date">Date : %s</string>
+    <string name="size">Size : %s</string>
+    <string name="request_permission">Permission request</string>
+    <string name="cancel">Cancel</string>
+    <string name="security_threats">Security threats</string>
+    <string name="ignore">Ignore</string>
+    <string name="skip_app_virus">"The selected application will be ignore during virus scan"</string>
+    <string name="while_list">While list scan</string>
+    <string name="no_junk">No junk file found</string>
+    <string name="obsolete_apk">Useless APKs</string>
+    <string name="system_cache">ذاكرة التخزين المؤقت للنظام</string>
+    <string name="downloader_files">الملفات التي تم تنزيلها</string>
+    <string name="large_files">الملفات الكبيرة</string>
+    <string name="op_clean">التنظيف الآن</string>
+    <string name="mb">ميجابايت</string>
+    <string name="notification_toggle">تبديل الإشعارات</string>
+    <string name="Calculating">جاري الحساب....</string>
+    <string name="notification_setting">إعدادات الإشعارات</string>
+    <string name="junk_reminder">تكرار تذكير الرسائل غير المرغوب فيها</string>
+    <string name="every_3days">كل 3 أيام</string>
+    <string name="phone_boost_reminder">تذكير بتعزيز الهاتف</string>
+    <string name="remind_when_memory">تذكير عند الإفراط في استخدام الذاكرة</string>
+    <string name="cpu_cooler_reminder">تذكير بتبريد وحدة المعالجة المركزية</string>
+    <string name="remind_me_when_cpu">تذكيري عند ارتفاع درجة حرارة وحدة المعالجة المركزية</string>
+    <string name="battery_saver">موفر البطارية</string>
+    <string name="remind_me_when_app_draing">تذكيري عند استهلاك التطبيقات للبطارية</string>
+    <string name="app_install">تثبيت التطبيق</string>
+    <string name="delete_the_apk">حذف ملف APK بعد تثبيت التطبيق</string>
+    <string name="delete_the_residual">حذف الملفات غير المرغوب فيها المتبقية بعد إلغاء تثبيت التطبيق</string>
+    <string name="antivirus_settings">إعدادات مكافحة الفيروسات</string>
+    <string name="real_time_protection">الحماية في الوقت الفعلي</string>
+    <string name="ignore_list">قائمة التجاهل</string>
+    <string name="do_not_distub">عدم الإزعاج</string>
+    <string name="general_settings">الإعدادات العامة</string>
+    <string name="create_home_shortcut">إنشاء اختصار للشاشة الرئيسية</string>
+    <string name="remove_app_unstall">تم الإزالة، وتم العثور على ملفات زائدة عن الحاجة، وتم حذفها لتحرير مساحة أكبر.</string>
+    <string name="deleting">جارٍ الحذف، يرجى الانتظار ....</string>
+    <string name="scan_virus">فحص الفيروسات .....</string>
+    <string name="start_use">بدء الاستخدام</string>
+    <string name="ok">موافق</string>
+    <string name="app_safe">هذا التطبيق آمن</string>
+    <string name="app_virus_contain">يحتوي هذا التطبيق على فيروس</string>
+    <string name="ram_going_full">ستمتلئ ذاكرة الوصول العشوائي</string>
+    <string name="use_phone_boost">استخدم Phone Boost لتحرير مساحة</string>
+    <string name="phone_is_hot">الهاتف ساخن</string>
+    <string name="use_cpu_cleaner">استخدم منظف وحدة المعالجة المركزية لتبريده</string>
+    <string name="use_save_battery">استخدم توفير البطارية</string>
+    <string name="battery_low">البطارية منخفضة</string>
+    <string name="note">ملاحظة</string>
+    <string name="note_turn_off_notifi">في بعض الأجهزة. لن تكون %s مستقرة إذا تم إيقاف تشغيل تبديل الإشعارات.</string>
+    <string name="turn_off">إيقاف التشغيل</string>
+    <string name="junk_reminder_frequency">تردد التذكير بالرسائل غير المرغوب فيها</string>
+    <string name="every_day">كل يوم</string>
+    <string name="every_7days">كل 7 أيام</string>
+    <string name="never_reminder">عدم التذكير مطلقًا</string>
+    <string name="start_at">البدء عند</string>
+    <string name="stop_at">التوقف عند</string>
+    <string name="detect_junk_file">الملفات غير المرغوب فيها التي تم اكتشافها</string>
+    <string name="use_junk_file">استخدام ملف funk للوظيفة للتنظيف</string>
+    <string name="fix">إصلاح</string>
+    <string name="optimize">تحسين</string>
+    <string name="save">حفظ</string>
+    <string name="selcet_file_to_clean">لم تقم بتحديد الملف لتنظيفه</string>
+
+    <string name="floatint_windown_per">إذن النافذة العائمة</string>
+    <string name="accessibility_permission">إذن إمكانية الوصول</string>
+    <string name="listener_notification_per">إذن الاستماع للإشعارات</string>
+    <string name="write_setting_per">إذن كتابة الإعداد</string>
+    <string name="usage_access_permission">إذن الوصول إلى الاستخدام</string>
+    <string name="external_storage_permission">منح الوصول إلى ذاكرة التخزين الخارجية في الجهاز</string>
+    <string name="write_setting_permission">"منح الإذن لتغيير إعدادات الجهاز</string>
+    <string name="listen_notification_permission">منح الإذن للاستماع إلى إشعارات الجهاز</string>
+    <string name="overlay_permission">منح الإذن للعرض على تطبيقات أخرى</string>
+    <string name="accessibility_setting_permission">منح الإذن لاستخدام خدمة إمكانية الوصول</string>
+    <string name="splash_content">خفيف وسريع وذكي</string>
+    <string name="click_back">يرجى النقر فوق "رجوع" مرة أخرى للخروج</string>
+
+    <string name="result_cooler">ممتاز! تم التبريد بنجاح.</string>
+    <string name="boost_result">تم! تم التعزيز</string>
+    <string name="clean_result">تم الانتهاء! تم التنظيف</string>
+    <string name="fast_charger_boosted_result">تم تعزيز الشحن السريع</string>
+    <string name="antivirus_result">آمن! تم حل جميع المخاطر</string>
+    <string name="deep_clean_result">تم الانتهاء!</string>
+    <string name="notification_manager_result">تم الانتهاء!</string>
+    <string name="dectect_apk_install">تم اكتشاف ملف apk واحد مثبت</string>
+    <string name="conduct_scan_virus">إجراء فحص للفيروسات</string>
+    <string name="dectect_apk_uninstall">تم اكتشاف ملف apk واحد مثبت</string>
+    <string name="conduct_cleanup">إجراء عملية تنظيف</string>
+
+
+
+    <string name="premium_version">الإصدار الاحترافي</string>
+    <string name="subscription_pro_desc_01">اشترك في الإصدار المميز</string>
+    <string name="subscription_pro_desc_02">استمتع بمزيد من الميزات</string>
+    <string name="purchases_now">عمليات الشراء الآن</string>
+    <string name="purchases_desc">(يمكنك إلغاء اشتراكك المدفوع في أي وقت)</string>
+    <string name="have_purchased">لقد اشتريت بالفعل</string>
+    <string name="have_pending">عمليات الشراء الخاصة بك معلقة</string>
+    <string name="monthly">شهريًا</string>
+    <string name="monthly_billed">يتم الدفع شهريًا</string>
+    <string name="yearly">سنويًا</string>
+    <string name="yearly_billed">يتم الدفع سنويًا</string>
+    <string name="subs_now">اشترك الآن</string>
+    <string name="subs_title">الميزات المميزة</string>
+    <string name="subs_1">تجربة خالية من الإعلانات</string>
+    <string name="subs_2">وصول غير محدود لجميع الوظائف</string>
+    <string name="subs_3">فحص تلقائي للفيروسات</string>
+    <string name="subs_4">مراقبة مخاطر الخصوصية</string>
+    <!-- <string name="plan_a">بدون خطة إعلانات</string>-->
+    <!-- <string name="plan_b">خطة احترافية</string>-->
+    <string name="per_month_jian">mo</string>
+    <string name="pro_desc_dialog">جرّب برنامج أمان احترافيًا واحدًا لحماية هاتفك بشكل أفضل!</string>
+
+    <string name="pro_desc_noad">* بدون إعلانات</string>
+    <string name="pro_desc_unlimited">* حماية تلقائية</string>
+    <string name="pro_desc_quality">* تنبيه فيروس</string>
+
+    <string name="duplicate_photos">صور مشابهة</string>
+    <string name="duplicate_photos_desc">اكتشاف الصور المشابهة وإدارتها</string>
+    <string name="duplicate_videos">فيديوهات مشابهة</string>
+    <string name="duplicate_videos_desc">اكتشاف الفيديوهات المشابهة وإدارتها</string>
+
+    <string name="wifi_security">أمان الواي فاي</string>
+    <string name="wifi_security_desc">حماية الأجهزة والشبكات اللاسلكية</string>
+    <string name="wifi_encry_dect">كشف التشفير</string>
+    <string name="public_wifi_dect">اكتشاف شبكات الواي فاي العامة</string>
+    <string name="dns_hijack">فحص أمان DNS</string>
+    <string name="https_check">فحص شهادة HTTPS</string>
+    <string name="grant_loacation_fine_permission">مطلوب إذن الموقع للحصول على معلومات wifi. لن نحصل على معلومات موقعك أو نجمعها.</string>
+
+    <string name="grant_notification_permission">لحماية هاتفك بشكل أفضل، يُرجى منح إذن الإشعارات وخدمة الإشعارات الدائمة.</string>
+    <string name="deny">رفض</string>
+    <string name="change_wifi">تغيير شبكة Wi-Fi</string>
+    <string name="unknown_wifi">شبكة Wi-Fi غير معروفة</string>
+
+    <string name="wifi_security_excellent">أمان Wi-Fi: ممتاز</string>
+    <string name="wifi_security_good">أمان Wi-Fi: جيد</string>
+    <string name="wifi_security_poor">أمان Wi-Fi: ضعيف</string>
+    <string name="wifi_security_fail">أمان Wi-Fi: فاشل</string>
+
+    <string name="per_query_pkg">يمكن الحصول على قائمة التطبيقات المثبتة</string>
+    <string name="per_query_pkg_des">يمكن لهذا التطبيق الحصول على ويجمع جميع التطبيقات المثبتة، ويشكل خطرًا على خصوصيتك.</string>
+    <string name="per_read_contact">يستطيع قراءة جهات الاتصال</string>
+    <string name="per_read_contact_des">يستطيع هذا التطبيق قراءة جميع جهات الاتصال وجمعها، ويشكل خطرًا على خصوصيتك.</string>
+
+    <string name="per_access_storage">يستطيع الوصول إلى جميع الملفات</string>
+    <string name="per_access_storage_des">يستطيع هذا التطبيق الوصول إلى جميع الملفات (الصور، الفيديوهات، المستندات، إلخ) على هاتفك، ويشكل خطرًا على خصوصيتك.</string>
+    <string name="pro_version_title">عزز حمايتك</string>
+    <string name="pro_version_desc">افتح جميع الميزات المميزة لأقصى حماية وخصوصية وأمان.</string>
+
+    <string name="device_protection">حماية الجهاز</string>
+    <string name="automatic_junk">الفحص التلقائي للملفات غير المرغوب فيها</string>
+
+
+    <string name="start_test">بدء الاختبار</string>
+    <string name="restart_test">إعادة تشغيل الاختبار</string>
+
+    <string name="speed_test">اختبار السرعة</string>
+    <string name="speed_test_desc">اختبار سرعة الإنترنت</string>
+
+    <string name="unlock_all_features">فتح جميع الميزات</string>
+
+    <string name="file_vault">خزنة الصور</string>
+    <string name="file_vault_desc">احفظ صورك و الفيديوهات آمنة</string>
+
+    <string name="safe_apps">التطبيقات الآمنة: %s</string>
+    <string name="system_app_exclude">(تم استبعاد تطبيقات النظام)</string>
+    <string name="high_risk_app">التطبيقات عالية الخطورة: %s</string>
+    <string name="suspicious_apps">التطبيقات المشبوهة: %s</string>
+    <string name="all_safe_found">جميع التطبيقات آمنة</string>
+
+    <string name="this_high_risk">تم العثور على تطبيق عالي الخطورة</string>
+    <string name="this_suspicious">تم العثور على تطبيق مشبوه</string>
+    <string name="dectect_apk_install_1">تم اكتشاف تثبيت %s</string>
+    <string name="dectect_apk_uninstall_1">تم اكتشاف إلغاء تثبيت ملف apk واحد</string>
+
+    <string name="scan_all_apps">فحص كل التطبيقات</string>
+    <string name="full_device_clean">تنظيف كامل للجهاز</string>
+    <string name="watch_ad_title">خذ قسطًا من الراحة أثناء مشاهدة الإعلان.</string>
+
+    <string name="real_time_scan">الفحص السحابي الفوري</string>
+    <string name="real_time_scan_desc">فعِّل الفحص السحابي لحماية جهازك على مدار الساعة وطوال الأسبوع.</string>
+
+    <string name="last_scan_virus_notify">الوصف: مرّ %s يومًا منذ آخر فحص كامل</string>
+    <string name="last_scan_virus_notify_title">العنوان: هل جهازك محمي؟</string>
+    <string name="last_scan_virus_notify_btn">الزر: افحص الآن</string>
+
+    <string name="junk_notify_title">تم العثور على %s من الملفات غير الضرورية</string>
+    <string name="junk_notify_desc">نظّف الآن لتوفير المساحة</string>
+
+    <string name="notification_title_virus_update">تم تحديث قاعدة بيانات الفيروسات!</string>
+    <string name="notification_desc_scan_threats">انقر للمسح وإزالة التهديدات.</string>
+    <string name="notification_button_full_scan">فحص كامل</string>
+
+    <string name="notification_title_data_monitor_reminder">تنبيه استخدام البيانات:</string>
+    <string name="notification_desc_save_data">راقب البيانات في الوقت الفعلي، وتجنب الرسوم الزائدة!</string>
+    <string name="notification_button_view_now">عرض الآن</string>
+    <string name="notification_title_data_consumption_report">تقرير استهلاك البيانات:</string>
+    <string name="notification_desc_manage_apps">أي تطبيق يستهلك البيانات سراً؟ عرض وإدارة الآن.</string>
+    <string name="notification_button_manage_now">إدارة الآن</string>
+
+    <string name="notification_title_manage_annoying_notifications">وداعًا للإشعارات المزعجة!</string>
+    <string name="notification_desc_clean_notification_bar">هل شريط إشعاراتك فوضوي؟ قم بالإدارة بنقرة واحدة لهاتف أنظف.</string>
+<!--    <string name="notification_button_manage_now">إدارة الآن</string>-->
+
+    <string name="notification_title_applock_privacy_upgrade">ترقية حماية الخصوصية!</string>
+    <string name="notification_desc_applock_secure_apps">قم بتمكين قفل التطبيق الآن لتأمين تطبيقاتك وبياناتك الخاصة من أعين المتطفلين.</string>
+    <string name="notification_button_applock_set_now">الإعداد الآن</string>
+
+    <string name="notification_title_wifi_security_alert">تنبيه خطر أمان الواي فاي!</string>
+    <string name="notification_desc_check_wifi_privacy">هل شبكتك آمنة؟ انقر للمسح وحماية خصوصيتك على الإنترنت.</string>
+    <string name="notification_button_check_now">تحقق الآن</string>
+
+    <string name="notification_title_deep_clean_lagging">الهاتف بطيء؟ التنظيف العميق يساعد!</string>
+    <string name="notification_desc_deep_clean_storage">امسح الملفات المتبقية وذاكرة التخزين المؤقت تمامًا، وفر مساحة أكبر، واجعل هاتفك كالجديد.</string>
+    <string name="notification_button_deep_clean_now">تنظيف عميق الآن</string>
+
+    <string name="notification_title_photo_lock_secure_photos">هل صورك الخاصة آمنة؟</string>
+    <string name="notification_desc_photo_lock_hide_photos">قم بتمكين قفل الصور الآن لإخفاء الصور الثمينة، وتكون مرئية لك فقط.</string>
+    <string name="notification_button_lock_now">قفل الآن</string>
+
+    <string name="notification_title_similar_photos_low_space">مساحة منخفضة؟ امسح الصور المتشابهة!</string>
+    <string name="notification_desc_similar_photos_free_space">تحديد وحذف الصور المكررة والمتشابهة بذكاء، وتحرير الكثير من مساحة التخزين بسهولة.</string>
+    <string name="notification_button_clean_now">تنظيف الآن</string>
+
+    <string name="notification_title_app_management_easy_manage">إدارة تطبيقات الهاتف بسهولة!</string>
+    <string name="notification_desc_app_management_uninstall_clear">إلغاء تثبيت التطبيقات غير المستخدمة، مسح حزم التثبيت، اجعل هاتفك أخف وزنًا.</string>
+<!--    <string name="notification_button_manage_now">إدارة الآن</string>-->
+
+    <string name="reward_being_cache">يتم تخزين الفيديو مؤقتًا، يرجى المحاولة مرة أخرى لاحقًا.</string>
+    <string name="reward_unlock_title">فتح الميزات المتقدمة</string>
+    <string name="reward_rule_1">1. شاهد مقطعي فيديو بمكافأة لفتح جميع الميزات المتقدمة!</string>
+    <string name="reward_rule_2">2. شاهد 4 مقاطع فيديو بمكافأة لفتح جميع الميزات المتقدمة + إزالة الإعلانات!</string>
+    <string name="reward_rule_3">3. انتهاء الصلاحية: 48 ساعة.</string>
+    <string name="reward_ad_count">تمت المشاهدة: %s</string>
+    <string name="watch_ads">مشاهدة الإعلانات</string>
+    <string name="watch_ad_unlock">شاهد فيديو قصيرًا لفتح هذه الميزة مجانًا!</string>
+    <string name="congra_all_unlock">تهانينا! تم فتح جميع الميزات المتقدمة.</string>
+    <string name="congra_got_reward">تهانينا! لقد حصلت على المكافأة!</string>
+    <string name="upgrade_to_premium">الترقية إلى الإصدار المتميز</string>
+
+</resources>

@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+
+
+    <!--<domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">speedtestbb.hk.chinamobile.com</domain>
+    </domain-config>
+
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">speedtest.hk.chinamobile.com</domain>
+    </domain-config>
+
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">hkthspeedtest02.telstraglobal.net</domain>
+    </domain-config>
+
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">hk-hkg12.speed.misaka.one</domain>
+    </domain-config>
+
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">hoshiyomi.ratatoskr.org</domain>
+    </domain-config>
+
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">sunmobile.hkspeedtest.com</domain>
+    </domain-config>
+
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">speedtest.finovy.com</domain>
+    </domain-config>
+
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">speedtest.rfchost.net</domain>
+    </domain-config>
+
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">speedtest2.macau.ctm.net</domain>
+    </domain-config>
+
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">speedtest2.mtel.mo</domain>
+    </domain-config>
+
+    &lt;!&ndash; 可继续添加其他测速域名 &ndash;&gt;
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">speed1.tij.attmex.mx</domain>
+    </domain-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">smvel-bcn-piopico-2.uninet.net.mx</domain>
+    </domain-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">spd1.m5hosting.com</domain>
+    </domain-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">sp2.janusnetworks.com</domain>
+    </domain-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">sansd0001speedtestserver01.wiline.com</domain>
+    </domain-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">ensenada.speedtest.totalplay.com.mx</domain>
+    </domain-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">speedtest.mexicali.izzi.mx</domain>
+    </domain-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">spdmxl.konecta.mx</domain>
+    </domain-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">speedtest.ontarionet.net</domain>
+    </domain-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">losangeles.ca.speedtest.frontier.com</domain>
+    </domain-config>
+
+
+    &lt;!&ndash; 允许特定测速域名使用 HTTP 明文传输 &ndash;&gt;
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">speedtest.lax1.nitelusa.net</domain>
+    </domain-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">la2.speedtest.gslnetworks.com</domain>
+    </domain-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">speedtest-la.getonward.com</domain>
+    </domain-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">speedtest.lax01.xfernet.net</domain>
+    </domain-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">speed.lax-1.serverforge.org</domain>
+    </domain-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">speedtest-lax.advinservers.com</domain>
+    </domain-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">laxla0001speedtestserver01.wiline.com</domain>
+    </domain-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">spt-lax1.edgeuno.com</domain>
+    </domain-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">speedtest.us-la.kamatera.com</domain>
+    </domain-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">spd01-monr-ca.gigglefiber.com</domain>
+    </domain-config>-->
+
+</network-security-config>

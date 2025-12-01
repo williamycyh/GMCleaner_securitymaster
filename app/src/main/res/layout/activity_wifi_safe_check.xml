@@ -1,0 +1,338 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_scan_gradient"
+    android:orientation="vertical">
+
+    <include
+        android:id="@+id/layout_padding"
+        layout="@layout/layout_toolbar" />
+
+    <androidx.core.widget.NestedScrollView
+        android:background="@color/white"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <LinearLayout
+            android:background="@color/white"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@+id/layout_padding"
+            android:orientation="vertical">
+
+            <RelativeLayout
+                android:background="@drawable/bg_scan_gradient"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_200sdp">
+
+                <LinearLayout
+                    android:id="@+id/wifi_layout"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:orientation="vertical">
+                    <com.airbnb.lottie.LottieAnimationView
+                        android:id="@+id/wifi_scan_anim"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:lottie_fileName="wifi_scan_anim.json"
+                        app:lottie_loop="true" />
+                    <TextView
+                        android:layout_gravity="center_horizontal"
+                        android:id="@+id/wifi_name"
+                        android:textColor="@color/white"
+                        android:textSize="18sp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/wifi_layout_result"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:visibility="gone"
+                    android:layout_centerInParent="true"
+                    android:gravity="center"
+                    android:orientation="vertical">
+                    <TextView
+                        android:id="@+id/score_tv"
+                        android:textColor="@color/white"
+                        android:text="100"
+                        android:textSize="60sp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+                    <TextView
+                        android:layout_marginTop="4dp"
+                        android:id="@+id/result_tv"
+                        android:textColor="@color/white"
+                        android:textSize="18sp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+                </LinearLayout>
+                <!--               <View-->
+                <!--                android:id="@+id/wifi_layout_bg"-->
+                <!--                android:background="@drawable/wifi_scan_drawable"-->
+                <!--                android:layout_centerHorizontal="true"-->
+                <!--                android:layout_width="100dp"-->
+                <!--                android:layout_height="100dp"/>-->
+
+
+
+                <com.airbnb.lottie.LottieAnimationView
+                    android:visibility="gone"
+                    android:id="@+id/av_progress"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/_5sdp"
+                    android:layout_above="@+id/tv_pkg_name"
+                    app:lottie_autoPlay="true"
+                    app:lottie_colorFilter="@color/white"
+                    app:lottie_fileName="progress_bg.json"
+                    app:lottie_imageAssetsFolder="progress_lottie"
+                    app:lottie_loop="true" />
+
+                <TextView
+                    android:visibility="gone"
+                    android:id="@+id/tv_pkg_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginStart="@dimen/_20sdp"
+                    android:layout_marginTop="@dimen/_5sdp"
+                    android:layout_marginEnd="@dimen/_20sdp"
+                    android:layout_marginBottom="@dimen/_10sdp"
+                    android:ellipsize="end"
+                    android:gravity="center_vertical"
+                    android:singleLine="true"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/_11sdp" />
+            </RelativeLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/white"
+                android:orientation="vertical">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    android:padding="@dimen/_10sdp">
+
+                    <LinearLayout
+                        android:id="@+id/viewLoading"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@color/white"
+                        android:orientation="vertical">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:orientation="horizontal"
+                            android:padding="7dp">
+
+                            <ImageView
+                                android:id="@+id/imgencry"
+                                android:layout_width="45dp"
+                                android:layout_height="45dp"
+                                android:background="@drawable/bg_icon_file"
+                                android:contentDescription="@string/app_name"
+                                android:padding="10dp"
+                                android:src="@drawable/icon_grant_wifi"
+                                android:tint="@color/white" />
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="7dp"
+                                android:layout_weight="1"
+                                android:text="@string/wifi_encry_dect"
+                                android:textColor="@color/text_color"
+                                android:textSize="@dimen/_11sdp" />
+
+                            <com.clean.onesecurity.ui.widget.RotateLoading
+                                android:id="@+id/rotateencrydect"
+                                android:layout_width="@dimen/_20sdp"
+                                android:layout_height="@dimen/_20sdp"
+                                app:loading_speed="7"
+                                app:loading_width="2dp" />
+                            <ImageView
+                                android:id="@+id/rotateencrydect_not"
+                                android:visibility="gone"
+                                android:layout_width="24dp"
+                                android:layout_height="24dp"
+                                android:src="@drawable/not_pass_img"/>
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:orientation="horizontal"
+                            android:padding="10dp">
+
+                            <ImageView
+                                android:layout_width="45dp"
+                                android:layout_height="45dp"
+                                android:background="@drawable/bg_icon_file"
+                                android:contentDescription="@string/app_name"
+                                android:padding="10dp"
+                                android:src="@drawable/ic_layers_white_24dp"
+                                android:tint="@color/white" />
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="7dp"
+                                android:layout_weight="1"
+                                android:text="@string/public_wifi_dect"
+                                android:textColor="@color/text_color"
+                                android:textSize="@dimen/_11sdp" />
+
+                            <com.clean.onesecurity.ui.widget.RotateLoading
+                                android:id="@+id/rotatepubliccheck"
+                                android:layout_width="@dimen/_20sdp"
+                                android:layout_height="@dimen/_20sdp"
+                                app:loading_speed="7"
+                                app:loading_width="2dp" />
+                            <ImageView
+                                android:id="@+id/rotatepubliccheck_not"
+                                android:visibility="gone"
+                                android:layout_width="24dp"
+                                android:layout_height="24dp"
+                                android:src="@drawable/not_pass_img"/>
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:orientation="horizontal"
+                            android:padding="10dp">
+
+                            <ImageView
+                                android:layout_width="45dp"
+                                android:layout_height="45dp"
+                                android:background="@drawable/bg_icon_file"
+                                android:contentDescription="@string/app_name"
+                                android:padding="10dp"
+                                android:src="@drawable/baseline_dns_24"
+                                android:tint="@color/white" />
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="7dp"
+                                android:layout_weight="1"
+                                android:text="@string/dns_hijack"
+                                android:textColor="@color/text_color"
+                                android:textSize="@dimen/_11sdp" />
+
+                            <com.clean.onesecurity.ui.widget.RotateLoading
+                                android:id="@+id/rotatedns"
+                                android:layout_width="21dp"
+                                android:layout_height="26dp"
+                                app:loading_speed="7"
+                                app:loading_width="2dp" />
+                            <ImageView
+                                android:id="@+id/rotatedns_not"
+                                android:visibility="gone"
+                                android:layout_width="24dp"
+                                android:layout_height="24dp"
+                                android:src="@drawable/not_pass_img"/>
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:orientation="horizontal"
+                            android:padding="10dp">
+
+                            <ImageView
+                                android:layout_width="45dp"
+                                android:layout_height="45dp"
+                                android:background="@drawable/bg_icon_file"
+                                android:contentDescription="@string/app_name"
+                                android:padding="10dp"
+                                android:src="@drawable/baseline_https_24"
+                                android:tint="@color/white" />
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="7dp"
+                                android:layout_weight="1"
+                                android:text="@string/https_check"
+                                android:textColor="@color/text_color"
+                                android:textSize="@dimen/_11sdp" />
+
+                            <com.clean.onesecurity.ui.widget.RotateLoading
+                                android:id="@+id/rotatehttps"
+                                android:layout_width="@dimen/_20sdp"
+                                android:layout_height="@dimen/_20sdp"
+                                app:loading_speed="7"
+                                app:loading_width="2dp" />
+                            <ImageView
+                                android:id="@+id/rotatehttps_not"
+                                android:visibility="gone"
+                                android:layout_width="24dp"
+                                android:layout_height="24dp"
+                                android:src="@drawable/not_pass_img"/>
+                        </LinearLayout>
+                    </LinearLayout>
+                </RelativeLayout>
+            </LinearLayout>
+
+            <FrameLayout
+                android:visibility="gone"
+                android:background="@drawable/dupicate_card_bg"
+                android:id="@+id/native_ad_layout"
+                android:layout_width="match_parent"
+                android:layout_height="282dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginStart="8dp"
+                android:layout_marginEnd="8dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="250dp"
+                    android:gravity="center"
+                    android:textColor="#333333"
+                    android:textSize="16sp"
+                    android:text="Ad Loading"/>
+                <FrameLayout
+                    android:orientation="horizontal"
+                    android:id="@+id/main_native_framelayout"
+                    android:layout_width="match_parent"
+                    android:gravity="center_horizontal"
+                    android:layout_height="wrap_content"
+                    />
+            </FrameLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+
+
+    <Button
+        android:layout_alignParentBottom="true"
+        android:id="@+id/btnChangeWifi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginStart="@dimen/_10sdp"
+        android:layout_marginEnd="@dimen/_10sdp"
+        android:layout_marginBottom="@dimen/_10sdp"
+        android:background="@drawable/btn_primary_round"
+        android:paddingStart="30dip"
+        android:paddingEnd="30dip"
+        android:text="@string/change_wifi"
+        android:textAllCaps="true"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_12sdp"
+        android:visibility="gone"
+        tools:visibility="visible" />
+</RelativeLayout>

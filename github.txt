@@ -1,0 +1,4 @@
+https://github.com/itsdrnoob/DataMonitor?tab=readme-ov-file
+https://github.com/zhaobao/AppsMonitor?tab=readme-ov-file
+https://github.com/Arctosoft/Valv-Android
+https://github.com/bertrandmartel/speed-test-lib

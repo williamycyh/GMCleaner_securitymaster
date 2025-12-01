@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:card="http://schemas.android.com/apk/res-auto">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <com.clean.onesecurity.ui.widget.ItemCardView
+            android:id="@+id/card_applock"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            card:card_name="@string/app_lock"
+            card:card_image="@drawable/ic_app_lock" />
+
+        <com.clean.onesecurity.ui.widget.ItemCardView
+            android:id="@+id/card_wifi"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            card:card_name="@string/wifi_security"
+            card:card_image="@drawable/icon_grant_wifi" />
+
+        <com.clean.onesecurity.ui.widget.ItemCardView
+            android:layout_weight="1"
+            android:id="@+id/card_deep_clean_two"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            card:card_name="@string/deep_clean"
+            card:card_image="@drawable/icon_deepclean_1" />
+
+        <com.clean.onesecurity.ui.widget.ItemCardView
+            android:layout_weight="1"
+            android:id="@+id/card_file_vault"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            card:card_name="@string/file_vault"
+            card:card_image="@drawable/file_vault_icon" />
+<!--        <com.clean.onesecurity.ui.widget.ItemCardView-->
+<!--            android:layout_weight="1"-->
+<!--            android:id="@+id/card_speed_test"-->
+<!--            android:layout_width="0dp"-->
+<!--            android:layout_height="match_parent"-->
+<!--            card:card_name="@string/speed_test"-->
+<!--            card:card_image="@drawable/speed_test_icon" />-->
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <ImageView
+        android:layout_centerVertical="true"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:layout_alignParentStart="true"
+        android:tint="@color/colorPrimaryDark"
+        android:scaleType="centerInside"
+        android:id="@+id/fun_icon"/>
+    <LinearLayout
+        android:layout_marginStart="16dp"
+        android:layout_centerVertical="true"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_toEndOf="@id/fun_icon">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/fun_title"
+            android:textSize="16sp"
+            android:textColor="#333333" />
+        <TextView
+            android:textSize="12sp"
+            android:textColor="#a6a6a6"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/fun_desc" />
+    </LinearLayout>
+
+    <ImageView
+        android:src="@drawable/right_arrow"
+        android:layout_centerVertical="true"
+        android:layout_alignParentEnd="true"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/right_arrow"/>
+
+    <ImageView
+        android:layout_centerVertical="true"
+        android:layout_toStartOf="@id/right_arrow"
+        android:layout_marginEnd="4dp"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:visibility="gone"
+        android:src="@drawable/pro_icon_1"/>
+</RelativeLayout>
+

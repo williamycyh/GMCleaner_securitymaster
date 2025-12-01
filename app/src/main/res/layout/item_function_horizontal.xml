@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center">
+
+    <ImageView
+        android:id="@+id/im_icon"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        app:tint="@color/colorPrimaryDark"
+        android:layout_centerHorizontal="true"
+        android:layout_marginEnd="8dp"
+        android:layout_marginRight="8dp"
+        android:contentDescription="@null" />
+
+    <TextView
+        android:layout_marginTop="8dp"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@+id/im_icon"
+        android:id="@+id/tv_title"
+        android:textColor="#333333"
+        android:textSize="13sp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:lines="1"
+        android:ellipsize="end"/>
+
+    <ImageView
+        android:id="@+id/pro_icon_id"
+        android:layout_width="18dp"
+        android:layout_height="18dp"
+        android:visibility="gone"
+        android:src="@drawable/pro_icon_1"
+        android:layout_alignTop="@id/im_icon"
+        android:layout_alignEnd="@id/im_icon"
+        android:layout_marginEnd="-4dp"
+        android:layout_marginTop="-4dp"/>
+
+    </RelativeLayout>
+
+
+
+    <!--<?xml version="1.0" encoding="utf-8"?>-->
+    <!--<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"-->
+    <!--    xmlns:tools="http://schemas.android.com/tools"-->
+    <!--    android:layout_width="match_parent"-->
+    <!--    android:layout_height="wrap_content"-->
+    <!--    android:background="@color/red"-->
+    <!--    xmlns:app="http://schemas.android.com/apk/res-auto"-->
+    <!--    android:gravity="start"-->
+    <!--    android:orientation="horizontal"-->
+    <!--    android:padding="@dimen/_10sdp">-->
+
+    <!--    <LinearLayout-->
+    <!--        android:layout_width="wrap_content"-->
+    <!--        android:layout_marginLeft="@dimen/_5sdp"-->
+    <!--        android:layout_marginRight="@dimen/_5sdp"-->
+    <!--        android:padding="@dimen/_5sdp"-->
+    <!--        android:orientation="vertical"-->
+    <!--        android:gravity="center"-->
+    <!--        app:cardBackgroundColor="@color/home_backgroud"-->
+    <!--        android:layout_height="wrap_content">-->
+
+    <!--        <ImageView-->
+    <!--            android:id="@+id/im_icon"-->
+    <!--            android:layout_width="@dimen/_32sdp"-->
+    <!--            android:layout_height="@dimen/_32sdp"-->
+    <!--            app:tint="@color/colorPrimary"-->
+    <!--            android:src="@drawable/logo" />-->
+
+    <!--        <TextView-->
+    <!--            android:id="@+id/tv_title"-->
+    <!--            android:layout_marginTop="@dimen/_5sdp"-->
+    <!--            android:layout_width="wrap_content"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:fontFamily="@font/rubik_regular"-->
+    <!--            android:layout_gravity="center"-->
+    <!--            android:maxLines="1"-->
+    <!--            android:textColor="@color/color_222222"-->
+    <!--            android:textSize="@dimen/_10sdp"-->
+    <!--            tools:text="App lock" />-->
+
+    <!--    </LinearLayout>-->
+    <!--</LinearLayout>-->
+
+

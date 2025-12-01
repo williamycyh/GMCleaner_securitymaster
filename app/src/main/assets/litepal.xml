@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<litepal>
+    <dbname value="sample" />
+    <version value="1" />
+    <list>
+        <mapping class="com.clean.onesecurity.lock.model.CommLockInfo" />
+        <mapping class="com.clean.onesecurity.lock.model.FaviterInfo" />
+        <mapping class="com.clean.onesecurity.lock.model.LockPrivate"/>
+    </list>
+
+    <storage value="external" />
+
+</litepal>

@@ -1,0 +1,40 @@
+package com.clean.onesecurity.rereads;
+
+public class AppCon {
+    public long trust_type = 0;// 2 trustlook, 3: trustlook with no country
+//    public String trust_country_no = ""; // exclude
+
+    public String trust_country = ""; // include
+    public long pro_trust = 0; // default:use trust  2:not force
+    public long f_type = 4;
+    public long ad_type;
+    public long m_type;
+
+    public long trust_dialog = 2; //2 notshow
+
+    public long result_full_ad = 0; //1:show 2: donnot show
+
+    public String remote_fullscreen = "";
+    public String remote_native = "";
+
+    public String lock_fun_country = "";
+
+    public long speed_test = 0;
+    public long ph_num;
+//    public String update_pkg;
+//    public String update_desc;
+    public String follow_url;
+    public String follow_desc;
+
+    public long dialog_type;
+    public String dialog_msg;
+    public String dialog_pkg;
+    public long app_version;
+    public long detail_ad_rate;
+
+    public String agent_str;
+    public long fb_click;
+    public int v_version;
+
+    public long force_use;
+}

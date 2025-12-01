@@ -1,0 +1,494 @@
+<resources>
+    <string name="title_home">主页</string>
+    <string name="title_tool">工具</string>
+    <string name="title_persional">个人</string>
+    <string name="junk_files">垃圾文件</string>
+    <string name="cpu_cooler">CPU 冷却器</string>
+    <string name="phone_booster">手机加速</string>
+    <string name="antivirus">防病毒</string>
+    <string name="power_saving">省电</string>
+    <string name="data_manager">数据管理器</string>
+    <string name="app_lock">应用锁</string>
+    <string name="smart_charge">智能充电</string>
+    <string name="message_security">消息安全</string>
+    <string name="smart_cleanup">智能清理</string>
+    <string name="deep_clean">深度清理</string>
+    <string name="app_uninstall">应用管理器</string>
+    <string name="game_booster">游戏助推器</string>
+    <string name="game">游戏</string>
+
+    <string name="main_circle_memory">内存</string>
+    <string name="main_circle_storage">存储</string>
+    <string name="main_circle_cpu">CPU</string>
+    <string name="main_category_clean">清理垃圾</string>
+    <string name="main_category_speedup">关闭应用程序</string>
+    <string name="main_category_batterysaver">省电</string>
+    <string name="favorite_tools_title">收藏工具</string>
+    <string name="app_manager_title">应用程序管理器</string>
+    <string name="app_manager_desc">管理您的应用程序</string>
+    <string name="cpu_cooler_title">CPU 冷却器</string>
+    <string name="cpu_cooler_desc">冷却您的手机</string>
+
+    <string name="notification_manager">通知管理器</string>
+    <string name="harassment_fillter">骚扰填充</string>
+    <string name="speend_protector">Speend 保护器</string>
+    <string name="payment_safe">支付保险箱</string>
+    <string name="file_move">文件移动</string>
+    <string name="app_lock_des_lock">保护您的隐私</string>
+    <string name="app_lock_des">保护隐私数据和财产</string>
+    <string name="smart_charge_des">提醒您充电状态以避免过度充电</string>
+    <string name="message_security_des">私人消息将受到保护并存储在这里</string>
+    <string name="smart_cleanup_des">自动清理您的手机，让您的手机始终保持最佳运行状态</string>
+    <string name="deep_clean_des">更深入地清理文件以释放更多空间</string>
+    <string name="app_uninstall_des">快速卸载无用应用</string>
+    <string name="game_booster_des">为您提供更快更好的游戏体验</string>
+    <string name="notification_manager_des">让凌乱的通知栏焕然一新</string>
+    <string name="harassment_fillter_des">远离骚扰</string>
+    <string name="speend_protector_des">比99%的用户都快</string>
+    <string name="payment_safe_des">全程守护您的支付安全</string>
+    <string name="file_move_des">一键移动文件至SD卡。释放更多空间</string>
+    <string name="junk_files_des">删除不必要的数据、缓存文件、冗余、广告</string>
+    <string name="cpu_cooler_des">降低设备温度以节省电池</string>
+    <string name="phone_booster_des">提高性能，释放内存</string>
+    <string name="antivirus_des">实时扫描和保护您的手机</string>
+    <string name="power_saving_des">停止未使用的应用程序以节省电池</string>
+    <string name="data_manager_des">卸载、管理应用程序</string>
+    <string name="memory_used">已用内存</string>
+    <string name="storage_used">已用存储空间</string>
+    <string name="deep_clean_des_deep">释放更多空间</string>
+    <string name="percent">%</string>
+    <string name="clean_and_boost"><![CDATA[Boost &清理]]></string>
+    <string name="security_and_privacy"><![CDATA[安全与隐私]]></string>
+    <string name="has_protected_your_phone">%s 已保护您的手机 %s 天</string>
+    <string name="settings">设置</string>
+    <string name="feedback">反馈</string>
+    <string name="upgrade">升级</string>
+    <string name="share">分享</string>
+    <string name="like_facebook">在 Facebook 上点赞</string>
+    <string name="scaning">扫描……</string>
+    <string name="apps">应用</string>
+    <string name="memory_kill_found">​​发现内存杀手</string>
+    <string name="boost">Boost</string>
+    <string name="running_app">正在运行的应用</string>
+    <string name="empty_item_select">您必须至少选择 1 项</string>
+    <string name="sm_edge_device_optimized">太棒了！解决了电源问题。</string>
+    <string name="clean">清洁</string>
+    <string name="cooling">冷却</string>
+    <string name="try_it">尝试</string>
+
+    <string name="done">完成</string>
+    <string name="protect_now">立即保护</string>
+    <string name="save_now">立即保存</string>
+    <string name="further_optimize_cpu">进一步优化您的 CPU</string>
+    <string name="cpu_heating_app">CPU - 加热应用程序</string>
+    <string name="cool_down">冷却</string>
+    <string name="scaning_cpu">扫描 CPU ...</string>
+    <string name="extend_battery_life">延长电池文件</string>
+    <string name="battery_draining_app">电池 - 耗尽应用程序</string>
+    <string name="analyzing_battery_usage">分析电池使用情况</string>
+    <string name="hibernation">“休眠.....”</string>
+    <string name="find_and_grant">查找 %s 并授予 %s</string>
+    <string name="deep_boost">深度保存</string>
+    <string name="content_permission_1">请授予访问权限以关闭以下自动启动应用程序。加速可提升50%</string>
+    <string name="normal_boost">正常保存</string>
+    <string name="grant_now">立即授予</string>
+    <string name="grant_app_permission">授予应用使用权限，实现全面手机扫描效果</string>
+    <string name="permission_needed">需要权限</string>
+
+    <!--应用锁定-->
+    <string name="lockscreen_access_pattern_cell_added">已添加单元格</string>
+    <string name="lockscreen_access_pattern_start">绘制解锁图案</string>
+    <string name="lockscreen_access_pattern_detected">图案已保存</string>
+    <string name="lockscreen_access_pattern_cleared">图案已删除</string>
+    <string name="lock_recording_intro_header">设置应用的解锁图案</string>
+    <string name="lock_settings_help_how_to_record">如何绘制解锁图案</string>
+    <string name="lock_recording_incorrect_too_short">您应至少连接 4 个点。</string>
+
+    <string name="lock_pattern_entered_header">记录图案</string>
+    <string name="lock_need_to_confirm">再次绘制图案以确认</string>
+    <string name="lock_need_to_unlock_wrong">图案不匹配。请重试。</string>
+
+    <string name="password_gestrue_tips">绘制图案以解锁</string>
+    <string name="password_error_count">图案不匹配。请重试。</string>
+    <string name="lock_pattern_confirmed_header">已确认模式</string>
+
+    <string name="password_question_01">您最难忘的事情是什么？</string>
+    <string name="password_question_02">“您最喜欢的宠物叫什么名字？”</string>
+    <string name="password_question_03">您的女朋友是谁？</string>
+    <string name="password_question_04">您小时候的梦想是什么？</string>
+    <string name="password_question_05">如果您暗恋同性，她/他是谁？</string>
+    <string name="password_question_06">“您高中时最喜欢的老师叫什么名字？”</string>
+    <string name="password_question_07">您小时候最想去哪里？</string>
+    <string name="password_question_08">如果你可以回到过去，你想去什么时候？</string>
+    <string name="password_question_09">你的男朋友是谁？</string>
+
+    <string name="security_settings">安全设置</string>
+    <string name="sercurity_question">安全问题：</string>
+    <string name="answer">答案：</string>
+    <string name="input_your_answer">输入你的答案</string>
+    <string name="answer_blank">答案不能为空</string>
+    <string name="password_answer_set_toast">安全问题和答案已设置。</string>
+    <string name="forgot_gesture">忘记手势</string>
+    <string name="answer_question_error">安全答案问题错误</string>
+    <string name="not_setup_answer_question">你没有设置答案问题安全性</string>
+
+    <string-array name="lock_time_array">
+        <item>15 秒</item>
+        <item>30 秒</item>
+        <item>1 分钟</item>
+        <item>3 分钟</item>
+        <item>5 分钟</item>
+        <item>10 分钟</item>
+        <item>30 分钟</item>
+        <item>立即 </item>
+    </string-array>
+
+    <string name="welcome_to_the_app_lock">欢迎使用应用锁</string>
+    <string name="reset">重置</string>
+    <string name="search_application">搜索应用</string>
+    <string name="lock_settings">锁定设置</string>
+    <string name="lock_immediately_after_locking_the_screen">锁定应用，立即锁定手机</string>
+    <string name="change_the_password">更改图案</string>
+    <string name="hide_pattern">隐藏图案</string>
+    <string name="search_applications">搜索应用&#8230;</string>
+    <string name="search_for">搜索&#8230;</string>
+    <string name="_1_minute">1 分钟</string>
+
+    <string name="intruder_selfie">入侵者自拍</string>
+    <string name="vibrate">振动</string>
+    <string name="app_runing_background">​​应用正在运行background</string>
+    <string name="app_background_task">此应用后台任务</string>
+    <string name="create_password">创建密码</string>
+    <string name="create_pattern_lock">创建图案锁</string>
+    <string name="on_off">开 / 关</string>
+    <string name="skip_app_title">清理期间不会取消所选应用</string>
+    <string name="app_protect">应用受保护</string>
+    <string name="list_app_skip">列表忽略</string>
+    <string name="ram">内存</string>
+    <string name="ready_boost">准备加速</string>
+    <string name="create_shortcut">创建快捷方式</string>
+    <string name="notification_created_shortcut">快捷方式 %s 已创建</string>
+    <string name="list_game">游戏列表</string>
+    <string name="select_game_to_boost">选择要加速的游戏</string>
+    <string name="app_not_exist">应用不存在</string>
+    <string name="game_add">已添加游戏：%s</string>
+    <string name="not_distub">请勿卸载</string>
+    <string name="hide_notification_all">玩游戏时隐藏所有应用的通知</string>
+    <string name="smart_charger_can_help">智能充电器可以帮助您</string>
+    <string name="optimize_chargin_progress">优化您的充电过程</string>
+    <string name="remind_charger">实时提醒，帮助您避免过度充电</string>
+    <string name="turn_on">立即开启</string>
+    <string name="wifi">Wifi</string>
+    <string name="on">开启</string>
+    <string name="brightness">亮度</string>
+    <string name="auto">自动</string>
+    <string name="bluetooth">蓝牙</string>
+    <string name="off">关闭</string>
+    <string name="synchronize">已同步</string>
+    <string name="charging_finished">充电完成</string>
+    <string name="auto_optimized">自动优化</string>
+    <string name="clean_up">清理</string>
+    <string name="pin">Pin</string>
+    <string name="data">数据</string>
+    <string name="power_full">电池已充满</string>
+    <string name="battery_full_des">充电结束。请拔掉电源。</string>
+    <string name="uninstall">卸载</string>
+    <string name="system_app">系统应用</string>
+    <string name="user_app">用户应用</string>
+    <string name="other_app">其他应用</string>
+    <string name="clean_notifi">清除通知</string>
+    <string name="social_app">社交网络应用</string>
+    <string name="third_app">第三方应用</string>
+    <string name="spam_notification">通知垃圾邮件：</string>
+    <string name="no_data">无数据</string>
+    <string name="just_now_time">刚刚</string>
+    <string name="minute_ago">%s 分钟前</string>
+    <string name="Notificationbar_Spamnotification">垃圾邮件通知：</string>
+    <string name="Notificationbarcleanup_Guide1">整理垃圾邮件通知，一键清除</string>
+    <string name="Notificationbarcleanup_RightNow">立即启用</string>
+    <string name="safety_scanning">安全扫描</string>
+    <string name="security">安全</string>
+
+    <string name="per_read_phone_title">手机数据已共享</string>
+    <string name="per_access_location_title">位置已共享</string>
+    <string name="per_read_sms_title">可以读取您的短信</string>
+    <string name="per_send_sms_title">可以发送短信</string>
+    <string name="per_call_phone_title">可以拨打电话</string>
+    <string name="per_outgoing_call_title">可以控制拨出电话</string>
+    <string name="per_record_audio_title">可以录制音频</string>
+    <string name="per_camera_title">可以访问相机</string>
+
+    <string name="per_read_phone_des">此应用收集并发送 SIM 卡详细信息，包括地址簿、手机 PIN 和通话记录。这会增加数据计划费用，并且存在较高的隐私风险。</string>
+    <string name="per_access_location_des">此应用可以访问其确切位置，并且存在隐私风险。</string>
+    <string name="per_read_sms_des">此应用可以读取您的私人短信，并且存在隐私风险。</string>
+    <string name="per_send_sms_des">此应用可以发送短信。这会增加数据计划费用，并且存在较高的隐私风险。</string>
+    <string name="per_call_phone_des">此应用可以发起电话呼叫，而无需通过拨号器用户界面让用户确认呼叫。这会增加数据计划费用，并且存在很高的隐私风险。</string>
+    <string name="per_outgoing_call_des">此应用可以在拨出电话时查看所拨打的号码，并可以选择将呼叫重定向到其他号码或完全中止呼叫。这会增加数据计划费用，并且存在较高的隐私风险。</string>
+    <string name="per_record_audio_des">此应用程序可以录制音频，对您的隐私构成风险。</string>
+    <string name="per_camera_des">此应用程序可以访问摄像头设备，对您的隐私构成风险。</string>
+    <string name="in_danger">需要检查</string>
+    <string name="resolve_all">解决所有问题</string>
+    <string name="virus_app">病毒应用程序</string>
+    <string name="app_virus_content">该应用程序可能会导致多种问题，例如文件和系统损坏或创建后门</string>
+    <string name="check">检查</string>
+    <string name="dangerous_app">应用程序正在使用敏感权限</string>
+    <string name="app_dangerous_content">检查设备上具有敏感权限的应用程序</string>
+    <string name="skip">跳过</string>
+    <string name="issues_found">发现 %s 个问题</string>
+    <string name="skip_all">全部跳过</string>
+    <string name="some_app_use_permission">某些应用使用敏感权限</string>
+    <string name="app_dangerous">%s 应用需要检查</string>
+    <string name="version">版本</string>
+    <string name="date">日期 : %s</string>
+    <string name="size">大小 : %s</string>
+    <string name="request_permission">许可请求</string>
+    <string name="cancel">取消</string>
+    <string name="security_threats">安全威胁</string>
+    <string name="ignore">忽略</string>
+    <string name="skip_app_virus">“病毒扫描期间将忽略所选应用”</string>
+    <string name="while_list">列表扫描期间</string>
+    <string name="no_junk">未找到垃圾文件</string>
+    <string name="obsolete_apk">无用APKs</string>
+    <string name="system_cache">系统缓存</string>
+    <string name="downloader_files">已下载的文件</string>
+    <string name="large_files">大文件</string>
+    <string name="op_clean">立即清理</string>
+    <string name="mb">MB</string>
+
+    <string name="notification_toggle">通知切换</string>
+    <string name="Calculating">计算中....</string>
+    <string name="notification_setting">通知设置</string>
+    <string name="junk_reminder">垃圾提醒频率</string>
+    <string name="every_3days">每 3 天</string>
+    <string name="phone_boost_reminder">手机加速提醒</string>
+    <string name="remind_when_memory">内存超载时提醒</string>
+    <string name="cpu_cooler_reminder">CPU 冷却器提醒</string>
+    <string name="remind_me_when_cpu">CPU 过热时提醒我</string>
+    <string name="battery_saver">省电模式</string>
+    <string name="remind_me_when_app_draing">应用耗电时提醒我</string>
+    <string name="app_install">应用安装</string>
+    <string name="delete_the_apk">应用安装后删除APK文件</string>
+    <string name="delete_the_residual">应用卸载后删除残留垃圾</string>
+    <string name="antivirus_settings">防病毒设置</string>
+    <string name="real_time_protection">实时保护</string>
+    <string name="ignore_list">忽略列表</string>
+    <string name="do_not_distub">请勿打扰</string>
+    <string name="general_settings">常规设置</string>
+    <string name="create_home_shortcut">创建主屏幕快捷方式</string>
+    <string name="remove_app_unstall">已移除，发现冗余，删除文件以释放更多空间。</string>
+    <string name="deleting">正在删除，请稍候....</string>
+    <string name="scan_virus">扫描病毒.....</string>
+    <string name="start_use">开始使用</string>
+    <string name="ok">确定</string>
+    <string name="app_safe">此应用程序安全</string>
+    <string name="app_virus_contain">此应用程序包含病毒</string>
+    <string name="ram_going_full">内存即将用满</string>
+    <string name="use_phone_boost">使用 Phone Boost 释放空间</string>
+    <string name="phone_is_hot">手机过热</string>
+    <string name="use_cpu_cleaner">使用 CPU 清洁器降温</string>
+    <string name="use_save_battery">使用省电模式</string>
+    <string name="battery_low">电池电量低</string>
+    <string name="note">注意</string>
+    <string name="note_turn_off_notifi">在某些设备中。如果关闭通知开关，%s 将不稳定。</string>
+    <string name="turn_off">关闭</string>
+    <string name="junk_reminder_frequency">垃圾提醒频率</string>
+    <string name="every_day">每天</string>
+    <string name="every_7days">每 7 天</string>
+    <string name="never_reminder">从不提醒</string>
+    <string name="start_at">开始于</string>
+    <string name="stop_at">停止于</string>
+    <string name="detect_junk_file">检测到的垃圾文件</string>
+    <string name="use_junk_file">一键垃圾清理</string>
+    <string name="fix">修复</string>
+    <string name="optimize">优化</string>
+    <string name="save">保存</string>
+    <string name="selcet_file_to_clean">您未选择要清理的文件</string>
+
+    <string name="floatint_windown_per">浮动窗口权限</string>
+    <string name="accessibility_permission">可访问性权限</string>
+    <string name="listener_notification_per">监听通知权限</string>
+    <string name="write_setting_per">写入设置权限</string>
+    <string name="usage_access_permission">使用访问权限</string>
+    <string name="external_storage_permission">授予对设备中外部存储内存的访问权限</string>
+    <string name="write_setting_permission">授予更改设备设置的权限</string>
+    <string name="listen_notification_permission">授予监听设备通知的权限</string>
+    <string name="overlay_permission">授予在其他应用上显示的权限</string>
+    <string name="accessibility_setting_permission">授予使用可访问性服务的权限</string>
+    <string name="splash_content">轻便、快速、智能</string>
+    <string name="click_back">请点击“返回”再次退出</string>
+
+    <string name="result_cooler">太棒了！成功降温。</string>
+    <string name="boost_result">完成！提升</string>
+    <string name="clean_result">完成！清理完毕</string>
+    <string name="fast_charger_boosted_result">快速充电提升</string>
+    <string name="antivirus_result">安全！所有风险均已解决</string>
+    <string name="deep_clean_result">完成！</string>
+    <string name="notification_manager_result">完成！</string>
+    <string name="dectect_apk_install">检测到已安装 1 个 apk</string>
+    <string name="conduct_scan_virus">进行病毒扫描</string>
+    <string name="dectect_apk_uninstall">检测到已安装 1 个 apk</string>
+    <string name="conduct_cleanup">进行清理</string>
+
+
+    <string name="premium_version">专业版</string>
+    <string name="subscription_pro_desc_01">订阅高级版</string>
+    <string name="subscription_pro_desc_02">享受更多功能</string>
+    <string name="purchases_now">立即购买</string>
+    <string name="purchases_desc">（您可以随时取消付费订阅）</string>
+    <string name="have_purchased">您已购买</string>
+    <string name="have_pending">您的购买待处理</string>
+    <string name="monthly">按月</string>
+    <string name="monthly_billed">按月计费</string>
+    <string name="yearly">按年</string>
+    <string name="yearly_billed">按年计费</string>
+    <string name="subs_now">立即订阅</string>
+    <string name="subs_title">高级版功能</string>
+    <string name="subs_1">无广告体验</string>
+    <string name="subs_2">无限使用所有功能</string>
+    <string name="subs_3">自动病毒扫描</string>
+    <string name="subs_4">隐私风险监控</string>
+
+    <string name="per_month_jian">每月</string>
+    <string name="pro_desc_dialog">试用 ONE Security Professional，更好地保护您的手机！</string>
+
+    <string name="pro_desc_noad">* 无广告</string>
+    <string name="pro_desc_unlimited">* 自动保护</string>
+    <string name="pro_desc_quality">* 病毒警报</string>
+
+    <string name="duplicate_photos">相似照片</string>
+    <string name="duplicate_photos_desc">检测和管理相似照片</string>
+    <string name="duplicate_videos">相似视频</string>
+    <string name="duplicate_videos_desc">检测并管理类似视频</string>
+
+    <string name="wifi_security">Wi-Fi 安全</string>
+    <string name="wifi_security_desc">保护设备和无线连接</string>
+    <string name="wifi_encry_dect">加密检测</string>
+    <string name="public_wifi_dect">公共 WiFi 检测</string>
+    <string name="dns_hijack">DNS 安全检查</string>
+    <string name="https_check">Https 证书检查</string>
+    <string name="grant_loacation_fine_permission">获取 Wi-Fi 信息需要位置权限。我们不会获取或收集您的位置信息。</string>
+
+    <string name="grant_notification_permission">为了更好地保护您的手机，请授予通知权限并启用前台服务永久通知。</string>
+    <string name="deny">拒绝</string>
+    <string name="change_wifi">更换 Wi-Fi</string>
+    <string name="unknown_wifi">未知 Wi-Fi</string>
+
+    <string name="wifi_security_excellent">Wi-Fi 安全性：优秀</string>
+    <string name="wifi_security_good">Wi-Fi 安全性：良好</string>
+    <string name="wifi_security_poor">Wi-Fi 安全性：差</string>
+    <string name="wifi_security_fail">Wi-Fi 安全性：失败</string>
+
+    <string name="per_query_pkg">可以获取已安装应用列表</string>
+    <string name="per_query_pkg_des">此应用可以获取并收集所有已安装应用列表，对您的隐私构成风险。</string>
+    <string name="per_read_contact">可以读取联系人</string>
+    <string name="per_read_contact_des">此应用可以读取并收集所有联系人信息，对您的隐私构成风险。</string>
+
+    <string name="per_access_storage">可以访问所有文件</string>
+    <string name="per_access_storage_des">此应用可以访问您手机上的所有文件（图片、视频、文档等），对您的隐私构成风险。</string>
+    <string name="pro_version_title">最大程度保护您的隐私</string>
+    <string name="pro_version_desc">解锁所有高级功能，最大程度保护您的隐私和安全。</string>
+
+    <string name="device_protection">设备保护</string>
+    <string name="automatic_junk">自动垃圾扫描</string>
+
+    <string name="root_devices">检测到您的设备已获得 Root 权限，可能存在数据风险。</string>
+    <string name="vpn_running">检测到您当前通过 VPN 网络连接，可能影响部分功能。</string>
+    <string name="proxy_running">系统检测到可能存在网络代理，建议关闭后继续使用。</string>
+    <string name="emulator_detected">检测到模拟器运行环境，可能不支持部分操作。</string>
+    <string name="injection_detected">检测到第三方动态注入风险，建议关闭相关工具后重试。</string>
+    <string name="device_bootloader">设备 Bootloader 已解锁，系统完整性可能受影响。</string>
+
+    <string name="net_speed_template">当前网速：%1$s %2$s</string>
+    <string name="unit_bps">比特/秒</string>
+    <string name="unit_kbps">千比特/秒</string>
+    <string name="unit_mbps">兆比特/秒</string>
+    <string name="unit_gbps">千兆比特/秒</string>
+
+    <string name="start_test">开始测试</string>
+    <string name="restart_test">重新开始测试</string>
+
+    <string name="speed_test">速度测试</string>
+    <string name="speed_test_desc">网速测试</string>
+
+    <string name="unlock_all_features">解锁所有功能</string>
+
+    <string name="file_vault">照片保险箱</string>
+    <string name="file_vault_desc">保存您的照片和视频安全</string>
+
+    <string name="safe_apps">安全应用：%s</string>
+    <string name="system_app_exclude">（系统应用已排除）</string>
+    <string name="high_risk_app">高风险应用：%s</string>
+    <string name="suspicious_apps">可疑应用：%s</string>
+    <string name="all_safe_found">所有应用均安全</string>
+
+    <string name="this_high_risk">发现高风险应用</string>
+    <string name="this_suspicious">发现可疑应用</string>
+    <string name="dectect_apk_install_1">检测到已安装 %s</string>
+    <string name="dectect_apk_uninstall_1">检测到已卸载1个应用</string>
+
+    <string name="scan_all_apps">扫描所有应用</string>
+    <string name="full_device_clean">全面清理</string>
+
+    <string name="real_time_scan">云端实时扫描</string>
+    <string name="real_time_scan_desc">启用云端扫描功能，为您的设备提供 7×24 小时实时防护。</string>
+
+    <string name="last_scan_virus_notify">距离上次全面扫描已过去%s天</string>
+    <string name="last_scan_virus_notify_title">你的设备还安全吗？</string>
+    <string name="last_scan_virus_notify_btn">立即扫描</string>
+    <string name="junk_notify_title">发现 %s 垃圾</string>
+    <string name="junk_notify_desc">立即清理释放空间</string>
+
+    <string name="go_premium">升级专业版</string>
+    <string name="use_free_with_ads">免费使用（含广告）</string>
+
+    <string name="notification_title_virus_update">病毒库已更新！</string>
+    <string name="notification_desc_scan_threats">点击扫描，清除安全威胁。</string>
+    <string name="notification_button_full_scan">全面扫描</string>
+
+    <string name="notification_title_data_monitor_reminder">流量使用提醒：</string>
+    <string name="notification_desc_save_data">实时监控流量，避免超额费用！</string>
+    <string name="notification_button_view_now">立即查看</string>
+    <string name="notification_title_data_consumption_report">流量消耗报告：</string>
+    <string name="notification_desc_manage_apps">哪个应用在偷跑流量？立即查看并管理。</string>
+    <string name="notification_button_manage_now">立即管理</string>
+
+    <string name="notification_title_manage_annoying_notifications">告别骚扰通知！</string>
+    <string name="notification_desc_clean_notification_bar">您的通知栏是否太乱？一键管理，让手机更清净。</string>
+<!--    <string name="notification_button_manage_now">立即管理</string>-->
+
+    <string name="notification_title_applock_privacy_upgrade">隐私保护新升级！</string>
+    <string name="notification_desc_applock_secure_apps">立即启用应用锁，守护您的私密应用和数据，防止他人偷窥。</string>
+    <string name="notification_button_applock_set_now">立即设置</string>
+
+    <string name="notification_title_wifi_security_alert">WiFi 安全风险提醒！</string>
+    <string name="notification_desc_check_wifi_privacy">您连接的网络安全吗？点击检测，保护上网隐私。</string>
+    <string name="notification_button_check_now">立即检测</string>
+
+    <string name="notification_title_deep_clean_lagging">手机卡顿？深度清理来帮忙！</string>
+    <string name="notification_desc_deep_clean_storage">彻底清除残留文件与缓存，释放更多空间，让手机焕然一新。</string>
+    <string name="notification_button_deep_clean_now">立即深度清理</string>
+
+    <string name="notification_title_photo_lock_secure_photos">您的私密照片安全吗？</string>
+    <string name="notification_desc_photo_lock_hide_photos">立即启用照片锁，将珍贵照片隐藏起来，只为您可见。</string>
+    <string name="notification_button_lock_now">立即锁定</string>
+
+    <string name="notification_title_similar_photos_low_space">手机空间不足？清理相似照片！</string>
+    <string name="notification_desc_similar_photos_free_space">智能识别并删除重复、相似照片，轻松释放大量存储空间。</string>
+    <string name="notification_button_clean_now">立即清理</string>
+
+    <string name="notification_title_app_management_easy_manage">轻松管理手机应用！</string>
+    <string name="notification_desc_app_management_uninstall_clear">卸载不常用App、清理安装包，让手机轻装上阵。</string>
+<!--    <string name="notification_button_manage_now">立即管理</string>-->
+
+    <string name="reward_being_cache">视频广告正在缓存中，请稍后重试。</string>
+    <string name="reward_unlock_title">解锁高级功能</string>
+    <string name="reward_rule_1">1. 观看 2 个激励视频，即可解锁所有高级功能！</string>
+    <string name="reward_rule_2">2. 观看 4 个激励视频，即可解锁所有高级功能 + AD FREE！</string>
+    <string name="reward_rule_3">3. 有效期：48小时。</string>
+    <string name="reward_ad_count">当前已观看 %s 个</string>
+    <string name="watch_ads">观看视频</string>
+    <string name="watch_ad_unlock">观看一段短视频，即可免费解锁此功能！</string>
+    <string name="congra_all_unlock">恭喜！所有高级功能已解锁。</string>
+    <string name="congra_got_reward">恭喜！您获得奖励！</string>
+    <string name="upgrade_to_premium">升级至专业版</string>
+</resources>

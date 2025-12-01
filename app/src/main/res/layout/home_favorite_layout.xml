@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    xmlns:favorite="http://schemas.android.com/apk/res-auto">
+
+    <TextView
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="12dp"
+        android:layout_marginLeft="12dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/favorite_tools_title"
+        android:textColor="#333333"
+        android:textSize="16sp"/>
+    <com.clean.onesecurity.ui.widget.FavoriteViewNormal
+        android:id="@+id/pro_card"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="12dp"
+        favorite:title="@string/premium_version"
+        favorite:desc="@string/subs_now"
+        favorite:icon="@drawable/pro_version_icon"
+        android:layout_marginLeft="20dp"
+        android:layout_marginRight="12dp"/>
+
+<!--    <com.clean.onesecurity.ui.widget.FavoriteView-->
+<!--        android:visibility="gone"-->
+<!--        android:id="@+id/deep_clean_card"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginTop="12dp"-->
+<!--        android:layout_marginBottom="12dp"-->
+<!--        favorite:title="@string/deep_clean"-->
+<!--        favorite:desc="@string/deep_clean_des_deep"-->
+<!--        favorite:icon="@drawable/ic_deep_clean"-->
+<!--        android:layout_marginLeft="20dp"-->
+<!--        android:layout_marginRight="12dp"/>-->
+
+    <View
+        android:layout_marginStart="60dp"
+        android:layout_marginEnd="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="1px"
+        android:background="#dfdfdf"/>
+
+    <com.clean.onesecurity.ui.widget.FavoriteView
+        android:id="@+id/card_notification_manager"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="12dp"
+        favorite:title="@string/notification_manager"
+        favorite:desc="@string/message_security_des"
+        favorite:icon="@drawable/ic_notification_manager"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="12dp"/>
+
+    <View
+        android:layout_marginStart="60dp"
+        android:layout_marginEnd="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="1px"
+        android:background="#dfdfdf"/>
+
+    <com.clean.onesecurity.ui.widget.FavoriteView
+        android:id="@+id/card_duplicate_photo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="12dp"
+        favorite:title="@string/duplicate_photos"
+        favorite:desc="@string/duplicate_photos_desc"
+        favorite:icon="@drawable/md_photos"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="12dp"/>
+
+    <View
+        android:layout_marginStart="60dp"
+        android:layout_marginEnd="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="1px"
+        android:background="#dfdfdf"/>
+
+    <com.clean.onesecurity.ui.widget.FavoriteView
+        android:id="@+id/card_duplicate_video"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="12dp"
+        favorite:title="@string/duplicate_videos"
+        favorite:desc="@string/duplicate_videos_desc"
+        favorite:icon="@drawable/bxs_videos"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="12dp"/>
+
+    <View
+        android:layout_marginStart="60dp"
+        android:layout_marginEnd="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="1px"
+        android:background="#dfdfdf"/>
+
+<!--    <com.clean.onesecurity.ui.widget.FavoriteView-->
+<!--        android:visibility="gone"-->
+<!--        android:id="@+id/card_appmanager"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginTop="12dp"-->
+<!--        android:layout_marginBottom="12dp"-->
+<!--        favorite:title="@string/app_manager_title"-->
+<!--        favorite:desc="@string/app_manager_desc"-->
+<!--        favorite:icon="@drawable/ic_app_uninstall"-->
+<!--        android:layout_marginLeft="20dp"-->
+<!--        android:layout_marginRight="12dp"/>-->
+
+
+<!--    <com.clean.onesecurity.ui.widget.FavoriteView-->
+<!--        android:id="@+id/privacy_card"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginTop="12dp"-->
+<!--        android:layout_marginBottom="12dp"-->
+<!--        favorite:title="Policy"-->
+<!--        favorite:desc="Data &amp; Privacy Policy"-->
+<!--        favorite:icon="@drawable/ic_app_uninstall"-->
+<!--        android:layout_marginLeft="20dp"-->
+<!--        android:layout_marginRight="12dp"/>-->
+
+<!--    <com.clean.onesecurity.ui.widget.FavoriteView-->
+<!--        android:id="@+id/card_settings"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginTop="12dp"-->
+<!--        android:layout_marginBottom="12dp"-->
+<!--        favorite:title="@string/setting"-->
+<!--        favorite:desc="Manage ONE Security"-->
+<!--        favorite:icon="@drawable/baseline_settings_24"-->
+<!--        android:layout_marginLeft="20dp"-->
+<!--        android:layout_marginRight="12dp"/>-->
+
+<!--    <View-->
+<!--        android:layout_marginLeft="60dp"-->
+<!--        android:layout_marginRight="12dp"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="1px"-->
+<!--        android:background="#dfdfdf"/>-->
+
+</LinearLayout>
