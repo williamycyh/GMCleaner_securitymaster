@@ -548,4 +548,8 @@
     <string name="the_second_video">The 2nd Video</string>
     <string name="the_third_video">The 3rd Video</string>
     <string name="the_fourth_video">The 4th Video</string>
+    <string name="detect_privacy_risk">Detect Privacy Risk</string>
+    <string name="virus_threat">Virus Threat</string>
+    <string name="vulnerability_threat">Vulnerability Threat</string>
+    <string name="privacy_threat">Privacy Threat</string>
 </resources>

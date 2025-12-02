@@ -8,13 +8,13 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.widget.FrameLayout;
 import android.widget.LinearLayout;
-import android.widget.ProgressBar;
 import android.widget.TextView;
 
 import androidx.annotation.Nullable;
 
 import com.airbnb.lottie.LottieAnimationView;
 import com.clean.onesecurity.R;
+import com.clean.onesecurity.ui.widget.circularprogressindicator.CircularProgressIndicator;
 import com.daimajia.androidanimations.library.Techniques;
 import com.daimajia.androidanimations.library.YoYo;
 
@@ -27,16 +27,24 @@ public class AntivirusScanView extends LinearLayout {
     TextView tvProgress;
     @BindView(R.id.tv_appname)
     TextView tvAppName;
-    @BindView(R.id.progress)
-    ProgressBar mProgressBar;
-    @BindView(R.id.av_scan)
-    LottieAnimationView animationScan;
-    @BindView(R.id.av_progress)
-    LottieAnimationView animationProgress;
+    @BindView(R.id.scan_animation)
+    LottieAnimationView scanAnimation;
     @BindView(R.id.ll_virus)
     FrameLayout llVirus;
     @BindView(R.id.ll_dangerous)
     FrameLayout llDangerous;
+    @BindView(R.id.progress_virus)
+    CircularProgressIndicator progressVirus;
+    @BindView(R.id.progress_vulnerability)
+    CircularProgressIndicator progressVulnerability;
+    @BindView(R.id.progress_privacy)
+    CircularProgressIndicator progressPrivacy;
+
+    // 进度分配：前30%病毒，30%-60%漏洞，60%-100%隐私
+    private static final int VIRUS_PHASE_END = 30;
+    private static final int VULNERABILITY_PHASE_START = 30;
+    private static final int VULNERABILITY_PHASE_END = 60;
+    private static final int PRIVACY_PHASE_START = 60;
 
     public AntivirusScanView(Context context) {
         super(context);
@@ -51,38 +59,90 @@ public class AntivirusScanView extends LinearLayout {
     private void initView() {
         View mView = LayoutInflater.from(getContext()).inflate(R.layout.layout_animation_antivirus, this);
         ButterKnife.bind(this, mView);
-        animationScan.setMaxFrame(140);
-        animationScan.setMinFrame(20);
+        
+        // 初始化进度条
+        if (progressVirus != null) {
+            progressVirus.setMaxProgress(100);
+            progressVirus.setCurrentProgress(0);
+        }
+        if (progressVulnerability != null) {
+            progressVulnerability.setMaxProgress(100);
+            progressVulnerability.setCurrentProgress(0);
+        }
+        if (progressPrivacy != null) {
+            progressPrivacy.setMaxProgress(100);
+            progressPrivacy.setCurrentProgress(0);
+        }
     }
 
     public void startAnimationScan() {
-        animationScan.playAnimation();
-        animationProgress.playAnimation();
+        if (scanAnimation != null) {
+            scanAnimation.setVisibility(View.VISIBLE);
+            scanAnimation.playAnimation();
+        }
     }
 
     public void stopAnimationScan() {
-        animationScan.pauseAnimation();
-        animationProgress.pauseAnimation();
+        if (scanAnimation != null) {
+            scanAnimation.pauseAnimation();
+        }
         new Handler().postDelayed(() -> setVisibility(GONE), 1000);
     }
 
     public void setProgress(int progress) {
-        tvProgress.setText(String.valueOf(progress));
-        mProgressBar.setProgress(progress);
+        if (tvProgress != null) {
+            tvProgress.setText(progress + "%");
+        }
+        
+        // 根据进度范围更新对应的进度条
+        if (progress <= VIRUS_PHASE_END) {
+            // 前30%：病毒威胁进度 (0-100%)
+            double virusProgress = (progress * 100.0) / VIRUS_PHASE_END;
+            if (progressVirus != null) {
+                progressVirus.setCurrentProgress(virusProgress);
+            }
+        } else if (progress <= VULNERABILITY_PHASE_END) {
+            // 30%-60%：漏洞威胁进度
+            // 先完成病毒威胁
+            if (progressVirus != null) {
+                progressVirus.setCurrentProgress(100);
+            }
+            // 计算漏洞威胁进度 (0-100%)
+            double vulnerabilityProgress = ((progress - VULNERABILITY_PHASE_START) * 100.0) / 
+                    (VULNERABILITY_PHASE_END - VULNERABILITY_PHASE_START);
+            if (progressVulnerability != null) {
+                progressVulnerability.setCurrentProgress(vulnerabilityProgress);
+            }
+        } else {
+            // 60%-100%：隐私威胁进度
+            // 先完成病毒和漏洞威胁
+            if (progressVirus != null) {
+                progressVirus.setCurrentProgress(100);
+            }
+            if (progressVulnerability != null) {
+                progressVulnerability.setCurrentProgress(100);
+            }
+            // 计算隐私威胁进度 (0-100%)
+            double privacyProgress = ((progress - PRIVACY_PHASE_START) * 100.0) / 
+                    (100 - PRIVACY_PHASE_START);
+            if (progressPrivacy != null) {
+                progressPrivacy.setCurrentProgress(privacyProgress);
+            }
+        }
     }
 
     public void setContent(String content) {
-        if (!TextUtils.isEmpty(content))
+        if (!TextUtils.isEmpty(content) && tvAppName != null)
             tvAppName.setText(content);
     }
 
     public void showBgVirus() {
-        if (llVirus.getAlpha() == 0.0f)
+        if (llVirus != null && llVirus.getAlpha() == 0.0f)
             YoYo.with(Techniques.FadeIn).duration(1000).playOn(llVirus);
     }
 
     public void showBgDangerous() {
-        if (llDangerous.getAlpha() == 0.0f)
+        if (llDangerous != null && llDangerous.getAlpha() == 0.0f)
             YoYo.with(Techniques.FadeIn).duration(1000).playOn(llDangerous);
     }
 }

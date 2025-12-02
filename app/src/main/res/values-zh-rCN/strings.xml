@@ -501,4 +501,8 @@
     <string name="congra_all_unlock">恭喜！所有高级功能已解锁。</string>
     <string name="congra_got_reward">恭喜！您获得奖励！</string>
     <string name="upgrade_to_premium">升级至专业版</string>
+    <string name="detect_privacy_risk">检测隐私风险</string>
+    <string name="virus_threat">病毒威胁</string>
+    <string name="vulnerability_threat">漏洞威胁</string>
+    <string name="privacy_threat">隐私威胁</string>
 </resources>

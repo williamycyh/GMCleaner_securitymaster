@@ -24,102 +24,240 @@
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:gravity="center"
         android:orientation="vertical">
 
+        <!-- 扫描区域 - 位于上半部分 -->
         <RelativeLayout
-            android:layout_width="@dimen/_250sdp"
-            android:layout_height="@dimen/_250sdp">
+            android:layout_width="@dimen/_180sdp"
+            android:layout_height="@dimen/_180sdp"
+            android:layout_marginTop="@dimen/_60sdp"
+            android:layout_gravity="center_horizontal">
 
+            <!-- Lottie 扫描动画 -->
             <com.airbnb.lottie.LottieAnimationView
-                android:id="@+id/av_scan"
+                android:id="@+id/scan_animation"
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
-                app:lottie_fileName="virus_scan_new.json"
+                app:lottie_fileName="shield.json"
                 app:lottie_loop="true" />
 
+            <!-- 百分比文本 -->
             <TextView
+                android:visibility="gone"
                 android:id="@+id/tv_progress"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_centerInParent="true"
-                android:text="0"
+                android:text="0%"
                 android:textColor="@color/white"
-                android:textSize="@dimen/_30sdp"
-                android:textStyle="bold" />
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_alignBaseline="@+id/tv_progress"
-                android:layout_toRightOf="@+id/tv_progress"
-                android:text="@string/percent"
-                android:textColor="@color/white"
-                android:textSize="@dimen/_13sdp"
+                android:textSize="@dimen/_40sdp"
                 android:textStyle="bold" />
         </RelativeLayout>
 
+        <!-- 状态文本：检测隐私风险 -->
         <TextView
+            android:id="@+id/tv_status"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginLeft="@dimen/_20sdp"
-            android:layout_marginTop="@dimen/_30sdp"
-            android:layout_marginRight="@dimen/_20sdp"
-            android:drawableLeft="@drawable/ic_debug"
-            android:drawablePadding="@dimen/_10sdp"
-            android:gravity="center_vertical"
-            android:text="@string/safety_scanning"
-            android:textColor="@color/white"
-            android:textSize="@dimen/_12sdp" />
-
-        <RelativeLayout
-            android:layout_width="match_parent"
-            android:layout_height="@dimen/_5sdp"
-            android:layout_marginLeft="@dimen/_40sdp"
             android:layout_marginTop="@dimen/_10sdp"
-            android:layout_marginRight="@dimen/_30sdp">
+            android:text="@string/detect_privacy_risk"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_14sdp"
+            android:gravity="center" />
 
-            <com.airbnb.lottie.LottieAnimationView
-                android:id="@+id/av_progress"
-                android:layout_width="match_parent"
-                android:layout_height="match_parent"
-                app:lottie_fileName="progress_bg.json"
-                app:lottie_imageAssetsFolder="progress_lottie"
-                app:lottie_loop="true" />
-
-            <ProgressBar
-                android:id="@+id/progress"
-                style="?android:attr/progressBarStyleHorizontal"
-                android:layout_width="match_parent"
-                android:layout_height="match_parent"
-                android:max="100"
-                android:progress="0"
-                android:progressTint="@color/white" />
-
-        </RelativeLayout>
-
+        <!-- 应用名称（可选，保持兼容性） -->
         <TextView
             android:id="@+id/tv_appname"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginStart="@dimen/_30sdp"
             android:layout_marginTop="@dimen/_10sdp"
+            android:layout_marginEnd="@dimen/_30sdp"
             android:ellipsize="end"
-            android:gravity="center_vertical"
-            android:paddingEnd="@dimen/_30sdp"
+            android:gravity="center"
             android:singleLine="true"
             android:textColor="@color/white_80"
             android:textSize="@dimen/_10sdp"
+            android:visibility="gone"
             tools:text="jlfsdjalljl" />
+
+        <!-- 底部威胁类别 -->
+        <LinearLayout
+           android:layout_marginTop="@dimen/_80sdp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:paddingStart="@dimen/_20sdp"
+            android:paddingEnd="@dimen/_20sdp">
+
+            <!-- 病毒威胁 -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <RelativeLayout
+                    android:layout_width="@dimen/_50sdp"
+                    android:layout_height="@dimen/_50sdp"
+                    android:gravity="center">
+
+                    <!-- 圆形进度条 -->
+                    <com.clean.onesecurity.ui.widget.circularprogressindicator.CircularProgressIndicator
+                        android:id="@+id/progress_virus"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        app:progressColor="@color/white"
+                        app:progressBackgroundColor="@color/white_20"
+                        app:progressStrokeWidth="@dimen/_3sdp"
+                        app:progressBackgroundStrokeWidth="@dimen/_2sdp"
+                        app:textColor="@color/white"
+                        app:textSize="@dimen/_10sdp"
+                        app:formattingPattern="%.0f%%"
+                        app:drawDot="false"
+                        app:startAngle="270"
+                        app:direction="clockwise"
+                        app:progressCap="round"
+                        app:enableProgressAnimation="true" />
+
+                    <!-- 图标 -->
+                    <ImageView
+                        android:layout_width="@dimen/_40sdp"
+                        android:layout_height="@dimen/_40sdp"
+                        android:layout_centerInParent="true"
+                        android:src="@drawable/ic_security_guide"
+                        android:padding="@dimen/_8sdp"
+                        app:tint="@color/white" />
+                </RelativeLayout>
+
+                <TextView
+                    android:lines="1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_8sdp"
+                    android:text="@string/virus_threat"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/_12sdp"
+                    android:gravity="center" />
+            </LinearLayout>
+
+            <!-- 漏洞威胁 -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <RelativeLayout
+                    android:layout_width="@dimen/_50sdp"
+                    android:layout_height="@dimen/_50sdp"
+                    android:gravity="center">
+
+                    <!-- 圆形进度条 -->
+                    <com.clean.onesecurity.ui.widget.circularprogressindicator.CircularProgressIndicator
+                        android:id="@+id/progress_vulnerability"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        app:progressColor="@color/white"
+                        app:progressBackgroundColor="@color/white_20"
+                        app:progressStrokeWidth="@dimen/_3sdp"
+                        app:progressBackgroundStrokeWidth="@dimen/_2sdp"
+                        app:textColor="@color/white"
+                        app:textSize="@dimen/_10sdp"
+                        app:formattingPattern="%.0f%%"
+                        app:drawDot="false"
+                        app:startAngle="270"
+                        app:direction="clockwise"
+                        app:progressCap="round"
+                        app:enableProgressAnimation="true" />
+
+                    <!-- 图标 -->
+                    <ImageView
+                        android:layout_width="@dimen/_40sdp"
+                        android:layout_height="@dimen/_40sdp"
+                        android:layout_centerInParent="true"
+                        android:src="@drawable/ic_debug"
+                        android:padding="@dimen/_8sdp"
+                        app:tint="@color/white" />
+                </RelativeLayout>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_8sdp"
+                    android:text="@string/vulnerability_threat"
+                    android:lines="1"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/_12sdp"
+                    android:gravity="center" />
+            </LinearLayout>
+
+            <!-- 隐私威胁 -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <RelativeLayout
+                    android:layout_width="@dimen/_50sdp"
+                    android:layout_height="@dimen/_50sdp"
+                    android:gravity="center">
+
+                    <!-- 圆形进度条 -->
+                    <com.clean.onesecurity.ui.widget.circularprogressindicator.CircularProgressIndicator
+                        android:id="@+id/progress_privacy"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        app:progressColor="@color/white"
+                        app:progressBackgroundColor="@color/white_20"
+                        app:progressStrokeWidth="@dimen/_3sdp"
+                        app:progressBackgroundStrokeWidth="@dimen/_2sdp"
+                        app:textColor="@color/white"
+                        app:textSize="@dimen/_10sdp"
+                        app:formattingPattern="%.0f%%"
+                        app:drawDot="false"
+                        app:startAngle="270"
+                        app:direction="clockwise"
+                        app:progressCap="round"
+                        app:enableProgressAnimation="true" />
+
+                    <!-- 图标 -->
+                    <ImageView
+                        android:layout_width="@dimen/_40sdp"
+                        android:layout_height="@dimen/_40sdp"
+                        android:layout_centerInParent="true"
+                        android:src="@drawable/ic_security_guide"
+                        android:padding="@dimen/_8sdp"
+                        app:tint="@color/white" />
+                </RelativeLayout>
+
+                <TextView
+                    android:lines="1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_8sdp"
+                    android:text="@string/privacy_threat"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/_12sdp"
+                    android:gravity="center" />
+            </LinearLayout>
+        </LinearLayout>
     </LinearLayout>
 
+
+
+    <!-- Powered by TRUSTLOOK -->
     <LinearLayout
         android:layout_alignParentBottom="true"
-        android:layout_marginBottom="@dimen/_40sdp"
+        android:layout_marginBottom="@dimen/_20sdp"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:gravity="center"
-        xmlns:gpb="http://schemas.android.com/tools"
         android:orientation="horizontal">
         <TextView
             android:layout_width="wrap_content"

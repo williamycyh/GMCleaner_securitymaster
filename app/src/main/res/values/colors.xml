@@ -12,6 +12,7 @@
     <!--new color-->
     <color name="white">#ffffffff</color>
     <color name="white_20">#33ffffff</color>
+    <color name="white_40">#66ffffff</color>
     <color name="white_80">#ccffffff</color>
 
     <color name="black">#000</color>
