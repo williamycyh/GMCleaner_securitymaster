@@ -46,7 +46,7 @@
         android:id="@+id/id_reward"
         android:layout_width="@dimen/_36sdp"
         android:layout_height="@dimen/_24sdp"
-        android:visibility="visible"
+        android:visibility="gone"
         android:textSize="@dimen/_11sdp"
         android:gravity="center"
         android:text="FREE"
@@ -73,6 +73,7 @@
         android:background="?android:attr/selectableItemBackground"
         android:padding="@dimen/_5sdp"
         android:layout_marginEnd="@dimen/_5sdp"
+        android:visibility="gone"
         app:srcCompat="@drawable/pro_version_icon"
         tools:visibility="visible" />
 </LinearLayout>

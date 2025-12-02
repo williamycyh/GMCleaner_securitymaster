@@ -35,22 +35,22 @@ public class Config {
     }
 
     public enum FUNCTION implements Serializable {
-        JUNK_FILES(1, R.drawable.main_icon_clean, R.string.clean, R.string.junk_files_des, R.drawable.bg_func_junkfile, R.color.color_00b6c5, R.string.clean, "trash_result.json",R.string.clean_result),
+        JUNK_FILES(1, R.drawable.m_junk, R.string.clean, R.string.junk_files_des, R.drawable.bg_func_junkfile, R.color.color_00b6c5, R.string.clean, "trash_result.json",R.string.clean_result),
         //        CPU_COOLER(2, R.drawable.ic_cpu_cooler, R.string.cpu_cooler, R.string.cpu_cooler_des, R.drawable.bg_func_cpucooler, R.color.color_3f7af8, R.string.cooling, "cpu_result.json",R.string.result_cooler),
 //        PHONE_BOOST(3, R.drawable.ic_phone_booster, R.string.phone_booster, R.string.phone_booster_des, R.drawable.bg_func_phoneboost, R.color.color_ff7674, R.string.boost, "boost_result.json",R.string.boost_result),
-        ANTIVIRUS(4, R.drawable.anti_virus_2, R.string.antivirus, R.string.antivirus_des, R.drawable.bg_func_antivirus, R.color.color_ff79a2, R.string.protect_now, "antivirus_result.json",R.string.antivirus_result),
+        ANTIVIRUS(4, R.drawable.m_antivirus, R.string.antivirus, R.string.antivirus_des, R.drawable.bg_func_antivirus, R.color.color_ff79a2, R.string.protect_now, "antivirus_result.json",R.string.antivirus_result),
         //        POWER_SAVING(5, R.drawable.ic_power_saving, R.string.power_saving, R.string.power_saving_des, R.drawable.bg_func_power_saver, R.color.color_b365ff, R.string.save_now, "power_saving_result.json",R.string.sm_edge_device_optimized),
 //        GAME_BOOSTER_MAIN(6, R.drawable.ic_game_booster1, R.string.game_booster, R.string.game_booster_des, R.drawable.bg_func_gameboost, R.color.color_ffc400, R.string.try_it, "restult_like.json",R.string.sm_edge_device_optimized),
-        APP_LOCK(7, R.drawable.ic_app_lock, R.string.app_lock, R.string.app_lock_des, R.drawable.bg_func_applock, R.color.color_ff79a2, R.string.try_it, "restult_like.json",R.string.sm_edge_device_optimized),
+        APP_LOCK(7, R.drawable.m_applock, R.string.app_lock, R.string.app_lock_des, R.drawable.bg_func_applock, R.color.color_ff79a2, R.string.try_it, "restult_like.json",R.string.sm_edge_device_optimized),
 //        SMART_CHARGE(8, R.drawable.ic_smart_charge, R.string.smart_charge, R.string.smart_charge_des, R.drawable.bg_func_smart_charge, R.color.color_00e3ad, R.string.try_it, "charge_result.json",R.string.fast_charger_boosted_result),
-        DEEP_CLEAN(9, R.drawable.icon_deepclean_1, R.string.deep_clean, R.string.deep_clean_des, R.drawable.bg_func_deep_clean, R.color.color_ff7674, R.string.try_it, "heart.json",R.string.clean_result),
-        APP_UNINSTALL(10, R.drawable.app_manager_1, R.string.app_uninstall, R.string.app_uninstall_des, R.drawable.bg_func_appmanager, R.color.color_3f7af8, R.string.try_it, "restult_like.json",R.string.sm_edge_device_optimized),
+        DEEP_CLEAN(9, R.drawable.m_deepclean, R.string.deep_clean, R.string.deep_clean_des, R.drawable.bg_func_deep_clean, R.color.color_ff7674, R.string.try_it, "heart.json",R.string.clean_result),
+        APP_UNINSTALL(10, R.drawable.m_appmanager, R.string.app_uninstall, R.string.app_uninstall_des, R.drawable.bg_func_appmanager, R.color.color_3f7af8, R.string.try_it, "restult_like.json",R.string.sm_edge_device_optimized),
 //        GAME_BOOSTER(11, R.drawable.ic_game_booster, R.string.game_booster, R.string.game_booster_des, R.drawable.bg_func_gameboost, R.color.color_ffc400, R.string.try_it, "restult_like.json",R.string.sm_edge_device_optimized),
-        NOTIFICATION_MANAGER(12, R.drawable.ic_notification_manager, R.string.notification_manager, R.string.notification_manager_des, R.drawable.bg_func_notification_manager, R.color.color_b365ff, R.string.try_it, "trash_result.json",R.string.notification_manager_result),
+        NOTIFICATION_MANAGER(12, R.drawable.m_notification, R.string.notification_manager, R.string.notification_manager_des, R.drawable.bg_func_notification_manager, R.color.color_b365ff, R.string.try_it, "trash_result.json",R.string.notification_manager_result),
 
-        DEEP_CLEAN_PHOTO(13, R.drawable.md_photos, R.string.duplicate_photos, R.string.duplicate_photos_desc, R.drawable.bg_func_deep_clean, R.color.color_ff7674, R.string.try_it, "heart.json",R.string.deep_clean_result),
+        DEEP_CLEAN_PHOTO(13, R.drawable.m_similar, R.string.duplicate_photos, R.string.duplicate_photos_desc, R.drawable.bg_func_deep_clean, R.color.color_ff7674, R.string.try_it, "heart.json",R.string.deep_clean_result),
         DEEP_CLEAN_VIDEO(14, R.drawable.bxs_videos, R.string.duplicate_videos, R.string.duplicate_videos_desc, R.drawable.bg_func_deep_clean, R.color.color_ff7674, R.string.try_it, "heart.json",R.string.deep_clean_result),
-        WIFI_SAFE(15, R.drawable.icon_grant_wifi, R.string.wifi_security, R.string.wifi_security_desc, R.drawable.bg_func_deep_clean, R.color.color_ff7674, R.string.try_it, "heart.json",R.string.wifi_security_good),
+        WIFI_SAFE(15, R.drawable.m_protect_wifi, R.string.wifi_security, R.string.wifi_security_desc, R.drawable.bg_func_deep_clean, R.color.color_ff7674, R.string.try_it, "heart.json",R.string.wifi_security_good),
         SPEED_TEST(16, R.drawable.setting_speed_test, R.string.speed_test, R.string.speed_test_desc, R.drawable.bg_func_deep_clean, R.color.color_ff7674, R.string.try_it, "heart.json",R.string.deep_clean_result);
 
         public int id;
@@ -95,7 +95,7 @@ public class Config {
     };
 
     public static final FUNCTION[] LST_TOOL_TOOLS = new FUNCTION[]{
-            FUNCTION.SPEED_TEST, FUNCTION.NOTIFICATION_MANAGER
+            FUNCTION.NOTIFICATION_MANAGER
     };
 
     public static final String[] LIST_APP_NETWORK = {
