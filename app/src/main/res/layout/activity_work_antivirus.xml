@@ -47,79 +47,118 @@
 
                 <LinearLayout
                     android:layout_width="match_parent"
-                    android:layout_height="match_parent"
-                    android:gravity="center"
+                    android:layout_height="wrap_content"
                     android:orientation="vertical"
-                    android:paddingTop="@dimen/_5sdp">
+                    android:paddingTop="@dimen/_10sdp"
+                    android:paddingBottom="@dimen/_10sdp">
 
+                    <!-- 病毒威胁卡片 - 重新设计 -->
                     <androidx.cardview.widget.CardView
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:layout_marginStart="@dimen/_10sdp"
-                        android:layout_marginEnd="@dimen/_10sdp"
-                        android:layout_marginTop="@dimen/_5sdp"
-                        android:layout_marginBottom="@dimen/_5sdp"
-                        app:cardCornerRadius="@dimen/_5sdp">
+                        android:layout_marginStart="@dimen/_16sdp"
+                        android:layout_marginEnd="@dimen/_16sdp"
+                        android:layout_marginTop="@dimen/_12sdp"
+                        android:layout_marginBottom="@dimen/_8sdp"
+                        app:cardCornerRadius="@dimen/_12sdp"
+                        app:cardElevation="4dp"
+                        app:cardBackgroundColor="@color/white">
 
-                        <RelativeLayout
+                        <LinearLayout
                             android:id="@+id/ll_virus"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:padding="@dimen/_10sdp">
+                            android:orientation="vertical"
+                            android:padding="@dimen/_16sdp">
 
-                            <ImageView
-                                android:id="@+id/im_virus"
-                                android:layout_width="@dimen/_30sdp"
-                                android:layout_height="@dimen/_30sdp"
-                                android:src="@drawable/ic_security_guide" />
-
-                            <TextView
-                                android:id="@+id/tv_number_virus"
-                                android:layout_width="wrap_content"
+                            <!-- 顶部：图标和标题行 -->
+                            <LinearLayout
+                                android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:layout_marginLeft="@dimen/_10sdp"
-                                android:layout_marginTop="@dimen/_7sdp"
-                                android:layout_toRightOf="@+id/im_virus"
-                                android:textColor="@color/red"
-                                android:textSize="@dimen/_12sdp"
-                                tools:text="5" />
+                                android:orientation="horizontal"
+                                android:gravity="center_vertical">
 
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:layout_marginLeft="@dimen/_3sdp"
-                                android:layout_marginTop="@dimen/_7sdp"
-                                android:layout_toRightOf="@+id/tv_number_virus"
-                                android:text="@string/virus_app"
-                                android:textColor="@color/color_222222"
-                                android:textSize="@dimen/_12sdp" />
+                                <!-- 图标容器 -->
+                                <FrameLayout
+                                    android:layout_width="@dimen/_48sdp"
+                                    android:layout_height="@dimen/_48sdp"
+                                    android:background="@drawable/bg_icon_red"
+                                    android:gravity="center">
 
+                                    <ImageView
+                                        android:layout_gravity="center"
+                                        android:id="@+id/im_virus"
+                                        android:layout_width="@dimen/_28sdp"
+                                        android:layout_height="@dimen/_28sdp"
+                                        android:src="@drawable/ic_security_guide"
+                                        app:tint="@color/red" />
+                                </FrameLayout>
+
+                                <!-- 标题和数量 -->
+                                <LinearLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:layout_marginStart="@dimen/_12sdp"
+                                    android:orientation="vertical">
+
+                                    <LinearLayout
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:orientation="horizontal"
+                                        android:gravity="center_vertical">
+
+                                        <TextView
+                                            android:id="@+id/tv_number_virus"
+                                            android:layout_width="wrap_content"
+                                            android:layout_height="wrap_content"
+                                            android:textColor="@color/red"
+                                            android:textSize="@dimen/_18sdp"
+                                            android:textStyle="bold"
+                                            tools:text="5" />
+
+                                        <TextView
+                                            android:layout_width="wrap_content"
+                                            android:layout_height="wrap_content"
+                                            android:layout_marginStart="@dimen/_6sdp"
+                                            android:text="@string/virus_app"
+                                            android:textColor="@color/color_222222"
+                                            android:textSize="@dimen/_14sdp"
+                                            android:textStyle="bold" />
+                                    </LinearLayout>
+                                </LinearLayout>
+
+                                <!-- 检查按钮 -->
+                                <TextView
+                                    android:id="@+id/tv_check_virus"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:background="@drawable/btn_outline_primary"
+                                    android:paddingStart="@dimen/_16sdp"
+                                    android:paddingEnd="@dimen/_16sdp"
+                                    android:paddingTop="@dimen/_8sdp"
+                                    android:paddingBottom="@dimen/_8sdp"
+                                    android:text="@string/check"
+                                    android:textAllCaps="false"
+                                    android:textColor="@color/colorPrimaryDark"
+                                    android:textSize="@dimen/_12sdp"
+                                    android:textStyle="bold" />
+                            </LinearLayout>
+
+                            <!-- 描述文本 -->
                             <TextView
                                 android:id="@+id/tv_virus_content"
-                                android:layout_width="wrap_content"
+                                android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:layout_below="@+id/im_virus"
-                                android:layout_marginTop="@dimen/_10sdp"
+                                android:layout_marginTop="@dimen/_12sdp"
                                 android:text="@string/app_virus_content"
                                 android:textColor="@color/color_a8a8a8"
-                                android:textSize="@dimen/_10sdp" />
-
-                            <TextView
-                                android:id="@+id/tv_check_virus"
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:layout_below="@+id/tv_virus_content"
-                                android:layout_alignParentRight="true"
-                                android:layout_marginTop="@dimen/_5sdp"
-                                android:background="?attr/selectableItemBackground"
-                                android:padding="@dimen/_5sdp"
-                                android:text="@string/check"
-                                android:textAllCaps="true"
-                                android:textColor="@color/colorPrimaryDark"
-                                android:textSize="@dimen/_11sdp" />
-                        </RelativeLayout>
+                                android:textSize="@dimen/_12sdp"
+                                android:lineSpacingExtra="2dp" />
+                        </LinearLayout>
                     </androidx.cardview.widget.CardView>
 
+                    <!-- 广告区域 -->
                     <FrameLayout
                         android:id="@+id/native_ad_layout"
                         android:layout_width="match_parent"
@@ -145,316 +184,446 @@
                             />
                     </FrameLayout>
 
+                    <!-- 设备安全检测卡片1 - 重新设计 -->
                     <androidx.cardview.widget.CardView
                         android:visibility="gone"
                         android:id="@+id/devices_error_layout_1"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:layout_marginStart="@dimen/_10sdp"
-                        android:layout_marginEnd="@dimen/_10sdp"
-                        android:layout_marginTop="@dimen/_5sdp"
-                        android:layout_marginBottom="@dimen/_5sdp"
-                        app:cardCornerRadius="@dimen/_5sdp">
+                        android:layout_marginStart="@dimen/_16sdp"
+                        android:layout_marginEnd="@dimen/_16sdp"
+                        android:layout_marginTop="@dimen/_8sdp"
+                        android:layout_marginBottom="@dimen/_8sdp"
+                        app:cardCornerRadius="@dimen/_12sdp"
+                        app:cardElevation="4dp"
+                        app:cardBackgroundColor="@color/white">
 
-                        <RelativeLayout
+                        <LinearLayout
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:padding="@dimen/_10sdp">
+                            android:orientation="vertical"
+                            android:padding="@dimen/_16sdp">
 
-                            <ImageView
-                                android:id="@+id/im_dangerous_debugable"
-                                android:layout_width="@dimen/_30sdp"
-                                android:layout_height="@dimen/_30sdp"
-                                android:src="@drawable/system_security_update_warning_24" />
-
-                            <TextView
-                                android:visibility="gone"
-                                android:id="@+id/tv_number_dangerous_debugable"
-                                android:layout_width="wrap_content"
+                            <LinearLayout
+                                android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:layout_marginLeft="@dimen/_10sdp"
-                                android:layout_marginTop="@dimen/_7sdp"
-                                android:layout_toRightOf="@+id/im_dangerous_debugable"
-                                android:textColor="@color/red"
-                                android:textSize="@dimen/_12sdp"
-                                tools:text="5" />
+                                android:orientation="horizontal"
+                                android:gravity="center_vertical">
 
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:layout_marginLeft="@dimen/_3sdp"
-                                android:layout_marginTop="@dimen/_7sdp"
-                                android:layout_toRightOf="@+id/tv_number_dangerous_debugable"
-                                android:text="@string/device_security_detect"
-                                android:textColor="@color/color_222222"
-                                android:textSize="@dimen/_12sdp" />
+                                <FrameLayout
+                                    android:layout_width="@dimen/_48sdp"
+                                    android:layout_height="@dimen/_48sdp"
+                                    android:background="@drawable/bg_icon_orange"
+                                    android:gravity="center">
+
+                                    <ImageView
+                                        android:layout_gravity="center"
+                                        android:id="@+id/im_dangerous_debugable"
+                                        android:layout_width="@dimen/_28sdp"
+                                        android:layout_height="@dimen/_28sdp"
+                                        android:src="@drawable/system_security_update_warning_24"
+                                        app:tint="#FF9800" />
+                                </FrameLayout>
+
+                                <LinearLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:layout_marginStart="@dimen/_12sdp"
+                                    android:orientation="vertical">
+
+                                    <TextView
+                                        android:visibility="gone"
+                                        android:id="@+id/tv_number_dangerous_debugable"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:textColor="@color/red"
+                                        android:textSize="@dimen/_18sdp"
+                                        android:textStyle="bold"
+                                        tools:text="5" />
+
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="@string/device_security_detect"
+                                        android:textColor="@color/color_222222"
+                                        android:textSize="@dimen/_14sdp"
+                                        android:textStyle="bold" />
+                                </LinearLayout>
+
+                                <TextView
+                                    android:id="@+id/tv_check_dangerous_devices"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:background="@drawable/btn_outline_primary"
+                                    android:paddingStart="@dimen/_16sdp"
+                                    android:paddingEnd="@dimen/_16sdp"
+                                    android:paddingTop="@dimen/_8sdp"
+                                    android:paddingBottom="@dimen/_8sdp"
+                                    android:text="@string/check"
+                                    android:textAllCaps="false"
+                                    android:textColor="@color/colorPrimaryDark"
+                                    android:textSize="@dimen/_12sdp"
+                                    android:textStyle="bold" />
+                            </LinearLayout>
 
                             <TextView
                                 android:id="@+id/tv_dangerous_content_devices"
-                                android:layout_width="wrap_content"
+                                android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:layout_below="@+id/im_dangerous_debugable"
-                                android:layout_marginTop="@dimen/_10sdp"
+                                android:layout_marginTop="@dimen/_12sdp"
                                 android:text="@string/proxy_running"
                                 android:textColor="@color/color_a8a8a8"
-                                android:textSize="@dimen/_10sdp" />
-
-                            <TextView
-                                android:id="@+id/tv_check_dangerous_devices"
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:layout_below="@+id/tv_dangerous_content_devices"
-                                android:layout_alignParentRight="true"
-                                android:layout_marginTop="@dimen/_5sdp"
-                                android:background="?attr/selectableItemBackground"
-                                android:padding="@dimen/_5sdp"
-                                android:text="@string/check"
-                                android:textAllCaps="true"
-                                android:textColor="@color/colorPrimaryDark"
-                                android:textSize="@dimen/_11sdp" />
-
-                        </RelativeLayout>
+                                android:textSize="@dimen/_12sdp"
+                                android:lineSpacingExtra="2dp" />
+                        </LinearLayout>
                     </androidx.cardview.widget.CardView>
 
+                    <!-- 设备安全检测卡片2 - 重新设计 -->
                     <androidx.cardview.widget.CardView
                         android:id="@+id/devices_error_layout_2"
                         android:visibility="gone"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:layout_marginStart="@dimen/_10sdp"
-                        android:layout_marginEnd="@dimen/_10sdp"
-                        android:layout_marginTop="@dimen/_5sdp"
-                        android:layout_marginBottom="@dimen/_5sdp"
-                        app:cardCornerRadius="@dimen/_5sdp">
+                        android:layout_marginStart="@dimen/_16sdp"
+                        android:layout_marginEnd="@dimen/_16sdp"
+                        android:layout_marginTop="@dimen/_8sdp"
+                        android:layout_marginBottom="@dimen/_8sdp"
+                        app:cardCornerRadius="@dimen/_12sdp"
+                        app:cardElevation="4dp"
+                        app:cardBackgroundColor="@color/white">
 
-                        <RelativeLayout
+                        <LinearLayout
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:padding="@dimen/_10sdp">
+                            android:orientation="vertical"
+                            android:padding="@dimen/_16sdp">
 
-                            <ImageView
-                                android:id="@+id/im_dangerous_debugable_2"
-                                android:layout_width="@dimen/_30sdp"
-                                android:layout_height="@dimen/_30sdp"
-                                android:src="@drawable/phone_security_icon" />
-
-                            <TextView
-                                android:visibility="gone"
-                                android:id="@+id/tv_number_dangerous_debugable_2"
-                                android:layout_width="wrap_content"
+                            <LinearLayout
+                                android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:layout_marginLeft="@dimen/_10sdp"
-                                android:layout_marginTop="@dimen/_7sdp"
-                                android:layout_toRightOf="@+id/im_dangerous_debugable_2"
-                                android:textColor="@color/red"
-                                android:textSize="@dimen/_12sdp"
-                                tools:text="5" />
+                                android:orientation="horizontal"
+                                android:gravity="center_vertical">
 
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:layout_marginLeft="@dimen/_3sdp"
-                                android:layout_marginTop="@dimen/_7sdp"
-                                android:layout_toRightOf="@+id/tv_number_dangerous_debugable_2"
-                                android:text="@string/phone_security_detect"
-                                android:textColor="@color/color_222222"
-                                android:textSize="@dimen/_12sdp" />
+                                <FrameLayout
+                                    android:layout_width="@dimen/_48sdp"
+                                    android:layout_height="@dimen/_48sdp"
+                                    android:background="@drawable/bg_icon_orange"
+                                    android:gravity="center">
+
+                                    <ImageView
+                                        android:layout_gravity="center"
+                                        android:id="@+id/im_dangerous_debugable_2"
+                                        android:layout_width="@dimen/_28sdp"
+                                        android:layout_height="@dimen/_28sdp"
+                                        android:src="@drawable/phone_security_icon"
+                                        app:tint="#FF9800" />
+                                </FrameLayout>
+
+                                <LinearLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:layout_marginStart="@dimen/_12sdp"
+                                    android:orientation="vertical">
+
+                                    <TextView
+                                        android:visibility="gone"
+                                        android:id="@+id/tv_number_dangerous_debugable_2"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:textColor="@color/red"
+                                        android:textSize="@dimen/_18sdp"
+                                        android:textStyle="bold"
+                                        tools:text="5" />
+
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="@string/phone_security_detect"
+                                        android:textColor="@color/color_222222"
+                                        android:textSize="@dimen/_14sdp"
+                                        android:textStyle="bold" />
+                                </LinearLayout>
+
+                                <TextView
+                                    android:id="@+id/tv_check_dangerous_devices_2"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:background="@drawable/btn_outline_primary"
+                                    android:paddingStart="@dimen/_16sdp"
+                                    android:paddingEnd="@dimen/_16sdp"
+                                    android:paddingTop="@dimen/_8sdp"
+                                    android:paddingBottom="@dimen/_8sdp"
+                                    android:text="@string/check"
+                                    android:textAllCaps="false"
+                                    android:textColor="@color/colorPrimaryDark"
+                                    android:textSize="@dimen/_12sdp"
+                                    android:textStyle="bold" />
+                            </LinearLayout>
 
                             <TextView
                                 android:id="@+id/tv_dangerous_content_devices_2"
-                                android:layout_width="wrap_content"
+                                android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:layout_below="@+id/im_dangerous_debugable_2"
-                                android:layout_marginTop="@dimen/_10sdp"
+                                android:layout_marginTop="@dimen/_12sdp"
                                 android:text="@string/proxy_running"
                                 android:textColor="@color/color_a8a8a8"
-                                android:textSize="@dimen/_10sdp" />
-
-                            <TextView
-                                android:id="@+id/tv_check_dangerous_devices_2"
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:layout_below="@+id/tv_dangerous_content_devices_2"
-                                android:layout_alignParentRight="true"
-                                android:layout_marginTop="@dimen/_5sdp"
-                                android:background="?attr/selectableItemBackground"
-                                android:padding="@dimen/_5sdp"
-                                android:text="@string/check"
-                                android:textAllCaps="true"
-                                android:textColor="@color/colorPrimaryDark"
-                                android:textSize="@dimen/_11sdp" />
-
-                        </RelativeLayout>
+                                android:textSize="@dimen/_12sdp"
+                                android:lineSpacingExtra="2dp" />
+                        </LinearLayout>
                     </androidx.cardview.widget.CardView>
 
+                    <!-- 可疑签名卡片 - 重新设计 -->
                     <androidx.cardview.widget.CardView
                         android:id="@+id/sign_error_layout"
                         android:visibility="gone"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:layout_marginStart="@dimen/_10sdp"
-                        android:layout_marginEnd="@dimen/_10sdp"
-                        android:layout_marginTop="@dimen/_5sdp"
-                        android:layout_marginBottom="@dimen/_5sdp"
-                        app:cardCornerRadius="@dimen/_5sdp">
+                        android:layout_marginStart="@dimen/_16sdp"
+                        android:layout_marginEnd="@dimen/_16sdp"
+                        android:layout_marginTop="@dimen/_8sdp"
+                        android:layout_marginBottom="@dimen/_8sdp"
+                        app:cardCornerRadius="@dimen/_12sdp"
+                        app:cardElevation="4dp"
+                        app:cardBackgroundColor="@color/white">
 
-                        <RelativeLayout
+                        <LinearLayout
                             android:id="@+id/ll_dangerous_sign"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:padding="@dimen/_10sdp">
+                            android:orientation="vertical"
+                            android:padding="@dimen/_16sdp">
 
-                            <ImageView
-                                android:id="@+id/im_dangerous_sign"
-                                android:layout_width="@dimen/_30sdp"
-                                android:layout_height="@dimen/_30sdp"
-                                android:src="@drawable/warning_icon" />
-
-                            <TextView
-                                android:id="@+id/tv_number_dangerous_sign"
-                                android:layout_width="wrap_content"
+                            <LinearLayout
+                                android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:layout_marginLeft="@dimen/_10sdp"
-                                android:layout_marginTop="@dimen/_7sdp"
-                                android:layout_toRightOf="@+id/im_dangerous_sign"
-                                android:textColor="@color/red"
-                                android:textSize="@dimen/_12sdp"
-                                tools:text="5" />
+                                android:orientation="horizontal"
+                                android:gravity="center_vertical">
 
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:layout_marginLeft="@dimen/_3sdp"
-                                android:layout_marginTop="@dimen/_7sdp"
-                                android:layout_toRightOf="@+id/tv_number_dangerous_sign"
-                                android:text="@string/suspicious_app_found"
-                                android:textColor="@color/color_222222"
-                                android:textSize="@dimen/_12sdp" />
+                                <FrameLayout
+                                    android:layout_width="@dimen/_48sdp"
+                                    android:layout_height="@dimen/_48sdp"
+                                    android:background="@drawable/bg_icon_yellow"
+                                    android:gravity="center">
+
+                                    <ImageView
+                                        android:layout_gravity="center"
+                                        android:id="@+id/im_dangerous_sign"
+                                        android:layout_width="@dimen/_28sdp"
+                                        android:layout_height="@dimen/_28sdp"
+                                        android:src="@drawable/warning_icon"
+                                        app:tint="#FFC107" />
+                                </FrameLayout>
+
+                                <LinearLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:layout_marginStart="@dimen/_12sdp"
+                                    android:orientation="vertical">
+
+                                    <LinearLayout
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:orientation="horizontal"
+                                        android:gravity="center_vertical">
+
+                                        <TextView
+                                            android:id="@+id/tv_number_dangerous_sign"
+                                            android:layout_width="wrap_content"
+                                            android:layout_height="wrap_content"
+                                            android:textColor="@color/red"
+                                            android:textSize="@dimen/_18sdp"
+                                            android:textStyle="bold"
+                                            tools:text="5" />
+
+                                        <TextView
+                                            android:layout_width="wrap_content"
+                                            android:layout_height="wrap_content"
+                                            android:layout_marginStart="@dimen/_6sdp"
+                                            android:text="@string/suspicious_app_found"
+                                            android:textColor="@color/color_222222"
+                                            android:textSize="@dimen/_14sdp"
+                                            android:textStyle="bold" />
+                                    </LinearLayout>
+                                </LinearLayout>
+
+                                <TextView
+                                    android:id="@+id/tv_check_dangerous_sign"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:background="@drawable/btn_outline_primary"
+                                    android:paddingStart="@dimen/_16sdp"
+                                    android:paddingEnd="@dimen/_16sdp"
+                                    android:paddingTop="@dimen/_8sdp"
+                                    android:paddingBottom="@dimen/_8sdp"
+                                    android:text="@string/check"
+                                    android:textAllCaps="false"
+                                    android:textColor="@color/colorPrimaryDark"
+                                    android:textSize="@dimen/_12sdp"
+                                    android:textStyle="bold" />
+                            </LinearLayout>
 
                             <TextView
                                 android:id="@+id/tv_dangerous_content_sign"
-                                android:layout_width="wrap_content"
+                                android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:layout_below="@+id/im_dangerous_sign"
-                                android:layout_marginTop="@dimen/_10sdp"
+                                android:layout_marginTop="@dimen/_12sdp"
                                 android:text="@string/app_sign_suspicious"
                                 android:textColor="@color/color_a8a8a8"
-                                android:textSize="@dimen/_10sdp" />
-
-                            <TextView
-                                android:id="@+id/tv_check_dangerous_sign"
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:layout_below="@+id/tv_dangerous_content_sign"
-                                android:layout_alignParentRight="true"
-                                android:layout_marginTop="@dimen/_5sdp"
-                                android:background="?attr/selectableItemBackground"
-                                android:padding="@dimen/_5sdp"
-                                android:text="@string/check"
-                                android:textAllCaps="true"
-                                android:textColor="@color/colorPrimaryDark"
-                                android:textSize="@dimen/_11sdp" />
-
-                        </RelativeLayout>
+                                android:textSize="@dimen/_12sdp"
+                                android:lineSpacingExtra="2dp" />
+                        </LinearLayout>
                     </androidx.cardview.widget.CardView>
 
+                    <!-- 危险应用卡片 - 重新设计 -->
                     <androidx.cardview.widget.CardView
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:layout_marginStart="@dimen/_10sdp"
-                        android:layout_marginEnd="@dimen/_10sdp"
-                        android:layout_marginTop="@dimen/_5sdp"
-                        android:layout_marginBottom="@dimen/_5sdp"
-                        app:cardCornerRadius="@dimen/_5sdp">
+                        android:layout_marginStart="@dimen/_16sdp"
+                        android:layout_marginEnd="@dimen/_16sdp"
+                        android:layout_marginTop="@dimen/_8sdp"
+                        android:layout_marginBottom="@dimen/_8sdp"
+                        app:cardCornerRadius="@dimen/_12sdp"
+                        app:cardElevation="4dp"
+                        app:cardBackgroundColor="@color/white">
 
-                        <RelativeLayout
+                        <LinearLayout
                             android:id="@+id/ll_dangerous"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:padding="@dimen/_10sdp">
+                            android:orientation="vertical"
+                            android:padding="@dimen/_16sdp">
 
-                            <ImageView
-                                android:id="@+id/im_dangerous"
-                                android:layout_width="@dimen/_30sdp"
-                                android:layout_height="@dimen/_30sdp"
-                                android:src="@drawable/ic_charging_improver_image" />
-
-                            <TextView
-                                android:id="@+id/tv_number_dangerous"
-                                android:layout_width="wrap_content"
+                            <LinearLayout
+                                android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:layout_marginLeft="@dimen/_10sdp"
-                                android:layout_marginTop="@dimen/_7sdp"
-                                android:layout_toRightOf="@+id/im_dangerous"
-                                android:textColor="@color/red"
-                                android:textSize="@dimen/_12sdp"
-                                tools:text="5" />
+                                android:orientation="horizontal"
+                                android:gravity="center_vertical">
 
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:layout_marginLeft="@dimen/_3sdp"
-                                android:layout_marginTop="@dimen/_7sdp"
-                                android:layout_toRightOf="@+id/tv_number_dangerous"
-                                android:text="@string/dangerous_app"
-                                android:textColor="@color/color_222222"
-                                android:textSize="@dimen/_12sdp" />
+                                <FrameLayout
+                                    android:layout_width="@dimen/_48sdp"
+                                    android:layout_height="@dimen/_48sdp"
+                                    android:background="@drawable/bg_icon_orange"
+                                    android:gravity="center">
+
+                                    <ImageView
+                                        android:layout_gravity="center"
+                                        android:id="@+id/im_dangerous"
+                                        android:layout_width="@dimen/_28sdp"
+                                        android:layout_height="@dimen/_28sdp"
+                                        android:src="@drawable/ic_charging_improver_image"
+                                        app:tint="#FF9800" />
+                                </FrameLayout>
+
+                                <LinearLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:layout_marginStart="@dimen/_12sdp"
+                                    android:orientation="vertical">
+
+                                    <LinearLayout
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:orientation="horizontal"
+                                        android:gravity="center_vertical">
+
+                                        <TextView
+                                            android:id="@+id/tv_number_dangerous"
+                                            android:layout_width="wrap_content"
+                                            android:layout_height="wrap_content"
+                                            android:textColor="@color/red"
+                                            android:textSize="@dimen/_18sdp"
+                                            android:textStyle="bold"
+                                            tools:text="5" />
+
+                                        <TextView
+                                            android:layout_width="wrap_content"
+                                            android:layout_height="wrap_content"
+                                            android:layout_marginStart="@dimen/_6sdp"
+                                            android:text="@string/dangerous_app"
+                                            android:textColor="@color/color_222222"
+                                            android:textSize="@dimen/_14sdp"
+                                            android:textStyle="bold" />
+                                    </LinearLayout>
+                                </LinearLayout>
+                            </LinearLayout>
 
                             <TextView
                                 android:id="@+id/tv_dangerous_content"
-                                android:layout_width="wrap_content"
+                                android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:layout_below="@+id/im_dangerous"
-                                android:layout_marginTop="@dimen/_10sdp"
+                                android:layout_marginTop="@dimen/_12sdp"
                                 android:text="@string/app_dangerous_content"
                                 android:textColor="@color/color_a8a8a8"
-                                android:textSize="@dimen/_10sdp" />
+                                android:textSize="@dimen/_12sdp"
+                                android:lineSpacingExtra="2dp" />
 
-                            <TextView
-                                android:id="@+id/tv_check_dangerous"
-                                android:layout_width="wrap_content"
+                            <!-- 按钮行 -->
+                            <LinearLayout
+                                android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:layout_below="@+id/tv_dangerous_content"
-                                android:layout_alignParentRight="true"
-                                android:layout_marginTop="@dimen/_5sdp"
-                                android:background="?attr/selectableItemBackground"
-                                android:padding="@dimen/_5sdp"
-                                android:text="@string/check"
-                                android:textAllCaps="true"
-                                android:textColor="@color/colorPrimaryDark"
-                                android:textSize="@dimen/_11sdp" />
+                                android:layout_marginTop="@dimen/_16sdp"
+                                android:orientation="horizontal"
+                                android:gravity="end">
 
-                            <TextView
-                                android:id="@+id/tv_skip_dangerous"
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:layout_below="@+id/tv_dangerous_content"
-                                android:layout_marginTop="@dimen/_5sdp"
-                                android:layout_marginRight="@dimen/_10sdp"
-                                android:layout_toLeftOf="@+id/tv_check_dangerous"
-                                android:background="?attr/selectableItemBackground"
-                                android:padding="@dimen/_5sdp"
-                                android:text="@string/skip"
-                                android:textAllCaps="true"
-                                android:textColor="@color/color_a8a8a8"
-                                android:textSize="@dimen/_11sdp" />
-                        </RelativeLayout>
+                                <TextView
+                                    android:id="@+id/tv_skip_dangerous"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:background="@drawable/btn_outline_gray"
+                                    android:paddingStart="@dimen/_16sdp"
+                                    android:paddingEnd="@dimen/_16sdp"
+                                    android:paddingTop="@dimen/_8sdp"
+                                    android:paddingBottom="@dimen/_8sdp"
+                                    android:layout_marginEnd="@dimen/_8sdp"
+                                    android:text="@string/skip"
+                                    android:textAllCaps="false"
+                                    android:textColor="@color/color_a8a8a8"
+                                    android:textSize="@dimen/_12sdp"
+                                    android:textStyle="bold" />
+
+                                <TextView
+                                    android:id="@+id/tv_check_dangerous"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:background="@drawable/btn_outline_primary"
+                                    android:paddingStart="@dimen/_16sdp"
+                                    android:paddingEnd="@dimen/_16sdp"
+                                    android:paddingTop="@dimen/_8sdp"
+                                    android:paddingBottom="@dimen/_8sdp"
+                                    android:text="@string/check"
+                                    android:textAllCaps="false"
+                                    android:textColor="@color/colorPrimaryDark"
+                                    android:textSize="@dimen/_12sdp"
+                                    android:textStyle="bold" />
+                            </LinearLayout>
+                        </LinearLayout>
                     </androidx.cardview.widget.CardView>
 
                 </LinearLayout>
             </androidx.core.widget.NestedScrollView>
 
+            <!-- 解决所有按钮 -->
             <TextView
                 android:id="@+id/tv_resolve_all"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_margin="@dimen/_10sdp"
+                android:layout_marginStart="@dimen/_16sdp"
+                android:layout_marginEnd="@dimen/_16sdp"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:layout_marginBottom="@dimen/_16sdp"
                 android:background="@drawable/btn_primary_round"
                 android:gravity="center"
-                android:padding="@dimen/_10sdp"
+                android:paddingTop="@dimen/_14sdp"
+                android:paddingBottom="@dimen/_14sdp"
                 android:text="@string/resolve_all"
-                android:textAllCaps="true"
-                android:textColor="@color/white" />
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_14sdp"
+                android:textStyle="bold" />
         </LinearLayout>
     </LinearLayout>
 
