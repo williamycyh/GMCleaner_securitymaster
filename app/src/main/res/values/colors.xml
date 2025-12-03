@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="colorPrimary">#4a5fe4</color>
-    <color name="colorPrimaryDark">#4a5fe4</color>
-    <color name="colorAccent">#4a5fe4</color>
-    <color name="colorPrimaryDarkPress">#4a5fe4</color>
+    <color name="colorPrimary">#1934E8</color>
+    <color name="colorPrimaryDark">#1934E8</color>
+    <color name="colorAccent">#1934E8</color>
+    <color name="colorPrimaryDarkPress">#1934E8</color>
 
-    <color name="colorPrimaryDark_1">#0423E8</color>
+    <color name="colorPrimaryDark_1">#1934E8</color>
     <color name="home_backgroud">#F9FAFC</color>
 
 

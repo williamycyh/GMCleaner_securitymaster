@@ -11,46 +11,62 @@
         android:layout_height="wrap_content"
         android:layout_margin="@dimen/_20sdp"
         android:background="@drawable/card_view_optimize"
-        android:gravity="center"
+        android:gravity="center_horizontal"
         android:orientation="vertical"
-        android:padding="@dimen/_15sdp">
+        android:padding="@dimen/_18sdp">
 
-        <com.airbnb.lottie.LottieAnimationView
-            android:id="@+id/img_congratulations"
-            android:layout_width="@dimen/_150sdp"
-            android:layout_height="@dimen/_150sdp"
-            android:layout_margin="@dimen/_20sdp"
-            app:lottie_autoPlay="true"
-            app:lottie_fileName="robo_permission.json"
-            app:lottie_loop="true" />
+        <!-- 顶部圆形图标 -->
+        <FrameLayout
+            android:layout_width="@dimen/_70sdp"
+            android:layout_height="@dimen/_70sdp"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:layout_marginBottom="@dimen/_10sdp"
+            android:background="@drawable/bg_circle_light_blue">
 
+            <ImageView
+                android:id="@+id/img_congratulations"
+                android:layout_width="@dimen/_50sdp"
+                android:layout_height="@dimen/_50sdp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_protection" />
+        </FrameLayout>
+
+        <!-- 标题 -->
         <TextView
             android:id="@+id/tv_title"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_8sdp"
             android:text="@string/permission_needed"
-            android:textColor="@color/colorPrimary"
-            android:textSize="@dimen/_13sdp" />
+            android:textColor="@color/color_222222"
+            android:textSize="@dimen/_14sdp"
+            android:textStyle="bold" />
 
+        <!-- 文案描述 -->
         <TextView
             android:id="@+id/tv_content"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="@dimen/_5sdp"
+            android:layout_marginTop="@dimen/_6sdp"
             android:gravity="center"
+            android:lineSpacingExtra="2dp"
             android:text="@string/grant_app_permission"
-            android:textColor="@color/color_222222"
-            android:textSize="@dimen/_10sdp" />
+            android:textColor="@color/color_a8a8a8"
+            android:textSize="@dimen/_11sdp" />
 
+        <!-- 操作按钮 -->
         <TextView
             android:id="@+id/tv_action_1"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="@dimen/_20sdp"
+            android:layout_marginTop="@dimen/_18sdp"
             android:background="@drawable/btn_primary_round_2"
             android:gravity="center"
-            android:padding="@dimen/_10sdp"
+            android:paddingTop="@dimen/_10sdp"
+            android:paddingBottom="@dimen/_10sdp"
             android:text="@string/grant_now"
-            android:textColor="@color/white" />
+            android:textColor="@color/white"
+            android:textSize="@dimen/_12sdp"
+            android:textStyle="bold" />
     </LinearLayout>
 </LinearLayout>
