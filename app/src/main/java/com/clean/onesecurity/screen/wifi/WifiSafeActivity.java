@@ -226,6 +226,7 @@ public class WifiSafeActivity extends BaseActivity {
                 btnChangeWifi.setAlpha(0.5f);
                 btnChangeWifi.setVisibility(View.GONE);
                 openScreenResult(Config.FUNCTION.WIFI_SAFE);
+                finish();
             } else {
                 // 不安全 Wi‑Fi：允许用户切换 Wi‑Fi
                 btnChangeWifi.setVisibility(View.VISIBLE);
