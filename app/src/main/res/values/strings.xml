@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name" translatable="false">ONE Security</string>
+    <string name="app_name" translatable="false">Security Master</string>
 
     <string name="facebook_app_id">652651480663475</string>
 
@@ -263,10 +263,11 @@
     <string name="skip_app_virus">"The selected application will be ignore during virus scan "</string>
     <string name="while_list">While list scan</string>
     <string name="no_junk">No junk file found</string>
-    <string name="obsolete_apk">Useless APKs</string>
-    <string name="system_cache">App Cache</string>
-    <string name="downloader_files">Downloaded Files</string>
+    <string name="obsolete_apk">Residual APKs</string>
+    <string name="system_cache">Cache Files</string>
+    <string name="downloader_files">Temporary Files</string>
     <string name="large_files">Large Files</string>
+    <string name="ad_junk">Ad Cache</string>
     <string name="op_clean">Clean now</string>
     <string name="mb">MB</string>
     <string name="notification_toggle">Notification Toggle</string>

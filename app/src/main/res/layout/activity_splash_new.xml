@@ -16,13 +16,12 @@
         android:orientation="vertical"
         android:paddingBottom="32dp">
 
-        <com.airbnb.lottie.LottieAnimationView
+        <ImageView
             android:layout_marginTop="@dimen/_130sdp"
             android:id="@+id/load_scan"
-            android:layout_width="@dimen/_120sdp"
-            android:layout_height="@dimen/_120sdp"
-            app:lottie_fileName="open_loading.json"
-            app:lottie_loop="true" />
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_80sdp"
+            android:src="@drawable/logo_small" />
 
         <TextView
             android:layout_marginTop="@dimen/_30sdp"

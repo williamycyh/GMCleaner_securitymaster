@@ -37,7 +37,7 @@
                 android:layout_height="match_parent"
                 android:layout_centerHorizontal="true"
                 app:lottie_autoPlay="true"
-                app:lottie_fileName="junk_scan_clean.json"
+                app:lottie_fileName="trash_scan.json"
                 app:lottie_loop="true" />
 
             <TextView
@@ -148,7 +148,7 @@
                             android:background="@drawable/bg_icon_file"
                             android:contentDescription="@string/app_name"
                             android:padding="10dp"
-                            android:src="@drawable/ic_android_white_24dp"
+                            android:src="@drawable/ic_apps_white_24dp"
                             android:tint="@color/white" />
 
                         <TextView
@@ -181,7 +181,7 @@
                             android:background="@drawable/bg_icon_file"
                             android:contentDescription="@string/app_name"
                             android:padding="10dp"
-                            android:src="@drawable/ic_layers_white_24dp"
+                            android:src="@drawable/ic_storage_white_24dp"
                             android:tint="@color/white" />
 
                         <TextView
@@ -214,7 +214,7 @@
                             android:background="@drawable/bg_icon_file"
                             android:contentDescription="@string/app_name"
                             android:padding="10dp"
-                            android:src="@drawable/ic_file_download_white_24dp"
+                            android:src="@drawable/ic_archive_white_24dp"
                             android:tint="@color/white" />
 
                         <TextView
@@ -247,7 +247,7 @@
                             android:background="@drawable/bg_icon_file"
                             android:contentDescription="@string/app_name"
                             android:padding="10dp"
-                            android:src="@drawable/ic_description_white_24dp"
+                            android:src="@drawable/ic_folder_open_white_24dp"
                             android:tint="@color/white" />
 
                         <TextView
@@ -261,6 +261,40 @@
 
                         <com.clean.onesecurity.ui.widget.RotateLoading
                             android:id="@+id/rotateloadingLargeFiles"
+                            android:layout_width="@dimen/_20sdp"
+                            android:layout_height="@dimen/_20sdp"
+                            app:loading_speed="7"
+                            app:loading_width="2dp" />
+                    </LinearLayout>
+
+                    <!-- 广告垃圾 -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:orientation="horizontal"
+                        android:padding="10dp">
+
+                        <ImageView
+                            android:layout_width="45dp"
+                            android:layout_height="45dp"
+                            android:background="@drawable/bg_icon_file"
+                            android:contentDescription="@string/app_name"
+                            android:padding="10dp"
+                            android:src="@drawable/ic_campaign_white_24dp"
+                            android:tint="@color/white" />
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="7dp"
+                            android:layout_weight="1"
+                            android:text="@string/ad_junk"
+                            android:textColor="@color/text_color"
+                            android:textSize="@dimen/_11sdp" />
+
+                        <com.clean.onesecurity.ui.widget.RotateLoading
+                            android:id="@+id/rotateloadingAdJunk"
                             android:layout_width="@dimen/_20sdp"
                             android:layout_height="@dimen/_20sdp"
                             app:loading_speed="7"

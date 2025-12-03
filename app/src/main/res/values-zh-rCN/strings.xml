@@ -253,10 +253,11 @@
     <string name="skip_app_virus">“病毒扫描期间将忽略所选应用”</string>
     <string name="while_list">列表扫描期间</string>
     <string name="no_junk">未找到垃圾文件</string>
-    <string name="obsolete_apk">无用APKs</string>
-    <string name="system_cache">系统缓存</string>
-    <string name="downloader_files">已下载的文件</string>
+    <string name="obsolete_apk">残留APK</string>
+    <string name="system_cache">缓存文件</string>
+    <string name="downloader_files">临时文件</string>
     <string name="large_files">大文件</string>
+    <string name="ad_junk">广告垃圾</string>
     <string name="op_clean">立即清理</string>
     <string name="mb">MB</string>
 

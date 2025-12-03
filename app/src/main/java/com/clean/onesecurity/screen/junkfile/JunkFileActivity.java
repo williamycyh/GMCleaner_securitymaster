@@ -177,6 +177,10 @@ public class JunkFileActivity extends BaseActivity {
         if (mGroupItems.size() == 0) {
             Toolbox.setTextFromSize(0, mTvTotalCache, mTvType);
             mViewLoading.setVisibility(View.VISIBLE);
+            // 显示清理按钮但设置为不可点击
+            mBtnCleanUp.setVisibility(View.VISIBLE);
+            mBtnCleanUp.setEnabled(false);
+            mBtnCleanUp.setAlpha(0.5f);
             startImageLoading();
             getFilesFromDirApkOld();
         } else {
@@ -356,6 +360,9 @@ public class JunkFileActivity extends BaseActivity {
             YoYo.with(Techniques.FadeInUp).duration(1000).playOn(mRecyclerView);
             mTvNoJunk.setVisibility(View.GONE);
             mBtnCleanUp.setVisibility(View.VISIBLE);
+            // 扫描完成，启用清理按钮
+            mBtnCleanUp.setEnabled(true);
+            mBtnCleanUp.setAlpha(1.0f);
             mAdapter.notifyDataSetChanged();
 
             InterstitialAdPool.showScanFullscreen(shown -> {},
@@ -363,6 +370,7 @@ public class JunkFileActivity extends BaseActivity {
         } else {
             mRecyclerView.setVisibility(View.GONE);
             mBtnCleanUp.setVisibility(View.GONE);
+            mBtnCleanUp.setEnabled(false);
             mTvNoJunk.setVisibility(View.VISIBLE);
             Toast.makeText(this, getString(R.string.no_junk), Toast.LENGTH_LONG).show();
             openScreenResult(Config.FUNCTION.JUNK_FILES);

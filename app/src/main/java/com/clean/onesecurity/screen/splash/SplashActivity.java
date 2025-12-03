@@ -8,7 +8,6 @@ import android.view.View;
 
 import androidx.annotation.Nullable;
 
-import com.airbnb.lottie.LottieAnimationView;
 import com.clean.onesecurity.OneSecurityApp;
 import com.clean.onesecurity.lock.utils.SpUtil;
 import com.clean.onesecurity.rereads.InterstitialAdPool;
@@ -46,14 +45,6 @@ public class SplashActivity extends BaseActivity {
         RewardVideoAdManager.getInstance().loadRewardedAd();
     }
 
-    private void startScanAnimation() {
-        LottieAnimationView animationScan = findViewById(R.id.load_scan);
-        animationScan.setMaxFrame(140);
-        animationScan.setMinFrame(20);
-        animationScan.playAnimation();
-    }
-
-
     private void initView() {
         View agreelayout = findViewById(R.id.agree_layout);
         View already_agreed_layout = findViewById(R.id.already_agreed_layout);
@@ -63,16 +54,15 @@ public class SplashActivity extends BaseActivity {
             already_agreed_layout.setVisibility(View.VISIBLE);
             agreelayout.setVisibility(View.GONE);
 
-            agreelayout.post(() -> startScanAnimation());
             agreelayout.setVisibility(View.INVISIBLE);
-            //  YoYo.with(Techniques.SlideInUp).duration(2000).playOn(tvContent);
+            // 直接 1s 后跳转首页
             new Handler().postDelayed(() -> {
                 Intent mIntent = new Intent(SplashActivity.this, MainActivity.class);
                 OneSecurityApp.getInstance().getSplashOpenAdManager().canShowOpenAdOnMain = true;
                 mIntent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_NEW_TASK);
                 startActivity(mIntent);
                 finish();
-            }, 4000);
+            }, 1000);
 
         } else {
             already_agreed_layout.setVisibility(View.GONE);
