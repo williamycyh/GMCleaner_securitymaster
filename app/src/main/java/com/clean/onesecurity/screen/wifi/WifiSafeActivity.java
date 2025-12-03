@@ -187,6 +187,10 @@ public class WifiSafeActivity extends BaseActivity {
     private void initView() {
         imBack.setVisibility(View.VISIBLE);
         tvToolbar.setText(getString(R.string.wifi_security));
+        // 扫描期间按钮可见但不可点击
+        btnChangeWifi.setVisibility(View.VISIBLE);
+        btnChangeWifi.setEnabled(false);
+        btnChangeWifi.setAlpha(0.5f);
 //        YoYo.with(Techniques.Flash).duration(2000).repeat(1000).playOn(tvCalculating);
     }
 
@@ -217,9 +221,16 @@ public class WifiSafeActivity extends BaseActivity {
         new ScanWIFIFiles(result -> {
             isScanComplete = true;
             if(score >= 100){
+                // 安全 Wi‑Fi：保持按钮不可用或隐藏
+                btnChangeWifi.setEnabled(false);
+                btnChangeWifi.setAlpha(0.5f);
+                btnChangeWifi.setVisibility(View.GONE);
                 openScreenResult(Config.FUNCTION.WIFI_SAFE);
             } else {
+                // 不安全 Wi‑Fi：允许用户切换 Wi‑Fi
                 btnChangeWifi.setVisibility(View.VISIBLE);
+                btnChangeWifi.setEnabled(true);
+                btnChangeWifi.setAlpha(1.0f);
             }
             wifi_layout_result.setVisibility(View.VISIBLE);
             wifi_layout.setVisibility(View.GONE);

@@ -111,46 +111,55 @@
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:background="@color/white"
+                android:background="@color/color_eff2f5"
                 android:orientation="vertical">
 
                 <RelativeLayout
                     android:layout_width="match_parent"
-                    android:layout_height="0dp"
-                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
                     android:padding="@dimen/_10sdp">
 
+                    <!-- Wi‑Fi 检测结果卡片，统一新风格 -->
                     <LinearLayout
                         android:id="@+id/viewLoading"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:background="@color/white"
-                        android:orientation="vertical">
+                        android:background="@drawable/bg_main_card"
+                        android:orientation="vertical"
+                        android:padding="10dp">
 
+                        <!-- 加密检测 -->
                         <LinearLayout
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:gravity="center"
+                            android:gravity="center_vertical"
                             android:orientation="horizontal"
-                            android:padding="7dp">
+                            android:paddingTop="8dp"
+                            android:paddingBottom="8dp">
 
-                            <ImageView
-                                android:id="@+id/imgencry"
-                                android:layout_width="45dp"
-                                android:layout_height="45dp"
-                                android:background="@drawable/bg_icon_file"
-                                android:contentDescription="@string/app_name"
-                                android:padding="10dp"
-                                android:src="@drawable/icon_grant_wifi"
-                                android:tint="@color/white" />
+                            <FrameLayout
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:background="@drawable/bg_icon_orange"
+                                android:gravity="center">
+
+                                <ImageView
+                                    android:layout_gravity="center"
+                                    android:id="@+id/imgencry"
+                                    android:layout_width="22dp"
+                                    android:layout_height="22dp"
+                                    android:contentDescription="@string/app_name"
+                                    android:src="@drawable/m_protect_wifi"
+                                    app:tint="@color/color_ff7674" />
+                            </FrameLayout>
 
                             <TextView
                                 android:layout_width="0dp"
                                 android:layout_height="wrap_content"
-                                android:layout_margin="7dp"
+                                android:layout_marginStart="10dp"
                                 android:layout_weight="1"
                                 android:text="@string/wifi_encry_dect"
-                                android:textColor="@color/text_color"
+                                android:textColor="@color/color_222222"
                                 android:textSize="@dimen/_11sdp" />
 
                             <com.clean.onesecurity.ui.widget.RotateLoading
@@ -159,37 +168,55 @@
                                 android:layout_height="@dimen/_20sdp"
                                 app:loading_speed="7"
                                 app:loading_width="2dp" />
+
                             <ImageView
                                 android:id="@+id/rotateencrydect_not"
                                 android:visibility="gone"
-                                android:layout_width="24dp"
-                                android:layout_height="24dp"
-                                android:src="@drawable/not_pass_img"/>
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:layout_marginStart="6dp"
+                                android:src="@drawable/not_pass_img" />
                         </LinearLayout>
 
+                        <!-- 分隔线 -->
+                        <View
+                            android:layout_width="match_parent"
+                            android:layout_height="1px"
+                            android:layout_marginStart="15dp"
+                            android:layout_marginEnd="15dp"
+                            android:background="@color/colorPrimary" />
+
+                        <!-- 公共 Wi‑Fi 检测 -->
                         <LinearLayout
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:gravity="center"
+                            android:gravity="center_vertical"
                             android:orientation="horizontal"
-                            android:padding="10dp">
+                            android:paddingTop="8dp"
+                            android:paddingBottom="8dp">
 
-                            <ImageView
-                                android:layout_width="45dp"
-                                android:layout_height="45dp"
-                                android:background="@drawable/bg_icon_file"
-                                android:contentDescription="@string/app_name"
-                                android:padding="10dp"
-                                android:src="@drawable/ic_layers_white_24dp"
-                                android:tint="@color/white" />
+                            <FrameLayout
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:background="@drawable/bg_icon_yellow"
+                                android:gravity="center">
+
+                                <ImageView
+                                    android:layout_gravity="center"
+                                    android:layout_width="22dp"
+                                    android:layout_height="22dp"
+                                    android:contentDescription="@string/app_name"
+                                    android:src="@drawable/ic_layers_white_24dp"
+                                    app:tint="@color/color_ff7674" />
+                            </FrameLayout>
 
                             <TextView
                                 android:layout_width="0dp"
                                 android:layout_height="wrap_content"
-                                android:layout_margin="7dp"
+                                android:layout_marginStart="10dp"
                                 android:layout_weight="1"
                                 android:text="@string/public_wifi_dect"
-                                android:textColor="@color/text_color"
+                                android:textColor="@color/color_222222"
                                 android:textSize="@dimen/_11sdp" />
 
                             <com.clean.onesecurity.ui.widget.RotateLoading
@@ -198,37 +225,55 @@
                                 android:layout_height="@dimen/_20sdp"
                                 app:loading_speed="7"
                                 app:loading_width="2dp" />
+
                             <ImageView
                                 android:id="@+id/rotatepubliccheck_not"
                                 android:visibility="gone"
-                                android:layout_width="24dp"
-                                android:layout_height="24dp"
-                                android:src="@drawable/not_pass_img"/>
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:layout_marginStart="6dp"
+                                android:src="@drawable/not_pass_img" />
                         </LinearLayout>
 
+                        <!-- 分隔线 -->
+                        <View
+                            android:layout_width="match_parent"
+                            android:layout_height="1px"
+                            android:layout_marginStart="15dp"
+                            android:layout_marginEnd="15dp"
+                            android:background="@color/colorPrimary" />
+
+                        <!-- DNS 安全检查 -->
                         <LinearLayout
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:gravity="center"
+                            android:gravity="center_vertical"
                             android:orientation="horizontal"
-                            android:padding="10dp">
+                            android:paddingTop="8dp"
+                            android:paddingBottom="8dp">
 
-                            <ImageView
-                                android:layout_width="45dp"
-                                android:layout_height="45dp"
-                                android:background="@drawable/bg_icon_file"
-                                android:contentDescription="@string/app_name"
-                                android:padding="10dp"
-                                android:src="@drawable/baseline_dns_24"
-                                android:tint="@color/white" />
+                            <FrameLayout
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:background="@drawable/bg_icon_orange"
+                                android:gravity="center">
+
+                                <ImageView
+                                    android:layout_gravity="center"
+                                    android:layout_width="22dp"
+                                    android:layout_height="22dp"
+                                    android:contentDescription="@string/app_name"
+                                    android:src="@drawable/baseline_dns_24"
+                                    app:tint="@color/color_ff7674" />
+                            </FrameLayout>
 
                             <TextView
                                 android:layout_width="0dp"
                                 android:layout_height="wrap_content"
-                                android:layout_margin="7dp"
+                                android:layout_marginStart="10dp"
                                 android:layout_weight="1"
                                 android:text="@string/dns_hijack"
-                                android:textColor="@color/text_color"
+                                android:textColor="@color/color_222222"
                                 android:textSize="@dimen/_11sdp" />
 
                             <com.clean.onesecurity.ui.widget.RotateLoading
@@ -237,37 +282,55 @@
                                 android:layout_height="26dp"
                                 app:loading_speed="7"
                                 app:loading_width="2dp" />
+
                             <ImageView
                                 android:id="@+id/rotatedns_not"
                                 android:visibility="gone"
-                                android:layout_width="24dp"
-                                android:layout_height="24dp"
-                                android:src="@drawable/not_pass_img"/>
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:layout_marginStart="6dp"
+                                android:src="@drawable/not_pass_img" />
                         </LinearLayout>
 
+                        <!-- 分隔线 -->
+                        <View
+                            android:layout_width="match_parent"
+                            android:layout_height="1px"
+                            android:layout_marginStart="15dp"
+                            android:layout_marginEnd="15dp"
+                            android:background="@color/colorPrimary" />
+
+                        <!-- HTTPS 证书检查 -->
                         <LinearLayout
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:gravity="center"
+                            android:gravity="center_vertical"
                             android:orientation="horizontal"
-                            android:padding="10dp">
+                            android:paddingTop="8dp"
+                            android:paddingBottom="8dp">
 
-                            <ImageView
-                                android:layout_width="45dp"
-                                android:layout_height="45dp"
-                                android:background="@drawable/bg_icon_file"
-                                android:contentDescription="@string/app_name"
-                                android:padding="10dp"
-                                android:src="@drawable/baseline_https_24"
-                                android:tint="@color/white" />
+                            <FrameLayout
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:background="@drawable/bg_icon_red"
+                                android:gravity="center">
+
+                                <ImageView
+                                    android:layout_gravity="center"
+                                    android:layout_width="22dp"
+                                    android:layout_height="22dp"
+                                    android:contentDescription="@string/app_name"
+                                    android:src="@drawable/baseline_https_24"
+                                    app:tint="@color/color_ff7674" />
+                            </FrameLayout>
 
                             <TextView
                                 android:layout_width="0dp"
                                 android:layout_height="wrap_content"
-                                android:layout_margin="7dp"
+                                android:layout_marginStart="10dp"
                                 android:layout_weight="1"
                                 android:text="@string/https_check"
-                                android:textColor="@color/text_color"
+                                android:textColor="@color/color_222222"
                                 android:textSize="@dimen/_11sdp" />
 
                             <com.clean.onesecurity.ui.widget.RotateLoading
@@ -276,12 +339,14 @@
                                 android:layout_height="@dimen/_20sdp"
                                 app:loading_speed="7"
                                 app:loading_width="2dp" />
+
                             <ImageView
                                 android:id="@+id/rotatehttps_not"
                                 android:visibility="gone"
-                                android:layout_width="24dp"
-                                android:layout_height="24dp"
-                                android:src="@drawable/not_pass_img"/>
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:layout_marginStart="6dp"
+                                android:src="@drawable/not_pass_img" />
                         </LinearLayout>
                     </LinearLayout>
                 </RelativeLayout>
