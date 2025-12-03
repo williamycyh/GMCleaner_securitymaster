@@ -18,7 +18,6 @@ import com.applovin.mediation.MaxRewardedAdListener;
 import com.applovin.mediation.ads.MaxRewardedAd;
 import com.clean.securitymaster.OneSecurityApp;
 import com.clean.securitymaster.R;
-import com.clean.securitymaster.pro.ProActivity;
 import com.clean.securitymaster.utils.L;
 
 import java.util.ArrayList;
@@ -216,7 +215,7 @@ public class RewardVideoAdManager implements MaxRewardedAdListener {
 
         purchaseButton.setOnClickListener(v -> {
             functionDialog.dismiss();
-            ProActivity.startMe(activity);
+//            ProActivity.startMe(activity);
         });
 
         functionDialog = builder.create();
@@ -419,7 +418,7 @@ public class RewardVideoAdManager implements MaxRewardedAdListener {
 
         purchaseButton.setOnClickListener(v -> {
             mainDialog.dismiss();
-            ProActivity.startMe(currentActivity);
+//            ProActivity.startMe(currentActivity);
         });
 
         mainDialog = builder.create();

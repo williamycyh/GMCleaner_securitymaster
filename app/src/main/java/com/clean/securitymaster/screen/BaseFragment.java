@@ -17,7 +17,6 @@ import com.clean.securitymaster.lock.activities.main.SplashLockActivity;
 import com.clean.securitymaster.lock.base.AppConstants;
 import com.clean.securitymaster.lock.utils.SpUtil;
 import com.clean.securitymaster.pro.BillCommon;
-import com.clean.securitymaster.pro.ProActivity;
 import com.clean.securitymaster.receiver.ScanWorker;
 import com.clean.securitymaster.rereads.RewardVideoAdManager;
 import com.clean.securitymaster.utils.Config;
@@ -102,18 +101,18 @@ public class BaseFragment extends Fragment {
                 }
             });
 
-            tools_adfree_view.setOnClickListener(v -> {
-                ProActivity.startMe(getActivity());
-            });
-            ad_free_exp.setOnTouchListener(new View.OnTouchListener() {
-                @Override
-                public boolean onTouch(View v, MotionEvent event) {
-                    if (event.getAction() == MotionEvent.ACTION_UP) {
-                        ProActivity.startMe(getActivity());
-                    }
-                    return true;
-                }
-            });
+//            tools_adfree_view.setOnClickListener(v -> {
+//                ProActivity.startMe(getActivity());
+//            });
+//            ad_free_exp.setOnTouchListener(new View.OnTouchListener() {
+//                @Override
+//                public boolean onTouch(View v, MotionEvent event) {
+//                    if (event.getAction() == MotionEvent.ACTION_UP) {
+//                        ProActivity.startMe(getActivity());
+//                    }
+//                    return true;
+//                }
+//            });
 
         }
     }

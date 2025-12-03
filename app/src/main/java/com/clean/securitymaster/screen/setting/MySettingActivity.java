@@ -20,7 +20,6 @@ import com.applovin.sdk.AppLovinCmpService;
 import com.applovin.sdk.AppLovinSdk;
 import com.applovin.sdk.AppLovinSdkConfiguration;
 import com.clean.securitymaster.R;
-import com.clean.securitymaster.pro.ProActivity;
 import com.clean.securitymaster.screen.BaseActivity;
 import com.clean.securitymaster.screen.notDissturb.NotDissturbActivity;
 import com.clean.securitymaster.utils.AlarmUtils;
@@ -77,12 +76,12 @@ public class MySettingActivity extends BaseActivity {
     }
 
 
-    @OnClick({R.id.ll_manage_privacy, R.id.privacy_url, R.id.premium_version})
+    @OnClick({R.id.ll_manage_privacy, R.id.privacy_url})
     void click(View mView) {
         switch (mView.getId()) {
-            case R.id.premium_version:
-                ProActivity.startMe(this);
-                break;
+//            case R.id.premium_version:
+//                ProActivity.startMe(this);
+//                break;
             case R.id.ll_manage_privacy:
                 AppLovinCmpService cmpService = AppLovinSdk.getInstance( this ).getCmpService();
                 cmpService.showCmpForExistingUser(this, new AppLovinCmpService.OnCompletedListener() {

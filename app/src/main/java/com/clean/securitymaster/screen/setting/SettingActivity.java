@@ -25,7 +25,6 @@ import com.clean.securitymaster.lock.activities.setting.LockSettingLockActivity;
 import com.clean.securitymaster.lock.services.BackgroundManager;
 import com.clean.securitymaster.lock.services.LockService;
 import com.clean.securitymaster.pro.BillCommon;
-import com.clean.securitymaster.pro.ProActivity;
 import com.clean.securitymaster.screen.BaseActivity;
 import com.clean.securitymaster.screen.notDissturb.NotDissturbActivity;
 //import com.clean.securitymaster.service.ServiceManager;
@@ -132,16 +131,16 @@ public class SettingActivity extends BaseActivity {
 
     @OnClick({R.id.ll_ignore_list, R.id.ll_junk_reminder, R.id.ll_dissturb
             , R.id.sw_protection_real_time, R.id.sw_notificaiton_toggle
-            , R.id.ll_manage_privacy, R.id.privacy_url, R.id.premium_version
-            , R.id.ll_opensource_licenses_1, R.id.ll_opensource_licenses})
+            , R.id.ll_manage_privacy, R.id.privacy_url
+            })
     void click(View mView) {
         switch (mView.getId()) {
-            case R.id.ll_opensource_licenses_1:
-                startActivity(new Intent(this, OssLicensesMenuActivity.class));
-                break;
-            case R.id.ll_opensource_licenses:
-                LicenseActivity.startMe(this);
-                break;
+//            case R.id.ll_opensource_licenses_1:
+//                startActivity(new Intent(this, OssLicensesMenuActivity.class));
+//                break;
+//            case R.id.ll_opensource_licenses:
+//                LicenseActivity.startMe(this);
+//                break;
 //            case R.id.ll_create_shortcut:
 //                Toolbox.creatShorCutNormal(this);
 //                break;
@@ -184,10 +183,10 @@ public class SettingActivity extends BaseActivity {
 //                }
 //                break;
             case R.id.sw_protection_real_time:
-                if(!BillCommon.isProVersion()){
-                    ProActivity.startMe(this);
-                    return;
-                }
+//                if(!BillCommon.isProVersion()){
+//                    ProActivity.startMe(this);
+//                    return;
+//                }
                 if (PreferenceUtils.isProtectionRealTime()) {
                     PreferenceUtils.setProtectionRealTime(false);
                 } else {
@@ -262,9 +261,9 @@ public class SettingActivity extends BaseActivity {
             case R.id.ll_dissturb:
                 startActivity(new Intent(this, NotDissturbActivity.class));
                 break;
-            case R.id.premium_version:
-                ProActivity.startMe(this);
-                break;
+//            case R.id.premium_version:
+//                ProActivity.startMe(this);
+//                break;
             case R.id.ll_manage_privacy:
                 AppLovinCmpService cmpService = AppLovinSdk.getInstance( this ).getCmpService();
                 cmpService.showCmpForExistingUser(this, new AppLovinCmpService.OnCompletedListener() {

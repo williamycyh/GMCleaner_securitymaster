@@ -10,8 +10,6 @@ import android.widget.TextView;
 
 import androidx.annotation.Nullable;
 import androidx.appcompat.widget.SwitchCompat;
-
-import com.clean.securitymaster.pro.ProActivity;
 import com.clean.securitymaster.rereads.MyCommon;
 import com.clean.securitymaster.rereads.NativeCacheHelper;
 import com.clean.securitymaster.screen.BaseFragment;
@@ -123,10 +121,10 @@ public class FragmentMainPage extends BaseFragment {
 //                View icon = deepCleanView.findViewById(R.id.pro_icon);
 //                icon.setVisibility(View.VISIBLE);
 //            }
-            if(cardApplock != null){
-                View icon = cardApplock.findViewById(R.id.pro_icon);
-                icon.setVisibility(View.VISIBLE);
-            }
+//            if(cardApplock != null){
+//                View icon = cardApplock.findViewById(R.id.pro_icon);
+//                icon.setVisibility(View.VISIBLE);
+//            }
         }
     }
 
@@ -318,10 +316,10 @@ public class FragmentMainPage extends BaseFragment {
     }
 
 
-    @OnClick({R.id.pro_card})
-    void openProV(){
-        ProActivity.startMe(getActivity());
-    }
+//    @OnClick({R.id.pro_card})
+//    void openProV(){
+//        ProActivity.startMe(getActivity());
+//    }
 
 
     @OnClick({R.id.card_applock})

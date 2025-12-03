@@ -82,10 +82,6 @@ public class FunctionAdapter extends RecyclerView.Adapter<FunctionAdapter.ViewHo
         @BindView(R.id.view_suggest_left)
         RoundedImageView imSguuestLeft;
 
-        @Nullable
-        @BindView(R.id.pro_icon_id)
-        View proIcon;
-
         public ViewHolder(@NonNull View itemView) {
             super(itemView);
             ButterKnife.bind(this, itemView);
@@ -109,15 +105,6 @@ public class FunctionAdapter extends RecyclerView.Adapter<FunctionAdapter.ViewHo
                     } else {
                         // 新布局：只有圆形 icon，不再使用左侧大图
                         imIcon.setVisibility(View.VISIBLE);
-                    }
-                }
-                if(MyCommon.isLockFunction()){
-                    if(proIcon != null){
-                        if(mFunction.id == Config.FUNCTION.APP_LOCK.id){
-                            proIcon.setVisibility(View.VISIBLE);
-                        } else {
-                            proIcon.setVisibility(View.GONE);
-                        }
                     }
                 }
 //                if(proIcon != null){

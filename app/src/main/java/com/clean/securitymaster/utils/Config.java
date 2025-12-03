@@ -50,8 +50,8 @@ public class Config {
 
         DEEP_CLEAN_PHOTO(13, R.drawable.m_similar, R.string.duplicate_photos, R.string.duplicate_photos_desc, R.drawable.bg_func_deep_clean, R.color.color_ff7674, R.string.try_it, "heart.json",R.string.deep_clean_result),
         DEEP_CLEAN_VIDEO(14, R.drawable.bxs_videos, R.string.duplicate_videos, R.string.duplicate_videos_desc, R.drawable.bg_func_deep_clean, R.color.color_ff7674, R.string.try_it, "heart.json",R.string.deep_clean_result),
-        WIFI_SAFE(15, R.drawable.m_protect_wifi, R.string.wifi_security, R.string.wifi_security_desc, R.drawable.bg_func_deep_clean, R.color.color_ff7674, R.string.try_it, "heart.json",R.string.wifi_security_good),
-        SPEED_TEST(16, R.drawable.setting_speed_test, R.string.speed_test, R.string.speed_test_desc, R.drawable.bg_func_deep_clean, R.color.color_ff7674, R.string.try_it, "heart.json",R.string.deep_clean_result);
+        WIFI_SAFE(15, R.drawable.m_protect_wifi, R.string.wifi_security, R.string.wifi_security_desc, R.drawable.bg_func_deep_clean, R.color.color_ff7674, R.string.try_it, "heart.json",R.string.wifi_security_good);
+//        SPEED_TEST(16, R.drawable.setting_speed_test, R.string.speed_test, R.string.speed_test_desc, R.drawable.bg_func_deep_clean, R.color.color_ff7674, R.string.try_it, "heart.json",R.string.deep_clean_result);
 
         public int id;
         public int icon;

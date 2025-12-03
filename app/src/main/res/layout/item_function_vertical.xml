@@ -48,13 +48,4 @@
             tools:text="App lock" />
     </LinearLayout>
 
-    <ImageView
-        android:id="@+id/pro_icon_id"
-        android:visibility="gone"
-        android:layout_centerVertical="true"
-        android:layout_alignParentEnd="true"
-        android:layout_marginEnd="4dp"
-        android:layout_width="24dp"
-        android:layout_height="24dp"
-        android:src="@drawable/pro_icon_1"/>
 </RelativeLayout>

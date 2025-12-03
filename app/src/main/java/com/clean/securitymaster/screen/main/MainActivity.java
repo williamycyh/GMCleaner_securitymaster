@@ -17,7 +17,6 @@ import androidx.viewpager.widget.ViewPager;
 
 import com.clean.securitymaster.OneSecurityApp;
 import com.clean.securitymaster.pro.BillCommon;
-import com.clean.securitymaster.pro.ProActivity;
 import com.clean.securitymaster.receiver.ScanWorker;
 import com.clean.securitymaster.rereads.ASharePreferenceUtils;
 import com.clean.securitymaster.rereads.AdUnit;
@@ -164,51 +163,51 @@ public class MainActivity extends BaseActivity implements ObserverInterface {
 //        }
 //    }
 
-    AlertDialog proDialog = null;
-    private boolean proVersionDialog(){
-        if(proDialog != null && proDialog.isShowing()){
-            return false;
-        }
-        boolean got = BillCommon.getInstance().dataGotSuccess();
-        if(!got){
-            return false;
-        }
-        boolean showed = ASharePreferenceUtils.getBoolean(this, "pro_dialog_showed", false);
-        if(showed){
-            return false;
-        }
-
-        AlertDialog.Builder builder = new AlertDialog.Builder(this);
-
-        View view = LayoutInflater.from(this).inflate(R.layout.pro_dialog, null);
-        builder.setView(view);
-//        builder.setIcon(R.drawable.pro_version_icon);
-//        builder.setTitle(getString(R.string.premium_version));
-
-//        builder.setMessage(getString(R.string.pro_desc_dialog));
-        builder.setCancelable(false);
-
-        view.findViewById(R.id.sub_dialog_cancel).setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View view) {
-                InterstitialAdPool.showBackFullscreen(shown -> {
-                }, MainActivity.this);
-
-                proDialog.dismiss();
-            }
-        });
-        view.findViewById(R.id.sub_dialog_now).setOnClickListener(new View.OnClickListener(){
-            @Override
-            public void onClick(View view) {
-                ProActivity.startMe(MainActivity.this);
-                proDialog.dismiss();
-            }
-        });
-        proDialog = builder.create();
-        proDialog.show();
-        ASharePreferenceUtils.putBoolean(this, "pro_dialog_showed", true);
-        return true;
-    }
+//    AlertDialog proDialog = null;
+//    private boolean proVersionDialog(){
+//        if(proDialog != null && proDialog.isShowing()){
+//            return false;
+//        }
+//        boolean got = BillCommon.getInstance().dataGotSuccess();
+//        if(!got){
+//            return false;
+//        }
+//        boolean showed = ASharePreferenceUtils.getBoolean(this, "pro_dialog_showed", false);
+//        if(showed){
+//            return false;
+//        }
+//
+//        AlertDialog.Builder builder = new AlertDialog.Builder(this);
+//
+//        View view = LayoutInflater.from(this).inflate(R.layout.pro_dialog, null);
+//        builder.setView(view);
+////        builder.setIcon(R.drawable.pro_version_icon);
+////        builder.setTitle(getString(R.string.premium_version));
+//
+////        builder.setMessage(getString(R.string.pro_desc_dialog));
+//        builder.setCancelable(false);
+//
+//        view.findViewById(R.id.sub_dialog_cancel).setOnClickListener(new View.OnClickListener() {
+//            @Override
+//            public void onClick(View view) {
+//                InterstitialAdPool.showBackFullscreen(shown -> {
+//                }, MainActivity.this);
+//
+//                proDialog.dismiss();
+//            }
+//        });
+//        view.findViewById(R.id.sub_dialog_now).setOnClickListener(new View.OnClickListener(){
+//            @Override
+//            public void onClick(View view) {
+//                ProActivity.startMe(MainActivity.this);
+//                proDialog.dismiss();
+//            }
+//        });
+//        proDialog = builder.create();
+//        proDialog.show();
+//        ASharePreferenceUtils.putBoolean(this, "pro_dialog_showed", true);
+//        return true;
+//    }
     private void initData() {
         mBottomNavigationView.setOnNavigationItemSelectedListener(menuItem -> {
             switch (menuItem.getItemId()) {
@@ -330,10 +329,11 @@ public class MainActivity extends BaseActivity implements ObserverInterface {
 
     private void showDialog(){
 
-        boolean showpro = proVersionDialog();
-        if(!showpro){
-            showOpenAd();
-        }
+//        boolean showpro = proVersionDialog();
+//        if(!showpro){
+//            showOpenAd();
+//        }
+        showOpenAd();
     }
 
     Dialog trustDialog;

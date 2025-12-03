@@ -29,7 +29,6 @@ import com.clean.securitymaster.lock.base.AppConstants;
 import com.clean.securitymaster.lock.services.LockService;
 import com.clean.securitymaster.lock.utils.SpUtil;
 import com.clean.securitymaster.pro.BillCommon;
-import com.clean.securitymaster.pro.ProActivity;
 import com.clean.securitymaster.rereads.MyCommon;
 import com.clean.securitymaster.rereads.NativeCacheHelper;
 import com.clean.securitymaster.rereads.RewardVideoAdManager;
@@ -92,30 +91,30 @@ public class BaseActivity extends AppCompatActivity {
             Toolbox.setStatusBarHomeTransparent(this);
         }
         initControl();
-        initProV();
+//        initProV();
     }
 
-    private void initProV(){
-        View proView = findViewById(R.id.id_pro_version);
-        if(proView != null){
-            proView.setOnClickListener(new View.OnClickListener() {
-                @Override
-                public void onClick(View v) {
-                    ProActivity.startMe(BaseActivity.this);
-                }
-            });
-        }
-
-        View rewardV = findViewById(R.id.id_reward);
-        if(rewardV != null){
-            if(BillCommon.isProVersion()){
-                rewardV.setVisibility(View.GONE);
-            }
-            rewardV.setOnClickListener(view -> {
-                  RewardVideoAdManager.getInstance().showMainAdPromptDialog(this);
-            });
-        }
-    }
+//    private void initProV(){
+//        View proView = findViewById(R.id.id_pro_version);
+//        if(proView != null){
+//            proView.setOnClickListener(new View.OnClickListener() {
+//                @Override
+//                public void onClick(View v) {
+//                    ProActivity.startMe(BaseActivity.this);
+//                }
+//            });
+//        }
+//
+//        View rewardV = findViewById(R.id.id_reward);
+//        if(rewardV != null){
+//            if(BillCommon.isProVersion()){
+//                rewardV.setVisibility(View.GONE);
+//            }
+//            rewardV.setOnClickListener(view -> {
+//                  RewardVideoAdManager.getInstance().showMainAdPromptDialog(this);
+//            });
+//        }
+//    }
 
     private void initControl() {
         if (imBackToolbar != null)
@@ -288,15 +287,15 @@ public class BaseActivity extends AppCompatActivity {
 //                break;
 //            case FILE_MOVE:
 //                break;
-            case SPEED_TEST:
-                if(MyCommon.appCon.speed_test == 5){
-                    if(!BillCommon.isProVersion()){
-                        ProActivity.startMe(this);
-                        return;
-                    }
-                    SpeedMainActivity.startMe(this);
-                }
-                break;
+//            case SPEED_TEST:
+//                if(MyCommon.appCon.speed_test == 5){
+//                    if(!BillCommon.isProVersion()){
+//                        ProActivity.startMe(this);
+//                        return;
+//                    }
+//                    SpeedMainActivity.startMe(this);
+//                }
+//                break;
         }
     }
 

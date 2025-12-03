@@ -14,17 +14,6 @@
         android:text="@string/favorite_tools_title"
         android:textColor="#333333"
         android:textSize="16sp"/>
-    <com.clean.securitymaster.ui.widget.FavoriteViewNormal
-        android:id="@+id/pro_card"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="12dp"
-        android:layout_marginBottom="12dp"
-        favorite:title="@string/premium_version"
-        favorite:desc="@string/subs_now"
-        favorite:icon="@drawable/pro_version_icon"
-        android:layout_marginLeft="20dp"
-        android:layout_marginRight="12dp"/>
 
 <!--    <com.clean.securitymaster.ui.widget.FavoriteView-->
 <!--        android:visibility="gone"-->
