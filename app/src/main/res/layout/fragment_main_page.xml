@@ -1,5 +1,5 @@
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:custom="http://schemas.android.com/apk/res-auto"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:scrollbars="none"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
@@ -22,25 +22,24 @@
                 android:layout_width="220dp"
                 android:layout_height="220dp"
                 android:layout_alignParentTop="true">
-                <com.clean.onesecurity.ui.widget.circleprogress.ColorfulRingProgressView
-                    xmlns:app="http://schemas.android.com/apk/res-auto"
+
+                <!-- 首页大圆：改为 Lottie 病毒扫描动画，保留 id=crpv_storage 以兼容点击逻辑 -->
+                <com.airbnb.lottie.LottieAnimationView
                     android:id="@+id/crpv_storage"
-                    android:layout_width="match_parent"
-                    android:layout_height="match_parent"
-                    app:bgColor="#332222ff"
-                    app:fgColorEnd="#FFff7b7b"
-                    app:fgColorStart="#FFff9f7b"
-                    app:percent="75"
-                    app:startAngle="180"
-                    app:strokeWidth="8dp" />
+                    android:layout_width="300dp"
+                    android:layout_height="300dp"
+                    android:layout_gravity="center"
+                    app:lottie_fileName="virus_scan.json"
+                    app:lottie_autoPlay="true"
+                    app:lottie_loop="true" />
 
                 <!-- 原来的存储信息，仍然保留给 Java 使用，但对用户隐藏 -->
-                <include layout="@layout/main_info_layout"
-                    android:id="@+id/storage_info"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_gravity="center"
-                    android:visibility="gone"/>
+<!--                <include layout="@layout/main_info_layout"-->
+<!--                    android:id="@+id/storage_info"-->
+<!--                    android:layout_width="wrap_content"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:layout_gravity="center"-->
+<!--                    android:visibility="gone"/>-->
 
                 <!-- 新的风险文案 -->
                 <LinearLayout
@@ -59,44 +58,44 @@
                         android:textSize="26sp"
                         android:textStyle="bold"/>
 
-                    <TextView
-                        android:id="@+id/tv_home_risk_subtitle"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_marginTop="6dp"
-                        android:text="@string/home_risk_subtitle"
-                        android:textColor="@android:color/white"
-                        android:textSize="14sp"/>
+<!--                    <TextView-->
+<!--                        android:id="@+id/tv_home_risk_subtitle"-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:layout_marginTop="6dp"-->
+<!--                        android:text="@string/home_risk_subtitle"-->
+<!--                        android:textColor="@android:color/white"-->
+<!--                        android:textSize="14sp"/>-->
                 </LinearLayout>
 
             </FrameLayout>
 
-            <!-- 右侧原 memory 圈先隐藏，保留 id 以兼容代码 -->
-            <FrameLayout
-                android:id="@+id/frame_memory"
-                android:layout_width="120dp"
-                android:layout_height="120dp"
-                android:layout_toEndOf="@id/frame_storage"
-                android:layout_alignBottom="@id/frame_storage"
-                android:layout_marginStart="20dp"
-                android:visibility="gone">
-                <com.clean.onesecurity.ui.widget.circleprogress.ColorfulRingProgressView
-                    xmlns:app="http://schemas.android.com/apk/res-auto"
-                    android:id="@+id/crpv_memory"
-                    android:layout_width="match_parent"
-                    android:layout_height="match_parent"
-                    app:bgColor="#e1e1e1"
-                    app:fgColorEnd="#FF4FCDF9"
-                    app:fgColorStart="#32c3f5"
-                    app:percent="75"
-                    app:startAngle="180"
-                    app:strokeWidth="10dp" />
-                <include layout="@layout/main_info_layout"
-                    android:id="@+id/memory_info"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_gravity="center"/>
-            </FrameLayout>
+<!--            &lt;!&ndash; 右侧原 memory 圈先隐藏，保留 id 以兼容代码 &ndash;&gt;-->
+<!--            <FrameLayout-->
+<!--                android:id="@+id/frame_memory"-->
+<!--                android:layout_width="120dp"-->
+<!--                android:layout_height="120dp"-->
+<!--                android:layout_toEndOf="@id/frame_storage"-->
+<!--                android:layout_alignBottom="@id/frame_storage"-->
+<!--                android:layout_marginStart="20dp"-->
+<!--                android:visibility="gone">-->
+<!--                <com.clean.onesecurity.ui.widget.circleprogress.ColorfulRingProgressView-->
+<!--                    xmlns:app="http://schemas.android.com/apk/res-auto"-->
+<!--                    android:id="@+id/crpv_memory"-->
+<!--                    android:layout_width="match_parent"-->
+<!--                    android:layout_height="match_parent"-->
+<!--                    app:bgColor="#e1e1e1"-->
+<!--                    app:fgColorEnd="#FF4FCDF9"-->
+<!--                    app:fgColorStart="#32c3f5"-->
+<!--                    app:percent="75"-->
+<!--                    app:startAngle="180"-->
+<!--                    app:strokeWidth="10dp" />-->
+<!--                <include layout="@layout/main_info_layout"-->
+<!--                    android:id="@+id/memory_info"-->
+<!--                    android:layout_width="wrap_content"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:layout_gravity="center"/>-->
+<!--            </FrameLayout>-->
 
         </RelativeLayout>
 
@@ -105,12 +104,12 @@
             android:id="@+id/btn_one_key_check"
             android:layout_width="match_parent"
             android:layout_height="48dp"
-            android:layout_marginStart="40dp"
-            android:layout_marginEnd="40dp"
-            android:layout_marginBottom="12dp"
-            android:background="@drawable/btn_primary_round_pro"
+            android:layout_marginStart="60dp"
+            android:layout_marginEnd="60dp"
+            android:layout_marginBottom="20dp"
+            android:background="@drawable/btn_one_key_check"
             android:text="@string/home_one_key_check"
-            android:textColor="@color/black"
+            android:textColor="@color/color_2E97EF"
             android:textSize="16sp"
             android:textStyle="bold"/>
 

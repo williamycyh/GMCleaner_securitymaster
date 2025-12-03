@@ -39,13 +39,13 @@ public class FragmentMainPage extends BaseFragment {
         return mFragmentHome;
     }
 
-    @BindView(R.id.crpv_memory)
-    ColorfulRingProgressView memoryCircle;
-    private InfoViewHolder memoryViewholder;
+//    @BindView(R.id.crpv_memory)
+//    ColorfulRingProgressView memoryCircle;
+//    private InfoViewHolder memoryViewholder;
 
-    @BindView(R.id.crpv_storage)
-    ColorfulRingProgressView storeageCircle;
-    private InfoViewHolder storeageViewholder;
+//    @BindView(R.id.crpv_storage)
+//    ColorfulRingProgressView storeageCircle;
+//    private InfoViewHolder storeageViewholder;
 
     @BindView(R.id.main_native_framelayout)
     FrameLayout main_native_framelayout;
@@ -100,15 +100,15 @@ public class FragmentMainPage extends BaseFragment {
     }
 
     private void initViewHolder(View view){
-        memoryViewholder = new InfoViewHolder();
-        getInfoView(view.findViewById(R.id.memory_info), memoryViewholder);
-        memoryViewholder.unit.setText("%");
-
-        storeageViewholder = new InfoViewHolder();
-        getInfoView(view.findViewById(R.id.storage_info), storeageViewholder);
-        storeageViewholder.percent_num.setTextSize(56);
-        storeageViewholder.capacity_num.setVisibility(View.VISIBLE);
-        storeageViewholder.unit.setText("%");
+//        memoryViewholder = new InfoViewHolder();
+//        getInfoView(view.findViewById(R.id.memory_info), memoryViewholder);
+//        memoryViewholder.unit.setText("%");
+//
+//        storeageViewholder = new InfoViewHolder();
+//        getInfoView(view.findViewById(R.id.storage_info), storeageViewholder);
+//        storeageViewholder.percent_num.setTextSize(56);
+//        storeageViewholder.capacity_num.setVisibility(View.VISIBLE);
+//        storeageViewholder.unit.setText("%");
 
 //        cpuViewholder = new InfoViewHolder();
 //        getInfoView(view.findViewById(R.id.cpu_info), cpuViewholder);
@@ -147,7 +147,7 @@ public class FragmentMainPage extends BaseFragment {
     public void onResume() {
         super.onResume();
 
-        fillData();
+//        fillData();
         loadNative();
     }
 
@@ -182,114 +182,114 @@ public class FragmentMainPage extends BaseFragment {
         }
     }
 
-    private void fillData() {
-        memoryTimer = null;
-        storageTimer = null;
-        cpuTimer = null;
-        memoryTimer = new Timer();
-        storageTimer = new Timer();
-        cpuTimer = new Timer();
-
-        long l = AppUtil.getAvailMemory(mContext);
-        long y = AppUtil.getTotalMemory(mContext);
-        final float x = (((y - l) / (float) y) * 100);
-        memoryViewholder.type_name.setText(getResources().getString(R.string.main_circle_memory));
-//        memoryViewholder.capacity_num.setText(StorageUtil.convertStorage(y - l) + "/" + StorageUtil.convertStorage(y));
-        memoryCircle.setPercent(1);
-        memoryViewholder.percent_num.setText("1");
-        memoryTimer.schedule(new TimerTask() {
-            @Override
-            public void run() {
-                if(getActivity() == null || getActivity().isFinishing()){
-                    return;
-                }
-                getActivity().runOnUiThread(new Runnable() {
-                    @Override
-                    public void run() {
-                        if(getActivity() == null || getActivity().isFinishing()){
-                            return;
-                        }
-                        if (memoryCircle.getPercent() >= (int) x) {
-                            memoryTimer.cancel();
-                        } else {
-                            float temp = memoryCircle.getPercent() + 1;
-                            memoryCircle.setPercent(temp);
-                            memoryViewholder.percent_num.setText(""+(int)temp);
-                        }
-                    }
-                });
-            }
-        }, 30, 20);
-
-        SDCardInfo mSDCardInfo = StorageUtil.getSDCardInfo();
-        SDCardInfo mSystemInfo = StorageUtil.getSystemSpaceInfo(mContext);
-
-        long nAvailaBlock;
-        long TotalBlocks;
-        if (mSDCardInfo != null) {
-            nAvailaBlock = mSDCardInfo.free + mSystemInfo.free;
-            TotalBlocks = mSDCardInfo.total + mSystemInfo.total;
-        } else {
-            nAvailaBlock = mSystemInfo.free;
-            TotalBlocks = mSystemInfo.total;
-        }
-
-        final double percentStore = (((TotalBlocks - nAvailaBlock) / (double) TotalBlocks) * 100);
-        storeageViewholder.type_name.setText(getResources().getString(R.string.main_circle_storage));
-        storeageViewholder.capacity_num.setText(StorageUtil.convertStorage(TotalBlocks - nAvailaBlock) + "/" + StorageUtil.convertStorage(TotalBlocks));
-        storeageCircle.setPercent(1);
-        storeageViewholder.percent_num.setText("1");
-
-        storageTimer.schedule(new TimerTask() {
-            @Override
-            public void run() {
-                if(getActivity() == null || getActivity().isFinishing()){
-                    return;
-                }
-                getActivity().runOnUiThread(new Runnable() {
-                    @Override
-                    public void run() {
-                        if(getActivity() == null || getActivity().isFinishing()){
-                            return;
-                        }
-                        if (storeageCircle.getPercent() >= (int) percentStore) {
-                            storageTimer.cancel();
-                        } else {
-                            int storePer = (int) storeageCircle.getPercent() + 1;
-                            storeageCircle.setPercent(storePer);
-                            storeageViewholder.percent_num.setText(""+storePer);
-                        }
-
-                    }
-                });
-            }
-        }, 30, 20);
-
-
-//        cpuViewholder.percent_num.setText("1");
-//        cpuCircle.setPercent(1);
-//        cpuViewholder.type_name.setText(getResources().getString(R.string.main_circle_cpu));
-//        cpuTimer.schedule(new TimerTask() {
+//    private void fillData() {
+//        memoryTimer = null;
+//        storageTimer = null;
+//        cpuTimer = null;
+//        memoryTimer = new Timer();
+//        storageTimer = new Timer();
+//        cpuTimer = new Timer();
+//
+//        long l = AppUtil.getAvailMemory(mContext);
+//        long y = AppUtil.getTotalMemory(mContext);
+//        final float x = (((y - l) / (float) y) * 100);
+//        memoryViewholder.type_name.setText(getResources().getString(R.string.main_circle_memory));
+////        memoryViewholder.capacity_num.setText(StorageUtil.convertStorage(y - l) + "/" + StorageUtil.convertStorage(y));
+//        memoryCircle.setPercent(1);
+//        memoryViewholder.percent_num.setText("1");
+//        memoryTimer.schedule(new TimerTask() {
 //            @Override
 //            public void run() {
+//                if(getActivity() == null || getActivity().isFinishing()){
+//                    return;
+//                }
 //                getActivity().runOnUiThread(new Runnable() {
 //                    @Override
 //                    public void run() {
-//                        if(cpuCircle.getPercent() >= tempC){
-//                            cpuTimer.cancel();
+//                        if(getActivity() == null || getActivity().isFinishing()){
+//                            return;
+//                        }
+//                        if (memoryCircle.getPercent() >= (int) x) {
+//                            memoryTimer.cancel();
 //                        } else {
-//                            int cpuPer = (int) cpuCircle.getPercent() + 1;
-//                            cpuCircle.setPercent(cpuPer);
-//                            cpuViewholder.percent_num.setText(""+cpuPer);
+//                            float temp = memoryCircle.getPercent() + 1;
+//                            memoryCircle.setPercent(temp);
+//                            memoryViewholder.percent_num.setText(""+(int)temp);
 //                        }
 //                    }
 //                });
 //            }
 //        }, 30, 20);
-
-
-//        main_info_tv.setText(getString(R.string.cumulative_clean_str, StorageUtil.convertStorage(SpHelper.getInstance().getCleanSum())));
-    }
+//
+//        SDCardInfo mSDCardInfo = StorageUtil.getSDCardInfo();
+//        SDCardInfo mSystemInfo = StorageUtil.getSystemSpaceInfo(mContext);
+//
+//        long nAvailaBlock;
+//        long TotalBlocks;
+//        if (mSDCardInfo != null) {
+//            nAvailaBlock = mSDCardInfo.free + mSystemInfo.free;
+//            TotalBlocks = mSDCardInfo.total + mSystemInfo.total;
+//        } else {
+//            nAvailaBlock = mSystemInfo.free;
+//            TotalBlocks = mSystemInfo.total;
+//        }
+//
+//        final double percentStore = (((TotalBlocks - nAvailaBlock) / (double) TotalBlocks) * 100);
+//        storeageViewholder.type_name.setText(getResources().getString(R.string.main_circle_storage));
+//        storeageViewholder.capacity_num.setText(StorageUtil.convertStorage(TotalBlocks - nAvailaBlock) + "/" + StorageUtil.convertStorage(TotalBlocks));
+//        storeageCircle.setPercent(1);
+//        storeageViewholder.percent_num.setText("1");
+//
+//        storageTimer.schedule(new TimerTask() {
+//            @Override
+//            public void run() {
+//                if(getActivity() == null || getActivity().isFinishing()){
+//                    return;
+//                }
+//                getActivity().runOnUiThread(new Runnable() {
+//                    @Override
+//                    public void run() {
+//                        if(getActivity() == null || getActivity().isFinishing()){
+//                            return;
+//                        }
+//                        if (storeageCircle.getPercent() >= (int) percentStore) {
+//                            storageTimer.cancel();
+//                        } else {
+//                            int storePer = (int) storeageCircle.getPercent() + 1;
+//                            storeageCircle.setPercent(storePer);
+//                            storeageViewholder.percent_num.setText(""+storePer);
+//                        }
+//
+//                    }
+//                });
+//            }
+//        }, 30, 20);
+//
+//
+////        cpuViewholder.percent_num.setText("1");
+////        cpuCircle.setPercent(1);
+////        cpuViewholder.type_name.setText(getResources().getString(R.string.main_circle_cpu));
+////        cpuTimer.schedule(new TimerTask() {
+////            @Override
+////            public void run() {
+////                getActivity().runOnUiThread(new Runnable() {
+////                    @Override
+////                    public void run() {
+////                        if(cpuCircle.getPercent() >= tempC){
+////                            cpuTimer.cancel();
+////                        } else {
+////                            int cpuPer = (int) cpuCircle.getPercent() + 1;
+////                            cpuCircle.setPercent(cpuPer);
+////                            cpuViewholder.percent_num.setText(""+cpuPer);
+////                        }
+////                    }
+////                });
+////            }
+////        }, 30, 20);
+//
+//
+////        main_info_tv.setText(getString(R.string.cumulative_clean_str, StorageUtil.convertStorage(SpHelper.getInstance().getCleanSum())));
+//    }
 
 //    private void getTempC(){
 //        Temperature temperature = CpuTempUtil.getInstance(getActivity()).getCpuInfo();
