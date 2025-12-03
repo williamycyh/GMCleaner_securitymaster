@@ -241,13 +241,13 @@
     <string name="per_outgoing_call_des">This app can see the number being dialed during an outgoing call with the option to redirect the call to a different number or abort the call altogether. This can add charges to data plan and is a HIGH privacy risk.</string>
     <string name="per_record_audio_des">This application can record audio and is a risk for your privacy.</string>
     <string name="per_camera_des">This application can access the camera device and is a risk for your privacy.</string>
-    <string name="in_danger">Need Your Check</string>
+    <string name="in_danger">Action Required</string>
     <string name="resolve_all">Resolve all</string>
-    <string name="virus_app">virus app</string>
-    <string name="app_virus_content">The app could cause multiple issues like files and system damages or creates backdoor </string>
+    <string name="virus_app">Virus Detected</string>
+    <string name="app_virus_content">Malicious apps found that may harm your device or steal data</string>
     <string name="check">Check</string>
-    <string name="dangerous_app"> apps using sensitive permissions</string>
-    <string name="app_dangerous_content">Check out apps that have sensitive permissions on your device</string>
+    <string name="dangerous_app">Sensitive Permissions</string>
+    <string name="app_dangerous_content">Apps accessing sensitive data that may pose privacy risks</string>
     <string name="skip">Skip</string>
     <string name="issues_found">%s issues found</string>
     <string name="skip_all">Skip all</string>
@@ -421,7 +421,7 @@
 
     <string name="root_devices">Your device is rooted; this may pose data security risks.</string>
     <string name="vpn_running">A VPN connection has been detected; some features may be affected.</string>
-    <string name="proxy_running">A network proxy was detected; please disable it to continue.</string>
+    <string name="proxy_running">Network proxy detected. Disable to ensure secure connection</string>
     <string name="emulator_detected">Emulator environment detected; some operations may not be supported.</string>
     <string name="injection_detected">Third-party injection tools detected; please close them and retry.</string>
     <string name="device_bootloader">The device bootloader is unlocked; system integrity may be compromised.</string>
@@ -431,13 +431,13 @@
     <string name="developer_options_enabled">Developer options are currently enabled on your device, which may allow unauthorized debugging or configuration changes. please disable in Settings > Developer options.</string>
     <string name="usb_debugging_enabled">USB debugging is currently enabled on your device, which may expose your data to security risks. For a safer experience, please disable USB debugging in Settings > Developer options.</string>
 
-    <string name="app_sign_suspicious">The signature of this app is suspicious and not safe.</string>
-    <string name="suspicious_app_found">suspicious apps found</string>
+    <string name="app_sign_suspicious">Apps with unverified signatures detected</string>
+    <string name="suspicious_app_found">Suspicious Apps</string>
     <string name="app_debugable_suspicious">This application is debuggable and not safe.</string>
     <string name="suspicious_signature">Suspicious signature</string>
 
-    <string name="device_security_detect">Device security issue detected</string>
-    <string name="phone_security_detect">Phone security issue</string>
+    <string name="device_security_detect">Security Risk</string>
+    <string name="phone_security_detect">Security Risk</string>
 
     <string name="net_speed_template">Network Speed: %1$s %2$s</string>
     <string name="unit_bps">bps</string>

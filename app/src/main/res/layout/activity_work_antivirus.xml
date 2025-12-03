@@ -45,31 +45,24 @@
                 android:layout_height="0dp"
                 android:layout_weight="1">
 
+                <!-- 外层大卡片 -->
                 <LinearLayout
+                    android:layout_margin="6dp"
+                    android:background="@drawable/bg_main_card"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:orientation="vertical"
-                    android:paddingTop="@dimen/_10sdp"
-                    android:paddingBottom="@dimen/_10sdp">
+                    android:orientation="vertical">
 
-                    <!-- 病毒威胁卡片 - 重新设计 -->
-                    <androidx.cardview.widget.CardView
+                    <!-- 病毒威胁模块 -->
+                    <LinearLayout
+                        android:id="@+id/ll_virus"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:layout_marginStart="@dimen/_16sdp"
-                        android:layout_marginEnd="@dimen/_16sdp"
-                        android:layout_marginTop="@dimen/_12sdp"
-                        android:layout_marginBottom="@dimen/_8sdp"
-                        app:cardCornerRadius="@dimen/_12sdp"
-                        app:cardElevation="4dp"
-                        app:cardBackgroundColor="@color/white">
-
-                        <LinearLayout
-                            android:id="@+id/ll_virus"
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:orientation="vertical"
-                            android:padding="@dimen/_16sdp">
+                        android:layout_marginStart="8dp"
+                        android:layout_marginEnd="8dp"
+                        android:layout_marginTop="8dp"
+                        android:orientation="vertical"
+                        android:padding="@dimen/_16sdp">
 
                             <!-- 顶部：图标和标题行 -->
                             <LinearLayout
@@ -133,28 +126,25 @@
                                 android:textColor="@color/color_a8a8a8"
                                 android:textSize="@dimen/_12sdp"
                                 android:lineSpacingExtra="2dp" />
-                        </LinearLayout>
-                    </androidx.cardview.widget.CardView>
+                    </LinearLayout>
+
+                    <!-- 分隔线 -->
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1px"
+                        android:background="@color/colorPrimary"/>
 
                     <!-- 广告区域 -->
-                    <androidx.cardview.widget.CardView
+                    <FrameLayout
+                        android:id="@+id/native_ad_layout"
                         android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:layout_marginStart="@dimen/_16sdp"
-                        android:layout_marginEnd="@dimen/_16sdp"
-                        android:layout_marginTop="@dimen/_12sdp"
-                        android:layout_marginBottom="@dimen/_8sdp"
-                        app:cardCornerRadius="@dimen/_12sdp"
-                        app:cardElevation="4dp"
-                        app:cardBackgroundColor="@color/white">
-                        <FrameLayout
-                            android:id="@+id/native_ad_layout"
-                            android:layout_width="match_parent"
-                            android:layout_height="282dp"
-                            android:layout_marginTop="4dp"
-                            android:paddingLeft="8dp"
-                            android:paddingRight="8dp"
-                            android:paddingBottom="4dp">
+                        android:layout_height="282dp"
+                        android:layout_marginStart="8dp"
+                        android:layout_marginEnd="8dp"
+                        android:layout_marginTop="4dp"
+                        android:paddingLeft="8dp"
+                        android:paddingRight="8dp"
+                        android:paddingBottom="4dp">
 
                             <TextView
                                 android:layout_width="match_parent"
@@ -170,27 +160,25 @@
                                 android:gravity="center_horizontal"
                                 android:layout_height="wrap_content"
                                 />
-                        </FrameLayout>
-                    </androidx.cardview.widget.CardView>
-                    <!-- 设备安全检测卡片1 - 重新设计 -->
-                    <androidx.cardview.widget.CardView
+                    </FrameLayout>
+
+                    <!-- 分隔线 -->
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1px"
+                        android:background="@color/colorPrimary"/>
+
+                    <!-- 设备安全检测模块1 -->
+                    <LinearLayout
                         android:visibility="gone"
                         android:id="@+id/devices_error_layout_1"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:layout_marginStart="@dimen/_16sdp"
-                        android:layout_marginEnd="@dimen/_16sdp"
-                        android:layout_marginTop="@dimen/_8sdp"
-                        android:layout_marginBottom="@dimen/_8sdp"
-                        app:cardCornerRadius="@dimen/_12sdp"
-                        app:cardElevation="4dp"
-                        app:cardBackgroundColor="@color/white">
-
-                        <LinearLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:orientation="vertical"
-                            android:padding="@dimen/_16sdp">
+                        android:layout_marginStart="8dp"
+                        android:layout_marginEnd="8dp"
+                        android:layout_marginTop="4dp"
+                        android:orientation="vertical"
+                        android:padding="@dimen/_16sdp">
 
                             <LinearLayout
                                 android:layout_width="match_parent"
@@ -250,28 +238,25 @@
                                 android:textColor="@color/color_a8a8a8"
                                 android:textSize="@dimen/_12sdp"
                                 android:lineSpacingExtra="2dp" />
-                        </LinearLayout>
-                    </androidx.cardview.widget.CardView>
+                    </LinearLayout>
 
-                    <!-- 设备安全检测卡片2 - 重新设计 -->
-                    <androidx.cardview.widget.CardView
+                    <!-- 分隔线 -->
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1px"
+                        android:background="@color/colorPrimary"/>
+
+                    <!-- 设备安全检测模块2 -->
+                    <LinearLayout
                         android:id="@+id/devices_error_layout_2"
                         android:visibility="gone"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:layout_marginStart="@dimen/_16sdp"
-                        android:layout_marginEnd="@dimen/_16sdp"
-                        android:layout_marginTop="@dimen/_8sdp"
-                        android:layout_marginBottom="@dimen/_8sdp"
-                        app:cardCornerRadius="@dimen/_12sdp"
-                        app:cardElevation="4dp"
-                        app:cardBackgroundColor="@color/white">
-
-                        <LinearLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:orientation="vertical"
-                            android:padding="@dimen/_16sdp">
+                        android:layout_marginStart="8dp"
+                        android:layout_marginEnd="8dp"
+                        android:layout_marginTop="4dp"
+                        android:orientation="vertical"
+                        android:padding="@dimen/_16sdp">
 
                             <LinearLayout
                                 android:layout_width="match_parent"
@@ -331,29 +316,25 @@
                                 android:textColor="@color/color_a8a8a8"
                                 android:textSize="@dimen/_12sdp"
                                 android:lineSpacingExtra="2dp" />
-                        </LinearLayout>
-                    </androidx.cardview.widget.CardView>
+                    </LinearLayout>
 
-                    <!-- 可疑签名卡片 - 重新设计 -->
-                    <androidx.cardview.widget.CardView
+                    <!-- 分隔线 -->
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1px"
+                        android:background="@color/colorPrimary"/>
+
+                    <!-- 可疑签名模块 -->
+                    <LinearLayout
                         android:id="@+id/sign_error_layout"
                         android:visibility="gone"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:layout_marginStart="@dimen/_16sdp"
-                        android:layout_marginEnd="@dimen/_16sdp"
-                        android:layout_marginTop="@dimen/_8sdp"
-                        android:layout_marginBottom="@dimen/_8sdp"
-                        app:cardCornerRadius="@dimen/_12sdp"
-                        app:cardElevation="4dp"
-                        app:cardBackgroundColor="@color/white">
-
-                        <LinearLayout
-                            android:id="@+id/ll_dangerous_sign"
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:orientation="vertical"
-                            android:padding="@dimen/_16sdp">
+                        android:layout_marginStart="8dp"
+                        android:layout_marginEnd="8dp"
+                        android:layout_marginTop="4dp"
+                        android:orientation="vertical"
+                        android:padding="@dimen/_16sdp">
 
                             <LinearLayout
                                 android:layout_width="match_parent"
@@ -413,27 +394,24 @@
                                 android:textColor="@color/color_a8a8a8"
                                 android:textSize="@dimen/_12sdp"
                                 android:lineSpacingExtra="2dp" />
-                        </LinearLayout>
-                    </androidx.cardview.widget.CardView>
+                    </LinearLayout>
 
-                    <!-- 危险应用卡片 - 重新设计 -->
-                    <androidx.cardview.widget.CardView
+                    <!-- 分隔线 -->
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1px"
+                        android:background="@color/colorPrimary"/>
+
+                    <!-- 危险应用模块 -->
+                    <LinearLayout
+                        android:id="@+id/ll_dangerous"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:layout_marginStart="@dimen/_16sdp"
-                        android:layout_marginEnd="@dimen/_16sdp"
-                        android:layout_marginTop="@dimen/_8sdp"
-                        android:layout_marginBottom="@dimen/_8sdp"
-                        app:cardCornerRadius="@dimen/_12sdp"
-                        app:cardElevation="4dp"
-                        app:cardBackgroundColor="@color/white">
-
-                        <LinearLayout
-                            android:id="@+id/ll_dangerous"
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:orientation="vertical"
-                            android:padding="@dimen/_16sdp">
+                        android:layout_marginStart="8dp"
+                        android:layout_marginEnd="8dp"
+                        android:layout_marginTop="4dp"
+                        android:orientation="vertical"
+                        android:padding="@dimen/_16sdp">
 
                             <LinearLayout
                                 android:layout_width="match_parent"
@@ -518,8 +496,12 @@
                                     android:textSize="@dimen/_12sdp"
                                     android:textStyle="bold" />
                             </LinearLayout>
-                        </LinearLayout>
-                    </androidx.cardview.widget.CardView>
+                    </LinearLayout>
+
+                    <!-- 底部间距 -->
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="12dp" />
 
                 </LinearLayout>
             </androidx.core.widget.NestedScrollView>
