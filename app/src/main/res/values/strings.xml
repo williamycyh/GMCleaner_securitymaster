@@ -108,6 +108,9 @@
     <string name="tools_battery_info">Battery info</string>
     <string name="tools_storage_info">Storage usage</string>
 
+    <!-- Result page: more tools title -->
+    <string name="more_tools">More tools</string>
+
     <!--App lock-->
     <string name="lockscreen_access_pattern_cell_added">Added cell</string>
     <string name="lockscreen_access_pattern_start">Draw unlock pattern</string>

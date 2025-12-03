@@ -46,8 +46,8 @@ public class ResultAcitvity extends BaseActivity {
     ImageView imBack;
     @BindView(R.id.imgDone)
     LottieAnimationView imgDone;
-    @BindView(R.id.img_congratulations)
-    LottieAnimationView imCongratulation;
+//    @BindView(R.id.img_congratulations)
+//    LottieAnimationView imCongratulation;
     @BindView(R.id.ll_infor)
     NestedScrollView scvInfor;
     @BindView(R.id.ll_done)
@@ -127,10 +127,10 @@ public class ResultAcitvity extends BaseActivity {
 
                 imgDone.pauseAnimation();
                 llDone.setVisibility(View.GONE);
-                imCongratulation.setAnimation(mFunction != null ? mFunction.jsonResult : "restult_like.json");
-                if (mFunction != null)
-                    imCongratulation.setColorFilter(getResources().getColor(mFunction.color));
-                imCongratulation.playAnimation();
+//                imCongratulation.setAnimation(mFunction != null ? mFunction.jsonResult : "restult_like.json");
+//                if (mFunction != null)
+//                    imCongratulation.setColorFilter(getResources().getColor(mFunction.color));
+//                imCongratulation.playAnimation();
                 YoYo.with(Techniques.SlideInUp).duration(1000).playOn(scvInfor);
                 YoYo.with(Techniques.FadeIn).duration(1000).playOn(llBackground);
                 YoYo.with(Techniques.FadeIn).duration(1000).playOn(llToolbar);

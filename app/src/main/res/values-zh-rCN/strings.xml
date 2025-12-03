@@ -100,6 +100,9 @@
     <string name="tools_battery_info">电池信息</string>
     <string name="tools_storage_info">存储空间</string>
 
+    <!-- 结果页：更多工具标题 -->
+    <string name="more_tools">更多工具</string>
+
     <!--应用锁定-->
     <string name="lockscreen_access_pattern_cell_added">已添加单元格</string>
     <string name="lockscreen_access_pattern_start">绘制解锁图案</string>

@@ -98,10 +98,18 @@ public class FunctionAdapter extends RecyclerView.Adapter<FunctionAdapter.ViewHo
                 if (tvDescrtion != null)
                     tvDescrtion.setText(mContext.getString(mFunction.descrition));
                 if (tvAction != null) { /*TH item list suggest*/
-                    tvAction.setTextColor(mContext.getResources().getColor(mFunction.color));
+                    // 对于 Suggest 列表，右侧是按钮，保持文字为 action 文案
                     tvAction.setText(mContext.getString(mFunction.action));
-                    imSguuestLeft.setImageResource(mFunction.background);
-                    imIcon.setVisibility(View.GONE);
+
+                    // 如果存在旧布局的左侧大图，则按原逻辑设置背景
+                    if (imSguuestLeft != null) {
+                        tvAction.setTextColor(mContext.getResources().getColor(mFunction.color));
+                        imSguuestLeft.setImageResource(mFunction.background);
+                        imIcon.setVisibility(View.GONE);
+                    } else {
+                        // 新布局：只有圆形 icon，不再使用左侧大图
+                        imIcon.setVisibility(View.VISIBLE);
+                    }
                 }
                 if(MyCommon.isLockFunction()){
                     if(proIcon != null){
