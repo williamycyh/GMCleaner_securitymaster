@@ -11,8 +11,8 @@ import android.os.IBinder;
 import android.service.notification.NotificationListenerService;
 import android.service.notification.StatusBarNotification;
 
-import com.clean.securitymaster.listener.ObserverPartener.ObserverUtils;
-import com.clean.securitymaster.listener.ObserverPartener.eventModel.EvbAddListNoti;
+import com.clean.securitymaster.observer.ObserverPartener.ObserverUtils;
+import com.clean.securitymaster.observer.ObserverPartener.eventModel.EvbAddListNoti;
 import com.clean.securitymaster.model.NotifiModel;
 import com.clean.securitymaster.utils.PreferenceUtils;
 import com.clean.securitymaster.utils.SystemUtil;

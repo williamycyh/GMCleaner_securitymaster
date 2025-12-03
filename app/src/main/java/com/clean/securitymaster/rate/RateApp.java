@@ -14,9 +14,7 @@ import android.view.View;
 import android.view.Window;
 import android.widget.TextView;
 
-import com.clean.securitymaster.R;
-import com.clean.securitymaster.rereads.MyCommon;
-import com.ironsource.Ac;
+import com.clean.securitymaster.ads.MyCommon;
 
 
 public class RateApp extends Dialog {

@@ -235,7 +235,7 @@
             android:layout_marginTop="10dp"
             android:layout_marginEnd="20dp"
             android:layout_marginBottom="12dp"
-            android:background="@drawable/bg_button_clean"
+            android:background="@drawable/m_bg_button_clean"
             android:text="@string/Notificationbarcleanup_RightNow"
             android:textColor="@color/white"
             android:textSize="@dimen/_12sdp"

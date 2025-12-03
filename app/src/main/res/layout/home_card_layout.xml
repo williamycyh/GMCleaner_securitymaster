@@ -11,7 +11,7 @@
         android:orientation="horizontal"
         android:gravity="center">
 
-        <com.clean.securitymaster.ui.widget.ItemCardView
+        <com.clean.securitymaster.dialog.widget.ItemCardView
             android:layout_weight="1"
             android:id="@+id/card_antivirus"
             android:layout_width="0dp"
@@ -20,7 +20,7 @@
             card:card_image="@drawable/m_antivirus" />
 
 
-        <com.clean.securitymaster.ui.widget.ItemCardView
+        <com.clean.securitymaster.dialog.widget.ItemCardView
             android:id="@+id/card_clean"
             android:layout_weight="1"
             android:layout_width="0dp"
@@ -47,7 +47,7 @@
             card:card_image="@drawable/ic_mobile_data" />
         -->
 
-        <com.clean.securitymaster.ui.widget.ItemCardView
+        <com.clean.securitymaster.dialog.widget.ItemCardView
             android:layout_weight="1"
             android:id="@+id/card_notification"
             android:layout_width="0dp"

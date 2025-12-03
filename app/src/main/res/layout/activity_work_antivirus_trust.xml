@@ -368,7 +368,7 @@
         </LinearLayout>
     </LinearLayout>
 
-    <com.clean.securitymaster.ui.widget.AntivirusScanView
+    <com.clean.securitymaster.dialog.widget.AntivirusScanView
         android:id="@+id/antivirusScanView"
         android:layout_width="match_parent"
         android:layout_height="match_parent"

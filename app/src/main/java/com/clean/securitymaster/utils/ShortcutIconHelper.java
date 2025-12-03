@@ -18,15 +18,9 @@ import androidx.core.content.ContextCompat;
 import androidx.core.graphics.drawable.DrawableCompat;
 
 import com.clean.securitymaster.R;
-import com.clean.securitymaster.rereads.MyCommon;
-import com.clean.securitymaster.screen.antivirus.AntivirusActivity;
-import com.clean.securitymaster.screen.appManager.AppManagerActivity;
-import com.clean.securitymaster.screen.junkfile.JunkFileActivity;
-import com.clean.securitymaster.screen.main.MainActivity;
-import com.clean.securitymaster.screen.wifi.WifiSafeActivity;
+import com.clean.securitymaster.page.main.MainActivity;
 
 import java.util.Arrays;
-import java.util.Collections;
 import java.util.HashMap;
 import java.util.Map;
 
@@ -77,7 +71,7 @@ public class ShortcutIconHelper {
             ShortcutInfo scanShortcut = new ShortcutInfo.Builder(context, "scan_id")
                     .setShortLabel(context.getString(R.string.antivirus))
 //                    .setLongLabel("快速病毒扫描")
-                    .setIcon(ShortcutIconHelper.getTintedIcon(context, R.drawable.anti_virus_2, R.color.colorPrimaryDark))
+                    .setIcon(ShortcutIconHelper.getTintedIcon(context, R.drawable.m_anti_virus_2, R.color.colorPrimaryDark))
                     .setIntent(getIntent(context, Config.FUNCTION.ANTIVIRUS))
                     .build();
 
@@ -95,7 +89,7 @@ public class ShortcutIconHelper {
 
             ShortcutInfo appManagerShortcut = new ShortcutInfo.Builder(context, "appmanager_id")
                     .setShortLabel(context.getString(R.string.app_manager_title))
-                    .setIcon(ShortcutIconHelper.getTintedIcon(context, R.drawable.app_manager_1, R.color.colorPrimaryDark))
+                    .setIcon(ShortcutIconHelper.getTintedIcon(context, R.drawable.m_app_manager, R.color.colorPrimaryDark))
                     .setIntent(getIntent(context, Config.FUNCTION.APP_UNINSTALL))
                     .build();
 

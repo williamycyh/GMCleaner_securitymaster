@@ -162,7 +162,7 @@
                                 android:textColor="@color/color_222222"
                                 android:textSize="@dimen/_11sdp" />
 
-                            <com.clean.securitymaster.ui.widget.RotateLoading
+                            <com.clean.securitymaster.dialog.widget.RotateLoading
                                 android:id="@+id/rotateencrydect"
                                 android:layout_width="@dimen/_20sdp"
                                 android:layout_height="@dimen/_20sdp"
@@ -219,7 +219,7 @@
                                 android:textColor="@color/color_222222"
                                 android:textSize="@dimen/_11sdp" />
 
-                            <com.clean.securitymaster.ui.widget.RotateLoading
+                            <com.clean.securitymaster.dialog.widget.RotateLoading
                                 android:id="@+id/rotatepubliccheck"
                                 android:layout_width="@dimen/_20sdp"
                                 android:layout_height="@dimen/_20sdp"
@@ -263,7 +263,7 @@
                                     android:layout_width="22dp"
                                     android:layout_height="22dp"
                                     android:contentDescription="@string/app_name"
-                                    android:src="@drawable/baseline_dns_24"
+                                    android:src="@drawable/m_baseline_dns_24"
                                     app:tint="@color/color_ff7674" />
                             </FrameLayout>
 
@@ -276,7 +276,7 @@
                                 android:textColor="@color/color_222222"
                                 android:textSize="@dimen/_11sdp" />
 
-                            <com.clean.securitymaster.ui.widget.RotateLoading
+                            <com.clean.securitymaster.dialog.widget.RotateLoading
                                 android:id="@+id/rotatedns"
                                 android:layout_width="21dp"
                                 android:layout_height="26dp"
@@ -320,7 +320,7 @@
                                     android:layout_width="22dp"
                                     android:layout_height="22dp"
                                     android:contentDescription="@string/app_name"
-                                    android:src="@drawable/baseline_https_24"
+                                    android:src="@drawable/m_baseline_https_24"
                                     app:tint="@color/color_ff7674" />
                             </FrameLayout>
 
@@ -333,7 +333,7 @@
                                 android:textColor="@color/color_222222"
                                 android:textSize="@dimen/_11sdp" />
 
-                            <com.clean.securitymaster.ui.widget.RotateLoading
+                            <com.clean.securitymaster.dialog.widget.RotateLoading
                                 android:id="@+id/rotatehttps"
                                 android:layout_width="@dimen/_20sdp"
                                 android:layout_height="@dimen/_20sdp"

@@ -103,19 +103,19 @@
         </LinearLayout>
     </LinearLayout>
 
-    <com.clean.securitymaster.ui.widget.RocketScanView
+    <com.clean.securitymaster.dialog.widget.RocketScanView
         android:id="@+id/rocketScanView"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:visibility="invisible" />
 
-    <com.clean.securitymaster.ui.widget.CpuScanView
+    <com.clean.securitymaster.dialog.widget.CpuScanView
         android:id="@+id/cpuScanView"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:visibility="invisible" />
 
-    <com.clean.securitymaster.ui.widget.PowerScanView
+    <com.clean.securitymaster.dialog.widget.PowerScanView
         android:id="@+id/powerScanView"
         android:layout_width="match_parent"
         android:layout_height="match_parent"

@@ -51,7 +51,7 @@
         android:padding="@dimen/_5sdp"
         android:visibility="gone"
         android:layout_marginEnd="@dimen/_5sdp"
-        app:srcCompat="@drawable/baseline_settings_24"
+        app:srcCompat="@drawable/m_baseline_settings_24"
         app:tint="@color/white" />
 
 </LinearLayout>

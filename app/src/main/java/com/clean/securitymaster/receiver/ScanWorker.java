@@ -2,7 +2,6 @@ package com.clean.securitymaster.receiver;
 
 // 1. 引入必要的包
 import android.content.Context;
-import android.content.SharedPreferences;
 
 import androidx.annotation.NonNull;
 import androidx.work.Constraints;
@@ -12,12 +11,10 @@ import androidx.work.WorkManager;
 import androidx.work.Worker;
 import androidx.work.WorkerParameters;
 
-import com.clean.securitymaster.lock.base.AppConstants;
-import com.clean.securitymaster.lock.utils.SpUtil;
-import com.clean.securitymaster.pro.BillCommon;
-import com.clean.securitymaster.screen.junkfile.MyCleanTask;
+import com.clean.securitymaster.applock.base.AppConstants;
+import com.clean.securitymaster.applock.utils.SpUtil;
+import com.clean.securitymaster.page.junkfile.MyCleanTask;
 import com.clean.securitymaster.service.NotificationUtil;
-import com.clean.securitymaster.utils.AlarmUtils;
 import com.clean.securitymaster.utils.NotificationCountUtils;
 import com.clean.securitymaster.utils.PreferenceUtils;
 import com.clean.securitymaster.utils.SystemUtil;

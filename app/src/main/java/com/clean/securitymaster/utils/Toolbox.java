@@ -40,8 +40,6 @@ import androidx.fragment.app.FragmentActivity;
 
 import com.clean.securitymaster.R;
 import com.clean.securitymaster.model.TaskInfo;
-import com.clean.securitymaster.screen.gameboost.GameBoostActivity;
-import com.clean.securitymaster.screen.main.MainActivity;
 
 import java.io.File;
 import java.io.IOException;
@@ -290,36 +288,6 @@ public class Toolbox {
                 InputMethodManager inputMethodManager = (InputMethodManager) activity.getSystemService(Activity.INPUT_METHOD_SERVICE);
                 inputMethodManager.hideSoftInputFromWindow(currentFocus.getWindowToken(), 0);
             }
-        }
-    }
-
-    public static void creatShorCutGameBoost(Context mContext) {
-        if (Build.VERSION.SDK_INT < 26) {
-            Intent intent = new Intent(mContext, GameBoostActivity.class);
-            Intent intent2 = new Intent();
-            intent2.putExtra(Intent.EXTRA_SHORTCUT_INTENT, intent);
-            intent2.putExtra(Intent.EXTRA_SHORTCUT_NAME, mContext.getString(R.string.game_booster));
-            intent2.putExtra(Intent.EXTRA_SHORTCUT_ICON_RESOURCE, Intent.ShortcutIconResource.fromContext(mContext, R.drawable.ic_game_booster));
-            intent2.setAction("com.android.launcher.action.INSTALL_SHORTCUT");
-            mContext.sendBroadcast(intent2);
-            Toast.makeText(mContext, mContext.getString(R.string.notification_created_shortcut, mContext.getString(R.string.app_name)), Toast.LENGTH_LONG).show();
-            return;
-        }
-        ShortcutManager shortcutManager = mContext.getSystemService(ShortcutManager.class);
-        if (shortcutManager.isRequestPinShortcutSupported()) {
-            Intent intent3 = new Intent(mContext, GameBoostActivity.class);
-            intent3.setAction(Intent.ACTION_MAIN);
-            ShortcutInfo build = new ShortcutInfo.Builder(mContext, GameBoostActivity.class.getName())
-                    .setIcon(Icon.createWithResource(mContext, R.drawable.ic_game_booster))
-                    .setIntent(intent3).setShortLabel(mContext.getString(R.string.game_booster)).build();
-
-            int flags;
-            if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.S) {
-                flags = PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE;
-            } else
-                flags = PendingIntent.FLAG_UPDATE_CURRENT;
-            shortcutManager.requestPinShortcut(build, PendingIntent.getBroadcast(mContext,
-                    0, shortcutManager.createShortcutResultIntent(build), flags).getIntentSender());
         }
     }
 

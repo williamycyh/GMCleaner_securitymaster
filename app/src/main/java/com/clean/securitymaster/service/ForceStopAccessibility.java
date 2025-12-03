@@ -8,7 +8,7 @@ import android.view.accessibility.AccessibilityEvent;
 import android.view.accessibility.AccessibilityNodeInfo;
 
 import com.clean.securitymaster.model.TaskInfo;
-import com.clean.securitymaster.ui.window.DeepboostWindowmanager;
+import com.clean.securitymaster.dialog.window.DeepboostWindowmanager;
 
 import java.util.ArrayList;
 import java.util.List;

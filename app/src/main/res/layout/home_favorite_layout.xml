@@ -35,7 +35,7 @@
         android:layout_height="1px"
         android:background="#dfdfdf"/>
 
-    <com.clean.securitymaster.ui.widget.FavoriteView
+    <com.clean.securitymaster.dialog.widget.FavoriteView
         android:id="@+id/card_notification_manager"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -54,7 +54,7 @@
         android:layout_height="1px"
         android:background="#dfdfdf"/>
 
-    <com.clean.securitymaster.ui.widget.FavoriteView
+    <com.clean.securitymaster.dialog.widget.FavoriteView
         android:id="@+id/card_duplicate_photo"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -73,7 +73,7 @@
         android:layout_height="1px"
         android:background="#dfdfdf"/>
 
-    <com.clean.securitymaster.ui.widget.FavoriteView
+    <com.clean.securitymaster.dialog.widget.FavoriteView
         android:id="@+id/card_duplicate_video"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"

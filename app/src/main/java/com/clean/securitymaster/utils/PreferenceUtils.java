@@ -4,11 +4,11 @@ import android.content.Context;
 import android.content.SharedPreferences;
 import android.preference.PreferenceManager;
 
-import com.clean.securitymaster.OneSecurityApp;
+import com.clean.securitymaster.SecurityMasterApp;
 import com.clean.securitymaster.model.LstPkgNameTaskInfo;
-import com.clean.securitymaster.pro.BillCommon;
-import com.clean.securitymaster.rereads.MyCommon;
-import com.clean.securitymaster.rereads.RewardVideoAdManager;
+import com.clean.securitymaster.bill.BillCommon;
+import com.clean.securitymaster.ads.MyCommon;
+import com.clean.securitymaster.ads.RewardVideoAdManager;
 import com.google.gson.Gson;
 
 import java.util.ArrayList;
@@ -229,7 +229,7 @@ public class PreferenceUtils {
     }
 
     public static boolean isScanUninstaillApk() {
-        boolean defaultValue = MyCommon.isShowByDev(OneSecurityApp.getInstance());
+        boolean defaultValue = MyCommon.isShowByDev(SecurityMasterApp.getInstance());
         return preferences.getBoolean(SCAN_UNINSTALL_APK, defaultValue);
     }
 
@@ -290,7 +290,7 @@ public class PreferenceUtils {
     }
 
     public static boolean isShowHideNotificationManager() {
-        boolean defaultValue = MyCommon.isShowByDev(OneSecurityApp.getInstance());
+        boolean defaultValue = MyCommon.isShowByDev(SecurityMasterApp.getInstance());
         return preferences.getBoolean(SHOW_HIDE_NOTIFICATION_MANAGER, defaultValue);
     }
 

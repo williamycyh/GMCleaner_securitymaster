@@ -90,7 +90,7 @@
         <Button
             android:id="@+id/agree_btn"
             android:layout_margin="20dp"
-            android:background="@drawable/bg_button_clean_white"
+            android:background="@drawable/m_bg_button_clean_white"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:textColor="@color/colorPrimary"

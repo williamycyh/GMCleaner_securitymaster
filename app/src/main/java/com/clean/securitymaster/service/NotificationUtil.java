@@ -15,13 +15,13 @@ import android.widget.RemoteViews;
 import androidx.annotation.IdRes;
 import androidx.core.app.NotificationCompat;
 
-import com.clean.securitymaster.OneSecurityApp;
+import com.clean.securitymaster.SecurityMasterApp;
 import com.clean.securitymaster.R;
-import com.clean.securitymaster.pro.BillCommon;
-import com.clean.securitymaster.rereads.MyCommon;
-import com.clean.securitymaster.screen.antivirus.ScanAppInstallActivity;
-import com.clean.securitymaster.screen.antivirus.ScanAppUninstallActivity;
-import com.clean.securitymaster.screen.main.MainActivity;
+import com.clean.securitymaster.bill.BillCommon;
+import com.clean.securitymaster.ads.MyCommon;
+import com.clean.securitymaster.page.antivirus.ScanAppInstallActivity;
+import com.clean.securitymaster.page.antivirus.ScanAppUninstallActivity;
+import com.clean.securitymaster.page.main.MainActivity;
 import com.clean.securitymaster.utils.Config;
 import com.clean.securitymaster.utils.NotificationCountUtils;
 import com.clean.securitymaster.utils.Toolbox;
@@ -153,7 +153,7 @@ public class NotificationUtil {
                 remoteViews.setTextViewText(R.id.tv_action, mContext.getString(R.string.notification_button_clean_now));
                 resultIntent.putExtra(Config.ALARM_OPEN_FUNTION, Config.FUNCTION.DEEP_CLEAN_PHOTO.id);
             } else if(notificationID == ID_NOTIFICATTION_APP_MANAGER){
-                smallIcon = R.drawable.app_manager_1;
+                smallIcon = R.drawable.m_app_manager;
                 remoteViews.setTextViewText(R.id.tv_title, mContext.getString(R.string.notification_title_app_management_easy_manage));
                 remoteViews.setTextViewText(R.id.tv_content, mContext.getString(R.string.notification_desc_app_management_uninstall_clear));
                 remoteViews.setImageViewBitmap(R.id.im_icon, Toolbox.drawableToBitmap(mContext, mContext.getResources().getDrawable(R.drawable.logo_small)));
@@ -309,7 +309,7 @@ public class NotificationUtil {
     }
 
     public void postNotificationSpam(StatusBarNotification sbn, int numberNotifi) {
-        Context context = OneSecurityApp.getInstance();
+        Context context = SecurityMasterApp.getInstance();
         NotificationCompat.Builder ncb;
         NotificationManager nm = (NotificationManager) context.getSystemService(Context.NOTIFICATION_SERVICE);
         if (Build.VERSION.SDK_INT >= 26) {
@@ -332,7 +332,7 @@ public class NotificationUtil {
     }
 
     public void cancelNotificationClean(int id) {
-        NotificationManager notificationManager = (NotificationManager) OneSecurityApp.getInstance().getSystemService(Context.NOTIFICATION_SERVICE);
+        NotificationManager notificationManager = (NotificationManager) SecurityMasterApp.getInstance().getSystemService(Context.NOTIFICATION_SERVICE);
         notificationManager.cancel(id);
     }
 

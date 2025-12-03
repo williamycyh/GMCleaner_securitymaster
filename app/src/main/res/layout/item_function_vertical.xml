@@ -15,7 +15,7 @@
         android:layout_centerVertical="true"
         app:tint="@color/colorPrimary"
         android:padding="@dimen/_7sdp"
-        android:src="@drawable/anti_virus_2" />
+        android:src="@drawable/m_anti_virus_2" />
 
     <LinearLayout
         android:layout_width="match_parent"

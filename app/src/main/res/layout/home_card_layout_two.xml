@@ -11,7 +11,7 @@
         android:orientation="horizontal"
         android:gravity="center">
 
-        <com.clean.securitymaster.ui.widget.ItemCardView
+        <com.clean.securitymaster.dialog.widget.ItemCardView
             android:id="@+id/card_applock"
             android:layout_weight="1"
             android:layout_width="0dp"
@@ -19,7 +19,7 @@
             card:card_name="@string/app_lock"
             card:card_image="@drawable/m_applock" />
 
-        <com.clean.securitymaster.ui.widget.ItemCardView
+        <com.clean.securitymaster.dialog.widget.ItemCardView
             android:id="@+id/card_wifi"
             android:layout_weight="1"
             android:layout_width="0dp"
@@ -27,7 +27,7 @@
             card:card_name="@string/wifi_security"
             card:card_image="@drawable/m_protect_wifi" />
 
-        <com.clean.securitymaster.ui.widget.ItemCardView
+        <com.clean.securitymaster.dialog.widget.ItemCardView
             android:layout_weight="1"
             android:id="@+id/card_deep_clean_two"
             android:layout_width="0dp"
