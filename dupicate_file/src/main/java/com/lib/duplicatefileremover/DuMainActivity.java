@@ -2,7 +2,6 @@ package com.lib.duplicatefileremover;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.widget.Toolbar;
-import androidx.cardview.widget.CardView;
 import androidx.core.app.ActivityCompat;
 import androidx.core.content.ContextCompat;
 import androidx.core.os.EnvironmentCompat;
@@ -34,7 +33,6 @@ import com.lib.duplicatefileremover.utilts.Config;
 import com.lib.duplicatefileremover.utilts.Utils;
 import com.romainpiel.shimmer.Shimmer;
 import com.romainpiel.shimmer.ShimmerTextView;
-import com.skyfishjy.library.RippleBackground;
 
 import org.apache.commons.io.FileUtils;
 import org.apache.commons.io.IOUtils;
@@ -60,9 +58,8 @@ public class DuMainActivity extends AppCompatActivity implements View.OnClickLis
     private static final int REQUEST_PERMISSIONS = 100;
     //  public static ArrayList<AlbumFileModel> mAlbumPhotos = new ArrayList<>();
     ScanImagesAsyncTask mScanImagesAsyncTask;
-    RippleBackground rippleBackground;
     private ArrayList<String> arrPermission;
-    CardView cvImage, cvAudio, cvVideo, cvDoc, cvOther;
+    View cvImage, cvAudio, cvVideo, cvDoc, cvOther;
 
     private HashMap<String, ArrayList<File>> requiredContent;
     HashMap<String, ArrayList<File>> mListDoc = new HashMap<>();
@@ -149,7 +146,6 @@ public class DuMainActivity extends AppCompatActivity implements View.OnClickLis
         btnScan = this.findViewById(R.id.btnScan);
         tvNumber = this.findViewById(R.id.tvNumber);
         ivSearch = this.findViewById(R.id.ivSearch);
-        rippleBackground = this.findViewById(R.id.im_scan_bg);
         cvImage = this.findViewById(R.id.cvImage);
         cvAudio = this.findViewById(R.id.cvAudio);
         cvVideo = this.findViewById(R.id.cvVideo);
@@ -442,7 +438,6 @@ public class DuMainActivity extends AppCompatActivity implements View.OnClickLis
             tvNumber.setText(getString(R.string.analyzing));
 
             ivSearch.playAnimation();
-            rippleBackground.startRippleAnimation();
             mScanImagesAsyncTask = new ScanImagesAsyncTask(type);
             mScanImagesAsyncTask.execute();
 
@@ -467,7 +462,6 @@ public class DuMainActivity extends AppCompatActivity implements View.OnClickLis
         @Override
         protected void onPostExecute(ArrayList<DataModel> model_images) {
             super.onPostExecute(model_images);
-            rippleBackground.stopRippleAnimation();
             ivSearch.pauseAnimation();
             ivSearch.setProgress(0);
             tvNumber.setText("");

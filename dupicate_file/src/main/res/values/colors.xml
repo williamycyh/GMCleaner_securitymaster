@@ -13,4 +13,10 @@
     <color name="black">#000000</color>
     <color name="background">#fcfcfc</color>
     <color name="backgroundf">#00C853</color>
+
+    <!-- Additional colors for new UI -->
+    <color name="color_222222">#222222</color>
+    <color name="color_a8a8a8">#a8a8a8</color>
+    <color name="color_ff7674">#ff7674</color>
+    <color name="color_333333">#333333</color>
 </resources>
