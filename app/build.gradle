@@ -33,24 +33,24 @@ repositories {
 
 android {
     compileSdk 36
-    namespace "com.clean.onesecurity"
+    namespace "com.clean.securitymaster"
 
     defaultConfig {
-        applicationId "com.cleanteam.onesecurity.oneboost"
+        applicationId "com.cleanmaster.security.master"
         minSdkVersion 24
         targetSdkVersion 36
-        versionCode 1860
-        versionName "1.8.6.0"
+        versionCode 60001238
+        versionName "6.0.1"
         vectorDrawables.useSupportLibrary = true
         setProperty("archivesBaseName", "OneCleaner-$versionName")
     }
 
     signingConfigs {
         releaseConfig {
-            keyAlias 'onesecuritykey'
-            keyPassword 'onesecuritykey'
-            storeFile file('onesecuritykey')
-            storePassword 'onesecuritykey'
+            keyAlias 'securitycmmaster'
+            keyPassword 'securitycmmaster'
+            storeFile file('securitycmmaster.keystore')
+            storePassword 'securitycmmaster'
         }
     }
 

@@ -105,7 +105,7 @@
                     android:gravity="center">
 
                     <!-- 圆形进度条 -->
-                    <com.clean.onesecurity.ui.widget.circularprogressindicator.CircularProgressIndicator
+                    <com.clean.securitymaster.ui.widget.circularprogressindicator.CircularProgressIndicator
                         android:id="@+id/progress_virus"
                         android:layout_width="match_parent"
                         android:layout_height="match_parent"
@@ -156,7 +156,7 @@
                     android:gravity="center">
 
                     <!-- 圆形进度条 -->
-                    <com.clean.onesecurity.ui.widget.circularprogressindicator.CircularProgressIndicator
+                    <com.clean.securitymaster.ui.widget.circularprogressindicator.CircularProgressIndicator
                         android:id="@+id/progress_vulnerability"
                         android:layout_width="match_parent"
                         android:layout_height="match_parent"
@@ -207,7 +207,7 @@
                     android:gravity="center">
 
                     <!-- 圆形进度条 -->
-                    <com.clean.onesecurity.ui.widget.circularprogressindicator.CircularProgressIndicator
+                    <com.clean.securitymaster.ui.widget.circularprogressindicator.CircularProgressIndicator
                         android:id="@+id/progress_privacy"
                         android:layout_width="match_parent"
                         android:layout_height="match_parent"

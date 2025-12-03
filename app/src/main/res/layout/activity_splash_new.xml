@@ -74,7 +74,7 @@
                 android:textSize="13sp"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="By clicking Agree button, you agree to the"/>
+                android:text="By tapping Agree you confirm your acceptance of and compliance with our "/>
 
             <TextView
                 android:id="@+id/privacy"
@@ -83,17 +83,8 @@
                 android:layout_width="match_parent"
                 android:gravity="center"
                 android:layout_height="wrap_content"
-                android:text=" Data &amp; Privacy Policy"/>
+                android:text="Data &amp; Privacy Policy"/>
 
-            <TextView
-                android:layout_marginTop="6dp"
-                android:textColor="@color/white"
-                android:gravity="center"
-                android:textSize="13sp"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="We collect your installed apps only to detect threats and enhance security.
-Data may be shared with Trustlook SDK for security purposes only, not for ads or resale."/>
         </LinearLayout>
 
         <Button

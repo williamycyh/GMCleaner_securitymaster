@@ -13,7 +13,7 @@
         android:layout_height="match_parent"
         android:background="@color/color_f9f8fd">
 
-        <com.clean.onesecurity.ui.widget.AnimatedExpandableListView
+        <com.clean.securitymaster.ui.widget.AnimatedExpandableListView
             android:id="@+id/recyclerView"
             android:layout_width="match_parent"
             android:layout_height="match_parent"

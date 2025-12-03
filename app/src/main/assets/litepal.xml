@@ -3,9 +3,9 @@
     <dbname value="sample" />
     <version value="1" />
     <list>
-        <mapping class="com.clean.onesecurity.lock.model.CommLockInfo" />
-        <mapping class="com.clean.onesecurity.lock.model.FaviterInfo" />
-        <mapping class="com.clean.onesecurity.lock.model.LockPrivate"/>
+        <mapping class="com.clean.securitymaster.lock.model.CommLockInfo" />
+        <mapping class="com.clean.securitymaster.lock.model.FaviterInfo" />
+        <mapping class="com.clean.securitymaster.lock.model.LockPrivate"/>
     </list>
 
     <storage value="external" />

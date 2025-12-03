@@ -162,7 +162,7 @@
                                 android:textColor="@color/color_222222"
                                 android:textSize="@dimen/_11sdp" />
 
-                            <com.clean.onesecurity.ui.widget.RotateLoading
+                            <com.clean.securitymaster.ui.widget.RotateLoading
                                 android:id="@+id/rotateencrydect"
                                 android:layout_width="@dimen/_20sdp"
                                 android:layout_height="@dimen/_20sdp"
@@ -219,7 +219,7 @@
                                 android:textColor="@color/color_222222"
                                 android:textSize="@dimen/_11sdp" />
 
-                            <com.clean.onesecurity.ui.widget.RotateLoading
+                            <com.clean.securitymaster.ui.widget.RotateLoading
                                 android:id="@+id/rotatepubliccheck"
                                 android:layout_width="@dimen/_20sdp"
                                 android:layout_height="@dimen/_20sdp"
@@ -276,7 +276,7 @@
                                 android:textColor="@color/color_222222"
                                 android:textSize="@dimen/_11sdp" />
 
-                            <com.clean.onesecurity.ui.widget.RotateLoading
+                            <com.clean.securitymaster.ui.widget.RotateLoading
                                 android:id="@+id/rotatedns"
                                 android:layout_width="21dp"
                                 android:layout_height="26dp"
@@ -333,7 +333,7 @@
                                 android:textColor="@color/color_222222"
                                 android:textSize="@dimen/_11sdp" />
 
-                            <com.clean.onesecurity.ui.widget.RotateLoading
+                            <com.clean.securitymaster.ui.widget.RotateLoading
                                 android:id="@+id/rotatehttps"
                                 android:layout_width="@dimen/_20sdp"
                                 android:layout_height="@dimen/_20sdp"

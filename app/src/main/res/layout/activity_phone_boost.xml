@@ -103,19 +103,19 @@
         </LinearLayout>
     </LinearLayout>
 
-    <com.clean.onesecurity.ui.widget.RocketScanView
+    <com.clean.securitymaster.ui.widget.RocketScanView
         android:id="@+id/rocketScanView"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:visibility="invisible" />
 
-    <com.clean.onesecurity.ui.widget.CpuScanView
+    <com.clean.securitymaster.ui.widget.CpuScanView
         android:id="@+id/cpuScanView"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:visibility="invisible" />
 
-    <com.clean.onesecurity.ui.widget.PowerScanView
+    <com.clean.securitymaster.ui.widget.PowerScanView
         android:id="@+id/powerScanView"
         android:layout_width="match_parent"
         android:layout_height="match_parent"

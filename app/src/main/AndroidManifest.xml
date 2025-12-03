@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
-    package="com.clean.onesecurity"
+    package="com.clean.securitymaster"
     android:versionCode="1"
     android:versionName="1.0.0">
 
@@ -75,7 +75,7 @@
         tools:overrideLibrary="se.arctosoft.vault" />
 
     <application
-        android:name="com.clean.onesecurity.OneSecurityApp"
+        android:name="com.clean.securitymaster.OneSecurityApp"
         android:allowBackup="true"
         android:icon="@drawable/icon_launcher"
         android:label="@string/app_name"
@@ -100,7 +100,7 @@
             android:value="ca-app-pub-3868788879376299~1441327763"/>
 
         <activity
-            android:name="com.clean.onesecurity.screen.splash.SplashActivity"
+            android:name="com.clean.securitymaster.screen.splash.SplashActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -110,40 +110,40 @@
         </activity>
 
         <activity
-            android:name="com.clean.onesecurity.pro.ProActivity" />
+            android:name="com.clean.securitymaster.pro.ProActivity" />
 
         <activity
-            android:name="com.clean.onesecurity.screen.main.MainActivity"
+            android:name="com.clean.securitymaster.screen.main.MainActivity"
             android:exported="true" />
 
-        <activity android:name="com.clean.onesecurity.screen.setting.MySettingActivity" />
-        <activity android:name="com.clean.onesecurity.screen.setting.SettingActivity" />
-        <activity android:name="com.clean.onesecurity.screen.setting.LicenseActivity" />
+        <activity android:name="com.clean.securitymaster.screen.setting.MySettingActivity" />
+        <activity android:name="com.clean.securitymaster.screen.setting.SettingActivity" />
+        <activity android:name="com.clean.securitymaster.screen.setting.LicenseActivity" />
 
-        <activity android:name="com.clean.onesecurity.screen.result.ResultAcitvity" />
-        <activity android:name="com.clean.onesecurity.screen.guildPermission.GuildPermissionActivity" />
-        <activity android:name="com.clean.onesecurity.screen.junkfile.JunkFileActivity" />
-        <activity android:name="com.clean.onesecurity.screen.listAppSelect.AppSelectActivity" />
-<!--        <activity android:name="com.clean.onesecurity.screen.gameboost.GameBoostActivity" />-->
-        <activity android:name="com.clean.onesecurity.screen.appManager.AppManagerActivity" />
-<!--        <activity android:name="com.clean.onesecurity.screen.smartCharger.SmartChargerBoostActivity" />-->
-<!--        <activity android:name="com.clean.onesecurity.screen.smartCharger.SmartChargerActivity" />-->
-        <activity android:name="com.clean.onesecurity.screen.cleanNotification.NotificationCleanSettingActivity" />
-        <activity android:name="com.clean.onesecurity.screen.cleanNotification.NotificationCleanActivity" />
-        <activity android:name="com.clean.onesecurity.screen.cleanNotification.NotificationCleanGuildActivity" />
-        <activity android:name="com.clean.onesecurity.screen.antivirus.AntivirusActivity" />
-        <activity android:name="com.clean.onesecurity.screen.ExitActivity" />
-        <activity android:name="com.clean.onesecurity.screen.antivirus.ScanAppInstallActivity" />
-        <activity android:name="com.clean.onesecurity.screen.antivirus.ScanAppInstallActivityWithAd" />
-        <activity android:name="com.clean.onesecurity.screen.antivirus.ScanAppUninstallActivity" />
-        <activity android:name="com.clean.onesecurity.screen.antivirus.ScanAppUninstallActivityWithAd" />
-        <activity android:name="com.clean.onesecurity.screen.notDissturb.NotDissturbActivity" />
+        <activity android:name="com.clean.securitymaster.screen.result.ResultAcitvity" />
+        <activity android:name="com.clean.securitymaster.screen.guildPermission.GuildPermissionActivity" />
+        <activity android:name="com.clean.securitymaster.screen.junkfile.JunkFileActivity" />
+        <activity android:name="com.clean.securitymaster.screen.listAppSelect.AppSelectActivity" />
+<!--        <activity android:name="com.clean.securitymaster.screen.gameboost.GameBoostActivity" />-->
+        <activity android:name="com.clean.securitymaster.screen.appManager.AppManagerActivity" />
+<!--        <activity android:name="com.clean.securitymaster.screen.smartCharger.SmartChargerBoostActivity" />-->
+<!--        <activity android:name="com.clean.securitymaster.screen.smartCharger.SmartChargerActivity" />-->
+        <activity android:name="com.clean.securitymaster.screen.cleanNotification.NotificationCleanSettingActivity" />
+        <activity android:name="com.clean.securitymaster.screen.cleanNotification.NotificationCleanActivity" />
+        <activity android:name="com.clean.securitymaster.screen.cleanNotification.NotificationCleanGuildActivity" />
+        <activity android:name="com.clean.securitymaster.screen.antivirus.AntivirusActivity" />
+        <activity android:name="com.clean.securitymaster.screen.ExitActivity" />
+        <activity android:name="com.clean.securitymaster.screen.antivirus.ScanAppInstallActivity" />
+        <activity android:name="com.clean.securitymaster.screen.antivirus.ScanAppInstallActivityWithAd" />
+        <activity android:name="com.clean.securitymaster.screen.antivirus.ScanAppUninstallActivity" />
+        <activity android:name="com.clean.securitymaster.screen.antivirus.ScanAppUninstallActivityWithAd" />
+        <activity android:name="com.clean.securitymaster.screen.notDissturb.NotDissturbActivity" />
 
-        <activity android:name="com.clean.onesecurity.screen.wifi.WifiSafeActivity" />
+        <activity android:name="com.clean.securitymaster.screen.wifi.WifiSafeActivity" />
 
 
 <!--        <service
-            android:name="com.clean.onesecurity.service.ForceStopAccessibility"
+            android:name="com.clean.securitymaster.service.ForceStopAccessibility"
             android:exported="false"
             android:label="@string/app_name">
             <meta-data
@@ -156,7 +156,7 @@
 
 
         <service
-            android:name="com.clean.onesecurity.service.NotificationListener"
+            android:name="com.clean.securitymaster.service.NotificationListener"
             android:exported="false"
             android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
             <intent-filter>
@@ -165,13 +165,13 @@
         </service>
 
 <!--        <service
-            android:name="com.clean.onesecurity.service.ServiceManager"
+            android:name="com.clean.securitymaster.service.ServiceManager"
             android:exported="false" />
 
-        <receiver android:name="com.clean.onesecurity.receiver.BatteryStatusReceiver" />
-        <receiver android:name="com.clean.onesecurity.receiver.PackageRecerver" />
+        <receiver android:name="com.clean.securitymaster.receiver.BatteryStatusReceiver" />
+        <receiver android:name="com.clean.securitymaster.receiver.PackageRecerver" />
         <receiver
-            android:name="com.clean.onesecurity.receiver.AlarmReceiver"
+            android:name="com.clean.securitymaster.receiver.AlarmReceiver"
             android:exported="true">
             <intent-filter>
                 <action android:name="com.app.action.alarmmanager" />
@@ -180,48 +180,48 @@
 
         <!--app lock-->
 <!--        <receiver-->
-<!--            android:name="com.clean.onesecurity.lock.receiver.LockRestarterBroadcastReceiver"-->
+<!--            android:name="com.clean.securitymaster.lock.receiver.LockRestarterBroadcastReceiver"-->
 <!--            android:enabled="true"-->
 <!--            android:exported="true"-->
 <!--            android:label="RestartServiceWhenStopped" />-->
 
         <activity
-            android:name="com.clean.onesecurity.lock.activities.main.SplashLockActivity"
+            android:name="com.clean.securitymaster.lock.activities.main.SplashLockActivity"
             android:label="@string/app_name"
             android:theme="@style/Theme.AppCompat.Translucent.lock" />
         <activity
-            android:name="com.clean.onesecurity.lock.activities.pwd.CreatePwdLockActivity"
+            android:name="com.clean.securitymaster.lock.activities.pwd.CreatePwdLockActivity"
             android:label="@string/create_password"
             android:theme="@style/Theme.AppCompat.Translucent.lock" />
         <activity
-            android:name="com.clean.onesecurity.lock.activities.lock.GestureSelfUnlockLockActivity"
+            android:name="com.clean.securitymaster.lock.activities.lock.GestureSelfUnlockLockActivity"
             android:label="Unlock"
             android:theme="@style/Theme.AppCompat.Translucent.lock" />
 <!--        <activity-->
-<!--            android:name="com.clean.onesecurity.lock.activities.lock.GestureUnlockLockActivity"-->
+<!--            android:name="com.clean.securitymaster.lock.activities.lock.GestureUnlockLockActivity"-->
 <!--            android:excludeFromRecents="true"-->
 <!--            android:label=""-->
 <!--            android:launchMode="singleTask"-->
 <!--            android:noHistory="true"-->
 <!--            android:theme="@style/unlock_activity_style" />-->
         <activity
-            android:name="com.clean.onesecurity.lock.activities.setting.LockSettingLockActivity"
+            android:name="com.clean.securitymaster.lock.activities.setting.LockSettingLockActivity"
             android:label="Settings"
             android:theme="@style/Theme.AppCompat.Translucent.lock" />
         <activity
-            android:name="com.clean.onesecurity.lock.activities.lock.GestureCreateLockActivity"
+            android:name="com.clean.securitymaster.lock.activities.lock.GestureCreateLockActivity"
             android:label="@string/create_pattern_lock"
             android:theme="@style/Theme.AppCompat.Translucent.lock" />
         <activity
-            android:name="com.clean.onesecurity.lock.activities.main.MainLockActivity"
+            android:name="com.clean.securitymaster.lock.activities.main.MainLockActivity"
             android:theme="@style/Theme.AppCompat.Translucent.lock" />
         <activity
-            android:name="com.clean.onesecurity.lock.activities.setting.SecuritySettingActivity"
+            android:name="com.clean.securitymaster.lock.activities.setting.SecuritySettingActivity"
             android:theme="@style/Theme.AppCompat.Translucent.lock" />
 
-<!--        <service android:name="com.clean.onesecurity.lock.services.AppLoaderService"-->
+<!--        <service android:name="com.clean.securitymaster.lock.services.AppLoaderService"-->
 <!--            android:exported="false"/>-->
-        <service android:name="com.clean.onesecurity.lock.services.LockService"
+        <service android:name="com.clean.securitymaster.lock.services.LockService"
             android:foregroundServiceType="specialUse"
             android:enabled="true"
             android:exported="false"
@@ -232,7 +232,7 @@
         </service>
 
 <!--        <receiver-->
-<!--            android:name="com.clean.onesecurity.lock.receiver.BootBroadcastReceiver"-->
+<!--            android:name="com.clean.securitymaster.lock.receiver.BootBroadcastReceiver"-->
 <!--            android:exported="true">-->
 <!--            <intent-filter>-->
 <!--                <action android:name="android.intent.action.BOOT_COMPLETED" />-->
@@ -242,7 +242,7 @@
 <!--        </receiver>-->
 
 <!--        <receiver-->
-<!--            android:name="com.clean.onesecurity.receiver.AutoRebootReceiver"-->
+<!--            android:name="com.clean.securitymaster.receiver.AutoRebootReceiver"-->
 <!--            android:enabled="true"-->
 <!--            android:exported="true"-->
 <!--            android:permission="android.permission.RECEIVE_BOOT_COMPLETED">-->
@@ -260,7 +260,7 @@
 <!--        </receiver>-->
 
 
-        <activity android:name="com.clean.onesecurity.speed.SpeedMainActivity"
+        <activity android:name="com.clean.securitymaster.speed.SpeedMainActivity"
             android:screenOrientation="portrait">
         </activity>
 

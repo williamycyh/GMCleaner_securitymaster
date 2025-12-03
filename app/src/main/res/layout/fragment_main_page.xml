@@ -79,7 +79,7 @@
 <!--                android:layout_alignBottom="@id/frame_storage"-->
 <!--                android:layout_marginStart="20dp"-->
 <!--                android:visibility="gone">-->
-<!--                <com.clean.onesecurity.ui.widget.circleprogress.ColorfulRingProgressView-->
+<!--                <com.clean.securitymaster.ui.widget.circleprogress.ColorfulRingProgressView-->
 <!--                    xmlns:app="http://schemas.android.com/apk/res-auto"-->
 <!--                    android:id="@+id/crpv_memory"-->
 <!--                    android:layout_width="match_parent"-->

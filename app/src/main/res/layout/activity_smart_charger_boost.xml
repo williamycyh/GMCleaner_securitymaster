@@ -4,7 +4,7 @@
     android:layout_height="match_parent"
     android:background="@color/white">
 
-    <com.clean.onesecurity.ui.widget.PinChargerView
+    <com.clean.securitymaster.ui.widget.PinChargerView
         android:id="@+id/pinChargerView"
         android:layout_width="match_parent"
         android:layout_height="match_parent" />

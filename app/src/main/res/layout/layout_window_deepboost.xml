@@ -6,7 +6,7 @@
     android:layout_height="match_parent"
     android:focusable="true">
 
-    <com.clean.onesecurity.ui.widget.PowerScanView
+    <com.clean.securitymaster.ui.widget.PowerScanView
         android:id="@+id/powerScanView"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
