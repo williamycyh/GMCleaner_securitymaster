@@ -22,7 +22,7 @@
         android:layout_width="match_parent"
         android:layout_height="@dimen/_300sdp"
         android:layout_centerInParent="true"
-        app:lottie_fileName="junk_clean.json"
+        app:lottie_fileName="phone_boost.json"
         app:lottie_imageAssetsFolder="junk_clean"
         app:lottie_loop="true" />
 
