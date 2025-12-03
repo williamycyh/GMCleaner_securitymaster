@@ -115,7 +115,6 @@
                         app:progressBackgroundStrokeWidth="@dimen/_2sdp"
                         app:textColor="@color/white"
                         app:textSize="@dimen/_10sdp"
-                        app:formattingPattern="%.0f%%"
                         app:drawDot="false"
                         app:startAngle="270"
                         app:direction="clockwise"
@@ -127,7 +126,7 @@
                         android:layout_width="@dimen/_40sdp"
                         android:layout_height="@dimen/_40sdp"
                         android:layout_centerInParent="true"
-                        android:src="@drawable/ic_security_guide"
+                        android:src="@drawable/ic_debug"
                         android:padding="@dimen/_8sdp"
                         app:tint="@color/white" />
                 </RelativeLayout>
@@ -167,7 +166,6 @@
                         app:progressBackgroundStrokeWidth="@dimen/_2sdp"
                         app:textColor="@color/white"
                         app:textSize="@dimen/_10sdp"
-                        app:formattingPattern="%.0f%%"
                         app:drawDot="false"
                         app:startAngle="270"
                         app:direction="clockwise"
@@ -179,7 +177,7 @@
                         android:layout_width="@dimen/_40sdp"
                         android:layout_height="@dimen/_40sdp"
                         android:layout_centerInParent="true"
-                        android:src="@drawable/ic_debug"
+                        android:src="@drawable/anti_virus_2"
                         android:padding="@dimen/_8sdp"
                         app:tint="@color/white" />
                 </RelativeLayout>
@@ -219,7 +217,6 @@
                         app:progressBackgroundStrokeWidth="@dimen/_2sdp"
                         app:textColor="@color/white"
                         app:textSize="@dimen/_10sdp"
-                        app:formattingPattern="%.0f%%"
                         app:drawDot="false"
                         app:startAngle="270"
                         app:direction="clockwise"

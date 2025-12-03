@@ -77,6 +77,8 @@ public class AntivirusActivity extends BaseActivity {
 
     @BindView(R.id.devices_error_layout_1)
     View devices_error_layout_1;
+    @BindView(R.id.tv_number_dangerous_debugable)
+    TextView tv_number_dangerous_debugable;
     @BindView(R.id.tv_dangerous_content_devices)
     TextView tv_dangerous_content_devices;
     @BindView(R.id.tv_check_dangerous_devices)
@@ -85,6 +87,8 @@ public class AntivirusActivity extends BaseActivity {
 
     @BindView(R.id.devices_error_layout_2)
     View devices_error_layout_2;
+    @BindView(R.id.tv_number_dangerous_debugable_2)
+    TextView tv_number_dangerous_debugable_2;
     @BindView(R.id.tv_dangerous_content_devices_2)
     TextView tv_dangerous_content_devices_2;
     @BindView(R.id.tv_check_dangerous_devices_2)
@@ -189,7 +193,8 @@ public class AntivirusActivity extends BaseActivity {
         if(lstSignError != null && !lstSignError.isEmpty()){
             lstAppSuspiciousError = lstSignError;
             sign_error_layout.setVisibility(View.VISIBLE);
-            tv_number_dangerous_sign.setText(String.valueOf(lstSignError.size()));
+            // 拼接数量和标题
+            tv_number_dangerous_sign.setText(lstSignError.size() + " " + getString(R.string.suspicious_app_found));
         } else {
             lstAppSuspiciousError.clear();
             sign_error_layout.setVisibility(View.GONE);
@@ -204,14 +209,20 @@ public class AntivirusActivity extends BaseActivity {
         } else {
             if(TaskScanAntivirus.mSecurityCheck.size() == 1){
                 devices_error_layout_1.setVisibility(View.VISIBLE);
+                // 设置标题（设备安全检测卡片不显示数量）
+                tv_number_dangerous_debugable.setText(getString(R.string.device_security_detect));
                 tv_dangerous_content_devices.setText(TaskScanAntivirus.mSecurityCheck.get(0).msg);
 
                 devices_error_layout_2.setVisibility(View.GONE);
             } else {
                 devices_error_layout_1.setVisibility(View.VISIBLE);
+                // 设置标题
+                tv_number_dangerous_debugable.setText(getString(R.string.device_security_detect));
                 tv_dangerous_content_devices.setText(TaskScanAntivirus.mSecurityCheck.get(0).msg);
 
                 devices_error_layout_2.setVisibility(View.VISIBLE);
+                // 设置标题
+                tv_number_dangerous_debugable_2.setText(getString(R.string.phone_security_detect));
                 tv_dangerous_content_devices_2.setText(TaskScanAntivirus.mSecurityCheck.get(1).msg);
             }
         }
@@ -273,8 +284,11 @@ public class AntivirusActivity extends BaseActivity {
             findViewById(R.id.tv_resolve_all).setVisibility(View.GONE);
         }
         llDangerous.setVisibility(lstAppDangerous.isEmpty() ? View.GONE : View.VISIBLE);
-        tvVirusNumber.setText(String.valueOf(lstAppVirus.size()));
-        tvDangerousNumber.setText(String.valueOf(lstAppDangerous.size()));
+        
+        // 拼接数量和标题
+        tvVirusNumber.setText(lstAppVirus.size() + " " + getString(R.string.virus_app));
+        tvDangerousNumber.setText(lstAppDangerous.size() + " " + getString(R.string.dangerous_app));
+        
         int total = lstAppVirus.size() + lstAppDangerous.size() + lstAppSuspiciousError.size();
         if (lstAppVirus.isEmpty()) {
             llBackground.setBackgroundColor(getResources().getColor(R.color.color_ffa800));
