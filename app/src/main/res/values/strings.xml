@@ -552,4 +552,7 @@
     <string name="virus_threat">Virus Threat</string>
     <string name="vulnerability_threat">Vulnerability Threat</string>
     <string name="privacy_threat">Privacy Threat</string>
+    <string name="scanning_virus">Scanning for viruses...</string>
+    <string name="scanning_vulnerability">Scanning for vulnerabilities...</string>
+    <string name="scanning_privacy">Scanning for privacy risks...</string>
 </resources>

@@ -27,6 +27,8 @@ public class AntivirusScanView extends LinearLayout {
     TextView tvProgress;
     @BindView(R.id.tv_appname)
     TextView tvAppName;
+    @BindView(R.id.tv_status)
+    TextView tvStatus;
     @BindView(R.id.scan_animation)
     LottieAnimationView scanAnimation;
     @BindView(R.id.ll_virus)
@@ -94,15 +96,21 @@ public class AntivirusScanView extends LinearLayout {
             tvProgress.setText(progress + "%");
         }
         
-        // 根据进度范围更新对应的进度条
+        // 根据进度范围更新对应的进度条和状态文本
         if (progress <= VIRUS_PHASE_END) {
             // 前30%：病毒威胁进度 (0-100%)
+            if (tvStatus != null) {
+                tvStatus.setText(getContext().getString(R.string.scanning_virus) + " " + progress + "%");
+            }
             double virusProgress = (progress * 100.0) / VIRUS_PHASE_END;
             if (progressVirus != null) {
                 progressVirus.setCurrentProgress(virusProgress);
             }
         } else if (progress <= VULNERABILITY_PHASE_END) {
             // 30%-60%：漏洞威胁进度
+            if (tvStatus != null) {
+                tvStatus.setText(getContext().getString(R.string.scanning_vulnerability) + " " + progress + "%");
+            }
             // 先完成病毒威胁
             if (progressVirus != null) {
                 progressVirus.setCurrentProgress(100);
@@ -115,6 +123,9 @@ public class AntivirusScanView extends LinearLayout {
             }
         } else {
             // 60%-100%：隐私威胁进度
+            if (tvStatus != null) {
+                tvStatus.setText(getContext().getString(R.string.scanning_privacy) + " " + progress + "%");
+            }
             // 先完成病毒和漏洞威胁
             if (progressVirus != null) {
                 progressVirus.setCurrentProgress(100);

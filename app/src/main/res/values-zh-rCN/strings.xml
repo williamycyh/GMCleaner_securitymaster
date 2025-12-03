@@ -505,4 +505,7 @@
     <string name="virus_threat">病毒威胁</string>
     <string name="vulnerability_threat">漏洞威胁</string>
     <string name="privacy_threat">隐私威胁</string>
+    <string name="scanning_virus">正在扫描病毒...</string>
+    <string name="scanning_vulnerability">正在扫描漏洞...</string>
+    <string name="scanning_privacy">正在扫描隐私风险...</string>
 </resources>
