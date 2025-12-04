@@ -51,9 +51,6 @@ public class NativeCacheHelper {
 //        if(!MyCommon.isAdShow()){
 //            return;
 //        }
-        if(RewardVideoAdManager.getInstance().areTempNoAd()){
-            return;
-        }
         MyCommon.log("NativeCacheHelper", "preload native");
         if (isAdCached(adUnitId) || loadingSet.contains(adUnitId)) return;
         loadingSet.add(adUnitId);
@@ -84,10 +81,6 @@ public class NativeCacheHelper {
 //            callback.onAdFailed();
 //            return;
 //        }
-        if(RewardVideoAdManager.getInstance().areTempNoAd()){
-            callback.onBindFail();
-            return;
-        }
         MyCommon.log("NativeCacheHelper", "bind native");
         CachedAd cached = cacheMap.get(adUnitId);
         if (cached != null && !isExpired(cached) && cached.adView.getParent() == null) {

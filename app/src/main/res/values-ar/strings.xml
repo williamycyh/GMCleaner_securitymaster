@@ -98,31 +98,31 @@
     <string name="permission_needed">مطلوب إذن</string>
 
     <!--App lock-->
-    <string name="lockscreen_access_pattern_cell_added">خلية مضافة</string>
-    <string name="lockscreen_access_pattern_start">رسم نمط إلغاء القفل</string>
-    <string name="lockscreen_access_pattern_detected">تم حفظ النمط </string>
-    <string name="lockscreen_access_pattern_cleared">تم حذف النمط </string>
-    <string name="lock_recording_intro_header">تعيين إلغاء قفل التطبيق pattern</string>
-    <string name="lock_settings_help_how_to_record">كيفية رسم نمط إلغاء القفل</string>
-    <string name="lock_recording_incorrect_too_short">يجب توصيل 4 نقاط على الأقل.</string>
+    <string name="lockrn_cell_added">خلية مضافة</string>
+    <string name="lock_pattern_start">رسم نمط إلغاء القفل</string>
+    <string name="locktern_detected">تم حفظ النمط </string>
+    <string name="locks_pattern_cleared">تم حذف النمط </string>
+    <string name="lock_tro_header">تعيين إلغاء قفل التطبيق pattern</string>
+    <string name="lock_to_record">كيفية رسم نمط إلغاء القفل</string>
+    <string name="lock_too_short">يجب توصيل 4 نقاط على الأقل.</string>
 
-    <string name="lock_pattern_entered_header">تسجيل النمط</string>
-    <string name="lock_need_to_confirm">ارسم النمط مرة أخرى للتأكيد</string>
-    <string name="lock_need_to_unlock_wrong">النمط غير متطابق. يُرجى المحاولة مرة أخرى.</string>
+    <string name="lock_tered_header">تسجيل النمط</string>
+    <string name="lock_needconfirm">ارسم النمط مرة أخرى للتأكيد</string>
+    <string name="lock_nlck_wrong">النمط غير متطابق. يُرجى المحاولة مرة أخرى.</string>
 
-    <string name="password_gestrue_tips">ارسم النمط لإلغاء القفل</string>
-    <string name="password_error_count">النمط غير متطابق. الرجاء المحاولة مرة أخرى.</string>
-    <string name="lock_pattern_confirmed_header">نمط مؤكد</string>
+    <string name="passw_estrue_tips">ارسم النمط لإلغاء القفل</string>
+    <string name="passw_rror_count">النمط غير متطابق. الرجاء المحاولة مرة أخرى.</string>
+    <string name="lock_ttern_nfird_header">نمط مؤكد</string>
 
-    <string name="password_question_01">ما هو الشيء الأكثر تذكرًا لديك؟</string>
-    <string name="password_question_02">"ما اسم حيوانك الأليف المفضل؟"</string>
-    <string name="password_question_03">من هي صديقتك؟</string>
-    <string name="password_question_04">ما هو حلمك عندما كنت طفلاً؟</string>
-    <string name="password_question_05">إذا كنت معجبًا بشخص من نفس جنسك، فمن هو؟</string>
-    <string name="password_question_06">"ما اسم معلمك المفضل في المدرسة الثانوية؟"</string>
-    <string name="password_question_07">أين كنت ترغب في زيارته عندما كنت طفلاً؟</string>
-    <string name="password_question_08">إذا كان بإمكانك السفر عبر الزمن، متى ترغب في الذهاب؟</string>
-    <string name="password_question_09">من هو صديقك؟</string>
+    <string name="pass_quion_01">ما هو الشيء الأكثر تذكرًا لديك؟</string>
+    <string name="pass_quion_02">"ما اسم حيوانك الأليف المفضل؟"</string>
+    <string name="pass_qtion_03">من هي صديقتك؟</string>
+    <string name="pass_quion_04">ما هو حلمك عندما كنت طفلاً؟</string>
+    <string name="pass_quion_05">إذا كنت معجبًا بشخص من نفس جنسك، فمن هو؟</string>
+    <string name="pass_quion_06">"ما اسم معلمك المفضل في المدرسة الثانوية؟"</string>
+    <string name="pass_qtion_07">أين كنت ترغب في زيارته عندما كنت طفلاً؟</string>
+    <string name="pass_qtion_08">إذا كان بإمكانك السفر عبر الزمن، متى ترغب في الذهاب؟</string>
+    <string name="pass_qtion_09">من هو صديقك؟</string>
 
     <string name="security_settings">إعدادات الأمان</string>
     <string name="sercurity_question">سؤال الأمان:</string>
@@ -145,7 +145,7 @@
         <item>فورًا</item>
     </string-array>
 
-    <string name="welcome_to_the_app_lock">مرحبًا بك في قفل التطبيق</string>
+    <string name="wele_to_te__lock">مرحبًا بك في قفل التطبيق</string>
     <string name="reset">إعادة التعيين</string>
     <string name="search_application">تطبيقات البحث</string>
     <string name="lock_settings">إعدادات القفل</string>

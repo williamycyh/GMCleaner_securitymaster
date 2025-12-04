@@ -96,7 +96,7 @@ public class CreatePwdLockActivity extends BaseLockActivity implements View.OnCl
 
     private void setStepOne() {
         mGestureCreatePresenter.updateStage(LockStage.Introduction);
-        mLockTip.setText(getString(R.string.lock_recording_intro_header));
+        mLockTip.setText(getString(R.string.lock_tro_header));
     }
 
     private void gotoLockMainActivity() {

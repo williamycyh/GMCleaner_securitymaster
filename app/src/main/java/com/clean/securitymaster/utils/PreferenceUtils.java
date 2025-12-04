@@ -8,7 +8,6 @@ import com.clean.securitymaster.SecurityMasterApp;
 import com.clean.securitymaster.model.LstPkgNameTaskInfo;
 import com.clean.securitymaster.bill.BillCommon;
 import com.clean.securitymaster.ads.MyCommon;
-import com.clean.securitymaster.ads.RewardVideoAdManager;
 import com.google.gson.Gson;
 
 import java.util.ArrayList;
@@ -251,7 +250,7 @@ public class PreferenceUtils {
 
     public static boolean isJunkAuto() {
         boolean defaultValue = false;
-        if(BillCommon.isProVersion() || RewardVideoAdManager.getInstance().areTempNoAd()){
+        if(BillCommon.isProVersion()){
             defaultValue = true;
         }
         return preferences.getBoolean("junk_auto_enable", defaultValue);
@@ -259,7 +258,7 @@ public class PreferenceUtils {
 
     public static boolean isProtectionRealTime() {
         boolean defaultValue = false;
-        if(BillCommon.isProVersion() || RewardVideoAdManager.getInstance().areTempNoAd()){
+        if(BillCommon.isProVersion()){
             defaultValue = true;
         }
         return preferences.getBoolean(RPOTECTION_REAL_TIME, defaultValue);

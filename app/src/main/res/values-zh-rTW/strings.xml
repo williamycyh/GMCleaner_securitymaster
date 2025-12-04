@@ -95,29 +95,29 @@
     <string name="permission_needed">需要權限</string>
 
     <!--應用鎖-->
-    <string name="lockscreen_access_pattern_start">繪製解鎖圖案</string>
-    <string name="lockscreen_access_pattern_detected">圖案已儲存</string>
-    <string name="lockscreen_access_pattern_cleared">圖案已被刪除</string>
-    <string name="lock_recording_intro_header">設定應用程式的解鎖圖案</string>
-    <string name="lock_settings_help_how_to_record">如何繪製解鎖圖案</string>
+    <string name="lock_pattern_start">繪製解鎖圖案</string>
+    <string name="locktern_detected">圖案已儲存</string>
+    <string name="locks_pattern_cleared">圖案已被刪除</string>
+    <string name="lock_tro_header">設定應用程式的解鎖圖案</string>
+    <string name="lock_to_record">如何繪製解鎖圖案</string>
 
-    <string name="lock_pattern_entered_header">記錄模式</string>
-    <string name="lock_need_to_confirm">再次繪製圖案進行確認</string>
-    <string name="lock_need_to_unlock_wrong">模式不符。請重試。</string>
+    <string name="lock_tered_header">記錄模式</string>
+    <string name="lock_needconfirm">再次繪製圖案進行確認</string>
+    <string name="lock_nlck_wrong">模式不符。請重試。</string>
 
-    <string name="password_gestrue_tips">繪製圖案解鎖</string>
-    <string name="password_error_count">模式不符。請重試。</string>
-    <string name="lock_pattern_confirmed_header">已確認的模式</string>
+    <string name="passw_estrue_tips">繪製圖案解鎖</string>
+    <string name="passw_rror_count">模式不符。請重試。</string>
+    <string name="lock_ttern_nfird_header">已確認的模式</string>
 
-    <string name="password_question_01">你最難忘的事是什麼？</string>
-    <string name="password_question_02">「你最喜歡的寵物叫什麼名字？」</string>
-    <string name="password_question_03">你的女朋友是誰？</string>
-    <string name="password_question_04">你小時候的夢想是什麼？</string>
-    <string name="password_question_05">如果您暗戀過同性別的人，她/他是誰？</string>
-    <string name="password_question_06">「高中時你最喜歡的老師叫什麼名字？」</string>
-    <string name="password_question_07">您小時候最想去哪裡旅遊？</string>
-    <string name="password_question_08">如果你能回到過去，你想什麼時候去？</string>
-    <string name="password_question_09">你的男友是誰？</string>
+    <string name="pass_quion_01">你最難忘的事是什麼？</string>
+    <string name="pass_quion_02">「你最喜歡的寵物叫什麼名字？」</string>
+    <string name="pass_qtion_03">你的女朋友是誰？</string>
+    <string name="pass_quion_04">你小時候的夢想是什麼？</string>
+    <string name="pass_quion_05">如果您暗戀過同性別的人，她/他是誰？</string>
+    <string name="pass_quion_06">「高中時你最喜歡的老師叫什麼名字？」</string>
+    <string name="pass_qtion_07">您小時候最想去哪裡旅遊？</string>
+    <string name="pass_qtion_08">如果你能回到過去，你想什麼時候去？</string>
+    <string name="pass_qtion_09">你的男友是誰？</string>
 
     <string name="security_settings">安全設定</string>
     <string name="sercurity_question">安全性問題：</string>
@@ -130,7 +130,7 @@
      <string name="not_setup_answer_question">您未設定回答問題安全性</string>
 
 
-    <string name="welcome_to_the_app_lock">歡迎使用應用程式鎖定</string>
+    <string name="wele_to_te__lock">歡迎使用應用程式鎖定</string>
     <string name="reset">重置</string>
     <string name="search_application">搜尋應用程式</string>
     <string name="lock_settings">鎖定設定</string>

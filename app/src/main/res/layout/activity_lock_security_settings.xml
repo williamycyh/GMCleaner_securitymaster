@@ -62,7 +62,7 @@
             android:id="@+id/tv_question"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="@string/password_question_01"
+            android:text="@string/pass_quion_01"
             android:textColor="@color/black_alpha_70"
             android:textSize="@dimen/_12sdp" />
     </RelativeLayout>

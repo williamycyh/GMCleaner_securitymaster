@@ -103,32 +103,32 @@
     <string name="permission_needed">Permiso necesario</string>
 
     <!--App lock-->
-    <string name="lockscreen_access_pattern_cell_added">Celda añadida</string>
-    <string name="lockscreen_access_pattern_start">Dibujar patrón de desbloqueo</string>
-    <string name="lockscreen_access_pattern_detected">El patrón se ha guardado </string>
-    <string name="lockscreen_access_pattern_cleared">El patrón se ha eliminado </string>
-    <string name="lock_recording_intro_header">Establecer el patrón de desbloqueo de la aplicación</string>
-    <string name="lock_settings_help_how_to_record">Cómo dibujar un patrón de desbloqueo</string>
-    <string name="lock_recording_incorrect_too_short">Debes conectar al menos 4 puntos.</string>
+    <string name="lockrn_cell_added">Celda añadida</string>
+    <string name="lock_pattern_start">Dibujar patrón de desbloqueo</string>
+    <string name="locktern_detected">El patrón se ha guardado </string>
+    <string name="locks_pattern_cleared">El patrón se ha eliminado </string>
+    <string name="lock_tro_header">Establecer el patrón de desbloqueo de la aplicación</string>
+    <string name="lock_to_record">Cómo dibujar un patrón de desbloqueo</string>
+    <string name="lock_too_short">Debes conectar al menos 4 puntos.</string>
 
-    <string name="lock_pattern_entered_header">Grabar patrón</string>
-    <string name="lock_need_to_confirm">Dibuja el patrón nuevamente para confirmar</string>
-    <string name="lock_need_to_unlock_wrong">El patrón no coincide. Inténtalo nuevamente.</string>
+    <string name="lock_tered_header">Grabar patrón</string>
+    <string name="lock_needconfirm">Dibuja el patrón nuevamente para confirmar</string>
+    <string name="lock_nlck_wrong">El patrón no coincide. Inténtalo nuevamente.</string>
 
-    <string name="password_gestrue_tips">Dibuja el patrón para desbloquear</string>
-    <string name="password_error_count">El patrón no coincide. Inténtalo de nuevo.</string>
-    <string name="lock_pattern_confirmed_header">Patrón confirmado</string>
+    <string name="passw_estrue_tips">Dibuja el patrón para desbloquear</string>
+    <string name="passw_rror_count">El patrón no coincide. Inténtalo de nuevo.</string>
+    <string name="lock_ttern_nfird_header">Patrón confirmado</string>
 
 
-    <string name="password_question_01">¿Qué es lo que más recuerdas?</string>
-    <string name="password_question_02">"¿Cómo se llama tu mascota favorita?"</string>
-    <string name="password_question_03">¿Quién es tu novia?</string>
-    <string name="password_question_04">¿Cuál era tu sueño cuando eras niño?</string>
-    <string name="password_question_05">Si te gustara alguien del mismo sexo, ¿quién sería?</string>
-    <string name="password_question_06">"¿Cómo se llama tu profesor favorito de la escuela secundaria?"</string>
-    <string name="password_question_07">¿A dónde te gustaría ir cuando eras niño?</string>
-    <string name="password_question_08">Si pudieras viajar en el tiempo, ¿a qué hora te gustaría ir?</string>
-    <string name="password_question_09">¿Quién es tu novio?</string>
+    <string name="pass_quion_01">¿Qué es lo que más recuerdas?</string>
+    <string name="pass_quion_02">"¿Cómo se llama tu mascota favorita?"</string>
+    <string name="pass_qtion_03">¿Quién es tu novia?</string>
+    <string name="pass_quion_04">¿Cuál era tu sueño cuando eras niño?</string>
+    <string name="pass_quion_05">Si te gustara alguien del mismo sexo, ¿quién sería?</string>
+    <string name="pass_quion_06">"¿Cómo se llama tu profesor favorito de la escuela secundaria?"</string>
+    <string name="pass_qtion_07">¿A dónde te gustaría ir cuando eras niño?</string>
+    <string name="pass_qtion_08">Si pudieras viajar en el tiempo, ¿a qué hora te gustaría ir?</string>
+    <string name="pass_qtion_09">¿Quién es tu novio?</string>
 
     <string name="security_settings">Configuración de seguridad</string>
     <string name="sercurity_question">Pregunta de seguridad:</string>
@@ -151,7 +151,7 @@
         <item>Inmediatamente </item>
     </string-array>
 
-    <string name="welcome_to_the_app_lock">Bienvenido al bloqueo de aplicaciones</string>
+    <string name="wele_to_te__lock">Bienvenido al bloqueo de aplicaciones</string>
     <string name="reset">Restablecer</string>
     <string name="search_application">Buscar aplicaciones</string>
     <string name="lock_settings">Bloquear ajustes</string>
@@ -165,7 +165,7 @@
     <string name="intruder_selfie">Selfie de intruso</string>
     <string name="vibrate">Vibración</string>
     <string name="app_runing_background">La aplicación se está ejecutando en segundo plano</string>
-    <string name="app_runing_background_protected">Su dispositivo está protegido</string>
+    <string name="app_ruround_protected">Su dispositivo está protegido</string>
     <string name="app_background_task">Esta tarea en segundo plano de la aplicación</string>
     <string name="create_password">Crear contraseña</string>
     <string name="create_pattern_lock">Crear un patrón de bloqueo</string>

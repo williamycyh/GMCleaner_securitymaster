@@ -95,32 +95,32 @@
     <string name="grant_app_permission">व्यापक फ़ोन स्कैन प्रभाव के लिए ऐप उपयोग अनुमति प्रदान करें</string>
     <string name="permission_needed">अनुमति की आवश्यकता है</string>
 
-    <string name="lockscreen_access_pattern_cell_added">सेल जोड़ा गया</string>
-    <string name="lockscreen_access_pattern_start">अनलॉक पैटर्न बनाएं</string>
-    <string name="lockscreen_access_pattern_detected">पैटर्न सहेज लिया गया है</string>
-    <string name="lockscreen_access_pattern_cleared">पैटर्न हटा दिया गया है</string>
-    <string name="lock_recording_intro_header">ऐप का अनलॉक पैटर्न सेट करें</string>
-    <string name="lock_settings_help_how_to_record">अनलॉक पैटर्न कैसे बनाएं</string>
-    <string name="lock_recording_incorrect_too_short">आपको कम से कम 4 पॉइंट कनेक्ट करने चाहिए।</string>
-    <string name="lock_pattern_entered_header">पैटर्न रिकॉर्ड करें</string>
-    <string name="lock_need_to_confirm">पुष्टि करने के लिए पैटर्न फिर से बनाएँ</string>
+    <string name="lockrn_cell_added">सेल जोड़ा गया</string>
+    <string name="lock_pattern_start">अनलॉक पैटर्न बनाएं</string>
+    <string name="locktern_detected">पैटर्न सहेज लिया गया है</string>
+    <string name="locks_pattern_cleared">पैटर्न हटा दिया गया है</string>
+    <string name="lock_tro_header">ऐप का अनलॉक पैटर्न सेट करें</string>
+    <string name="lock_to_record">अनलॉक पैटर्न कैसे बनाएं</string>
+    <string name="lock_too_short">आपको कम से कम 4 पॉइंट कनेक्ट करने चाहिए।</string>
+    <string name="lock_tered_header">पैटर्न रिकॉर्ड करें</string>
+    <string name="lock_needconfirm">पुष्टि करने के लिए पैटर्न फिर से बनाएँ</string>
 
-    <string name="lock_need_to_unlock_wrong">पैटर्न मेल नहीं खाता। कृपया फिर से प्रयास करें।</string>
+    <string name="lock_nlck_wrong">पैटर्न मेल नहीं खाता। कृपया फिर से प्रयास करें।</string>
 
-    <string name="password_gestrue_tips">अनलॉक करने के लिए पैटर्न बनाएँ</string>
+    <string name="passw_estrue_tips">अनलॉक करने के लिए पैटर्न बनाएँ</string>
 
-    <string name="password_error_count">पैटर्न मेल नहीं खाता। कृपया पुनः प्रयास करें।</string>
-    <string name="lock_pattern_confirmed_header">पुष्टि पैटर्न</string>
+    <string name="passw_rror_count">पैटर्न मेल नहीं खाता। कृपया पुनः प्रयास करें।</string>
+    <string name="lock_ttern_nfird_header">पुष्टि पैटर्न</string>
 
-    <string name="password_question_01">आपकी सबसे यादगार चीज़ क्या है?</string>
-    <string name="password_question_02">"आपके पसंदीदा पालतू जानवर का नाम क्या है?"</string>
-    <string name="password_question_03">आपकी गर्लफ्रेंड कौन है?</string>
-    <string name="password_question_04">बचपन में आपका सपना क्या था?</string>
-    <string name="password_question_05">अगर आपको अपने ही लिंग के किसी व्यक्ति पर क्रश है, तो वह कौन है?</string>
-    <string name="password_question_06">"हाई स्कूल में आपके पसंदीदा शिक्षक का नाम क्या है?"</string>
-    <string name="password_question_07">आप कहाँ जाना चाहेंगे जब आप बच्चे थे?</string>
-    <string name="password_question_08">यदि आप समय में पीछे जा सकते हैं, तो आप कब जाना चाहेंगे?</string>
-    <string name="password_question_09">आपका बॉयफ्रेंड कौन है?</string>
+    <string name="pass_quion_01">आपकी सबसे यादगार चीज़ क्या है?</string>
+    <string name="pass_quion_02">"आपके पसंदीदा पालतू जानवर का नाम क्या है?"</string>
+    <string name="pass_qtion_03">आपकी गर्लफ्रेंड कौन है?</string>
+    <string name="pass_quion_04">बचपन में आपका सपना क्या था?</string>
+    <string name="pass_quion_05">अगर आपको अपने ही लिंग के किसी व्यक्ति पर क्रश है, तो वह कौन है?</string>
+    <string name="pass_quion_06">"हाई स्कूल में आपके पसंदीदा शिक्षक का नाम क्या है?"</string>
+    <string name="pass_qtion_07">आप कहाँ जाना चाहेंगे जब आप बच्चे थे?</string>
+    <string name="pass_qtion_08">यदि आप समय में पीछे जा सकते हैं, तो आप कब जाना चाहेंगे?</string>
+    <string name="pass_qtion_09">आपका बॉयफ्रेंड कौन है?</string>
 
     <string name="security_settings">सुरक्षा सेटिंग्स</string>
     <string name="sercurity_question">सुरक्षा प्रश्न:</string>
@@ -143,7 +143,7 @@
         <item>30 मिनट</item>
         <item>तुरंत </item>
     </string-array>
-    <string name="welcome_to_the_app_lock">ऐप लॉक में आपका स्वागत है</string>
+    <string name="wele_to_te__lock">ऐप लॉक में आपका स्वागत है</string>
     <string name="reset">रीसेट करें</string>
     <string name="search_application">ऐप्स खोजें</string>
     <string name="lock_settings">सेटिंग्स लॉक करें</string>

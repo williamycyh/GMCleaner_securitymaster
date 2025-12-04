@@ -151,7 +151,7 @@ public class GestureUnlockLockViewManager  implements View.OnClickListener {
                 appLabel = packageManager.getApplicationLabel(appInfo).toString();
                 mUnLockIcon.setImageDrawable(iconDrawable);
                 mUnLockText.setText(appLabel);
-                mUnlockFailTip.setText(mContext.getString(R.string.password_gestrue_tips));
+                mUnlockFailTip.setText(mContext.getString(R.string.passw_estrue_tips));
                 final Drawable icon = packageManager.getApplicationIcon(appInfo);
                 mUnLockLayout.setBackgroundDrawable(icon);
                 mUnLockLayout.getViewTreeObserver().addOnPreDrawListener(
@@ -214,7 +214,7 @@ public class GestureUnlockLockViewManager  implements View.OnClickListener {
                         mFailedPatternAttemptsSinceLastTimeout++;
                         int retry = LockPatternUtils.FAILED_ATTEMPTS_BEFORE_TIMEOUT - mFailedPatternAttemptsSinceLastTimeout;
                         if (retry >= 0) {
-                            String format = mContext.getResources().getString(R.string.password_error_count);
+                            String format = mContext.getResources().getString(R.string.passw_rror_count);
                             mUnlockFailTip.setText(format);
                             //TODO: click a pic of intruder
                         }

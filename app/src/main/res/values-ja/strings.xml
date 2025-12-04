@@ -100,31 +100,31 @@
     <string name="permission_needed">許可が必要</string>
 
     <!--App lock-->
-    <string name="lockscreen_access_pattern_cell_added">セルを追加しました</string>
-    <string name="lockscreen_access_pattern_start">ロック解除パターンを描画します</string>
-    <string name="lockscreen_access_pattern_detected">パターンが保存されました</string>
-    <string name="lockscreen_access_pattern_cleared">パターンが削除されました</string>
-    <string name="lock_recording_intro_header">アプリのロック解除パターンを設定します</string>
-    <string name="lock_settings_help_how_to_record">ロック解除パターンの描画方法</string>
-    <string name="lock_recording_incorrect_too_short">少なくとも 4 つのポイントを接続する必要があります。</string>
+    <string name="lockrn_cell_added">セルを追加しました</string>
+    <string name="lock_pattern_start">ロック解除パターンを描画します</string>
+    <string name="locktern_detected">パターンが保存されました</string>
+    <string name="locks_pattern_cleared">パターンが削除されました</string>
+    <string name="lock_tro_header">アプリのロック解除パターンを設定します</string>
+    <string name="lock_to_record">ロック解除パターンの描画方法</string>
+    <string name="lock_too_short">少なくとも 4 つのポイントを接続する必要があります。</string>
 
-    <string name="lock_pattern_entered_header">パターンを記録します</string>
-    <string name="lock_need_to_confirm">確認のため、パターンをもう一度描画します</string>
-    <string name="lock_need_to_unlock_wrong">パターンが一致しません。もう一度お試しください。</string>
+    <string name="lock_tered_header">パターンを記録します</string>
+    <string name="lock_needconfirm">確認のため、パターンをもう一度描画します</string>
+    <string name="lock_nlck_wrong">パターンが一致しません。もう一度お試しください。</string>
 
-    <string name="password_gestrue_tips">ロックを解除するにはパターンを描画してください</string>
-    <string name="password_error_count">パターンが一致しません。もう一度お試しください。</string>
-    <string name="lock_pattern_confirmed_header">確認済みパターン</string>
+    <string name="passw_estrue_tips">ロックを解除するにはパターンを描画してください</string>
+    <string name="passw_rror_count">パターンが一致しません。もう一度お試しください。</string>
+    <string name="lock_ttern_nfird_header">確認済みパターン</string>
 
-    <string name="password_question_01">最も思い出に残るものは何ですか?</string>
-    <string name="password_question_02">「お気に入りのペットの名前は何ですか?」</string>
-    <string name="password_question_03">ガールフレンドは誰ですか?</string>
-    <string name="password_question_04">子供の頃の夢は何でしたか?</string>
-    <string name="password_question_05">同性の人に恋をしたことがあるとしたら、その人は誰ですか?</string>
-    <string name="password_question_06">「高校時代のお気に入りの先生の名前は何ですか?」</string>
-    <string name="password_question_07">子供の頃に訪れたい場所はどこですか?</string>
-    <string name="password_question_08">過去に戻れるなら、いつ行きたいですか?</string>
-    <string name="password_question_09">あなたのボーイフレンドは誰ですか?</string>
+    <string name="pass_quion_01">最も思い出に残るものは何ですか?</string>
+    <string name="pass_quion_02">「お気に入りのペットの名前は何ですか?」</string>
+    <string name="pass_qtion_03">ガールフレンドは誰ですか?</string>
+    <string name="pass_quion_04">子供の頃の夢は何でしたか?</string>
+    <string name="pass_quion_05">同性の人に恋をしたことがあるとしたら、その人は誰ですか?</string>
+    <string name="pass_quion_06">「高校時代のお気に入りの先生の名前は何ですか?」</string>
+    <string name="pass_qtion_07">子供の頃に訪れたい場所はどこですか?</string>
+    <string name="pass_qtion_08">過去に戻れるなら、いつ行きたいですか?</string>
+    <string name="pass_qtion_09">あなたのボーイフレンドは誰ですか?</string>
 
     <string name="security_settings">セキュリティ設定</string>
     <string name="sercurity_question">セキュリティの質問:</string>
@@ -147,7 +147,7 @@
         <item>即時</item>
     </string-array>
 
-    <string name="welcome_to_the_app_lock">アプリロックへようこそ</string>
+    <string name="wele_to_te__lock">アプリロックへようこそ</string>
     <string name="reset">リセット</string>
     <string name="search_application">アプリの検索</string>
     <string name="lock_settings">ロック設定</string>

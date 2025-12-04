@@ -104,31 +104,31 @@
     <string name="more_tools">更多工具</string>
 
     <!--应用锁定-->
-    <string name="lockscreen_access_pattern_cell_added">已添加单元格</string>
-    <string name="lockscreen_access_pattern_start">绘制解锁图案</string>
-    <string name="lockscreen_access_pattern_detected">图案已保存</string>
-    <string name="lockscreen_access_pattern_cleared">图案已删除</string>
-    <string name="lock_recording_intro_header">设置应用的解锁图案</string>
-    <string name="lock_settings_help_how_to_record">如何绘制解锁图案</string>
-    <string name="lock_recording_incorrect_too_short">您应至少连接 4 个点。</string>
+    <string name="lockrn_cell_added">已添加单元格</string>
+    <string name="lock_pattern_start">绘制解锁图案</string>
+    <string name="locktern_detected">图案已保存</string>
+    <string name="locks_pattern_cleared">图案已删除</string>
+    <string name="lock_tro_header">设置应用的解锁图案</string>
+    <string name="lock_to_record">如何绘制解锁图案</string>
+    <string name="lock_too_short">您应至少连接 4 个点。</string>
 
-    <string name="lock_pattern_entered_header">记录图案</string>
-    <string name="lock_need_to_confirm">再次绘制图案以确认</string>
-    <string name="lock_need_to_unlock_wrong">图案不匹配。请重试。</string>
+    <string name="lock_tered_header">记录图案</string>
+    <string name="lock_needconfirm">再次绘制图案以确认</string>
+    <string name="lock_nlck_wrong">图案不匹配。请重试。</string>
 
-    <string name="password_gestrue_tips">绘制图案以解锁</string>
-    <string name="password_error_count">图案不匹配。请重试。</string>
-    <string name="lock_pattern_confirmed_header">已确认模式</string>
+    <string name="passw_estrue_tips">绘制图案以解锁</string>
+    <string name="passw_rror_count">图案不匹配。请重试。</string>
+    <string name="lock_ttern_nfird_header">已确认模式</string>
 
-    <string name="password_question_01">您最难忘的事情是什么？</string>
-    <string name="password_question_02">“您最喜欢的宠物叫什么名字？”</string>
-    <string name="password_question_03">您的女朋友是谁？</string>
-    <string name="password_question_04">您小时候的梦想是什么？</string>
-    <string name="password_question_05">如果您暗恋同性，她/他是谁？</string>
-    <string name="password_question_06">“您高中时最喜欢的老师叫什么名字？”</string>
-    <string name="password_question_07">您小时候最想去哪里？</string>
-    <string name="password_question_08">如果你可以回到过去，你想去什么时候？</string>
-    <string name="password_question_09">你的男朋友是谁？</string>
+    <string name="pass_quion_01">您最难忘的事情是什么？</string>
+    <string name="pass_quion_02">“您最喜欢的宠物叫什么名字？”</string>
+    <string name="pass_qtion_03">您的女朋友是谁？</string>
+    <string name="pass_quion_04">您小时候的梦想是什么？</string>
+    <string name="pass_quion_05">如果您暗恋同性，她/他是谁？</string>
+    <string name="pass_quion_06">“您高中时最喜欢的老师叫什么名字？”</string>
+    <string name="pass_qtion_07">您小时候最想去哪里？</string>
+    <string name="pass_qtion_08">如果你可以回到过去，你想去什么时候？</string>
+    <string name="pass_qtion_09">你的男朋友是谁？</string>
 
     <string name="security_settings">安全设置</string>
     <string name="sercurity_question">安全问题：</string>
@@ -151,7 +151,7 @@
         <item>立即 </item>
     </string-array>
 
-    <string name="welcome_to_the_app_lock">欢迎使用应用锁</string>
+    <string name="wele_to_te__lock">欢迎使用应用锁</string>
     <string name="reset">重置</string>
     <string name="search_application">搜索应用</string>
     <string name="lock_settings">锁定设置</string>

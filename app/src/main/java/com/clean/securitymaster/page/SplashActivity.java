@@ -13,7 +13,6 @@ import com.clean.securitymaster.applock.utils.SpUtil;
 import com.clean.securitymaster.ads.InterstitialAdPool;
 import com.clean.securitymaster.ads.MyCommon;
 import com.clean.securitymaster.ads.NativeCacheHelper;
-import com.clean.securitymaster.ads.RewardVideoAdManager;
 import com.clean.securitymaster.rate.AdmobHelp;
 import com.clean.securitymaster.R;
 import com.clean.securitymaster.page.main.MainActivity;
@@ -40,8 +39,6 @@ public class SplashActivity extends BaseActivity {
         SecurityMasterApp.getInstance().getSplashOpenAdManager().loadAd();
 
         InterstitialAdPool.loadScanFullscreen(this);
-
-        RewardVideoAdManager.getInstance().loadRewardedAd();
     }
 
     private void initView() {

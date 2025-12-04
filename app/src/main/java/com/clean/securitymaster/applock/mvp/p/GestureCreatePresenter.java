@@ -40,9 +40,9 @@ public class GestureCreatePresenter implements GestureCreateContract.Presenter {
         if (stage == ChoiceTooShort) { //如果少于4个点
             mView.updateLockTip(mContext.getResources().getString(stage.headerMessage, LockPatternUtils.MIN_LOCK_PATTERN_SIZE), true);
         } else {
-            if (stage.headerMessage == R.string.lock_need_to_unlock_wrong) {
-                mView.updateLockTip(mContext.getResources().getString(R.string.lock_need_to_unlock_wrong), true);
-                mView.setHeaderMessage(R.string.lock_recording_intro_header);
+            if (stage.headerMessage == R.string.lock_nlck_wrong) {
+                mView.updateLockTip(mContext.getResources().getString(R.string.lock_nlck_wrong), true);
+                mView.setHeaderMessage(R.string.lock_tro_header);
             } else {
                 mView.setHeaderMessage(stage.headerMessage); //
             }

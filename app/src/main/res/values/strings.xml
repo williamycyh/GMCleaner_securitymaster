@@ -1,7 +1,4 @@
 <resources>
-    <string name="app_name" translatable="false">Security Master</string>
-
-    <string name="facebook_app_id">652651480663475</string>
 
     <!--main-->
     <string name="title_home">Home</string>
@@ -19,8 +16,6 @@
     <string name="smart_cleanup">Smart cleanup</string>
     <string name="deep_clean">Deep clean</string>
     <string name="app_uninstall">App Manager</string>
-    <string name="game_booster">Game Booster</string>
-    <string name="game">Game</string>
 
 
     <string name="main_circle_memory">Memory</string>
@@ -32,73 +27,36 @@
     <string name="favorite_tools_title">Favorite Tools</string>
     <string name="app_manager_title">APP Manager</string>
     <string name="app_manager_desc">Manage your apps</string>
-    <string name="cpu_cooler_title">CPU Cooler</string>
-    <string name="cpu_cooler_desc">Cool down your phone</string>
 
 
     <string name="notification_manager">Notification Manager</string>
-    <string name="harassment_fillter">harassment fillter</string>
-    <string name="speend_protector">Speend protector</string>
-    <string name="payment_safe">Payment Safe</string>
+
     <string name="file_move">File Move</string>
     <string name="app_lock_des_lock">Protect your privacy</string>
     <string name="app_lock_des">Protect the privacy data and the property</string>
-    <string name="smart_charge_des">Remind you charging state to avoid overcharge</string>
     <string name="message_security_des">Private messages will be protected and stored here</string>
-    <string name="smart_cleanup_des">utomatically clean your phone to keep your phone always running best</string>
     <string name="deep_clean_des">Clean up files more deeply to release more space</string>
     <string name="app_uninstall_des">Rapidly uninstall useless apps</string>
-    <string name="game_booster_des">Provide you faster and better game experience</string>
     <string name="notification_manager_des">Private messages will be protected and stored here</string>
-    <string name="harassment_fillter_des">Away from harassment</string>
-    <string name="speend_protector_des">Faster than 99% of user</string>
-    <string name="payment_safe_des">Protect your payment security all the way</string>
-    <string name="file_move_des">One-tap move files to SD card. Free more space</string>
     <string name="junk_files_des">Delete unnecessary data, files, redundancy, ads</string>
-    <string name="cpu_cooler_des">Reduce device temperature to save battery</string>
-    <string name="phone_booster_des">Improve performance, free up memory</string>
     <string name="antivirus_des">Scan and protect your phone in real time</string>
-    <string name="power_saving_des">Stop unused apps to save battery</string>
-    <string name="data_manager_des">Uninstall, manage applications</string>
     <string name="memory_used">Memory used</string>
     <string name="storage_used">Storage used</string>
-    <string name="deep_clean_des_deep">Release more space</string>
     <string name="percent">%</string>
-    <string name="clean_and_boost"><![CDATA[Boost & Clean]]></string>
     <string name="security_and_privacy"><![CDATA[Security & Privacy]]></string>
     <string name="has_protected_your_phone">%s has protected your phone %s day(s)</string>
     <string name="settings">Settings</string>
     <string name="feedback">Feedback</string>
-    <string name="upgrade">Upgrade</string>
     <string name="share">Share</string>
-    <string name="like_facebook">Like us on Facebook</string>
     <string name="scaning">Scanining……</string>
     <string name="apps">Apps</string>
-    <string name="memory_kill_found">Memory killier found</string>
-    <string name="boost">Boost</string>
-    <string name="running_app">Running Apps</string>
-    <string name="empty_item_select">You must select at least 1 item</string>
     <string name="sm_edge_device_optimized">Great! Solved the power problem.</string>
     <string name="clean">Clean</string>
-    <string name="cooling">Cooling</string>
     <string name="try_it">Try</string>
 
     <string name="done">Done</string>
     <string name="protect_now">Protect now</string>
-    <string name="save_now">Save now</string>
-    <string name="further_optimize_cpu">To further optimize your CPU</string>
-    <string name="cpu_heating_app">Cpu - Heating Apps</string>
-    <string name="cool_down">Cool down</string>
-    <string name="scaning_cpu">Scanning CPU ...</string>
-    <string name="secretly_consuming_battery">Scretly consuming your battery</string>
-    <string name="extend_battery_life">Extend battery file</string>
-    <string name="battery_draining_app">Battery - draining Apps</string>
-    <string name="analyzing_battery_usage">Analyzing Battery Usage</string>
-    <string name="hibernation">"Hibernation..... "</string>
     <string name="find_and_grant">Find %s and grant %s</string>
-    <string name="deep_boost">Deep save</string>
-    <string name="content_permission_1">Please grant Accessibility to close tollowing auto start apps. Acceleration could be increased by 50%</string>
-    <string name="normal_boost">Normal save</string>
     <string name="grant_now">Grant Now</string>
     <string name="grant_app_permission">Grant App Usage Permission for a comprehensive phone scan effect</string>
     <string name="permission_needed">Permission Needed</string>
@@ -112,32 +70,32 @@
     <string name="more_tools">More tools</string>
 
     <!--App lock-->
-    <string name="lockscreen_access_pattern_cell_added">Added cell</string>
-    <string name="lockscreen_access_pattern_start">Draw unlock pattern</string>
-    <string name="lockscreen_access_pattern_detected">Pattern has been saved </string>
-    <string name="lockscreen_access_pattern_cleared">Pattern has been deleted </string>
-    <string name="lock_recording_intro_header">Set the App\'s unlock pattern</string>
-    <string name="lock_settings_help_how_to_record">How to draw an unlock pattern</string>
-    <string name="lock_recording_incorrect_too_short">You should connect at least 4 points.</string>
+    <string name="lockrn_cell_added">Added cell</string>
+    <string name="lock_pattern_start">Draw unlock pattern</string>
+    <string name="locktern_detected">Pattern has been saved </string>
+    <string name="locks_pattern_cleared">Pattern has been deleted </string>
+    <string name="lock_tro_header">Set the App\'s unlock pattern</string>
+    <string name="lock_to_record">How to draw an unlock pattern</string>
+    <string name="lock_too_short">You should connect at least 4 points.</string>
 
-    <string name="lock_pattern_entered_header">Record pattern</string>
-    <string name="lock_need_to_confirm">Draw the pattern again to confirm</string>
-    <string name="lock_need_to_unlock_wrong">The pattern do not match. Please try again.</string>
+    <string name="lock_tered_header">Record pattern</string>
+    <string name="lock_needconfirm">Draw the pattern again to confirm</string>
+    <string name="lock_nlck_wrong">The pattern do not match. Please try again.</string>
 
-    <string name="password_gestrue_tips">Draw pattern to unlock</string>
-    <string name="password_error_count">The pattern does not match. Please try again.</string>
-    <string name="lock_pattern_confirmed_header">Confirmed Pattern</string>
+    <string name="passw_estrue_tips">Draw pattern to unlock</string>
+    <string name="passw_rror_count">The pattern does not match. Please try again.</string>
+    <string name="lock_ttern_nfird_header">Confirmed Pattern</string>
 
 
-    <string name="password_question_01">What is your most memorable thing?</string>
-    <string name="password_question_02">"What's the name of your favorite pet?"</string>
-    <string name="password_question_03">Who is your girlfriend?</string>
-    <string name="password_question_04">What was your dream when you were a child?</string>
-    <string name="password_question_05">If you had a crush on someone of the same gender, who is she/he?</string>
-    <string name="password_question_06">"What's the name of your favorite teacher in high school?"</string>
-    <string name="password_question_07">Where would you like to visit when you were a child?</string>
-    <string name="password_question_08">If you could travel back in time, when would you like to go?</string>
-    <string name="password_question_09">Who is your boyfriend?</string>
+    <string name="pass_quion_01">What is your most memorable thing?</string>
+    <string name="pass_quion_02">"What's the name of your favorite pet?"</string>
+    <string name="pass_qtion_03">Who is your girlfriend?</string>
+    <string name="pass_quion_04">What was your dream when you were a child?</string>
+    <string name="pass_quion_05">If you had a crush on someone of the same gender, who is she/he?</string>
+    <string name="pass_quion_06">"What's the name of your favorite teacher in high school?"</string>
+    <string name="pass_qtion_07">Where would you like to visit when you were a child?</string>
+    <string name="pass_qtion_08">If you could travel back in time, when would you like to go?</string>
+    <string name="pass_qtion_09">Who is your boyfriend?</string>
 
     <string name="security_settings">Security Settings</string>
     <string name="sercurity_question">Security Question:</string>
@@ -160,7 +118,7 @@
         <item>Immediately </item>
     </string-array>
 
-    <string name="welcome_to_the_app_lock">Welcome to the App lock</string>
+    <string name="wele_to_te__lock">Welcome to the App lock</string>
     <string name="reset">Reset</string>
     <string name="search_application">Search Apps</string>
     <string name="lock_settings">Lock Settings</string>
@@ -173,8 +131,7 @@
 
     <string name="intruder_selfie">Intruder Selfie</string>
     <string name="vibrate">Vibration</string>
-    <string name="app_runing_background">App is running in background</string>
-    <string name="app_runing_background_protected">Your device is protected</string>
+    <string name="app_ruround_protected">Your device is protected</string>
     <string name="app_background_task">This app background task</string>
     <string name="create_password">Create Password</string>
     <string name="create_pattern_lock">Create a pattern lock</string>
@@ -278,21 +235,12 @@
     <string name="notification_setting">Notification Settings</string>
     <string name="junk_reminder">Junk Reminder Frequency</string>
     <string name="every_3days">Every 3 days</string>
-    <string name="phone_boost_reminder">Phone Boost Reminder</string>
-    <string name="remind_when_memory">Remind when memory overusing</string>
-    <string name="cpu_cooler_reminder">CPU Cooler Reminder</string>
-    <string name="remind_me_when_cpu">Remind me when CPU overheating</string>
-    <string name="battery_saver">Battery Saver</string>
-    <string name="remind_me_when_app_draing">Remind me when apps draning battery</string>
-    <string name="app_install">App install</string>
-    <string name="delete_the_apk">Delete the APK file after app installed</string>
     <string name="delete_the_residual">Delete the residual junk after app uninstalled</string>
     <string name="antivirus_settings">Antivirus Settings</string>
     <string name="real_time_protection">Real-time Protection</string>
     <string name="ignore_list">Ignore List</string>
     <string name="do_not_distub">Do not dissturb</string>
     <string name="general_settings">General Settings</string>
-    <string name="create_home_shortcut">Create home screen shortcut</string>
     <string name="remove_app_unstall"> removed, found redundant, deleted files to free up more space.</string>
     <string name="deleting">Deleting, please wait ....</string>
     <string name="scan_virus">Scan virus .....</string>
@@ -302,12 +250,7 @@
     <string name="app_virus_contain">This application contains virus</string>
     <string name="ram_going_full">Ram is going to be full</string>
     <string name="use_phone_boost">Use Phone Boost to free up space</string>
-    <string name="phone_is_hot">Phone is hot</string>
-    <string name="use_cpu_cleaner">Use Cpu cleaner to cool down</string>
-    <string name="use_save_battery">Use battery save</string>
-    <string name="battery_low">Battery low</string>
     <string name="note">Note</string>
-    <string name="note_turn_off_notifi">In some device. %s will NOT be stable if notification toggle is turned off.</string>
     <string name="turn_off">Turn off</string>
     <string name="junk_reminder_frequency">Junk Reminder Frequency</string>
     <string name="every_day">Every day</string>
@@ -332,13 +275,8 @@
     <string name="listen_notification_permission">Grant permission to listen to device notifications</string>
     <string name="overlay_permission">Grant permission to display on other applications</string>
     <string name="accessibility_setting_permission">Grant permission to use accessibility service</string>
-    <string name="splash_content">Light, Fast and Smart</string>
-    <string name="click_back">Please click BACK again to exit</string>
 
-    <string name="result_cooler">Excellent! Successfully cooled down.</string>
-    <string name="boost_result">Done! Boosted</string>
     <string name="clean_result">Finished! Cleaned</string>
-    <string name="fast_charger_boosted_result">Fast charging boosted</string>
     <string name="antivirus_result">SAFE! All risks are resolved</string>
     <string name="deep_clean_result">Finished!</string>
     <string name="notification_manager_result">Finished!</string>
@@ -350,42 +288,7 @@
     <string name="confirm_to_exit">Confirm to Exit ?</string>
     <string name="exit">Exit</string>
 
-    <string name="accessibility_service_description" translatable="false">Tap on top right use to Accessiblility service.
-        \n
-        \nThis will allow Super Cleaner to:
-        \n
-    \n- Deep clean hidden junk
-    \n- Hibernate draining apps
-        \n
-    \nYou will have to accept Android system warinings when enabling Accessibility service. Clean master will not use these for any orther purpose than listed here.</string>
-
-    <string name="link_fb" translatable="false">https://linkyourpage.com</string>
-    <string name="link_store_more_app" translatable="false">hhttps://play.google.com/store/apps/developer?id=your+store</string>
-
-    <string name="premium_version">Professional Edition</string>
-    <string name="subscription_pro_desc_01">Subscribe Premium Version</string>
-    <string name="subscription_pro_desc_02">Enjoy more features</string>
-    <string name="purchases_now">Purchases Now</string>
-    <string name="purchases_desc">(You can cancel your paid subscription at any time)</string>
-    <string name="have_purchased">You Already purchased</string>
-    <string name="have_pending">Your purchased Pending</string>
-    <string name="monthly">Monthly</string>
-    <string name="monthly_billed">Billed Monthly</string>
-    <string name="yearly">Yearly</string>
-    <string name="yearly_billed">Billed Yearly</string>
-    <string name="subs_now">Subscribe Now</string>
-    <string name="subs_title">Premium Features</string>
-    <string name="subs_1">Ad-free Experience</string>
-    <string name="subs_2">Unlimited access to all functions</string>
-    <string name="subs_3">Automatic virus scanning</string>
-    <string name="subs_4">Privacy risk monitoring</string>
-
-    <string name="per_month_jian">mo</string>
-    <string name="pro_desc_dialog">Try ONE Security Professional to better protect your phone!</string>
-
-    <string name="pro_desc_noad">* NO Ads</string>
-    <string name="pro_desc_unlimited">* Auto-Protection</string>
-    <string name="pro_desc_quality">* Virus Alert</string>
+    <string name="accessibility_service_description" translatable="false">Tap on top right use to Accessiblility service. Clean master will not use these for any orther purpose than listed here.</string>
 
     <string name="duplicate_photos">Similar photos</string>
     <string name="duplicate_photos_desc">Detect and manage similar photos</string>
@@ -442,21 +345,6 @@
 
     <string name="device_security_detect">Security Risk</string>
     <string name="phone_security_detect">Security Risk</string>
-
-    <string name="net_speed_template">Network Speed: %1$s %2$s</string>
-    <string name="unit_bps">bps</string>
-    <string name="unit_kbps">Kbps</string>
-    <string name="unit_mbps">Mbps</string>
-    <string name="unit_gbps">Gbps</string>
-
-    <string name="start_test">Start Test</string>
-    <string name="restart_test">Restart Test</string>
-
-    <string name="speed_test">Speed Test</string>
-    <string name="speed_test_desc">Internet speed testing</string>
-
-    <string name="unlock_all_features">Unlock all features</string>
-
     <!-- Home new UI -->
     <string name="home_risk_title">Risk</string>
     <string name="home_risk_subtitle">Not scanned yet</string>
@@ -501,11 +389,6 @@
     <string name="notification_desc_scan_threats">Tap to scan and remove threats.</string>
     <string name="notification_button_full_scan">Full Scan</string>
 
-    <string name="notification_title_data_monitor_reminder">Data Usage Alert:</string>
-    <string name="notification_desc_save_data">Monitor data in real-time, avoid overage fees!</string>
-    <string name="notification_button_view_now">View Now</string>
-    <string name="notification_title_data_consumption_report">Data Consumption Report:</string>
-    <string name="notification_desc_manage_apps">Which app is secretly using data? View &amp; manage now.</string>
     <string name="notification_button_manage_now">Manage Now</string>
 
     <string name="notification_title_manage_annoying_notifications">Say Goodbye to Annoying Notifications!</string>
@@ -524,10 +407,6 @@
     <string name="notification_desc_deep_clean_storage">Thoroughly clear residual files &amp; cache, free up more space, make your phone like new.</string>
     <string name="notification_button_deep_clean_now">Deep Clean Now</string>
 
-    <string name="notification_title_photo_lock_secure_photos">Are your private photos safe?</string>
-    <string name="notification_desc_photo_lock_hide_photos">Enable Photo Lock now to hide precious photos, visible only to you.</string>
-    <string name="notification_button_lock_now">Lock Now</string>
-
     <string name="notification_title_similar_photos_low_space">Low on space? Clean similar photos!</string>
     <string name="notification_desc_similar_photos_free_space">Intelligently identify &amp; delete duplicate, similar photos, easily free up lots of storage.</string>
     <string name="notification_button_clean_now">Clean Now</string>
@@ -536,22 +415,6 @@
     <string name="notification_desc_app_management_uninstall_clear">View unused apps or storage hogs and manage them with ease.</string>
 <!--    <string name="notification_button_manage_now">Manage Now</string>-->
 
-    <string name="reward_being_cache">The video is being cached, please try again later.</string>
-    <string name="reward_unlock_title">Unlock Premium Features</string>
-    <string name="reward_rule_1">1. Watch 2 rewarded videos to unlock all premium features!</string>
-    <string name="reward_rule_2">2. Watch 4 rewarded videos to unlock all premium features + AD FREE!</string>
-    <string name="reward_rule_3">3. Expiration: 48 hours.</string>
-    <string name="reward_ad_count">Currently Watched: %s</string>
-    <string name="watch_ads">Watch Ads</string>
-    <string name="watch_ad_unlock">Watch a short video to unlock this feature for free!</string>
-    <string name="congra_all_unlock">Congratulations! All premium features have been unlocked.</string>
-    <string name="congra_got_reward">Congratulations! You got the reward!</string>
-    <string name="upgrade_to_premium">Upgrade to Premium</string>
-
-    <string name="the_first_video">The 1st Video</string>
-    <string name="the_second_video">The 2nd Video</string>
-    <string name="the_third_video">The 3rd Video</string>
-    <string name="the_fourth_video">The 4th Video</string>
     <string name="detect_privacy_risk">Detect Privacy Risk</string>
     <string name="virus_threat">Virus Threat</string>
     <string name="vulnerability_threat">Vulnerability Threat</string>

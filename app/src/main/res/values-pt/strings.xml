@@ -99,31 +99,31 @@
     <string name="permission_needed">Permissão necessária</string>
 
     <!--Bloqueio de aplicações-->
-    <string name="lockscreen_access_pattern_cell_added">Célula adicionada</string>
-    <string name="lockscreen_access_pattern_start">Desenhar padrão de desbloqueio</string>
-    <string name="lockscreen_access_pattern_detected">O predefinido foi guardado </string>
-    <string name="lockscreen_access_pattern_cleared">O predefinido foi eliminado </string>
-    <string name="lock_recording_intro_header">Definir o padrão de desbloqueio da aplicação</string>
-    <string name="lock_settings_help_how_to_record">Como desenhar um padrão de desbloqueio</string>
-    <string name="lock_recording_incorrect_too_short">Deve ligar pelo menos 4 pontos.</string>
+    <string name="lockrn_cell_added">Célula adicionada</string>
+    <string name="lock_pattern_start">Desenhar padrão de desbloqueio</string>
+    <string name="locktern_detected">O predefinido foi guardado </string>
+    <string name="locks_pattern_cleared">O predefinido foi eliminado </string>
+    <string name="lock_tro_header">Definir o padrão de desbloqueio da aplicação</string>
+    <string name="lock_to_record">Como desenhar um padrão de desbloqueio</string>
+    <string name="lock_too_short">Deve ligar pelo menos 4 pontos.</string>
 
-    <string name="lock_pattern_entered_header">Padrão de registo</string>
-    <string name="lock_need_to_confirm">Desenhe novamente o padrão para confirmar</string>
-    <string name="lock_need_to_unlock_wrong">O predefinido não corresponde. Por favor, tente novamente.</string>
+    <string name="lock_tered_header">Padrão de registo</string>
+    <string name="lock_needconfirm">Desenhe novamente o padrão para confirmar</string>
+    <string name="lock_nlck_wrong">O predefinido não corresponde. Por favor, tente novamente.</string>
 
-    <string name="password_gestrue_tips">Desenhar padrão para desbloquear</string>
-    <string name="password_error_count">O predefinido não corresponde. Por favor, tente novamente.</string>
-    <string name="lock_pattern_confirmed_header">Padrão confirmado</string>
+    <string name="passw_estrue_tips">Desenhar padrão para desbloquear</string>
+    <string name="passw_rror_count">O predefinido não corresponde. Por favor, tente novamente.</string>
+    <string name="lock_ttern_nfird_header">Padrão confirmado</string>
 
-    <string name="password_question_01">Qual é a sua coisa mais memorável?</string>
-    <string name="password_question_02">"Qual é o nome do seu animal de estimação favorito?"</string>
-    <string name="password_question_03">Quem é a sua namorada?</string>
-    <string name="password_question_04">Qual era o seu sonho quando era criança?</string>
-    <string name="password_question_05">Se tem uma paixoneta por alguém do mesmo sexo, quem é ela/ele?</string>
-    <string name="password_question_06">"Qual é o nome do teu professor preferido no secundário?"</string>
-    <string name="password_question_07">Onde gostaria de visitar quando era criança?</string>
-    <string name="password_question_08">Se pudesse viajar no tempo, quando gostaria de regressar?</string>
-    <string name="password_question_09">Quem é o seu namorado?</string>
+    <string name="pass_quion_01">Qual é a sua coisa mais memorável?</string>
+    <string name="pass_quion_02">"Qual é o nome do seu animal de estimação favorito?"</string>
+    <string name="pass_qtion_03">Quem é a sua namorada?</string>
+    <string name="pass_quion_04">Qual era o seu sonho quando era criança?</string>
+    <string name="pass_quion_05">Se tem uma paixoneta por alguém do mesmo sexo, quem é ela/ele?</string>
+    <string name="pass_quion_06">"Qual é o nome do teu professor preferido no secundário?"</string>
+    <string name="pass_qtion_07">Onde gostaria de visitar quando era criança?</string>
+    <string name="pass_qtion_08">Se pudesse viajar no tempo, quando gostaria de regressar?</string>
+    <string name="pass_qtion_09">Quem é o seu namorado?</string>
 
     <string name="security_settings">Definições de segurança</string>
     <string name="sercurity_question">Questão de segurança:</string>
@@ -145,7 +145,7 @@
         <item>Imediatamente </item>
     </string-array>
 
-    <string name="welcome_to_the_app_lock">Bem-vindo ao bloqueio de aplicações</string>
+    <string name="wele_to_te__lock">Bem-vindo ao bloqueio de aplicações</string>
     <string name="reset">Repor</string>
     <string name="search_application">Pesquisar aplicações</string>
     <string name="lock_settings">Bloquear definições</string>

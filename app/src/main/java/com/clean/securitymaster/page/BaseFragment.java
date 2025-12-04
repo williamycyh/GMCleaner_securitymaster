@@ -13,7 +13,6 @@ import androidx.fragment.app.Fragment;
 
 import com.clean.securitymaster.R;
 import com.clean.securitymaster.bill.BillCommon;
-import com.clean.securitymaster.ads.RewardVideoAdManager;
 import com.clean.securitymaster.utils.Config;
 import com.clean.securitymaster.utils.PreferenceUtils;
 import com.clean.securitymaster.utils.Toolbox;
@@ -53,7 +52,7 @@ public class BaseFragment extends Fragment {
                            SwitchCompat sw_automatic_junk, View tools_junk_view,
                            SwitchCompat ad_free_exp, View tools_adfree_view){
 
-        if(BillCommon.isProVersion() || RewardVideoAdManager.getInstance().areAllFeaturesUnlocked() || RewardVideoAdManager.getInstance().areTempNoAd()){
+        if(BillCommon.isProVersion()){
             sw_protection_real_time.setChecked(PreferenceUtils.isProtectionRealTime());
             sw_automatic_junk.setChecked(PreferenceUtils.isJunkAuto());
             ad_free_exp.setChecked(true);
@@ -116,6 +115,5 @@ public class BaseFragment extends Fragment {
         if(getActivity() == null){
             return;
         }
-        RewardVideoAdManager.getInstance().showMainAdPromptDialog(getActivity());
     }
 }

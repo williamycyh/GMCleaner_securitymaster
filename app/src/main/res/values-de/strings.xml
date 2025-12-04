@@ -98,36 +98,36 @@
     <string name="permission_needed">Berechtigung erforderlich</string>
 
     <!--App-Sperre-->
-    <string name="lockscreen_access_pattern_cell_added">Zelle hinzugefügt</string>
-    <string name="lockscreen_access_pattern_start">Entsperrmuster zeichnen</string>
-    <string name="lockscreen_access_pattern_detected">Muster wurde gespeichert </string>
-    <string name="lockscreen_access_pattern_cleared">Muster wurde gelöscht </string>
-    <string name="lock_recording_intro_header">Entsperrmuster der App festlegen</string>
-    <string name="lock_settings_help_how_to_record">So zeichnen Sie ein Entsperrmuster</string>
+    <string name="lockrn_cell_added">Zelle hinzugefügt</string>
+    <string name="lock_pattern_start">Entsperrmuster zeichnen</string>
+    <string name="locktern_detected">Muster wurde gespeichert </string>
+    <string name="locks_pattern_cleared">Muster wurde gelöscht </string>
+    <string name="lock_tro_header">Entsperrmuster der App festlegen</string>
+    <string name="lock_to_record">So zeichnen Sie ein Entsperrmuster</string>
 
-    <string name="lock_recording_incorrect_too_short">Sie sollten mindestens 4 Punkte verbinden.</string>
+    <string name="lock_too_short">Sie sollten mindestens 4 Punkte verbinden.</string>
 
-    <string name="lock_pattern_entered_header">Muster aufzeichnen</string>
+    <string name="lock_tered_header">Muster aufzeichnen</string>
 
-    <string name="lock_need_to_confirm">Zeichnen Sie das Muster zur Bestätigung erneut</string>
+    <string name="lock_needconfirm">Zeichnen Sie das Muster zur Bestätigung erneut</string>
 
-    <string name="lock_need_to_unlock_wrong">Das Muster stimmt nicht überein. Bitte versuchen Sie es erneut.</string>
+    <string name="lock_nlck_wrong">Das Muster stimmt nicht überein. Bitte versuchen Sie es erneut.</string>
 
-    <string name="password_gestrue_tips">Zeichnen Sie ein Muster zum Entsperren</string>
+    <string name="passw_estrue_tips">Zeichnen Sie ein Muster zum Entsperren</string>
 
-    <string name="password_error_count">Das Muster stimmt nicht überein. Bitte versuchen Sie es erneut.</string>
+    <string name="passw_rror_count">Das Muster stimmt nicht überein. Bitte versuchen Sie es erneut.</string>
 
-    <string name="lock_pattern_confirmed_header">Bestätigtes Muster</string>
+    <string name="lock_ttern_nfird_header">Bestätigtes Muster</string>
 
-    <string name="password_question_01">Was ist Ihr denkwürdigstes Erlebnis?</string>
-    <string name="password_question_02">„Wie heißt Ihr Lieblingshaustier?“</string>
-    <string name="password_question_03">Wer ist Ihre Freundin?</string>
-    <string name="password_question_04">Was war Ihr Traum als Kind?</string>
-    <string name="password_question_05">Wenn Sie in jemanden des gleichen Geschlechts verknallt wären, wer wäre sie/er?</string>
-    <string name="password_question_06">„Wie hieß Ihr Lieblingslehrer in der Highschool?“</string>
-    <string name="password_question_07">Wohin würden Sie als Kind gerne reisen?</string>
-    <string name="password_question_08">Wenn Sie in der Zeit zurückreisen könnten, wann würden Sie gerne reisen?</string>
-    <string name="password_question_09">Wer ist dein Freund?</string>
+    <string name="pass_quion_01">Was ist Ihr denkwürdigstes Erlebnis?</string>
+    <string name="pass_quion_02">„Wie heißt Ihr Lieblingshaustier?“</string>
+    <string name="pass_qtion_03">Wer ist Ihre Freundin?</string>
+    <string name="pass_quion_04">Was war Ihr Traum als Kind?</string>
+    <string name="pass_quion_05">Wenn Sie in jemanden des gleichen Geschlechts verknallt wären, wer wäre sie/er?</string>
+    <string name="pass_quion_06">„Wie hieß Ihr Lieblingslehrer in der Highschool?“</string>
+    <string name="pass_qtion_07">Wohin würden Sie als Kind gerne reisen?</string>
+    <string name="pass_qtion_08">Wenn Sie in der Zeit zurückreisen könnten, wann würden Sie gerne reisen?</string>
+    <string name="pass_qtion_09">Wer ist dein Freund?</string>
 
     <string name="security_settings">Sicherheitseinstellungen</string>
     <string name="sercurity_question">Sicherheitsfrage:</string>
@@ -150,7 +150,7 @@
         <item>Sofort </item>
     </string-array>
 
-    <string name="welcome_to_the_app_lock">Willkommen bei der App-Sperre</string>
+    <string name="wele_to_te__lock">Willkommen bei der App-Sperre</string>
     <string name="reset">Zurücksetzen</string>
     <string name="search_application">Apps suchen</string>
     <string name="lock_settings">Einstellungen sperren</string>

@@ -300,9 +300,7 @@ public class MyCommon {
 //        if(isneedshow(activity)){
 //            return true;
 //        }
-        if(RewardVideoAdManager.getInstance().areTempNoAd()){
-            return false;
-        }
+
         if(!isShowByDev(activity) && installInOneDay(activity)){
             return false;
         }

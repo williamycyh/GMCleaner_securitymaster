@@ -135,23 +135,23 @@ public class SecuritySettingActivity extends BaseLockActivity {
     public static int getIdString(int idMenu) {
         switch (idMenu) {
             case R.id.password_question_01:
-                return R.string.password_question_01;
+                return R.string.pass_quion_01;
             case R.id.password_question_02:
-                return R.string.password_question_02;
+                return R.string.pass_quion_02;
             case R.id.password_question_03:
-                return R.string.password_question_03;
+                return R.string.pass_qtion_03;
             case R.id.password_question_04:
-                return R.string.password_question_04;
+                return R.string.pass_quion_04;
             case R.id.password_question_05:
-                return R.string.password_question_05;
+                return R.string.pass_quion_05;
             case R.id.password_question_06:
-                return R.string.password_question_06;
+                return R.string.pass_quion_06;
             case R.id.password_question_07:
-                return R.string.password_question_07;
+                return R.string.pass_qtion_07;
             case R.id.password_question_08:
-                return R.string.password_question_08;
+                return R.string.pass_qtion_08;
             case R.id.password_question_09:
-                return R.string.password_question_09;
+                return R.string.pass_qtion_09;
         }
         return 0;
     }

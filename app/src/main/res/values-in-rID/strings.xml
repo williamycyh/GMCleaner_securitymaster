@@ -100,29 +100,29 @@
     <string name="permission_needed">Diperlukan Izin</string>
 
     <!--App lock-->
-    <string name="lockscreen_access_pattern_cell_added">Sel yang ditambahkan</string>
-    <string name="lockscreen_access_pattern_start">Gambar pola buka kunci</string>
-    <string name="lockscreen_access_pattern_detected">Pola telah disimpan</string>
-    <string name="lockscreen_access_pattern_cleared">Pola telah dihapus</string>
-    <string name="lock_recording_intro_header">Atur pola buka kunci Aplikasi</string>
-    <string name="lock_settings_help_how_to_record">Cara menggambar pola buka kunci</string>
-    <string name="lock_recording_incorrect_too_short">Anda harus menghubungkan setidaknya 4 titik.</string>
+    <string name="lockrn_cell_added">Sel yang ditambahkan</string>
+    <string name="lock_pattern_start">Gambar pola buka kunci</string>
+    <string name="locktern_detected">Pola telah disimpan</string>
+    <string name="locks_pattern_cleared">Pola telah dihapus</string>
+    <string name="lock_tro_header">Atur pola buka kunci Aplikasi</string>
+    <string name="lock_to_record">Cara menggambar pola buka kunci</string>
+    <string name="lock_too_short">Anda harus menghubungkan setidaknya 4 titik.</string>
     
-    <string name="lock_pattern_entered_header">Pola rekaman</string>
-    <string name="lock_need_to_confirm">Gambar polanya lagi untuk mengonfirmasi</string>
-    <string name="lock_need_to_unlock_wrong">Polanya tidak cocok. Silakan coba lagi.</string>
+    <string name="lock_tered_header">Pola rekaman</string>
+    <string name="lock_needconfirm">Gambar polanya lagi untuk mengonfirmasi</string>
+    <string name="lock_nlck_wrong">Polanya tidak cocok. Silakan coba lagi.</string>
     
-    <string name="password_gestrue_tips">Gambar pola untuk membuka kunci</string>
+    <string name="passw_estrue_tips">Gambar pola untuk membuka kunci</string>
 
-    <string name="password_question_01">Apa hal yang paling berkesan bagimu?</string>
-    <string name="password_question_02">"Siapa nama hewan peliharaan favoritmu?"</string>
-    <string name="password_question_03">Siapa pacarmu?</string>
-    <string name="password_question_04">Apa impianmu saat masih kecil?</string>
-    <string name="password_question_05">Jika kamu jatuh cinta pada seseorang yang berjenis kelamin sama, siapa dia?</string>
-    <string name="password_question_06">"Siapa nama guru favoritmu di sekolah menengah?"</string>
-    <string name="password_question_07">Ke mana kamu ingin pergi saat masih kecil?</string>
-    <string name="password_question_08">Jika kamu bisa kembali ke masa lalu, kapan kamu ingin pergi?</string>
-    <string name="password_question_09">Siapa pacarmu?</string>
+    <string name="pass_quion_01">Apa hal yang paling berkesan bagimu?</string>
+    <string name="pass_quion_02">"Siapa nama hewan peliharaan favoritmu?"</string>
+    <string name="pass_qtion_03">Siapa pacarmu?</string>
+    <string name="pass_quion_04">Apa impianmu saat masih kecil?</string>
+    <string name="pass_quion_05">Jika kamu jatuh cinta pada seseorang yang berjenis kelamin sama, siapa dia?</string>
+    <string name="pass_quion_06">"Siapa nama guru favoritmu di sekolah menengah?"</string>
+    <string name="pass_qtion_07">Ke mana kamu ingin pergi saat masih kecil?</string>
+    <string name="pass_qtion_08">Jika kamu bisa kembali ke masa lalu, kapan kamu ingin pergi?</string>
+    <string name="pass_qtion_09">Siapa pacarmu?</string>
 
     <string name="security_settings">Pengaturan Keamanan</string>
     <string name="sercurity_question">Pertanyaan Keamanan:</string>
@@ -145,7 +145,7 @@
         <item>Segera </item>
     </string-array>
 
-    <string name="welcome_to_the_app_lock">Selamat datang di kunci Aplikasi</string>
+    <string name="wele_to_te__lock">Selamat datang di kunci Aplikasi</string>
     <string name="reset">Atur Ulang</string>
     <string name="search_application">Cari Aplikasi</string>
     <string name="lock_settings">Pengaturan Kunci</string>

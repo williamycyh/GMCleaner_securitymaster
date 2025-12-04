@@ -121,7 +121,7 @@
         <item>Immediatamente </item>
     </string-array>
 
-    <string name="welcome_to_the_app_lock">Benvenuti al blocco app</string>
+    <string name="wele_to_te__lock">Benvenuti al blocco app</string>
     <string name="reset">Reimposta</string>
     <string name="search_application">Cerca app</string>
     <string name="lock_settings">Impostazioni di blocco</string>

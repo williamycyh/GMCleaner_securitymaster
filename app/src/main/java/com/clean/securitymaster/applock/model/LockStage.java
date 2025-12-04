@@ -7,19 +7,19 @@ import com.clean.securitymaster.R;
  */
 
 public enum LockStage {
-    Introduction(R.string.lock_recording_intro_header, -1, true),
+    Introduction(R.string.lock_tro_header, -1, true),
 
-    HelpScreen(R.string.lock_settings_help_how_to_record, -1, false),
+    HelpScreen(R.string.lock_to_record, -1, false),
 
-    ChoiceTooShort(R.string.lock_recording_incorrect_too_short, -1, true),
+    ChoiceTooShort(R.string.lock_too_short, -1, true),
 
-    FirstChoiceValid(R.string.lock_pattern_entered_header, -1, false),
+    FirstChoiceValid(R.string.lock_tered_header, -1, false),
 
-    NeedToConfirm(R.string.lock_need_to_confirm, -1, true),
+    NeedToConfirm(R.string.lock_needconfirm, -1, true),
 
-    ConfirmWrong(R.string.lock_need_to_unlock_wrong, -1, true),
+    ConfirmWrong(R.string.lock_nlck_wrong, -1, true),
 
-    ChoiceConfirmed(R.string.lock_pattern_confirmed_header, -1, false);
+    ChoiceConfirmed(R.string.lock_ttern_nfird_header, -1, false);
 
     public final int headerMessage;
     public final int footerMessage;

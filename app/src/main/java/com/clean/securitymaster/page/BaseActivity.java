@@ -29,7 +29,6 @@ import com.clean.securitymaster.applock.services.LockService;
 import com.clean.securitymaster.bill.BillCommon;
 import com.clean.securitymaster.ads.MyCommon;
 import com.clean.securitymaster.ads.NativeCacheHelper;
-import com.clean.securitymaster.ads.RewardVideoAdManager;
 import com.clean.securitymaster.dialog.dialog.DialogAskPermission;
 import com.clean.securitymaster.page.security.AntivirusActivity;
 import com.clean.securitymaster.page.appManager.AppManagerActivity;
@@ -146,21 +145,8 @@ public class BaseActivity extends AppCompatActivity {
                 try {
                     checkdrawPermission(() -> {
                         askPermissionUsageSetting(() -> {
-                            if(!BillCommon.isProVersion()
-                                && MyCommon.isLockFunction()
-//                                && !SpUtil.getInstance().getBoolean(AppConstants.LOCK_STATE)
-                                && !RewardVideoAdManager.getInstance().areAllFeaturesUnlocked()
-                                && RewardVideoAdManager.getInstance().isReady()){
-                                RewardVideoAdManager.getInstance().tryAccessPremiumFeature(this, new RewardVideoAdManager.AdUnlockListener() {
-                                    @Override
-                                    public void onFunctionUnlocked(int type) {
-                                        startActivity(new Intent(BaseActivity.this, SplashLockActivity.class));
-                                    }
-                                    @Override
-                                    public void onAdFailedToLoad() {
-                                        startActivity(new Intent(BaseActivity.this, SplashLockActivity.class));
-                                    }
-                                });
+                            if(!BillCommon.isProVersion()){
+                                startActivity(new Intent(this, SplashLockActivity.class));
                             } else {
                                 startActivity(new Intent(this, SplashLockActivity.class));
                             }

@@ -433,28 +433,28 @@ public class LockPatternView extends View {
         if (mOnPatternListener != null) {
             mOnPatternListener.onPatternCellAdded(mPattern);
         }
-        sendAccessEvent(R.string.lockscreen_access_pattern_cell_added);
+        sendAccessEvent(R.string.lockrn_cell_added);
     }
 
     private void notifyPatternStarted() {
         if (mOnPatternListener != null) {
             mOnPatternListener.onPatternStart();
         }
-        sendAccessEvent(R.string.lockscreen_access_pattern_start);
+        sendAccessEvent(R.string.lock_pattern_start);
     }
 
     private void notifyPatternDetected() {
         if (mOnPatternListener != null) {
             mOnPatternListener.onPatternDetected(mPattern);
         }
-        sendAccessEvent(R.string.lockscreen_access_pattern_detected);
+        sendAccessEvent(R.string.locktern_detected);
     }
 
     private void notifyPatternCleared() {
         if (mOnPatternListener != null) {
             mOnPatternListener.onPatternCleared();
         }
-        sendAccessEvent(R.string.lockscreen_access_pattern_cleared);
+        sendAccessEvent(R.string.locks_pattern_cleared);
     }
 
     /**

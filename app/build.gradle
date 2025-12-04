@@ -104,6 +104,7 @@ dependencies {
     /*https://github.com/JakeWharton/butterknife*/
     implementation 'com.jakewharton:butterknife:10.0.0'
     implementation 'com.google.firebase:firebase-config:21.5.0'
+    implementation 'androidx.lifecycle:lifecycle-process:2.10.0'
     annotationProcessor 'com.jakewharton:butterknife-compiler:10.1.0'
 
     /*https://github.com/intuit/sdp*/
@@ -151,9 +152,8 @@ dependencies {
 //    implementation 'com.applovin.mediation:mintegral-adapter:16.9.91.0'
 //    implementation 'com.applovin.mediation:facebook-adapter:6.20.0.0'
 //    implementation 'com.applovin.mediation:unityads-adapter:4.16.1.0'
-//    implementation 'com.applovin.mediation:google-adapter:24.5.0.0'
+    implementation 'com.applovin.mediation:google-adapter:24.5.0.0'
 //    implementation 'com.applovin.mediation:vungle-adapter:7.5.1.0'
-//
 //    implementation 'com.applovin.mediation:bigoads-adapter:5.5.1.2'
 //    implementation 'com.applovin.mediation:ironsource-adapter:8.11.0.0.0'
 //    implementation 'com.facebook.android:facebook-android-sdk:[8,9)'

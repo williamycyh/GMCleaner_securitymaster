@@ -100,31 +100,31 @@
     <string name="permission_needed">권한 필요</string>
 
     <!--앱 잠금-->
-    <string name="lockscreen_access_pattern_cell_added">셀 추가됨</string>
-    <string name="lockscreen_access_pattern_start">잠금 해제 패턴 그리기</string>
-    <string name="lockscreen_access_pattern_detected">패턴이 저장되었습니다.</string>
-    <string name="lockscreen_access_pattern_cleared">패턴이 삭제되었습니다.</string>
-    <string name="lock_recording_intro_header">앱 잠금 해제 패턴 설정</string>
-    <string name="lock_settings_help_how_to_record">잠금 해제 패턴 그리는 방법</string>
-    <string name="lock_recording_incorrect_too_short">최소 4개의 점을 연결해야 합니다.</string>
+    <string name="lockrn_cell_added">셀 추가됨</string>
+    <string name="lock_pattern_start">잠금 해제 패턴 그리기</string>
+    <string name="locktern_detected">패턴이 저장되었습니다.</string>
+    <string name="locks_pattern_cleared">패턴이 삭제되었습니다.</string>
+    <string name="lock_tro_header">앱 잠금 해제 패턴 설정</string>
+    <string name="lock_to_record">잠금 해제 패턴 그리는 방법</string>
+    <string name="lock_too_short">최소 4개의 점을 연결해야 합니다.</string>
 
-    <string name="lock_pattern_entered_header">패턴 기록</string>
-    <string name="lock_need_to_confirm">확인을 위해 패턴을 다시 그립니다.</string>
-    <string name="lock_need_to_unlock_wrong">패턴이 일치하지 않습니다. 다시 시도해 주세요.</string>
+    <string name="lock_tered_header">패턴 기록</string>
+    <string name="lock_needconfirm">확인을 위해 패턴을 다시 그립니다.</string>
+    <string name="lock_nlck_wrong">패턴이 일치하지 않습니다. 다시 시도해 주세요.</string>
 
-    <string name="password_gestrue_tips">잠금 해제 패턴을 그립니다.</string>
-    <string name="password_error_count">패턴이 일치하지 않습니다. 다시 시도해 주세요.</string>
-    <string name="lock_pattern_confirmed_header">패턴 확인됨</string>
+    <string name="passw_estrue_tips">잠금 해제 패턴을 그립니다.</string>
+    <string name="passw_rror_count">패턴이 일치하지 않습니다. 다시 시도해 주세요.</string>
+    <string name="lock_ttern_nfird_header">패턴 확인됨</string>
 
-    <string name="password_question_01">가장 기억에 남는 것은 무엇인가요?</string>
-    <string name="password_question_02">"가장 좋아하는 반려동물의 이름은 무엇인가요?"</string>
-    <string name="password_question_03">여자친구는 누구인가요?</string>
-    <string name="password_question_04">어렸을 때 꿈은 무엇이었나요?</string>
-    <string name="password_question_05">같은 성별의 누군가를 좋아했다면, 누구인가요?</string>
-    <string name="password_question_06">"고등학교 때 가장 좋아했던 선생님의 이름은 무엇인가요?"</string>
-    <string name="password_question_07">어렸을 때 어디를 방문하고 싶었나요?</string>
-    <string name="password_question_08">시간 여행을 할 수 있다면, 어디로 가고 싶으신가요?</string>
-    <string name="password_question_09">남자친구는 누구인가요?</string>
+    <string name="pass_quion_01">가장 기억에 남는 것은 무엇인가요?</string>
+    <string name="pass_quion_02">"가장 좋아하는 반려동물의 이름은 무엇인가요?"</string>
+    <string name="pass_qtion_03">여자친구는 누구인가요?</string>
+    <string name="pass_quion_04">어렸을 때 꿈은 무엇이었나요?</string>
+    <string name="pass_quion_05">같은 성별의 누군가를 좋아했다면, 누구인가요?</string>
+    <string name="pass_quion_06">"고등학교 때 가장 좋아했던 선생님의 이름은 무엇인가요?"</string>
+    <string name="pass_qtion_07">어렸을 때 어디를 방문하고 싶었나요?</string>
+    <string name="pass_qtion_08">시간 여행을 할 수 있다면, 어디로 가고 싶으신가요?</string>
+    <string name="pass_qtion_09">남자친구는 누구인가요?</string>
 
     <string name="security_settings">보안 설정</string>
     <string name="sercurity_question">보안 질문:</string>
@@ -147,7 +147,7 @@
         <item>즉시</item>
     </string-array>
 
-    <string name="welcome_to_the_app_lock">앱 잠금에 오신 것을 환영합니다</string>
+    <string name="wele_to_te__lock">앱 잠금에 오신 것을 환영합니다</string>
     <string name="reset">재설정</string>
     <string name="search_application">앱 검색</string>
     <string name="lock_settings">잠금 설정</string>
@@ -161,7 +161,7 @@
     <string name="intruder_selfie">Intruder 셀카</string>
     <string name="vibrate">진동</string>
     <string name="app_runing_background">앱이 백그라운드에서 실행 중입니다.</string>
-    <string name="app_runing_background_protected">기기가 보호되었습니다.</string>
+    <string name="app_ruround_protected">기기가 보호되었습니다.</string>
     <string name="app_background_task">이 앱의 백그라운드 작업</string>
     <string name="create_password">비밀번호 생성</string>
     <string name="create_pattern_lock">패턴 잠금 생성</string>

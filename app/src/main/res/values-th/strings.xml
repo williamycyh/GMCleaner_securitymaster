@@ -102,31 +102,31 @@
     <string name="permission_needed">ต้องการสิทธิ์</string>
 
     <!--App lock-->
-    <string name="lockscreen_access_pattern_cell_added">เพิ่มจุด</string>
-    <string name="lockscreen_access_pattern_start">วาดรูปแบบเพื่อปลดล็อก</string>
-    <string name="lockscreen_access_pattern_detected">รูปแบบถูกบันทึกแล้ว</string>
-    <string name="lockscreen_access_pattern_cleared">รูปแบบถูกลบแล้ว</string>
-    <string name="lock_recording_intro_header">ตั้งค่ารูปแบบปลดล็อกแอป</string>
-    <string name="lock_settings_help_how_to_record">วิธีวาดรูปแบบปลดล็อก</string>
-    <string name="lock_recording_incorrect_too_short">คุณควรเชื่อมต่ออย่างน้อย 4 จุด</string>
+    <string name="lockrn_cell_added">เพิ่มจุด</string>
+    <string name="lock_pattern_start">วาดรูปแบบเพื่อปลดล็อก</string>
+    <string name="locktern_detected">รูปแบบถูกบันทึกแล้ว</string>
+    <string name="locks_pattern_cleared">รูปแบบถูกลบแล้ว</string>
+    <string name="lock_tro_header">ตั้งค่ารูปแบบปลดล็อกแอป</string>
+    <string name="lock_to_record">วิธีวาดรูปแบบปลดล็อก</string>
+    <string name="lock_too_short">คุณควรเชื่อมต่ออย่างน้อย 4 จุด</string>
 
-    <string name="lock_pattern_entered_header">บันทึกรูปแบบ</string>
-    <string name="lock_need_to_confirm">วาดรูปแบบอีกครั้งเพื่อยืนยัน</string>
-    <string name="lock_need_to_unlock_wrong">รูปแบบไม่ตรงกัน กรุณาลองอีกครั้ง</string>
+    <string name="lock_tered_header">บันทึกรูปแบบ</string>
+    <string name="lock_needconfirm">วาดรูปแบบอีกครั้งเพื่อยืนยัน</string>
+    <string name="lock_nlck_wrong">รูปแบบไม่ตรงกัน กรุณาลองอีกครั้ง</string>
 
-    <string name="password_gestrue_tips">วาดรูปแบบเพื่อปลดล็อก</string>
-    <string name="password_error_count">รูปแบบไม่ตรงกัน กรุณาลองอีกครั้ง</string>
-    <string name="lock_pattern_confirmed_header">ยืนยันรูปแบบ</string>
+    <string name="passw_estrue_tips">วาดรูปแบบเพื่อปลดล็อก</string>
+    <string name="passw_rror_count">รูปแบบไม่ตรงกัน กรุณาลองอีกครั้ง</string>
+    <string name="lock_ttern_nfird_header">ยืนยันรูปแบบ</string>
 
-    <string name="password_question_01">สิ่งที่คุณจำได้ดีที่สุดคืออะไร?</string>
-    <string name="password_question_02">"ชื่อสัตว์เลี้ยงที่คุณชื่นชอบคืออะไร?"</string>
-    <string name="password_question_03">ใครคือแฟนของคุณ?</string>
-    <string name="password_question_04">ความฝันในวัยเด็กของคุณคืออะไร?</string>
-    <string name="password_question_05">ถ้าคุณชอบใครสักคนเพศเดียวกัน เขาหรือเธอคือใคร?</string>
-    <string name="password_question_06">"ชื่อครูที่คุณชอบในโรงเรียนมัธยมคืออะไร?"</string>
-    <string name="password_question_07">สถานที่ที่คุณอยากไปในวัยเด็กคือที่ไหน?</string>
-    <string name="password_question_08">ถ้าคุณย้อนเวลากลับไปได้ คุณอยากไปเมื่อไหร่?</string>
-    <string name="password_question_09">ใครคือแฟนหนุ่มของคุณ?</string>
+    <string name="pass_quion_01">สิ่งที่คุณจำได้ดีที่สุดคืออะไร?</string>
+    <string name="pass_quion_02">"ชื่อสัตว์เลี้ยงที่คุณชื่นชอบคืออะไร?"</string>
+    <string name="pass_qtion_03">ใครคือแฟนของคุณ?</string>
+    <string name="pass_quion_04">ความฝันในวัยเด็กของคุณคืออะไร?</string>
+    <string name="pass_quion_05">ถ้าคุณชอบใครสักคนเพศเดียวกัน เขาหรือเธอคือใคร?</string>
+    <string name="pass_quion_06">"ชื่อครูที่คุณชอบในโรงเรียนมัธยมคืออะไร?"</string>
+    <string name="pass_qtion_07">สถานที่ที่คุณอยากไปในวัยเด็กคือที่ไหน?</string>
+    <string name="pass_qtion_08">ถ้าคุณย้อนเวลากลับไปได้ คุณอยากไปเมื่อไหร่?</string>
+    <string name="pass_qtion_09">ใครคือแฟนหนุ่มของคุณ?</string>
 
     <string name="security_settings">การตั้งค่าความปลอดภัย</string>
     <string name="sercurity_question">คำถามเพื่อความปลอดภัย:</string>
@@ -150,7 +150,7 @@
         <item>ทันที</item>
     </string-array>
 
-    <string name="welcome_to_the_app_lock">ยินดีต้อนรับสู่การล็อกแอป</string>
+    <string name="wele_to_te__lock">ยินดีต้อนรับสู่การล็อกแอป</string>
     <string name="reset">รีเซ็ต</string>
     <string name="search_application">ค้นหาแอป</string>
     <string name="lock_settings">การตั้งค่าการล็อก</string>
@@ -164,7 +164,7 @@
     <string name="intruder_selfie">ถ่ายภาพแอบถ่ายผู้บุกรุก</string>
     <string name="vibrate">สั่น</string>
     <string name="app_runing_background">แอปทำงานเบื้องหลัง</string>
-    <string name="app_runing_background_protected">อุปกรณ์ของคุณได้รับการปกป้อง</string>
+    <string name="app_ruround_protected">อุปกรณ์ของคุณได้รับการปกป้อง</string>
     <string name="app_background_task">งานเบื้องหลังของแอปนี้</string>
     <string name="create_password">สร้างรหัสผ่าน</string>
     <string name="create_pattern_lock">สร้างรูปแบบล็อก</string>

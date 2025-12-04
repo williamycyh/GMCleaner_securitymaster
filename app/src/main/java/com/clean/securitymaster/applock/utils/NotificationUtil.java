@@ -45,7 +45,7 @@ public class NotificationUtil {
         mBuilder.setSmallIcon(android.R.color.transparent);
         mBuilder.setChannelId(NOTIFICATION_CHANNEL_ID);
         mBuilder
-                .setContentText(mContext.getString(R.string.app_runing_background_protected))
+                .setContentText(mContext.getString(R.string.app_ruround_protected))
                 .setAutoCancel(false)
                 .setSmallIcon(R.drawable.logo_small)
                 .setContentIntent(resultPendingIntent);
