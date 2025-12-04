@@ -11,11 +11,11 @@ import android.os.AsyncTask;
 import android.os.Build;
 import android.text.TextUtils;
 
-import com.clean.securitymaster.database.DataHelper;
-import com.clean.securitymaster.database.FSEnvi;
+import com.clean.securitymaster.db.DataHelper;
+import com.clean.securitymaster.db.FSEnvi;
 import com.clean.securitymaster.model.TaskInfo;
-import com.clean.securitymaster.page.devicesafe.SecurityCheckUtil;
-import com.clean.securitymaster.page.devicesafe.SecurityStatus;
+import com.clean.securitymaster.page.mysafe.SecurityCheckUtil;
+import com.clean.securitymaster.page.mysafe.SecurityStatus;
 import com.clean.securitymaster.utils.Config;
 import com.clean.securitymaster.utils.PreferenceUtils;
 

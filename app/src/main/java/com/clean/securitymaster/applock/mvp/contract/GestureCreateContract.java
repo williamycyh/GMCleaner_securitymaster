@@ -3,7 +3,7 @@ package com.clean.securitymaster.applock.mvp.contract;
 import com.clean.securitymaster.applock.base.BasePresenter;
 import com.clean.securitymaster.applock.base.BaseView;
 import com.clean.securitymaster.applock.model.LockStage;
-import com.clean.securitymaster.applock.widget.LockPatternView;
+import com.clean.securitymaster.applock.ui.LockPatternView;
 
 import java.util.List;
 

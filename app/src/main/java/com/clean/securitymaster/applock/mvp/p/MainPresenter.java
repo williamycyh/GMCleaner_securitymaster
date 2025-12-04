@@ -8,7 +8,7 @@ import android.os.AsyncTask;
 import androidx.annotation.NonNull;
 
 import com.clean.securitymaster.applock.base.AppConstants;
-import com.clean.securitymaster.applock.db.CommLockInfoManager;
+import com.clean.securitymaster.applock.lockManager.CommLockInfoManager;
 import com.clean.securitymaster.applock.model.CommLockInfo;
 import com.clean.securitymaster.applock.mvp.contract.MainContract;
 import com.clean.securitymaster.applock.utils.SpUtil;

@@ -22,7 +22,7 @@ import android.os.FileObserver;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
-import com.clean.securitymaster.applock.widget.LockPatternView;
+import com.clean.securitymaster.applock.ui.LockPatternView;
 
 import java.io.File;
 import java.io.FileNotFoundException;

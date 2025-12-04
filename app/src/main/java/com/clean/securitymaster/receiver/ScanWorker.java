@@ -13,7 +13,7 @@ import androidx.work.WorkerParameters;
 
 import com.clean.securitymaster.applock.base.AppConstants;
 import com.clean.securitymaster.applock.utils.SpUtil;
-import com.clean.securitymaster.page.junkfile.MyCleanTask;
+import com.clean.securitymaster.page.clean.MyCleanTask;
 import com.clean.securitymaster.service.NotificationUtil;
 import com.clean.securitymaster.utils.NotificationCountUtils;
 import com.clean.securitymaster.utils.PreferenceUtils;

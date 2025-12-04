@@ -14,8 +14,8 @@ import com.clean.securitymaster.applock.mvp.contract.GestureCreateContract;
 import com.clean.securitymaster.applock.mvp.p.GestureCreatePresenter;
 import com.clean.securitymaster.applock.utils.LockPatternUtils;
 import com.clean.securitymaster.applock.utils.ToastUtil;
-import com.clean.securitymaster.applock.widget.LockPatternView;
-import com.clean.securitymaster.applock.widget.LockPatternViewPattern;
+import com.clean.securitymaster.applock.ui.LockPatternView;
+import com.clean.securitymaster.applock.ui.LockPatternViewPattern;
 
 import java.util.List;
 

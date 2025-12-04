@@ -21,8 +21,8 @@ import com.clean.securitymaster.applock.services.BackgroundManager;
 import com.clean.securitymaster.applock.services.LockService;
 import com.clean.securitymaster.applock.utils.LockPatternUtils;
 import com.clean.securitymaster.applock.utils.SpUtil;
-import com.clean.securitymaster.applock.widget.LockPatternView;
-import com.clean.securitymaster.applock.widget.LockPatternViewPattern;
+import com.clean.securitymaster.applock.ui.LockPatternView;
+import com.clean.securitymaster.applock.ui.LockPatternViewPattern;
 import com.clean.securitymaster.page.main.MainActivity;
 
 import java.util.List;

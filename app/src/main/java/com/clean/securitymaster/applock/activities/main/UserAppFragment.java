@@ -10,7 +10,7 @@ import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.clean.securitymaster.R;
-import com.clean.securitymaster.applock.adapters.MainAdapter;
+import com.clean.securitymaster.applock.activities.MainAdapter;
 import com.clean.securitymaster.applock.base.BaseFragment;
 import com.clean.securitymaster.applock.model.CommLockInfo;
 

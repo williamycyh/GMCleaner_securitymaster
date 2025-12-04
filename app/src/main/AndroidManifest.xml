@@ -95,12 +95,12 @@
             android:name="org.apache.http.legacy"
             android:required="false" />
 
-        <meta-data
-            android:name="com.google.android.gms.ads.APPLICATION_ID"
-            android:value="ca-app-pub-3868788879376299~1441327763"/>
+<!--        <meta-data-->
+<!--            android:name="com.google.android.gms.ads.APPLICATION_ID"-->
+<!--            android:value="c"/>-->
 
         <activity
-            android:name="com.clean.securitymaster.page.splash.SplashActivity"
+            android:name="com.clean.securitymaster.page.SplashActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -120,26 +120,26 @@
         <activity android:name="com.clean.securitymaster.page.setting.SettingActivity" />
         <activity android:name="com.clean.securitymaster.page.setting.LicenseActivity" />
 
-        <activity android:name="com.clean.securitymaster.page.result.ResultAcitvity" />
-        <activity android:name="com.clean.securitymaster.page.guildPermission.GuildPermissionActivity" />
-        <activity android:name="com.clean.securitymaster.page.junkfile.JunkFileActivity" />
-        <activity android:name="com.clean.securitymaster.page.listAppSelect.AppSelectActivity" />
+        <activity android:name="com.clean.securitymaster.page.ResultAcitvity" />
+        <activity android:name="com.clean.securitymaster.page.GuildPermissionActivity" />
+        <activity android:name="com.clean.securitymaster.page.clean.JunkFileActivity" />
+        <activity android:name="com.clean.securitymaster.page.AppSelectActivity" />
 <!--        <activity android:name="com.clean.securitymaster.screen.gameboost.GameBoostActivity" />-->
         <activity android:name="com.clean.securitymaster.page.appManager.AppManagerActivity" />
 <!--        <activity android:name="com.clean.securitymaster.screen.smartCharger.SmartChargerBoostActivity" />-->
 <!--        <activity android:name="com.clean.securitymaster.screen.smartCharger.SmartChargerActivity" />-->
-        <activity android:name="com.clean.securitymaster.page.cleanNotification.NotificationCleanSettingActivity" />
-        <activity android:name="com.clean.securitymaster.page.cleanNotification.NotificationCleanActivity" />
-        <activity android:name="com.clean.securitymaster.page.cleanNotification.NotificationCleanGuildActivity" />
-        <activity android:name="com.clean.securitymaster.page.antivirus.AntivirusActivity" />
+        <activity android:name="com.clean.securitymaster.page.notification.NotificationCleanSettingActivity" />
+        <activity android:name="com.clean.securitymaster.page.notification.NotificationCleanActivity" />
+        <activity android:name="com.clean.securitymaster.page.notification.NotificationCleanGuildActivity" />
+        <activity android:name="com.clean.securitymaster.page.security.AntivirusActivity" />
         <activity android:name="com.clean.securitymaster.page.ExitActivity" />
-        <activity android:name="com.clean.securitymaster.page.antivirus.ScanAppInstallActivity" />
-        <activity android:name="com.clean.securitymaster.page.antivirus.ScanAppInstallActivityWithAd" />
-        <activity android:name="com.clean.securitymaster.page.antivirus.ScanAppUninstallActivity" />
-        <activity android:name="com.clean.securitymaster.page.antivirus.ScanAppUninstallActivityWithAd" />
-        <activity android:name="com.clean.securitymaster.page.notDissturb.NotDissturbActivity" />
+        <activity android:name="com.clean.securitymaster.page.security.ScanAppInstallActivity" />
+        <activity android:name="com.clean.securitymaster.page.security.ScanAppInstallActivityWithAd" />
+        <activity android:name="com.clean.securitymaster.page.security.ScanAppUninstallActivity" />
+        <activity android:name="com.clean.securitymaster.page.security.ScanAppUninstallActivityWithAd" />
+        <activity android:name="com.clean.securitymaster.page.NotDissturbActivity" />
 
-        <activity android:name="com.clean.securitymaster.page.wifi.WifiSafeActivity" />
+        <activity android:name="com.clean.securitymaster.page.WifiSafeActivity" />
 
 
 <!--        <service

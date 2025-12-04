@@ -26,7 +26,7 @@ import com.clean.securitymaster.applock.services.BackgroundManager;
 import com.clean.securitymaster.applock.services.LockService;
 import com.clean.securitymaster.applock.utils.SpUtil;
 import com.clean.securitymaster.applock.utils.ToastUtil;
-import com.clean.securitymaster.applock.widget.SelectLockTimeDialog;
+import com.clean.securitymaster.applock.ui.SelectLockTimeDialog;
 
 
 /**

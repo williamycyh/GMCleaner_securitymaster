@@ -13,9 +13,9 @@ import androidx.lifecycle.OnLifecycleEvent;
 import androidx.lifecycle.ProcessLifecycleOwner;
 
 import com.clean.securitymaster.SecurityMasterApp;
-import com.clean.securitymaster.page.guildPermission.GuildPermissionActivity;
+import com.clean.securitymaster.page.GuildPermissionActivity;
 import com.clean.securitymaster.page.main.MainActivity;
-import com.clean.securitymaster.page.splash.SplashActivity;
+import com.clean.securitymaster.page.SplashActivity;
 //import com.applovin.mediation.ads.MaxAppOpenAd;
 
 import java.util.Arrays;

@@ -26,14 +26,14 @@ import com.clean.securitymaster.R;
 import com.clean.securitymaster.applock.activities.main.MainLockActivity;
 import com.clean.securitymaster.applock.activities.setting.SecuritySettingActivity;
 import com.clean.securitymaster.applock.base.AppConstants;
-import com.clean.securitymaster.applock.db.CommLockInfoManager;
+import com.clean.securitymaster.applock.lockManager.CommLockInfoManager;
 import com.clean.securitymaster.applock.services.LockService;
 import com.clean.securitymaster.applock.utils.LockPatternUtils;
 import com.clean.securitymaster.applock.utils.LockUtil;
 import com.clean.securitymaster.applock.utils.SpUtil;
-import com.clean.securitymaster.applock.widget.LockPatternView;
-import com.clean.securitymaster.applock.widget.LockPatternViewPattern;
-import com.clean.securitymaster.applock.widget.UnLockMenuPopWindow;
+import com.clean.securitymaster.applock.ui.LockPatternView;
+import com.clean.securitymaster.applock.ui.LockPatternViewPattern;
+import com.clean.securitymaster.applock.ui.UnLockMenuPopWindow;
 
 import java.util.List;
 

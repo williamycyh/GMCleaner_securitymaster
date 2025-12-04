@@ -22,7 +22,7 @@ import com.clean.securitymaster.applock.services.BackgroundManager;
 //import com.clean.securitymaster.lock.services.AppLockerService;
 import com.clean.securitymaster.page.main.MainActivity;
 import com.clean.securitymaster.dialog.dialog.DialogAskPermission;
-import com.clean.securitymaster.page.guildPermission.GuildPermissionActivity;
+import com.clean.securitymaster.page.GuildPermissionActivity;
 import com.clean.securitymaster.applock.activities.lock.GestureSelfUnlockLockActivity;
 import com.clean.securitymaster.applock.activities.pwd.CreatePwdLockActivity;
 import com.clean.securitymaster.applock.base.AppConstants;

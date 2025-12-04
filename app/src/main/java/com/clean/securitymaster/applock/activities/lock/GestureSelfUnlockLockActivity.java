@@ -13,11 +13,11 @@ import com.clean.securitymaster.applock.activities.setting.LockSettingLockActivi
 import com.clean.securitymaster.applock.activities.setting.SecuritySettingActivity;
 import com.clean.securitymaster.applock.base.AppConstants;
 import com.clean.securitymaster.applock.base.BaseLockActivity;
-import com.clean.securitymaster.applock.db.CommLockInfoManager;
+import com.clean.securitymaster.applock.lockManager.CommLockInfoManager;
 import com.clean.securitymaster.applock.utils.LockPatternUtils;
 import com.clean.securitymaster.applock.utils.SpUtil;
-import com.clean.securitymaster.applock.widget.LockPatternView;
-import com.clean.securitymaster.applock.widget.LockPatternViewPattern;
+import com.clean.securitymaster.applock.ui.LockPatternView;
+import com.clean.securitymaster.applock.ui.LockPatternViewPattern;
 import com.clean.securitymaster.page.main.MainActivity;
 
 import java.util.List;

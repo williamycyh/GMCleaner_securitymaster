@@ -9,7 +9,7 @@ import com.clean.securitymaster.R;
 import com.clean.securitymaster.applock.model.LockStage;
 import com.clean.securitymaster.applock.mvp.contract.GestureCreateContract;
 import com.clean.securitymaster.applock.utils.LockPatternUtils;
-import com.clean.securitymaster.applock.widget.LockPatternView;
+import com.clean.securitymaster.applock.ui.LockPatternView;
 
 import java.util.ArrayList;
 import java.util.List;

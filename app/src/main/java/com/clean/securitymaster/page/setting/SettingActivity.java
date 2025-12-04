@@ -22,7 +22,7 @@ import com.clean.securitymaster.R;
 import com.clean.securitymaster.applock.services.BackgroundManager;
 import com.clean.securitymaster.applock.services.LockService;
 import com.clean.securitymaster.page.BaseActivity;
-import com.clean.securitymaster.page.notDissturb.NotDissturbActivity;
+import com.clean.securitymaster.page.NotDissturbActivity;
 //import com.clean.securitymaster.service.ServiceManager;
 import com.clean.securitymaster.utils.AlarmUtils;
 import com.clean.securitymaster.utils.PreferenceUtils;

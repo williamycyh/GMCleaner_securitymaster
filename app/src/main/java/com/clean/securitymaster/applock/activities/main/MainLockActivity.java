@@ -27,7 +27,7 @@ import com.clean.securitymaster.applock.mvp.contract.LockMainContract;
 import com.clean.securitymaster.applock.mvp.p.LockMainPresenter;
 import com.clean.securitymaster.applock.services.BackgroundManager;
 import com.clean.securitymaster.applock.services.LockService;
-import com.clean.securitymaster.applock.widget.DialogSearch;
+import com.clean.securitymaster.applock.ui.DialogSearch;
 import com.clean.securitymaster.page.main.MainActivity;
 import com.clean.securitymaster.utils.Toolbox;
 import com.google.android.material.tabs.TabLayout;

@@ -35,7 +35,7 @@
         android:paddingRight="20dp"
         app:srcCompat="@drawable/ic_more_vert_white_24dp" />
 
-    <com.clean.securitymaster.applock.widget.LockPatternView
+    <com.clean.securitymaster.applock.ui.LockPatternView
         android:id="@+id/unlock_lock_view"
         android:layout_width="280.0dip"
         android:layout_height="280.0dip"
