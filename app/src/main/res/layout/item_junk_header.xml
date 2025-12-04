@@ -43,6 +43,6 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginStart="@dimen/_5sdp"
-        android:button="@drawable/bg_checkbox" />
+        android:button="@drawable/m_bg_checkbox" />
 
 </LinearLayout>

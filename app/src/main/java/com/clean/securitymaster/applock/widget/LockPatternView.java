@@ -60,7 +60,7 @@ public class LockPatternView extends View {
     public int line_color_right = 0xff97C7F2; 
     public int line_color_wrong = 0x66fe5479;
 
-    private int res_gesture_pattern_item_bg = R.drawable.gesture_pattern_item_bg;
+    private int res_gesture_pattern_item_bg = R.drawable.m_gesture_pattern_item_bg;
     private int res_gesture_pattern_selected = R.drawable.gesture_pattern_selected;
     private int res_gesture_pattern_selected_wrong = R.drawable.gesture_pattern_selected_wrong;
 

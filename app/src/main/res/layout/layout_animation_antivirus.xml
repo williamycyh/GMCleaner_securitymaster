@@ -12,7 +12,7 @@
         android:layout_height="match_parent"
         android:alpha="0.0"
         android:id="@+id/ll_dangerous"
-        android:background="@drawable/bg_dangerous_oranger" />
+        android:background="@drawable/m_bg_dangerous_oranger" />
 
     <FrameLayout
         android:layout_width="match_parent"

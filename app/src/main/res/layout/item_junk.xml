@@ -28,7 +28,7 @@
             android:layout_centerInParent="true"
             android:contentDescription="@string/app_name"
             android:padding="@dimen/_7sdp"
-            android:background="@drawable/bg_icon_file"
+            android:background="@drawable/m_bg_icon_file"
             android:src="@drawable/ic_description_white_24dp"
             android:tint="@color/white" />
 
@@ -68,6 +68,6 @@
         android:layout_marginEnd="@dimen/_5sdp"
         android:id="@+id/ckItem"
         android:layout_width="wrap_content"
-        android:button="@drawable/bg_checkbox"
+        android:button="@drawable/m_bg_checkbox"
         android:layout_height="wrap_content" />
 </LinearLayout>

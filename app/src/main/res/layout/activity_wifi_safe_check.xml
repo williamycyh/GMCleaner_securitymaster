@@ -124,7 +124,7 @@
                         android:id="@+id/viewLoading"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:background="@drawable/bg_main_card"
+                        android:background="@drawable/m_bg_main_card"
                         android:orientation="vertical"
                         android:padding="10dp">
 
@@ -140,7 +140,7 @@
                             <FrameLayout
                                 android:layout_width="40dp"
                                 android:layout_height="40dp"
-                                android:background="@drawable/bg_icon_orange"
+                                android:background="@drawable/m_bg_icon_orange"
                                 android:gravity="center">
 
                                 <ImageView
@@ -198,7 +198,7 @@
                             <FrameLayout
                                 android:layout_width="40dp"
                                 android:layout_height="40dp"
-                                android:background="@drawable/bg_icon_yellow"
+                                android:background="@drawable/m_bg_icon_yellow"
                                 android:gravity="center">
 
                                 <ImageView
@@ -255,7 +255,7 @@
                             <FrameLayout
                                 android:layout_width="40dp"
                                 android:layout_height="40dp"
-                                android:background="@drawable/bg_icon_orange"
+                                android:background="@drawable/m_bg_icon_orange"
                                 android:gravity="center">
 
                                 <ImageView
@@ -312,7 +312,7 @@
                             <FrameLayout
                                 android:layout_width="40dp"
                                 android:layout_height="40dp"
-                                android:background="@drawable/bg_icon_red"
+                                android:background="@drawable/m_bg_icon_red"
                                 android:gravity="center">
 
                                 <ImageView

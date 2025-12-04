@@ -145,7 +145,7 @@
                             android:id="@+id/imgFileApk"
                             android:layout_width="45dp"
                             android:layout_height="45dp"
-                            android:background="@drawable/bg_icon_file"
+                            android:background="@drawable/m_bg_icon_file"
                             android:contentDescription="@string/app_name"
                             android:padding="10dp"
                             android:src="@drawable/ic_apps_white_24dp"
@@ -178,7 +178,7 @@
                         <ImageView
                             android:layout_width="45dp"
                             android:layout_height="45dp"
-                            android:background="@drawable/bg_icon_file"
+                            android:background="@drawable/m_bg_icon_file"
                             android:contentDescription="@string/app_name"
                             android:padding="10dp"
                             android:src="@drawable/ic_storage_white_24dp"
@@ -211,7 +211,7 @@
                         <ImageView
                             android:layout_width="45dp"
                             android:layout_height="45dp"
-                            android:background="@drawable/bg_icon_file"
+                            android:background="@drawable/m_bg_icon_file"
                             android:contentDescription="@string/app_name"
                             android:padding="10dp"
                             android:src="@drawable/ic_archive_white_24dp"
@@ -244,7 +244,7 @@
                         <ImageView
                             android:layout_width="45dp"
                             android:layout_height="45dp"
-                            android:background="@drawable/bg_icon_file"
+                            android:background="@drawable/m_bg_icon_file"
                             android:contentDescription="@string/app_name"
                             android:padding="10dp"
                             android:src="@drawable/ic_folder_open_white_24dp"
@@ -278,7 +278,7 @@
                         <ImageView
                             android:layout_width="45dp"
                             android:layout_height="45dp"
-                            android:background="@drawable/bg_icon_file"
+                            android:background="@drawable/m_bg_icon_file"
                             android:contentDescription="@string/app_name"
                             android:padding="10dp"
                             android:src="@drawable/ic_campaign_white_24dp"

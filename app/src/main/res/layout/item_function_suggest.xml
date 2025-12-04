@@ -5,7 +5,7 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:layout_margin="6dp"
-    android:background="@drawable/bg_main_card"
+    android:background="@drawable/m_bg_main_card"
     android:orientation="horizontal"
     android:padding="10dp">
 
@@ -13,7 +13,7 @@
     <FrameLayout
         android:layout_width="48dp"
         android:layout_height="48dp"
-        android:background="@drawable/bg_icon_orange"
+        android:background="@drawable/m_bg_icon_orange"
         android:gravity="center">
 
         <ImageView

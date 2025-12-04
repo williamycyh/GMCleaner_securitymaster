@@ -109,7 +109,7 @@
             android:layout_width="@dimen/_210sdp"
             android:layout_height="@dimen/_210sdp"
             android:layout_centerInParent="true"
-            android:background="@drawable/bg_progessbar_main" />
+            android:background="@drawable/m_bg_progessbar_main" />
 
         <com.clean.securitymaster.dialog.widget.circularprogressindicator.CircularProgressIndicator
             android:id="@+id/prg_storage_used"

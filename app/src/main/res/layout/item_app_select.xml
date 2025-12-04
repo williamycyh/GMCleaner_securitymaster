@@ -32,7 +32,7 @@
             android:id="@+id/cb_select"
             android:layout_width="@dimen/_30sdp"
             android:layout_height="@dimen/_30sdp"
-            android:button="@drawable/bg_checkbox" />
+            android:button="@drawable/m_bg_checkbox" />
 
         <androidx.appcompat.widget.SwitchCompat
             android:id="@+id/sw_select"

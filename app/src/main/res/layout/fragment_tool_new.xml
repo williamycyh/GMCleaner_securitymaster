@@ -13,7 +13,7 @@
 
         <LinearLayout
             android:layout_margin="6dp"
-            android:background="@drawable/bg_main_card"
+            android:background="@drawable/m_bg_main_card"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical">

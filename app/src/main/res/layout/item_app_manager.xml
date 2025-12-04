@@ -57,7 +57,7 @@
             android:id="@+id/btnUninstall"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:background="@drawable/bg_button_uninstall"
+            android:background="@drawable/m_bg_button_uninstall"
             android:padding="7dp"
             android:text="@string/uninstall"
             android:textAllCaps="false"

@@ -21,7 +21,7 @@
             android:layout_height="@dimen/_70sdp"
             android:layout_marginTop="@dimen/_10sdp"
             android:layout_marginBottom="@dimen/_10sdp"
-            android:background="@drawable/bg_circle_light_blue">
+            android:background="@drawable/m_bg_circle_light_blue">
 
             <ImageView
                 android:id="@+id/img_congratulations"

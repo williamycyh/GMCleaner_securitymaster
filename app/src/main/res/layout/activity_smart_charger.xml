@@ -17,7 +17,7 @@
             android:layout_width="match_parent"
             android:scaleType="centerCrop"
             android:layout_height="@dimen/_200sdp"
-            android:src="@drawable/bg_header_smart_charger" />
+            android:src="@drawable/m_bg_header_smart_charger" />
 
         <androidx.core.widget.NestedScrollView
             android:layout_width="match_parent"

@@ -48,13 +48,13 @@
                 android:textColor="@color/white_80"
                 android:textSize="@dimen/_12sdp"
                 android:drawablePadding="6dp"
-                app:drawableStartCompat="@drawable/bg_result_safe_circle"
+                app:drawableStartCompat="@drawable/m_bg_result_safe_circle"
                 android:text="@string/safe_apps"/>
 
             <TextView
                 android:id="@+id/tv_harmful_issues_app"
                 android:drawablePadding="6dp"
-                app:drawableStartCompat="@drawable/bg_result_virus_circle"
+                app:drawableStartCompat="@drawable/m_bg_result_virus_circle"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:textColor="@color/white_80"
@@ -65,7 +65,7 @@
             <TextView
                 android:id="@+id/tv_total_pua_apps"
                 android:drawablePadding="6dp"
-                app:drawableStartCompat="@drawable/bg_result_pua_circle"
+                app:drawableStartCompat="@drawable/m_bg_result_pua_circle"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:textColor="@color/white_80"
@@ -106,7 +106,7 @@
                         tools:listitem="@layout/item_app_select" />
 
                     <FrameLayout
-                        android:background="@drawable/bg_main_card"
+                        android:background="@drawable/m_bg_main_card"
                         android:id="@+id/native_ad_layout"
                         android:layout_width="match_parent"
                         android:layout_height="282dp"

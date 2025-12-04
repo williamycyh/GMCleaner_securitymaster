@@ -175,7 +175,7 @@
             android:layout_marginTop="10dp"
             android:layout_marginStart="8dp"
             android:layout_marginEnd="8dp"
-            android:background="@drawable/bg_main_card"
+            android:background="@drawable/m_bg_main_card"
             android:orientation="horizontal">
 
             <RelativeLayout
@@ -189,7 +189,7 @@
                     android:scaleType="centerCrop"
                     app:riv_corner_radius_bottom_left="@dimen/_5sdp"
                     app:riv_corner_radius_top_left="@dimen/_5sdp"
-                    android:src="@drawable/bg_func_antivirus"/>
+                    android:src="@drawable/m_bg_func_antivirus"/>
 
                 <ImageView
                     android:visibility="gone"
@@ -255,7 +255,7 @@
         </LinearLayout>
 
         <FrameLayout
-            android:background="@drawable/bg_main_card"
+            android:background="@drawable/m_bg_main_card"
             android:id="@+id/native_ad_layout"
             android:layout_width="match_parent"
             android:layout_height="300dp"

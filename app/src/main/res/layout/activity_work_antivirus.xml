@@ -48,7 +48,7 @@
                 <!-- 外层大卡片 -->
                 <LinearLayout
                     android:layout_margin="6dp"
-                    android:background="@drawable/bg_main_card"
+                    android:background="@drawable/m_bg_main_card"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:orientation="vertical">
@@ -75,7 +75,7 @@
                                 <FrameLayout
                                     android:layout_width="@dimen/_48sdp"
                                     android:layout_height="@dimen/_48sdp"
-                                    android:background="@drawable/bg_icon_red"
+                                    android:background="@drawable/m_bg_icon_red"
                                     android:gravity="center">
 
                                     <ImageView
@@ -189,7 +189,7 @@
                                 <FrameLayout
                                     android:layout_width="@dimen/_48sdp"
                                     android:layout_height="@dimen/_48sdp"
-                                    android:background="@drawable/bg_icon_orange"
+                                    android:background="@drawable/m_bg_icon_orange"
                                     android:gravity="center">
 
                                     <ImageView
@@ -267,7 +267,7 @@
                                 <FrameLayout
                                     android:layout_width="@dimen/_48sdp"
                                     android:layout_height="@dimen/_48sdp"
-                                    android:background="@drawable/bg_icon_orange"
+                                    android:background="@drawable/m_bg_icon_orange"
                                     android:gravity="center">
 
                                     <ImageView
@@ -345,7 +345,7 @@
                                 <FrameLayout
                                     android:layout_width="@dimen/_48sdp"
                                     android:layout_height="@dimen/_48sdp"
-                                    android:background="@drawable/bg_icon_yellow"
+                                    android:background="@drawable/m_bg_icon_yellow"
                                     android:gravity="center">
 
                                     <ImageView
@@ -422,7 +422,7 @@
                                 <FrameLayout
                                     android:layout_width="@dimen/_48sdp"
                                     android:layout_height="@dimen/_48sdp"
-                                    android:background="@drawable/bg_icon_orange"
+                                    android:background="@drawable/m_bg_icon_orange"
                                     android:gravity="center">
 
                                     <ImageView

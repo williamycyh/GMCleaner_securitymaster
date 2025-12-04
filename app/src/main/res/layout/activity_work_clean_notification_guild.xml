@@ -2,7 +2,7 @@
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@drawable/bg_header_clean_notification"
+    android:background="@drawable/m_bg_header_clean_notification"
     android:clipChildren="false"
     android:clipToPadding="false">
 
@@ -87,7 +87,7 @@
                         android:id="@+id/iv_icon_1"
                         android:layout_width="12dp"
                         android:layout_height="12dp"
-                        android:background="@drawable/bg_notification_clean_guide_icon"
+                        android:background="@drawable/m_bg_notification_clean_guide_icon"
                         android:visibility="gone" />
 
                     <View
@@ -95,7 +95,7 @@
                         android:layout_width="12dp"
                         android:layout_height="12dp"
                         android:layout_marginStart="6dp"
-                        android:background="@drawable/bg_notification_clean_guide_icon"
+                        android:background="@drawable/m_bg_notification_clean_guide_icon"
                         android:visibility="gone" />
 
                     <View
@@ -103,7 +103,7 @@
                         android:layout_width="12dp"
                         android:layout_height="12dp"
                         android:layout_marginStart="6dp"
-                        android:background="@drawable/bg_notification_clean_guide_icon"
+                        android:background="@drawable/m_bg_notification_clean_guide_icon"
                         android:visibility="gone" />
                 </LinearLayout>
             </LinearLayout>
