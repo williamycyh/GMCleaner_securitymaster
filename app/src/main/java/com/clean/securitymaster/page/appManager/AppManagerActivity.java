@@ -22,8 +22,8 @@ import androidx.annotation.Nullable;
 
 import com.clean.securitymaster.myadapter.AppManagerAdapter;
 import com.clean.securitymaster.databean.ManagerConnect;
-import com.clean.securitymaster.model.AppInfoWithSize;
-import com.clean.securitymaster.model.GroupItemAppManager;
+import com.clean.securitymaster.bean.AppInfoWithSize;
+import com.clean.securitymaster.bean.GroupItemAppManager;
 import com.clean.securitymaster.ads.InterstitialAdPool;
 import com.clean.securitymaster.ads.InterstitialHelper;
 import com.clean.securitymaster.page.BaseActivity;

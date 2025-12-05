@@ -13,7 +13,7 @@ import android.os.Build;
 import android.os.Debug;
 
 import com.clean.securitymaster.SecurityMasterApp;
-import com.clean.securitymaster.model.TaskInfo;
+import com.clean.securitymaster.bean.TaskInfo;
 import com.clean.securitymaster.utils.Toolbox;
 
 import java.util.ArrayList;

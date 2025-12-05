@@ -11,8 +11,8 @@ import androidx.work.WorkManager;
 import androidx.work.Worker;
 import androidx.work.WorkerParameters;
 
-import com.clean.securitymaster.applock.base.AppConstants;
-import com.clean.securitymaster.applock.utils.SpUtil;
+import com.clean.securitymaster.securitylock.base.AppConstants;
+import com.clean.securitymaster.securitylock.utils.SpUtil;
 import com.clean.securitymaster.page.clean.MyCleanTask;
 import com.clean.securitymaster.service.NotificationUtil;
 import com.clean.securitymaster.utils.NotificationCountUtils;

@@ -16,7 +16,7 @@ import androidx.annotation.Nullable;
 import com.airbnb.lottie.LottieAnimationView;
 import com.clean.securitymaster.R;
 import com.clean.securitymaster.databean.TaskScanAntivirus;
-import com.clean.securitymaster.model.TaskInfo;
+import com.clean.securitymaster.bean.TaskInfo;
 import com.clean.securitymaster.page.BaseActivity;
 import com.clean.securitymaster.page.ExitActivity;
 import com.clean.securitymaster.service.NotificationUtil;

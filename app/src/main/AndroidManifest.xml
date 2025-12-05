@@ -186,15 +186,15 @@
 <!--            android:label="RestartServiceWhenStopped" />-->
 
         <activity
-            android:name="com.clean.securitymaster.applock.activities.main.SplashLockActivity"
+            android:name="com.clean.securitymaster.securitylock.uiact.main.SplashLockActivity"
             android:label="@string/app_name"
             android:theme="@style/Theme.AppCompat.Translucent.lock" />
         <activity
-            android:name="com.clean.securitymaster.applock.activities.pwd.CreatePwdLockActivity"
+            android:name="com.clean.securitymaster.securitylock.uiact.pwd.CreatePwdLockActivity"
             android:label="@string/create_password"
             android:theme="@style/Theme.AppCompat.Translucent.lock" />
         <activity
-            android:name="com.clean.securitymaster.applock.activities.lock.GestureSelfUnlockLockActivity"
+            android:name="com.clean.securitymaster.securitylock.uiact.lock.GestureSelfUnlockLockActivity"
             android:label="Unlock"
             android:theme="@style/Theme.AppCompat.Translucent.lock" />
 <!--        <activity-->
@@ -205,23 +205,23 @@
 <!--            android:noHistory="true"-->
 <!--            android:theme="@style/unlock_activity_style" />-->
         <activity
-            android:name="com.clean.securitymaster.applock.activities.setting.LockSettingLockActivity"
+            android:name="com.clean.securitymaster.securitylock.uiact.setting.LockSettingLockActivity"
             android:label="Settings"
             android:theme="@style/Theme.AppCompat.Translucent.lock" />
         <activity
-            android:name="com.clean.securitymaster.applock.activities.lock.GestureCreateLockActivity"
+            android:name="com.clean.securitymaster.securitylock.uiact.lock.GestureCreateLockActivity"
             android:label="@string/create_pattern_lock"
             android:theme="@style/Theme.AppCompat.Translucent.lock" />
         <activity
-            android:name="com.clean.securitymaster.applock.activities.main.MainLockActivity"
+            android:name="com.clean.securitymaster.securitylock.uiact.main.MainLockActivity"
             android:theme="@style/Theme.AppCompat.Translucent.lock" />
         <activity
-            android:name="com.clean.securitymaster.applock.activities.setting.SecuritySettingActivity"
+            android:name="com.clean.securitymaster.securitylock.uiact.setting.SecuritySettingActivity"
             android:theme="@style/Theme.AppCompat.Translucent.lock" />
 
 <!--        <service android:name="com.clean.securitymaster.lock.services.AppLoaderService"-->
 <!--            android:exported="false"/>-->
-        <service android:name="com.clean.securitymaster.applock.services.LockService"
+        <service android:name="com.clean.securitymaster.securitylock.services.AppService"
             android:foregroundServiceType="specialUse"
             android:enabled="true"
             android:exported="false"

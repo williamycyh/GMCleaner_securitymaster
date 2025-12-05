@@ -5,7 +5,7 @@ import android.content.SharedPreferences;
 import android.preference.PreferenceManager;
 
 import com.clean.securitymaster.SecurityMasterApp;
-import com.clean.securitymaster.model.LstPkgNameTaskInfo;
+import com.clean.securitymaster.bean.LstPkgNameTaskInfo;
 import com.clean.securitymaster.bill.BillCommon;
 import com.clean.securitymaster.ads.MyCommon;
 import com.google.gson.Gson;

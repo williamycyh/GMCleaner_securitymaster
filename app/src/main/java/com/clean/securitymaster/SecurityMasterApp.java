@@ -11,7 +11,7 @@ import com.clean.securitymaster.page.BaseActivity;
 import com.clean.securitymaster.page.main.MainActivity;
 import com.clean.securitymaster.utils.PreferenceUtils;
 //import com.clean.securitymaster.lock.activities.lock.GestureUnlockLockActivity;
-import com.clean.securitymaster.applock.utils.SpUtil;
+import com.clean.securitymaster.securitylock.utils.SpUtil;
 import com.google.firebase.FirebaseApp;
 import com.google.firebase.analytics.FirebaseAnalytics;
 

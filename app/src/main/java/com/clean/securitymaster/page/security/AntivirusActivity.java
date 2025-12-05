@@ -18,7 +18,7 @@ import androidx.annotation.Nullable;
 
 import com.clean.securitymaster.R;
 import com.clean.securitymaster.databean.TaskScanAntivirus;
-import com.clean.securitymaster.model.TaskInfo;
+import com.clean.securitymaster.bean.TaskInfo;
 import com.clean.securitymaster.ads.InterstitialAdPool;
 import com.clean.securitymaster.ads.NativeCacheHelper;
 import com.clean.securitymaster.page.BaseActivity;

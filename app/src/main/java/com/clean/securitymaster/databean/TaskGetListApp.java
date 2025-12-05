@@ -7,7 +7,7 @@ import android.content.pm.PackageManager;
 import android.content.pm.ResolveInfo;
 import android.os.AsyncTask;
 
-import com.clean.securitymaster.model.TaskInfo;
+import com.clean.securitymaster.bean.TaskInfo;
 
 import java.util.ArrayList;
 import java.util.Collections;

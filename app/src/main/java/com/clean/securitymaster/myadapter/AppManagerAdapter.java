@@ -10,8 +10,8 @@ import android.widget.ImageView;
 import android.widget.TextView;
 
 import com.clean.securitymaster.R;
-import com.clean.securitymaster.model.AppInfoWithSize;
-import com.clean.securitymaster.model.GroupItemAppManager;
+import com.clean.securitymaster.bean.AppInfoWithSize;
+import com.clean.securitymaster.bean.GroupItemAppManager;
 import com.clean.securitymaster.dialog.widget.AnimatedExpandableListView;
 
 import java.util.List;

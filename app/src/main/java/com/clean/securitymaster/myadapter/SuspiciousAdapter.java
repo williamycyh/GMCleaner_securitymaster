@@ -11,7 +11,7 @@ import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.clean.securitymaster.R;
-import com.clean.securitymaster.model.TaskInfo;
+import com.clean.securitymaster.bean.TaskInfo;
 import com.makeramen.roundedimageview.RoundedImageView;
 
 import java.util.List;

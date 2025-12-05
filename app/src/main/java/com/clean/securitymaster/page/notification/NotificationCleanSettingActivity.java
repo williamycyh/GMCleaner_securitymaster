@@ -16,7 +16,7 @@ import com.clean.securitymaster.SecurityMasterApp;
 import com.clean.securitymaster.R;
 import com.clean.securitymaster.myadapter.AppSelectAdapter;
 import com.clean.securitymaster.databean.TaskGetListApp;
-import com.clean.securitymaster.model.TaskInfo;
+import com.clean.securitymaster.bean.TaskInfo;
 import com.clean.securitymaster.page.BaseActivity;
 import com.clean.securitymaster.page.main.MainActivity;
 import com.clean.securitymaster.service.NotificationListener;

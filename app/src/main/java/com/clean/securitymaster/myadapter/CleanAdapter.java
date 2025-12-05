@@ -12,8 +12,8 @@ import android.widget.TextView;
 import androidx.core.content.ContextCompat;
 
 import com.clean.securitymaster.R;
-import com.clean.securitymaster.model.ChildItem;
-import com.clean.securitymaster.model.GroupItem;
+import com.clean.securitymaster.bean.ChildItem;
+import com.clean.securitymaster.bean.GroupItem;
 import com.clean.securitymaster.dialog.widget.AnimatedExpandableListView;
 import com.cleanmaster.duplicatefile.utilts.Utils;
 

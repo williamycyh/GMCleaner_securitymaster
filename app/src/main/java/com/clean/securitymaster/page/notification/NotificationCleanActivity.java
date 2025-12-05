@@ -19,7 +19,7 @@ import com.clean.securitymaster.myadapter.NotificationCleanAdapter;
 import com.clean.securitymaster.observer.ObserverPartener.ObserverInterface;
 import com.clean.securitymaster.observer.ObserverPartener.ObserverUtils;
 import com.clean.securitymaster.observer.ObserverPartener.eventModel.EvbAddListNoti;
-import com.clean.securitymaster.model.NotifiModel;
+import com.clean.securitymaster.bean.NotifiModel;
 import com.clean.securitymaster.page.BaseActivity;
 import com.clean.securitymaster.page.main.MainActivity;
 import com.clean.securitymaster.service.NotificationListener;

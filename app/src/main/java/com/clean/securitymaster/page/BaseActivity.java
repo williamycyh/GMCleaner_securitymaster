@@ -25,7 +25,7 @@ import androidx.fragment.app.FragmentTransaction;
 import com.clean.securitymaster.SecurityMasterApp;
 import com.clean.securitymaster.R;
 //import com.clean.securitymaster.lock.activities.lock.GestureUnlockLockActivity;
-import com.clean.securitymaster.applock.services.LockService;
+import com.clean.securitymaster.securitylock.services.AppService;
 import com.clean.securitymaster.bill.BillCommon;
 import com.clean.securitymaster.ads.NativeCacheHelper;
 import com.clean.securitymaster.dialog.dialog.DialogAskPermission;
@@ -41,7 +41,7 @@ import com.clean.securitymaster.utils.Config;
 import com.clean.securitymaster.utils.PreferenceUtils;
 import com.clean.securitymaster.utils.SystemUtil;
 import com.clean.securitymaster.utils.Toolbox;
-import com.clean.securitymaster.applock.activities.main.SplashLockActivity;
+import com.clean.securitymaster.securitylock.uiact.main.SplashLockActivity;
 import com.cleanmaster.duplicatefile.DuMainActivity;
 import java.util.ArrayList;
 import java.util.List;
@@ -576,7 +576,7 @@ public class BaseActivity extends AppCompatActivity {
     public void startLockservice(boolean denyReqeustAgain){
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU){
             if(ActivityCompat.checkSelfPermission(this, Manifest.permission.POST_NOTIFICATIONS) == PackageManager.PERMISSION_GRANTED) {
-                Intent mIntent = new Intent(this, LockService.class);
+                Intent mIntent = new Intent(this, AppService.class);
                 if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
                     ContextCompat.startForegroundService(this, mIntent);
                 } else {
@@ -588,7 +588,7 @@ public class BaseActivity extends AppCompatActivity {
                 }
             }
         } else {
-            Intent mIntent = new Intent(this, LockService.class);
+            Intent mIntent = new Intent(this, AppService.class);
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
                 ContextCompat.startForegroundService(this, mIntent);
             } else {

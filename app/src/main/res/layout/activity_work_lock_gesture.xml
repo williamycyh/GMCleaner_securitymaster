@@ -53,7 +53,7 @@
     </RelativeLayout>
 
 
-    <com.clean.securitymaster.applock.ui.LockPatternView
+    <com.clean.securitymaster.securitylock.ui.LockPatternView
         android:id="@+id/lock_pattern_view"
         android:layout_width="290dp"
         android:layout_height="290dp"

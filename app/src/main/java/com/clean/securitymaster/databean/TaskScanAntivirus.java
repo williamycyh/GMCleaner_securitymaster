@@ -13,7 +13,7 @@ import android.text.TextUtils;
 
 import com.clean.securitymaster.db.DataHelper;
 import com.clean.securitymaster.db.FSEnvi;
-import com.clean.securitymaster.model.TaskInfo;
+import com.clean.securitymaster.bean.TaskInfo;
 import com.clean.securitymaster.page.mysafe.SecurityCheckUtil;
 import com.clean.securitymaster.page.mysafe.SecurityStatus;
 import com.clean.securitymaster.utils.Config;

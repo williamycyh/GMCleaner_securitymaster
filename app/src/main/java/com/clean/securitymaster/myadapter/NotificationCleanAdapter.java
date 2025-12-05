@@ -13,7 +13,7 @@ import androidx.recyclerview.widget.RecyclerView;
 
 import com.bumptech.glide.Glide;
 import com.clean.securitymaster.R;
-import com.clean.securitymaster.model.NotifiModel;
+import com.clean.securitymaster.bean.NotifiModel;
 import com.clean.securitymaster.utils.Toolbox;
 import com.makeramen.roundedimageview.RoundedImageView;
 

@@ -19,8 +19,8 @@ import com.applovin.sdk.AppLovinCmpService;
 import com.applovin.sdk.AppLovinSdk;
 import com.applovin.sdk.AppLovinSdkConfiguration;
 import com.clean.securitymaster.R;
-import com.clean.securitymaster.applock.services.BackgroundManager;
-import com.clean.securitymaster.applock.services.LockService;
+import com.clean.securitymaster.securitylock.services.BackgroundManager;
+import com.clean.securitymaster.securitylock.services.AppService;
 import com.clean.securitymaster.page.BaseActivity;
 import com.clean.securitymaster.page.NotDissturbActivity;
 //import com.clean.securitymaster.service.ServiceManager;
@@ -199,7 +199,7 @@ public class SettingActivity extends BaseActivity {
                 }
                 break;
             case R.id.sw_notificaiton_toggle:
-                if (LockService.getInstance() != null) {
+                if (AppService.getInstance() != null) {
                     if (!PreferenceUtils.isShowHideNotificationManager()) {
 //                        LockService.getInstance().setRestartService(false);
 //                        LockService.getInstance().onDestroy();
@@ -208,8 +208,8 @@ public class SettingActivity extends BaseActivity {
 //                        LockService.getInstance().deleteViewNotifi();
                         PreferenceUtils.setShowHideNotificationManager(false);
                     }
-                    BackgroundManager.getInstance().init(this).stopService(LockService.class);
-                    BackgroundManager.getInstance().init(this).startService(LockService.class);
+                    BackgroundManager.getInstance().init(this).stopService(AppService.class);
+                    BackgroundManager.getInstance().init(this).startService(AppService.class);
 //                    Intent mIntent = new Intent(this, LockService.class);
 //                    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
 //                        ContextCompat.startForegroundService(this, mIntent);

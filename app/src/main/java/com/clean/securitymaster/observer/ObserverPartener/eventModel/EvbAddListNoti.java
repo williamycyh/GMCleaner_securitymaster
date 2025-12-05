@@ -1,6 +1,6 @@
 package com.clean.securitymaster.observer.ObserverPartener.eventModel;
 
-import com.clean.securitymaster.model.NotifiModel;
+import com.clean.securitymaster.bean.NotifiModel;
 
 import java.util.List;
 

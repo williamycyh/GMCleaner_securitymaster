@@ -9,7 +9,7 @@ import android.view.View;
 import androidx.annotation.Nullable;
 
 import com.clean.securitymaster.SecurityMasterApp;
-import com.clean.securitymaster.applock.utils.SpUtil;
+import com.clean.securitymaster.securitylock.utils.SpUtil;
 import com.clean.securitymaster.ads.InterstitialAdPool;
 import com.clean.securitymaster.ads.MyCommon;
 import com.clean.securitymaster.ads.NativeCacheHelper;

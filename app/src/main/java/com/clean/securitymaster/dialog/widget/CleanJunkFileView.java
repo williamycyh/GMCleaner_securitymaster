@@ -12,7 +12,7 @@ import android.widget.RelativeLayout;
 import com.airbnb.lottie.LottieAnimationView;
 import com.clean.securitymaster.R;
 import com.clean.securitymaster.observer.animation.AnimationListener;
-import com.clean.securitymaster.model.ChildItem;
+import com.clean.securitymaster.bean.ChildItem;
 import com.daimajia.androidanimations.library.Techniques;
 import com.daimajia.androidanimations.library.YoYo;
 import com.makeramen.roundedimageview.RoundedImageView;

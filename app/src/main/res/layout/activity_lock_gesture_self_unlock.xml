@@ -63,7 +63,7 @@
             app:srcCompat="@drawable/ic_more_vert_white_24dp" />
     </RelativeLayout>
 
-    <com.clean.securitymaster.applock.ui.LockPatternView
+    <com.clean.securitymaster.securitylock.ui.LockPatternView
         android:id="@+id/unlock_lock_view"
         android:layout_width="290dp"
         android:layout_height="290dp"

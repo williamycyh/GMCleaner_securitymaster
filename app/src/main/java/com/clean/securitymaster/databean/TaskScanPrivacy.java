@@ -9,7 +9,7 @@ import android.content.pm.ResolveInfo;
 import android.os.AsyncTask;
 import android.text.TextUtils;
 
-import com.clean.securitymaster.model.TaskInfo;
+import com.clean.securitymaster.bean.TaskInfo;
 import com.clean.securitymaster.page.mysafe.SecurityStatus;
 import com.clean.securitymaster.utils.Config;
 import com.clean.securitymaster.utils.PreferenceUtils;

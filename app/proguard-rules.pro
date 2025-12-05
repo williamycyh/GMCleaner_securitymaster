@@ -225,5 +225,5 @@
     *;
 }
 -keep class android.content.pm.** { *; }
--keep class com.clean.securitymaster.applock.model.** { *; }
+-keep class com.clean.securitymaster.securitylock.model.** { *; }
 

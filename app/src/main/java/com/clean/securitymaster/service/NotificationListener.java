@@ -13,7 +13,7 @@ import android.service.notification.StatusBarNotification;
 
 import com.clean.securitymaster.observer.ObserverPartener.ObserverUtils;
 import com.clean.securitymaster.observer.ObserverPartener.eventModel.EvbAddListNoti;
-import com.clean.securitymaster.model.NotifiModel;
+import com.clean.securitymaster.bean.NotifiModel;
 import com.clean.securitymaster.utils.PreferenceUtils;
 import com.clean.securitymaster.utils.SystemUtil;
 
