@@ -330,11 +330,11 @@
 
     <string name="antivirus_result">AMAN! Semua risiko teratasi</string>
     <string name="deep_clean_result">Selesai!</string>
-    <string name="notification_manager_result">Selesai!</string>
-    <string name="dectect_apk_install">Terdeteksi 1 apk terpasang</string>
+    <string name="notification_ager_result">Selesai!</string>
+    <string name="dect_apk_install">Terdeteksi 1 apk terpasang</string>
     <string name="conduct_scan_virus">Lakukan pemindaian virus</string>
     <string name="dectect_apk_uninstall">Terdeteksi 1 apk terpasang</string>
-    <string name="conduct_cleanup">Lakukan pembersihan</string>
+    <string name="cnct_clnup">Lakukan pembersihan</string>
 
 
     <string name="premium_version">Edisi Profesional</string>
@@ -362,9 +362,9 @@
     <string name="pro_desc_quality">* Peringatan Virus</string>
 
     <string name="duplicate_photos">Foto serupa</string>
-    <string name="duplicate_photos_desc">Deteksi dan kelola foto serupa</string>
+    <string name="duicate_phos_desc">Deteksi dan kelola foto serupa</string>
     <string name="duplicate_videos">Video serupa</string>
-    <string name="duplicate_videos_desc">Deteksi dan kelola video serupa</string>
+    <string name="duate_veos_desc">Deteksi dan kelola video serupa</string>
 
     <string name="wifi_security">Keamanan Wi-Fi</string>
 
@@ -442,43 +442,43 @@
     <string name="go_premium">Tingkatkan ke Premium</string>
     <string name="use_free_with_ads">Gunakan gratis dengan iklan</string>
 
-    <string name="notification_title_virus_update">Database Virus Diperbarui!</string>
-    <string name="notification_desc_scan_threats">Ketuk untuk memindai &amp; menghapus ancaman.</string>
-    <string name="notification_button_full_scan">Pindai Penuh</string>
+    <string name="notifon_tie_vus_uate">Database Virus Diperbarui!</string>
+    <string name="notifon_de_scn_thats">Ketuk untuk memindai &amp; menghapus ancaman.</string>
+    <string name="notifion_butn_full_scan">Pindai Penuh</string>
 
     <string name="notification_title_data_monitor_reminder">Peringatan Penggunaan Data:</string>
     <string name="notification_desc_save_data">Pantau data secara real-time, hindari biaya berlebih!</string>
     <string name="notification_button_view_now">Lihat Sekarang</string>
     <string name="notification_title_data_consumption_report">Laporan Konsumsi Data:</string>
     <string name="notification_desc_manage_apps">Aplikasi mana yang diam-diam menggunakan data? Lihat &amp; kelola sekarang.</string>
-    <string name="notification_button_manage_now">Kelola Sekarang</string>
+    <string name="notiation_buon_mae_now">Kelola Sekarang</string>
 
-    <string name="notification_title_manage_annoying_notifications">Ucapkan Selamat Tinggal pada Notifikasi Mengganggu!</string>
-    <string name="notification_desc_clean_notification_bar">Apakah bilah notifikasi Anda berantakan? Kelola dengan satu ketukan untuk ponsel yang lebih bersih.</string>
+    <string name="notion_title_mge_aoying_notions">Ucapkan Selamat Tinggal pada Notifikasi Mengganggu!</string>
+    <string name="notion_dc_clan_nocation_bar">Apakah bilah notifikasi Anda berantakan? Kelola dengan satu ketukan untuk ponsel yang lebih bersih.</string>
 <!--    <string name="notification_button_manage_now">Kelola Sekarang</string>-->
 
-    <string name="notification_title_applock_privacy_upgrade">Peningkatan Perlindungan Privasi!</string>
+    <string name="notifion_tile_apck_prcy_upgrade">Peningkatan Perlindungan Privasi!</string>
     <string name="notification_desc_applock_secure_apps">Aktifkan AppLock sekarang untuk mengamankan aplikasi &amp; data pribadi Anda dari mata-mata.</string>
     <string name="notification_button_applock_set_now">Siapkan Sekarang</string>
 
-    <string name="notification_title_wifi_security_alert">Peringatan Risiko Keamanan WiFi!</string>
-    <string name="notification_desc_check_wifi_privacy">Apakah jaringan Anda aman? Ketuk untuk memindai &amp; melindungi privasi online Anda.</string>
-    <string name="notification_button_check_now">Periksa Sekarang</string>
+    <string name="notificatitle_wifiecurity_alert">Peringatan Risiko Keamanan WiFi!</string>
+    <string name="notificc_check_wifi_privacy">Apakah jaringan Anda aman? Ketuk untuk memindai &amp; melindungi privasi online Anda.</string>
+    <string name="notifictton_check_now">Periksa Sekarang</string>
 
-    <string name="notification_title_deep_clean_lagging">Ponsel lambat? Pembersihan Mendalam membantu!</string>
-    <string name="notification_desc_deep_clean_storage">Bersihkan file sisa &amp; cache secara menyeluruh, bebaskan lebih banyak ruang, jadikan ponsel Anda seperti baru.</string>
-    <string name="notification_button_deep_clean_now">Bersihkan Mendalam Sekarang</string>
+    <string name="notiion_tie_dp_cln_lagging">Ponsel lambat? Pembersihan Mendalam membantu!</string>
+    <string name="notifion_dc_dp_cln_storage">Bersihkan file sisa &amp; cache secara menyeluruh, bebaskan lebih banyak ruang, jadikan ponsel Anda seperti baru.</string>
+    <string name="notifon_bon_dp_clean_now">Bersihkan Mendalam Sekarang</string>
 
     <string name="notification_title_photo_lock_secure_photos">Apakah foto pribadi Anda aman?</string>
     <string name="notification_desc_photo_lock_hide_photos">Aktifkan Kunci Foto sekarang untuk menyembunyikan foto berharga, hanya terlihat oleh Anda.</string>
     <string name="notification_button_lock_now">Kunci Sekarang</string>
 
-    <string name="notification_title_similar_photos_low_space">Ruang rendah? Bersihkan foto serupa!</string>
-    <string name="notification_desc_similar_photos_free_space">Identifikasi &amp; hapus foto duplikat, serupa secara cerdas, bebaskan banyak penyimpanan dengan mudah.</string>
-    <string name="notification_button_clean_now">Bersihkan Sekarang</string>
+    <string name="notion_tie_ar_pos_low_space">Ruang rendah? Bersihkan foto serupa!</string>
+    <string name="notifion_dsc_slar_phos_free_space">Identifikasi &amp; hapus foto duplikat, serupa secara cerdas, bebaskan banyak penyimpanan dengan mudah.</string>
+    <string name="notition_bton_cln_now">Bersihkan Sekarang</string>
 
-    <string name="notification_title_app_management_easy_manage">Kelola Aplikasi Ponsel dengan Mudah!</string>
-    <string name="notification_desc_app_management_uninstall_clear">Copot pemasangan aplikasi yang tidak digunakan, bersihkan paket instalasi, buat ponsel Anda lebih ringan.</string>
+    <string name="notifon_tle_ap_mant_easy_manage">Kelola Aplikasi Ponsel dengan Mudah!</string>
+    <string name="notificat_sc_app_manant_unstall_clear">Copot pemasangan aplikasi yang tidak digunakan, bersihkan paket instalasi, buat ponsel Anda lebih ringan.</string>
 <!--    <string name="notification_button_manage_now">Kelola Sekarang</string>-->
 
     <string name="reward_being_cache">Video sedang di-cache, silakan coba lagi nanti.</string>

@@ -326,11 +326,11 @@
     <string name="fast_charger_boosted_result">急速充電がブーストされました</string>
     <string name="antivirus_result">安全です! すべてのリスクが解決されました</string>
     <string name="deep_clean_result">完了しました!</string>
-    <string name="notification_manager_result">完了しました!</string>
-    <string name="dectect_apk_install">1 つの APK がインストールされていることを検出しました</string>
+    <string name="notification_ager_result">完了しました!</string>
+    <string name="dect_apk_install">1 つの APK がインストールされていることを検出しました</string>
     <string name="conduct_scan_virus">ウイルス スキャンを実行します</string>
     <string name="dectect_apk_uninstall">1 つの APK がインストールされていることを検出しました</string>
-    <string name="conduct_cleanup">クリーンアップを実行します</string>
+    <string name="cnct_clnup">クリーンアップを実行します</string>
 
     <string name="premium_version">プロフェッショナル版</string>
     <string name="subscription_pro_desc_01">プレミアム版を購読する</string>
@@ -358,9 +358,9 @@
     <string name="pro_desc_quality">* ウイルスアラート</string>
 
     <string name="duplicate_photos">類似写真</string>
-    <string name="duplicate_photos_desc">類似写真の検出と管理</string>
+    <string name="duicate_phos_desc">類似写真の検出と管理</string>
     <string name="duplicate_videos">類似動画</string>
-    <string name="duplicate_videos_desc">類似動画を検出して管理</string>
+    <string name="duate_veos_desc">類似動画を検出して管理</string>
 
     <string name="wifi_security">Wi-Fiセキュリティ</string>
     <string name="wifi_security_desc">デバイスとワイヤレス接続を保護</string>

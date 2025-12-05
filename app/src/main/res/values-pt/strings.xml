@@ -320,9 +320,9 @@
     <string name="fast_charger_boosted_result">Carregamento rápido melhorado</string>
     <string name="antivirus_result">SEGURO! Todos os riscos foram resolvidos</string>
     <string name="deep_clean_result">Concluído!</string>
-    <string name="notification_manager_result">Concluído!</string>
+    <string name="notification_ager_result">Concluído!</string>
     <string name="conduct_scan_virus">Efectue uma verificação de vírus</string>
-    <string name="conduct_cleanup">Fazer uma limpeza</string>
+    <string name="cnct_clnup">Fazer uma limpeza</string>
 
 
     <string name="premium_version">Edição Profissional</string>
@@ -351,9 +351,9 @@
     <string name="pro_desc_quality">* Alerta de vírus</string>
 
     <string name="duplicate_photos">Fotos semelhantes</string>
-    <string name="duplicate_photos_desc">Detetar e gerir fotografias semelhantes</string>
+    <string name="duicate_phos_desc">Detetar e gerir fotografias semelhantes</string>
     <string name="duplicate_videos">Vídeos semelhantes</string>
-    <string name="duplicate_videos_desc">Detetar e gerir vídeos semelhantes</string>
+    <string name="duate_veos_desc">Detetar e gerir vídeos semelhantes</string>
 
     <string name="wifi_security">Segurança Wi-Fi</string>
     <string name="wifi_security_desc">Protege dispositivos e redes sem fios ligadas</string>
@@ -425,43 +425,43 @@
     <string name="go_premium">Ir para Premium</string>
     <string name="use_free_with_ads">Usar grátis com anúncios</string>
 
-    <string name="notification_title_virus_update">Banco de Dados de Vírus Atualizado!</string>
-    <string name="notification_desc_scan_threats">Toque para escanear e remover ameaças.</string>
-    <string name="notification_button_full_scan">Varredura Completa</string>
+    <string name="notifon_tie_vus_uate">Banco de Dados de Vírus Atualizado!</string>
+    <string name="notifon_de_scn_thats">Toque para escanear e remover ameaças.</string>
+    <string name="notifion_butn_full_scan">Varredura Completa</string>
 
     <string name="notification_title_data_monitor_reminder">Alerta de Uso de Dados:</string>
     <string name="notification_desc_save_data">Monitore os dados em tempo real, evite taxas extras!</string>
     <string name="notification_button_view_now">Ver Agora</string>
     <string name="notification_title_data_consumption_report">Relatório de Consumo de Dados:</string>
     <string name="notification_desc_manage_apps">Qual aplicativo está usando dados secretamente? Veja e gerencie agora.</string>
-    <string name="notification_button_manage_now">Gerenciar Agora</string>
+    <string name="notiation_buon_mae_now">Gerenciar Agora</string>
 
-    <string name="notification_title_manage_annoying_notifications">Diga Adeus às Notificações Irritantes!</string>
-    <string name="notification_desc_clean_notification_bar">Sua barra de notificações está bagunçada? Gerencie com um toque para um celular mais limpo.</string>
+    <string name="notion_title_mge_aoying_notions">Diga Adeus às Notificações Irritantes!</string>
+    <string name="notion_dc_clan_nocation_bar">Sua barra de notificações está bagunçada? Gerencie com um toque para um celular mais limpo.</string>
 <!--    <string name="notification_button_manage_now">Gerenciar Agora</string>-->
 
-    <string name="notification_title_applock_privacy_upgrade">Atualização de Proteção de Privacidade!</string>
+    <string name="notifion_tile_apck_prcy_upgrade">Atualização de Proteção de Privacidade!</string>
     <string name="notification_desc_applock_secure_apps">Ative o AppLock agora para proteger seus aplicativos e dados privados de olhares curiosos.</string>
     <string name="notification_button_applock_set_now">Configurar Agora</string>
 
-    <string name="notification_title_wifi_security_alert">Alerta de Risco de Segurança Wi-Fi!</string>
-    <string name="notification_desc_check_wifi_privacy">Sua rede é segura? Toque para escanear e proteger sua privacidade online.</string>
-    <string name="notification_button_check_now">Verificar Agora</string>
+    <string name="notificatitle_wifiecurity_alert">Alerta de Risco de Segurança Wi-Fi!</string>
+    <string name="notificc_check_wifi_privacy">Sua rede é segura? Toque para escanear e proteger sua privacidade online.</string>
+    <string name="notifictton_check_now">Verificar Agora</string>
 
-    <string name="notification_title_deep_clean_lagging">Celular lento? Limpeza Profunda ajuda!</string>
-    <string name="notification_desc_deep_clean_storage">Limpe completamente arquivos residuais &amp; cache, libere mais espaço, deixe seu celular como novo.</string>
-    <string name="notification_button_deep_clean_now">Limpeza Profunda Agora</string>
+    <string name="notiion_tie_dp_cln_lagging">Celular lento? Limpeza Profunda ajuda!</string>
+    <string name="notifion_dc_dp_cln_storage">Limpe completamente arquivos residuais &amp; cache, libere mais espaço, deixe seu celular como novo.</string>
+    <string name="notifon_bon_dp_clean_now">Limpeza Profunda Agora</string>
 
     <string name="notification_title_photo_lock_secure_photos">Suas fotos privadas estão seguras?</string>
     <string name="notification_desc_photo_lock_hide_photos">Ative o Bloqueio de Fotos agora para ocultar fotos preciosas, visíveis apenas para você.</string>
     <string name="notification_button_lock_now">Bloquear Agora</string>
 
-    <string name="notification_title_similar_photos_low_space">Pouco espaço? Limpe fotos semelhantes!</string>
-    <string name="notification_desc_similar_photos_free_space">Identifique e exclua fotos duplicadas, semelhantes de forma inteligente, libere facilmente muito armazenamento.</string>
-    <string name="notification_button_clean_now">Limpar Agora</string>
+    <string name="notion_tie_ar_pos_low_space">Pouco espaço? Limpe fotos semelhantes!</string>
+    <string name="notifion_dsc_slar_phos_free_space">Identifique e exclua fotos duplicadas, semelhantes de forma inteligente, libere facilmente muito armazenamento.</string>
+    <string name="notition_bton_cln_now">Limpar Agora</string>
 
-    <string name="notification_title_app_management_easy_manage">Gerencie Aplicativos do Celular Facilmente!</string>
-    <string name="notification_desc_app_management_uninstall_clear">Desinstale apps não usados, limpe pacotes de instalação, deixe seu celular mais leve.</string>
+    <string name="notifon_tle_ap_mant_easy_manage">Gerencie Aplicativos do Celular Facilmente!</string>
+    <string name="notificat_sc_app_manant_unstall_clear">Desinstale apps não usados, limpe pacotes de instalação, deixe seu celular mais leve.</string>
 <!--    <string name="notification_button_manage_now">Gerenciar Agora</string>-->
 
     <string name="reward_being_cache">O vídeo está sendo armazenado em cache. Por favor, tente novamente mais tarde.</string>

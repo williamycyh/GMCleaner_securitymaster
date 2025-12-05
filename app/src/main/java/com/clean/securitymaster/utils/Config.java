@@ -46,10 +46,10 @@ public class Config {
         DEEP_CLEAN(9, R.drawable.m_deepclean, R.string.deep_clean, R.string.deep_clean_des, R.drawable.m_bg_func_deep_clean, R.color.color_ff7674, R.string.try_it, "heart.json",R.string.clean_result),
         APP_UNINSTALL(10, R.drawable.m_appmanager, R.string.app_uninstall, R.string.app_uninstall_des, R.drawable.m_bg_func_appmanager, R.color.color_3f7af8, R.string.try_it, "restult_like.json",R.string.sm_edge_device_optimized),
 //        GAME_BOOSTER(11, R.drawable.ic_game_booster, R.string.game_booster, R.string.game_booster_des, R.drawable.bg_func_gameboost, R.color.color_ffc400, R.string.try_it, "restult_like.json",R.string.sm_edge_device_optimized),
-        NOTIFICATION_MANAGER(12, R.drawable.m_notification, R.string.notification_manager, R.string.notification_manager_des, R.drawable.m_bg_func_notification_manager, R.color.color_b365ff, R.string.try_it, "trash_result.json",R.string.notification_manager_result),
+        NOTIFICATION_MANAGER(12, R.drawable.m_notification, R.string.notification_manager, R.string.notification_manager_des, R.drawable.m_bg_func_notification_manager, R.color.color_b365ff, R.string.try_it, "trash_result.json",R.string.notification_ager_result),
 
-        DEEP_CLEAN_PHOTO(13, R.drawable.m_similar, R.string.duplicate_photos, R.string.duplicate_photos_desc, R.drawable.m_bg_func_deep_clean, R.color.color_ff7674, R.string.try_it, "heart.json",R.string.deep_clean_result),
-        DEEP_CLEAN_VIDEO(14, R.drawable.bxs_videos, R.string.duplicate_videos, R.string.duplicate_videos_desc, R.drawable.m_bg_func_deep_clean, R.color.color_ff7674, R.string.try_it, "heart.json",R.string.deep_clean_result),
+        DEEP_CLEAN_PHOTO(13, R.drawable.m_similar, R.string.duplicate_photos, R.string.duicate_phos_desc, R.drawable.m_bg_func_deep_clean, R.color.color_ff7674, R.string.try_it, "heart.json",R.string.deep_clean_result),
+        DEEP_CLEAN_VIDEO(14, R.drawable.bxs_videos, R.string.duplicate_videos, R.string.duate_veos_desc, R.drawable.m_bg_func_deep_clean, R.color.color_ff7674, R.string.try_it, "heart.json",R.string.deep_clean_result),
         WIFI_SAFE(15, R.drawable.m_protect_wifi, R.string.wifi_security, R.string.wifi_security_desc, R.drawable.m_bg_func_deep_clean, R.color.color_ff7674, R.string.try_it, "heart.json",R.string.wifi_security_good);
 //        SPEED_TEST(16, R.drawable.setting_speed_test, R.string.speed_test, R.string.speed_test_desc, R.drawable.bg_func_deep_clean, R.color.color_ff7674, R.string.try_it, "heart.json",R.string.deep_clean_result);
 

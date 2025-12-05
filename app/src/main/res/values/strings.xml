@@ -279,21 +279,21 @@
     <string name="clean_result">Finished! Cleaned</string>
     <string name="antivirus_result">SAFE! All risks are resolved</string>
     <string name="deep_clean_result">Finished!</string>
-    <string name="notification_manager_result">Finished!</string>
-    <string name="dectect_apk_install">Detected 1 apk installed</string>
+    <string name="notification_ager_result">Finished!</string>
+    <string name="dect_apk_install">Detected 1 apk installed</string>
     <string name="conduct_scan_virus">Conduct a virus scan</string>
     <string name="dectect_apk_uninstall">Detected 1 apk installed</string>
-    <string name="conduct_cleanup">Conduct a cleanup</string>
+    <string name="cnct_clnup">Conduct a cleanup</string>
 
-    <string name="confirm_to_exit">Confirm to Exit ?</string>
+    <string name="coirm_to_exit">Confirm to Exit ?</string>
     <string name="exit">Exit</string>
 
-    <string name="accessibility_service_description" translatable="false">Tap on top right use to Accessiblility service. Clean master will not use these for any orther purpose than listed here.</string>
+    <string name="acbility_serve_deption" translatable="false">Tap on top right use to Accessiblility service. Clean master will not use these for any orther purpose than listed here.</string>
 
     <string name="duplicate_photos">Similar photos</string>
-    <string name="duplicate_photos_desc">Detect and manage similar photos</string>
+    <string name="duicate_phos_desc">Detect and manage similar photos</string>
     <string name="duplicate_videos">Similar videos</string>
-    <string name="duplicate_videos_desc">Detect and manage similar videos</string>
+    <string name="duate_veos_desc">Detect and manage similar videos</string>
 
     <string name="wifi_security">Wi-Fi Security</string>
     <string name="wifi_security_desc">Protects devices and wireless connected</string>
@@ -385,34 +385,34 @@
     <string name="go_premium">Go Premium</string>
     <string name="use_free_with_ads">Use Free with Ads</string>
 
-    <string name="notification_title_virus_update">Virus Database Updated!</string>
-    <string name="notification_desc_scan_threats">Tap to scan and remove threats.</string>
-    <string name="notification_button_full_scan">Full Scan</string>
+    <string name="notifon_tie_vus_uate">Virus Database Updated!</string>
+    <string name="notifon_de_scn_thats">Tap to scan and remove threats.</string>
+    <string name="notifion_butn_full_scan">Full Scan</string>
 
-    <string name="notification_button_manage_now">Manage Now</string>
+    <string name="notiation_buon_mae_now">Manage Now</string>
 
-    <string name="notification_title_manage_annoying_notifications">Say Goodbye to Annoying Notifications!</string>
-    <string name="notification_desc_clean_notification_bar">Is your notification bar messy? One-tap manage for a cleaner phone.</string>
+    <string name="notion_title_mge_aoying_notions">Say Goodbye to Annoying Notifications!</string>
+    <string name="notion_dc_clan_nocation_bar">Is your notification bar messy? One-tap manage for a cleaner phone.</string>
 <!--    <string name="notification_button_manage_now">Manage Now</string>-->
 
-    <string name="notification_title_applock_privacy_upgrade">Privacy Protection Upgrade!</string>
+    <string name="notifion_tile_apck_prcy_upgrade">Privacy Protection Upgrade!</string>
     <string name="notification_desc_applock_secure_apps">Enable AppLock now to secure your private apps and data from prying eyes.</string>
     <string name="notification_button_applock_set_now">Set Up Now</string>
 
-    <string name="notification_title_wifi_security_alert">WiFi Security Risk Alert!</string>
-    <string name="notification_desc_check_wifi_privacy">Is your network safe? Tap to scan and protect your online privacy.</string>
-    <string name="notification_button_check_now">Check Now</string>
+    <string name="notificatitle_wifiecurity_alert">WiFi Security Risk Alert!</string>
+    <string name="notificc_check_wifi_privacy">Is your network safe? Tap to scan and protect your online privacy.</string>
+    <string name="notifictton_check_now">Check Now</string>
 
-    <string name="notification_title_deep_clean_lagging">Phone lagging? Deep Clean helps!</string>
-    <string name="notification_desc_deep_clean_storage">Thoroughly clear residual files &amp; cache, free up more space, make your phone like new.</string>
-    <string name="notification_button_deep_clean_now">Deep Clean Now</string>
+    <string name="notiion_tie_dp_cln_lagging">Phone lagging? Deep Clean helps!</string>
+    <string name="notifion_dc_dp_cln_storage">Thoroughly clear residual files &amp; cache, free up more space, make your phone like new.</string>
+    <string name="notifon_bon_dp_clean_now">Deep Clean Now</string>
 
-    <string name="notification_title_similar_photos_low_space">Low on space? Clean similar photos!</string>
-    <string name="notification_desc_similar_photos_free_space">Intelligently identify &amp; delete duplicate, similar photos, easily free up lots of storage.</string>
-    <string name="notification_button_clean_now">Clean Now</string>
+    <string name="notion_tie_ar_pos_low_space">Low on space? Clean similar photos!</string>
+    <string name="notifion_dsc_slar_phos_free_space">Intelligently identify &amp; delete duplicate, similar photos, easily free up lots of storage.</string>
+    <string name="notition_bton_cln_now">Clean Now</string>
 
-    <string name="notification_title_app_management_easy_manage">Optimize Your Apps &amp; Space!</string>
-    <string name="notification_desc_app_management_uninstall_clear">View unused apps or storage hogs and manage them with ease.</string>
+    <string name="notifon_tle_ap_mant_easy_manage">Optimize Your Apps &amp; Space!</string>
+    <string name="notificat_sc_app_manant_unstall_clear">View unused apps or storage hogs and manage them with ease.</string>
 <!--    <string name="notification_button_manage_now">Manage Now</string>-->
 
     <string name="detect_privacy_risk">Detect Privacy Risk</string>

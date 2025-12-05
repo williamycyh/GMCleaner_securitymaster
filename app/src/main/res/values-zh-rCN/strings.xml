@@ -332,11 +332,11 @@
     <string name="fast_charger_boosted_result">快速充电提升</string>
     <string name="antivirus_result">安全！所有风险均已解决</string>
     <string name="deep_clean_result">完成！</string>
-    <string name="notification_manager_result">完成！</string>
-    <string name="dectect_apk_install">检测到已安装 1 个 apk</string>
+    <string name="notification_ager_result">完成！</string>
+    <string name="dect_apk_install">检测到已安装 1 个 apk</string>
     <string name="conduct_scan_virus">进行病毒扫描</string>
     <string name="dectect_apk_uninstall">检测到已安装 1 个 apk</string>
-    <string name="conduct_cleanup">进行清理</string>
+    <string name="cnct_clnup">进行清理</string>
 
 
     <string name="premium_version">专业版</string>
@@ -365,9 +365,9 @@
     <string name="pro_desc_quality">* 病毒警报</string>
 
     <string name="duplicate_photos">相似照片</string>
-    <string name="duplicate_photos_desc">检测和管理相似照片</string>
+    <string name="duicate_phos_desc">检测和管理相似照片</string>
     <string name="duplicate_videos">相似视频</string>
-    <string name="duplicate_videos_desc">检测并管理类似视频</string>
+    <string name="duate_veos_desc">检测并管理类似视频</string>
 
     <string name="wifi_security">Wi-Fi 安全</string>
     <string name="wifi_security_desc">保护设备和无线连接</string>
@@ -459,43 +459,43 @@
     <string name="home_risk_subtitle">从未扫描</string>
     <string name="home_one_key_check">一键体检</string>
 
-    <string name="notification_title_virus_update">病毒库已更新！</string>
-    <string name="notification_desc_scan_threats">点击扫描，清除安全威胁。</string>
-    <string name="notification_button_full_scan">全面扫描</string>
+    <string name="notifon_tie_vus_uate">病毒库已更新！</string>
+    <string name="notifon_de_scn_thats">点击扫描，清除安全威胁。</string>
+    <string name="notifion_butn_full_scan">全面扫描</string>
 
     <string name="notification_title_data_monitor_reminder">流量使用提醒：</string>
     <string name="notification_desc_save_data">实时监控流量，避免超额费用！</string>
     <string name="notification_button_view_now">立即查看</string>
     <string name="notification_title_data_consumption_report">流量消耗报告：</string>
     <string name="notification_desc_manage_apps">哪个应用在偷跑流量？立即查看并管理。</string>
-    <string name="notification_button_manage_now">立即管理</string>
+    <string name="notiation_buon_mae_now">立即管理</string>
 
-    <string name="notification_title_manage_annoying_notifications">告别骚扰通知！</string>
-    <string name="notification_desc_clean_notification_bar">您的通知栏是否太乱？一键管理，让手机更清净。</string>
+    <string name="notion_title_mge_aoying_notions">告别骚扰通知！</string>
+    <string name="notion_dc_clan_nocation_bar">您的通知栏是否太乱？一键管理，让手机更清净。</string>
 <!--    <string name="notification_button_manage_now">立即管理</string>-->
 
-    <string name="notification_title_applock_privacy_upgrade">隐私保护新升级！</string>
+    <string name="notifion_tile_apck_prcy_upgrade">隐私保护新升级！</string>
     <string name="notification_desc_applock_secure_apps">立即启用应用锁，守护您的私密应用和数据，防止他人偷窥。</string>
     <string name="notification_button_applock_set_now">立即设置</string>
 
-    <string name="notification_title_wifi_security_alert">WiFi 安全风险提醒！</string>
-    <string name="notification_desc_check_wifi_privacy">您连接的网络安全吗？点击检测，保护上网隐私。</string>
-    <string name="notification_button_check_now">立即检测</string>
+    <string name="notificatitle_wifiecurity_alert">WiFi 安全风险提醒！</string>
+    <string name="notificc_check_wifi_privacy">您连接的网络安全吗？点击检测，保护上网隐私。</string>
+    <string name="notifictton_check_now">立即检测</string>
 
-    <string name="notification_title_deep_clean_lagging">手机卡顿？深度清理来帮忙！</string>
-    <string name="notification_desc_deep_clean_storage">彻底清除残留文件与缓存，释放更多空间，让手机焕然一新。</string>
-    <string name="notification_button_deep_clean_now">立即深度清理</string>
+    <string name="notiion_tie_dp_cln_lagging">手机卡顿？深度清理来帮忙！</string>
+    <string name="notifion_dc_dp_cln_storage">彻底清除残留文件与缓存，释放更多空间，让手机焕然一新。</string>
+    <string name="notifon_bon_dp_clean_now">立即深度清理</string>
 
     <string name="notification_title_photo_lock_secure_photos">您的私密照片安全吗？</string>
     <string name="notification_desc_photo_lock_hide_photos">立即启用照片锁，将珍贵照片隐藏起来，只为您可见。</string>
     <string name="notification_button_lock_now">立即锁定</string>
 
-    <string name="notification_title_similar_photos_low_space">手机空间不足？清理相似照片！</string>
-    <string name="notification_desc_similar_photos_free_space">智能识别并删除重复、相似照片，轻松释放大量存储空间。</string>
-    <string name="notification_button_clean_now">立即清理</string>
+    <string name="notion_tie_ar_pos_low_space">手机空间不足？清理相似照片！</string>
+    <string name="notifion_dsc_slar_phos_free_space">智能识别并删除重复、相似照片，轻松释放大量存储空间。</string>
+    <string name="notition_bton_cln_now">立即清理</string>
 
-    <string name="notification_title_app_management_easy_manage">轻松管理手机应用！</string>
-    <string name="notification_desc_app_management_uninstall_clear">卸载不常用App、清理安装包，让手机轻装上阵。</string>
+    <string name="notifon_tle_ap_mant_easy_manage">轻松管理手机应用！</string>
+    <string name="notificat_sc_app_manant_unstall_clear">卸载不常用App、清理安装包，让手机轻装上阵。</string>
 <!--    <string name="notification_button_manage_now">立即管理</string>-->
 
     <string name="reward_being_cache">视频广告正在缓存中，请稍后重试。</string>

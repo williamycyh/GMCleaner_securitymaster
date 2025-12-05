@@ -112,52 +112,52 @@ public class NotificationUtil {
                 resultIntent.putExtra(Config.ALARM_OPEN_FUNTION, Config.FUNCTION.ANTIVIRUS.id);
             } else if(notificationID == ID_NOTIFICATTION_ANTIVIRUS_1){
                 smallIcon = R.drawable.ic_antivirus;
-                remoteViews.setTextViewText(R.id.tv_title, mContext.getString(R.string.notification_title_virus_update));
-                remoteViews.setTextViewText(R.id.tv_content, mContext.getString(R.string.notification_desc_scan_threats));
+                remoteViews.setTextViewText(R.id.tv_title, mContext.getString(R.string.notifon_tie_vus_uate));
+                remoteViews.setTextViewText(R.id.tv_content, mContext.getString(R.string.notifon_de_scn_thats));
                 remoteViews.setImageViewBitmap(R.id.im_icon, Toolbox.drawableToBitmap(mContext, mContext.getResources().getDrawable(R.drawable.logo_small)));
-                remoteViews.setTextViewText(R.id.tv_action, mContext.getString(R.string.notification_button_full_scan));
+                remoteViews.setTextViewText(R.id.tv_action, mContext.getString(R.string.notifion_butn_full_scan));
                 resultIntent.putExtra(Config.ALARM_OPEN_FUNTION, Config.FUNCTION.ANTIVIRUS.id);
             } else if(notificationID == ID_NOTIFICATTION_NOTIFICATION){
                 smallIcon = R.drawable.ic_notification_manager;
-                remoteViews.setTextViewText(R.id.tv_title, mContext.getString(R.string.notification_title_manage_annoying_notifications));
-                remoteViews.setTextViewText(R.id.tv_content, mContext.getString(R.string.notification_desc_clean_notification_bar));
+                remoteViews.setTextViewText(R.id.tv_title, mContext.getString(R.string.notion_title_mge_aoying_notions));
+                remoteViews.setTextViewText(R.id.tv_content, mContext.getString(R.string.notion_dc_clan_nocation_bar));
                 remoteViews.setImageViewBitmap(R.id.im_icon, Toolbox.drawableToBitmap(mContext, mContext.getResources().getDrawable(R.drawable.logo_small)));
-                remoteViews.setTextViewText(R.id.tv_action, mContext.getString(R.string.notification_button_manage_now));
+                remoteViews.setTextViewText(R.id.tv_action, mContext.getString(R.string.notiation_buon_mae_now));
                 resultIntent.putExtra(Config.ALARM_OPEN_FUNTION, Config.FUNCTION.NOTIFICATION_MANAGER.id);
             } else if(notificationID == ID_NOTIFICATTION_APPLOCK){
                 smallIcon = R.drawable.ic_app_lock;
-                remoteViews.setTextViewText(R.id.tv_title, mContext.getString(R.string.notification_title_applock_privacy_upgrade));
+                remoteViews.setTextViewText(R.id.tv_title, mContext.getString(R.string.notifion_tile_apck_prcy_upgrade));
                 remoteViews.setTextViewText(R.id.tv_content, mContext.getString(R.string.notification_desc_applock_secure_apps));
                 remoteViews.setImageViewBitmap(R.id.im_icon, Toolbox.drawableToBitmap(mContext, mContext.getResources().getDrawable(R.drawable.logo_small)));
                 remoteViews.setTextViewText(R.id.tv_action, mContext.getString(R.string.notification_button_applock_set_now));
                 resultIntent.putExtra(Config.ALARM_OPEN_FUNTION, Config.FUNCTION.APP_LOCK.id);
             } else if(notificationID == ID_NOTIFICATTION_WIFI){
                 smallIcon = R.drawable.icon_grant_wifi;
-                remoteViews.setTextViewText(R.id.tv_title, mContext.getString(R.string.notification_title_wifi_security_alert));
-                remoteViews.setTextViewText(R.id.tv_content, mContext.getString(R.string.notification_desc_check_wifi_privacy));
+                remoteViews.setTextViewText(R.id.tv_title, mContext.getString(R.string.notificatitle_wifiecurity_alert));
+                remoteViews.setTextViewText(R.id.tv_content, mContext.getString(R.string.notificc_check_wifi_privacy));
                 remoteViews.setImageViewBitmap(R.id.im_icon, Toolbox.drawableToBitmap(mContext, mContext.getResources().getDrawable(R.drawable.logo_small)));
-                remoteViews.setTextViewText(R.id.tv_action, mContext.getString(R.string.notification_button_check_now));
+                remoteViews.setTextViewText(R.id.tv_action, mContext.getString(R.string.notifictton_check_now));
                 resultIntent.putExtra(Config.ALARM_OPEN_FUNTION, Config.FUNCTION.WIFI_SAFE.id);
             } else if(notificationID == ID_NOTIFICATTION_DEEP_CLEAN){
                 smallIcon = R.drawable.ic_deep_clean;
-                remoteViews.setTextViewText(R.id.tv_title, mContext.getString(R.string.notification_title_deep_clean_lagging));
-                remoteViews.setTextViewText(R.id.tv_content, mContext.getString(R.string.notification_desc_deep_clean_storage));
+                remoteViews.setTextViewText(R.id.tv_title, mContext.getString(R.string.notiion_tie_dp_cln_lagging));
+                remoteViews.setTextViewText(R.id.tv_content, mContext.getString(R.string.notifion_dc_dp_cln_storage));
                 remoteViews.setImageViewBitmap(R.id.im_icon, Toolbox.drawableToBitmap(mContext, mContext.getResources().getDrawable(R.drawable.logo_small)));
-                remoteViews.setTextViewText(R.id.tv_action, mContext.getString(R.string.notification_button_deep_clean_now));
+                remoteViews.setTextViewText(R.id.tv_action, mContext.getString(R.string.notifon_bon_dp_clean_now));
                 resultIntent.putExtra(Config.ALARM_OPEN_FUNTION, Config.FUNCTION.DEEP_CLEAN.id);
             } else if(notificationID == ID_NOTIFICATTION_PHOTO_SIMILAR){
                 smallIcon = R.drawable.ic_deep_clean;
-                remoteViews.setTextViewText(R.id.tv_title, mContext.getString(R.string.notification_title_similar_photos_low_space));
-                remoteViews.setTextViewText(R.id.tv_content, mContext.getString(R.string.notification_desc_similar_photos_free_space));
+                remoteViews.setTextViewText(R.id.tv_title, mContext.getString(R.string.notion_tie_ar_pos_low_space));
+                remoteViews.setTextViewText(R.id.tv_content, mContext.getString(R.string.notifion_dsc_slar_phos_free_space));
                 remoteViews.setImageViewBitmap(R.id.im_icon, Toolbox.drawableToBitmap(mContext, mContext.getResources().getDrawable(R.drawable.logo_small)));
-                remoteViews.setTextViewText(R.id.tv_action, mContext.getString(R.string.notification_button_clean_now));
+                remoteViews.setTextViewText(R.id.tv_action, mContext.getString(R.string.notition_bton_cln_now));
                 resultIntent.putExtra(Config.ALARM_OPEN_FUNTION, Config.FUNCTION.DEEP_CLEAN_PHOTO.id);
             } else if(notificationID == ID_NOTIFICATTION_APP_MANAGER){
                 smallIcon = R.drawable.m_app_manager;
-                remoteViews.setTextViewText(R.id.tv_title, mContext.getString(R.string.notification_title_app_management_easy_manage));
-                remoteViews.setTextViewText(R.id.tv_content, mContext.getString(R.string.notification_desc_app_management_uninstall_clear));
+                remoteViews.setTextViewText(R.id.tv_title, mContext.getString(R.string.notifon_tle_ap_mant_easy_manage));
+                remoteViews.setTextViewText(R.id.tv_content, mContext.getString(R.string.notificat_sc_app_manant_unstall_clear));
                 remoteViews.setImageViewBitmap(R.id.im_icon, Toolbox.drawableToBitmap(mContext, mContext.getResources().getDrawable(R.drawable.logo_small)));
-                remoteViews.setTextViewText(R.id.tv_action, mContext.getString(R.string.notification_button_manage_now));
+                remoteViews.setTextViewText(R.id.tv_action, mContext.getString(R.string.notiation_buon_mae_now));
                 resultIntent.putExtra(Config.ALARM_OPEN_FUNTION, Config.FUNCTION.APP_UNINSTALL.id);
             }
 
@@ -207,7 +207,7 @@ public class NotificationUtil {
             resultIntent.putExtra(Config.PKG_RECERVER_DATA, pkgName);
             smallIcon = R.drawable.ic_notifi_small_junk_file;
             remoteViews.setTextViewText(R.id.tv_title, mContext.getString(R.string.dectect_apk_uninstall_1));
-            remoteViews.setTextViewText(R.id.tv_content, mContext.getString(R.string.conduct_cleanup));
+            remoteViews.setTextViewText(R.id.tv_content, mContext.getString(R.string.cnct_clnup));
             remoteViews.setImageViewBitmap(R.id.im_icon, Toolbox.drawableToBitmap(mContext, mContext.getResources().getDrawable(R.drawable.ic_junk_file)));
 //            remoteViews.setViewVisibility(R.id.tv_action, View.GONE);
             remoteViews.setTextViewText(R.id.tv_action, mContext.getString(R.string.clean_up));
@@ -233,7 +233,7 @@ public class NotificationUtil {
             } catch (Exception e) {
             }
             if(TextUtils.isEmpty(appName)){
-                remoteViews.setTextViewText(R.id.tv_title, mContext.getString(R.string.dectect_apk_install));
+                remoteViews.setTextViewText(R.id.tv_title, mContext.getString(R.string.dect_apk_install));
             } else {
                 remoteViews.setTextViewText(R.id.tv_title, mContext.getString(R.string.dectect_apk_install_1, appName));
             }

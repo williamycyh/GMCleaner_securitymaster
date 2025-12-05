@@ -300,11 +300,11 @@
     <string name="fast_charger_boosted_result">Ricarica rapida potenziata</string>
     <string name="antivirus_result">SICURO! Tutti i rischi sono risolti</string>
     <string name="deep_clean_result">Finito!</string>
-    <string name="notification_manager_result">Finito!</string>
-    <string name="dectect_apk_install">Rilevato 1 apk installato</string>
+    <string name="notification_ager_result">Finito!</string>
+    <string name="dect_apk_install">Rilevato 1 apk installato</string>
     <string name="conduct_scan_virus">Esegui una scansione antivirus</string>
     <string name="dectect_apk_uninstall">Rilevato 1 apk installato</string>
-    <string name="conduct_cleanup">Esegui una pulizia</string>
+    <string name="cnct_clnup">Esegui una pulizia</string>
 
 
     <string name="premium_version">Edizione Professionale</string>
@@ -333,9 +333,9 @@
     <string name="pro_desc_quality">* Avviso virus</string>
 
     <string name="duplicate_photos">Foto simili</string>
-    <string name="duplicate_photos_desc">Rileva e gestisci foto simili foto</string>
+    <string name="duicate_phos_desc">Rileva e gestisci foto simili foto</string>
     <string name="duplicate_videos">Video simili</string>
-    <string name="duplicate_videos_desc">Rileva e gestisci video simili</string>
+    <string name="duate_veos_desc">Rileva e gestisci video simili</string>
 
     <string name="wifi_security">Sicurezza Wi-Fi</string>
     <string name="wifi_security_desc">Protegge i dispositivi e le connessioni wireless</string>

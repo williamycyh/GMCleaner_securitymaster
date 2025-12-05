@@ -327,11 +327,11 @@
     <string name="fast_charger_boosted_result">تم تعزيز الشحن السريع</string>
     <string name="antivirus_result">آمن! تم حل جميع المخاطر</string>
     <string name="deep_clean_result">تم الانتهاء!</string>
-    <string name="notification_manager_result">تم الانتهاء!</string>
-    <string name="dectect_apk_install">تم اكتشاف ملف apk واحد مثبت</string>
+    <string name="notification_ager_result">تم الانتهاء!</string>
+    <string name="dect_apk_install">تم اكتشاف ملف apk واحد مثبت</string>
     <string name="conduct_scan_virus">إجراء فحص للفيروسات</string>
     <string name="dectect_apk_uninstall">تم اكتشاف ملف apk واحد مثبت</string>
-    <string name="conduct_cleanup">إجراء عملية تنظيف</string>
+    <string name="cnct_clnup">إجراء عملية تنظيف</string>
 
 
 
@@ -362,9 +362,9 @@
     <string name="pro_desc_quality">* تنبيه فيروس</string>
 
     <string name="duplicate_photos">صور مشابهة</string>
-    <string name="duplicate_photos_desc">اكتشاف الصور المشابهة وإدارتها</string>
+    <string name="duicate_phos_desc">اكتشاف الصور المشابهة وإدارتها</string>
     <string name="duplicate_videos">فيديوهات مشابهة</string>
-    <string name="duplicate_videos_desc">اكتشاف الفيديوهات المشابهة وإدارتها</string>
+    <string name="duate_veos_desc">اكتشاف الفيديوهات المشابهة وإدارتها</string>
 
     <string name="wifi_security">أمان الواي فاي</string>
     <string name="wifi_security_desc">حماية الأجهزة والشبكات اللاسلكية</string>
@@ -434,43 +434,43 @@
     <string name="junk_notify_title">تم العثور على %s من الملفات غير الضرورية</string>
     <string name="junk_notify_desc">نظّف الآن لتوفير المساحة</string>
 
-    <string name="notification_title_virus_update">تم تحديث قاعدة بيانات الفيروسات!</string>
-    <string name="notification_desc_scan_threats">انقر للمسح وإزالة التهديدات.</string>
-    <string name="notification_button_full_scan">فحص كامل</string>
+    <string name="notifon_tie_vus_uate">تم تحديث قاعدة بيانات الفيروسات!</string>
+    <string name="notifon_de_scn_thats">انقر للمسح وإزالة التهديدات.</string>
+    <string name="notifion_butn_full_scan">فحص كامل</string>
 
     <string name="notification_title_data_monitor_reminder">تنبيه استخدام البيانات:</string>
     <string name="notification_desc_save_data">راقب البيانات في الوقت الفعلي، وتجنب الرسوم الزائدة!</string>
     <string name="notification_button_view_now">عرض الآن</string>
     <string name="notification_title_data_consumption_report">تقرير استهلاك البيانات:</string>
     <string name="notification_desc_manage_apps">أي تطبيق يستهلك البيانات سراً؟ عرض وإدارة الآن.</string>
-    <string name="notification_button_manage_now">إدارة الآن</string>
+    <string name="notiation_buon_mae_now">إدارة الآن</string>
 
-    <string name="notification_title_manage_annoying_notifications">وداعًا للإشعارات المزعجة!</string>
-    <string name="notification_desc_clean_notification_bar">هل شريط إشعاراتك فوضوي؟ قم بالإدارة بنقرة واحدة لهاتف أنظف.</string>
+    <string name="notion_title_mge_aoying_notions">وداعًا للإشعارات المزعجة!</string>
+    <string name="notion_dc_clan_nocation_bar">هل شريط إشعاراتك فوضوي؟ قم بالإدارة بنقرة واحدة لهاتف أنظف.</string>
 <!--    <string name="notification_button_manage_now">إدارة الآن</string>-->
 
-    <string name="notification_title_applock_privacy_upgrade">ترقية حماية الخصوصية!</string>
+    <string name="notifion_tile_apck_prcy_upgrade">ترقية حماية الخصوصية!</string>
     <string name="notification_desc_applock_secure_apps">قم بتمكين قفل التطبيق الآن لتأمين تطبيقاتك وبياناتك الخاصة من أعين المتطفلين.</string>
     <string name="notification_button_applock_set_now">الإعداد الآن</string>
 
-    <string name="notification_title_wifi_security_alert">تنبيه خطر أمان الواي فاي!</string>
-    <string name="notification_desc_check_wifi_privacy">هل شبكتك آمنة؟ انقر للمسح وحماية خصوصيتك على الإنترنت.</string>
-    <string name="notification_button_check_now">تحقق الآن</string>
+    <string name="notificatitle_wifiecurity_alert">تنبيه خطر أمان الواي فاي!</string>
+    <string name="notificc_check_wifi_privacy">هل شبكتك آمنة؟ انقر للمسح وحماية خصوصيتك على الإنترنت.</string>
+    <string name="notifictton_check_now">تحقق الآن</string>
 
-    <string name="notification_title_deep_clean_lagging">الهاتف بطيء؟ التنظيف العميق يساعد!</string>
-    <string name="notification_desc_deep_clean_storage">امسح الملفات المتبقية وذاكرة التخزين المؤقت تمامًا، وفر مساحة أكبر، واجعل هاتفك كالجديد.</string>
-    <string name="notification_button_deep_clean_now">تنظيف عميق الآن</string>
+    <string name="notiion_tie_dp_cln_lagging">الهاتف بطيء؟ التنظيف العميق يساعد!</string>
+    <string name="notifion_dc_dp_cln_storage">امسح الملفات المتبقية وذاكرة التخزين المؤقت تمامًا، وفر مساحة أكبر، واجعل هاتفك كالجديد.</string>
+    <string name="notifon_bon_dp_clean_now">تنظيف عميق الآن</string>
 
     <string name="notification_title_photo_lock_secure_photos">هل صورك الخاصة آمنة؟</string>
     <string name="notification_desc_photo_lock_hide_photos">قم بتمكين قفل الصور الآن لإخفاء الصور الثمينة، وتكون مرئية لك فقط.</string>
     <string name="notification_button_lock_now">قفل الآن</string>
 
-    <string name="notification_title_similar_photos_low_space">مساحة منخفضة؟ امسح الصور المتشابهة!</string>
-    <string name="notification_desc_similar_photos_free_space">تحديد وحذف الصور المكررة والمتشابهة بذكاء، وتحرير الكثير من مساحة التخزين بسهولة.</string>
-    <string name="notification_button_clean_now">تنظيف الآن</string>
+    <string name="notion_tie_ar_pos_low_space">مساحة منخفضة؟ امسح الصور المتشابهة!</string>
+    <string name="notifion_dsc_slar_phos_free_space">تحديد وحذف الصور المكررة والمتشابهة بذكاء، وتحرير الكثير من مساحة التخزين بسهولة.</string>
+    <string name="notition_bton_cln_now">تنظيف الآن</string>
 
-    <string name="notification_title_app_management_easy_manage">إدارة تطبيقات الهاتف بسهولة!</string>
-    <string name="notification_desc_app_management_uninstall_clear">إلغاء تثبيت التطبيقات غير المستخدمة، مسح حزم التثبيت، اجعل هاتفك أخف وزنًا.</string>
+    <string name="notifon_tle_ap_mant_easy_manage">إدارة تطبيقات الهاتف بسهولة!</string>
+    <string name="notificat_sc_app_manant_unstall_clear">إلغاء تثبيت التطبيقات غير المستخدمة، مسح حزم التثبيت، اجعل هاتفك أخف وزنًا.</string>
 <!--    <string name="notification_button_manage_now">إدارة الآن</string>-->
 
     <string name="reward_being_cache">يتم تخزين الفيديو مؤقتًا، يرجى المحاولة مرة أخرى لاحقًا.</string>

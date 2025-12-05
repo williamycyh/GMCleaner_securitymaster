@@ -160,7 +160,7 @@ public class WifiSafeActivity extends BaseActivity {
 
     public void showExitDialog(Activity activity) {
         AlertDialog.Builder builder = new AlertDialog.Builder(activity);
-        builder.setMessage(activity.getString(R.string.confirm_to_exit));
+        builder.setMessage(activity.getString(R.string.coirm_to_exit));
         builder.setCancelable(true);
         builder.setPositiveButton(getString(R.string.exit), new DialogInterface.OnClickListener() {
             @Override

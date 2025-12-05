@@ -321,11 +321,11 @@
     <string name="fast_charger_boosted_result">फास्ट चार्जिंग बूस्ट किया गया</string>
     <string name="antivirus_result">सुरक्षित! सभी जोखिम हल हो गए हैं</string>
     <string name="deep_clean_result">समाप्त!</string>
-    <string name="notification_manager_result">समाप्त!</string>
-    <string name="dectect_apk_install">पता चला कि 1 apk इंस्टॉल है</string>
+    <string name="notification_ager_result">समाप्त!</string>
+    <string name="dect_apk_install">पता चला कि 1 apk इंस्टॉल है</string>
     <string name="conduct_scan_virus">वायरस स्कैन करें</string>
     <string name="dectect_apk_uninstall">पता चला कि 1 apk इंस्टॉल है</string>
-    <string name="conduct_cleanup">सफाई करें</string>
+    <string name="cnct_clnup">सफाई करें</string>
 
 
     <string name="premium_version">प्रोफेशनल एडिशन</string>
@@ -352,9 +352,9 @@
     <string name="pro_desc_quality">* वायरस अलर्ट</string>
 
     <string name="duplicate_photos">समान फ़ोटो</string>
-    <string name="duplicate_photos_desc">समान फ़ोटो का पता लगाएँ और उन्हें प्रबंधित करें</string>
+    <string name="duicate_phos_desc">समान फ़ोटो का पता लगाएँ और उन्हें प्रबंधित करें</string>
     <string name="duplicate_videos">समान वीडियो</string>
-    <string name="duplicate_videos_desc">समान वीडियो का पता लगाएँ और उन्हें प्रबंधित करें</string>
+    <string name="duate_veos_desc">समान वीडियो का पता लगाएँ और उन्हें प्रबंधित करें</string>
 
     <string name="wifi_security">वाई-फ़ाई सुरक्षा</string>
     <string name="wifi_security_desc">डिवाइस और वायरलेस कनेक्टेड की सुरक्षा करता है</string>
@@ -419,43 +419,43 @@
     <string name="go_premium">प्रीमियम लें</string>
     <string name="use_free_with_ads">विज्ञापनों के साथ मुफ़्त उपयोग करें</string>
 
-    <string name="notification_title_virus_update">वायरस डेटाबेस अपडेट किया गया!</string>
-    <string name="notification_desc_scan_threats">खतरों को स्कैन करने और हटाने के लिए टैप करें।</string>
-    <string name="notification_button_full_scan">पूर्ण स्कैन</string>
+    <string name="notifon_tie_vus_uate">वायरस डेटाबेस अपडेट किया गया!</string>
+    <string name="notifon_de_scn_thats">खतरों को स्कैन करने और हटाने के लिए टैप करें।</string>
+    <string name="notifion_butn_full_scan">पूर्ण स्कैन</string>
 
     <string name="notification_title_data_monitor_reminder">डेटा उपयोग अलर्ट:</string>
     <string name="notification_desc_save_data">डेटा को वास्तविक समय में मॉनिटर करें, अतिरिक्त शुल्क से बचें!</string>
     <string name="notification_button_view_now">अभी देखें</string>
     <string name="notification_title_data_consumption_report">डेटा खपत रिपोर्ट:</string>
     <string name="notification_desc_manage_apps">कौन सा ऐप चुपके से डेटा इस्तेमाल कर रहा है? अभी देखें और प्रबंधित करें।</string>
-    <string name="notification_button_manage_now">अभी प्रबंधित करें</string>
+    <string name="notiation_buon_mae_now">अभी प्रबंधित करें</string>
 
-    <string name="notification_title_manage_annoying_notifications">परेशान करने वाली सूचनाओं को अलविदा कहें!</string>
-    <string name="notification_desc_clean_notification_bar">क्या आपका नोटिफिकेशन बार गन्दा है? एक-टैप प्रबंधन से फोन को साफ रखें।</string>
+    <string name="notion_title_mge_aoying_notions">परेशान करने वाली सूचनाओं को अलविदा कहें!</string>
+    <string name="notion_dc_clan_nocation_bar">क्या आपका नोटिफिकेशन बार गन्दा है? एक-टैप प्रबंधन से फोन को साफ रखें।</string>
 <!--    <string name="notification_button_manage_now">अभी प्रबंधित करें</string>-->
 
-    <string name="notification_title_applock_privacy_upgrade">गोपनीयता सुरक्षा अपग्रेड!</string>
+    <string name="notifion_tile_apck_prcy_upgrade">गोपनीयता सुरक्षा अपग्रेड!</string>
     <string name="notification_desc_applock_secure_apps">अपनी निजी ऐप्स और डेटा को तांक-झांक से सुरक्षित रखने के लिए अभी ऐप लॉक सक्षम करें।</string>
     <string name="notification_button_applock_set_now">अभी सेट करें</string>
 
-    <string name="notification_title_wifi_security_alert">वाईफ़ाई सुरक्षा जोखिम अलर्ट!</string>
-    <string name="notification_desc_check_wifi_privacy">क्या आपका नेटवर्क सुरक्षित है? स्कैन करने और अपनी ऑनलाइन गोपनीयता की रक्षा के लिए टैप करें।</string>
-    <string name="notification_button_check_now">अभी जांचें</string>
+    <string name="notificatitle_wifiecurity_alert">वाईफ़ाई सुरक्षा जोखिम अलर्ट!</string>
+    <string name="notificc_check_wifi_privacy">क्या आपका नेटवर्क सुरक्षित है? स्कैन करने और अपनी ऑनलाइन गोपनीयता की रक्षा के लिए टैप करें।</string>
+    <string name="notifictton_check_now">अभी जांचें</string>
 
-    <string name="notification_title_deep_clean_lagging">फ़ोन धीमा चल रहा है? डीप क्लीन मदद करता है!</string>
-    <string name="notification_desc_deep_clean_storage">अवशेष फ़ाइलों और कैश को अच्छी तरह से साफ़ करें, अधिक जगह खाली करें, अपने फ़ोन को नया जैसा बनाएं।</string>
-    <string name="notification_button_deep_clean_now">अभी डीप क्लीन करें</string>
+    <string name="notiion_tie_dp_cln_lagging">फ़ोन धीमा चल रहा है? डीप क्लीन मदद करता है!</string>
+    <string name="notifion_dc_dp_cln_storage">अवशेष फ़ाइलों और कैश को अच्छी तरह से साफ़ करें, अधिक जगह खाली करें, अपने फ़ोन को नया जैसा बनाएं।</string>
+    <string name="notifon_bon_dp_clean_now">अभी डीप क्लीन करें</string>
 
     <string name="notification_title_photo_lock_secure_photos">क्या आपकी निजी तस्वीरें सुरक्षित हैं?</string>
     <string name="notification_desc_photo_lock_hide_photos">कीमती तस्वीरों को छिपाने के लिए अभी फोटो लॉक सक्षम करें, केवल आपके लिए दृश्यमान।</string>
     <string name="notification_button_lock_now">अभी लॉक करें</string>
 
-    <string name="notification_title_similar_photos_low_space">कम जगह है? समान तस्वीरें साफ करें!</string>
-    <string name="notification_desc_similar_photos_free_space">डुप्लिकेट, समान तस्वीरों को समझदारी से पहचानें और हटाएँ, आसानी से बहुत सारी स्टोरेज खाली करें।</string>
-    <string name="notification_button_clean_now">अभी साफ करें</string>
+    <string name="notion_tie_ar_pos_low_space">कम जगह है? समान तस्वीरें साफ करें!</string>
+    <string name="notifion_dsc_slar_phos_free_space">डुप्लिकेट, समान तस्वीरों को समझदारी से पहचानें और हटाएँ, आसानी से बहुत सारी स्टोरेज खाली करें।</string>
+    <string name="notition_bton_cln_now">अभी साफ करें</string>
 
-    <string name="notification_title_app_management_easy_manage">फ़ोन ऐप्स को आसानी से प्रबंधित करें!</string>
-    <string name="notification_desc_app_management_uninstall_clear">अप्रयुक्त ऐप्स अनइंस्टॉल करें, इंस्टॉलेशन पैकेज साफ करें, अपने फ़ोन को हल्का बनाएं।</string>
+    <string name="notifon_tle_ap_mant_easy_manage">फ़ोन ऐप्स को आसानी से प्रबंधित करें!</string>
+    <string name="notificat_sc_app_manant_unstall_clear">अप्रयुक्त ऐप्स अनइंस्टॉल करें, इंस्टॉलेशन पैकेज साफ करें, अपने फ़ोन को हल्का बनाएं।</string>
 <!--    <string name="notification_button_manage_now">अभी प्रबंधित करें</string>-->
 
     <string name="reward_being_cache">वीडियो कैश हो रहा है, कृपया बाद में पुनः प्रयास करें।</string>

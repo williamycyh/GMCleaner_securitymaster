@@ -5,5 +5,5 @@
     android:accessibilityFeedbackType="feedbackSpoken|feedbackHaptic|feedbackAudible|feedbackVisual|feedbackGeneric|feedbackAllMask"
     android:accessibilityFlags="flagDefault"
     android:canRetrieveWindowContent="true"
-    android:description="@string/accessibility_service_description"
+    android:description="@string/acbility_serve_deption"
     android:notificationTimeout="50" />

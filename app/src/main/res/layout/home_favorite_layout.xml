@@ -61,7 +61,7 @@
         android:layout_marginTop="12dp"
         android:layout_marginBottom="12dp"
         favorite:title="@string/duplicate_photos"
-        favorite:desc="@string/duplicate_photos_desc"
+        favorite:desc="@string/duicate_phos_desc"
         favorite:icon="@drawable/md_photos"
         android:layout_marginStart="20dp"
         android:layout_marginEnd="12dp"/>
@@ -80,7 +80,7 @@
         android:layout_marginTop="12dp"
         android:layout_marginBottom="12dp"
         favorite:title="@string/duplicate_videos"
-        favorite:desc="@string/duplicate_videos_desc"
+        favorite:desc="@string/duate_veos_desc"
         favorite:icon="@drawable/bxs_videos"
         android:layout_marginStart="20dp"
         android:layout_marginEnd="12dp"/>

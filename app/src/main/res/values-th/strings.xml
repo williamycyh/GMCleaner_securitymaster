@@ -331,13 +331,13 @@
     <string name="fast_charger_boosted_result">เปิดใช้งานการชาร์จเร็วแล้ว</string>
     <string name="antivirus_result">ปลอดภัย! แก้ไขความเสี่ยงทั้งหมดแล้ว</string>
     <string name="deep_clean_result">เสร็จสิ้น!</string>
-    <string name="notification_manager_result">เสร็จสิ้น!</string>
-    <string name="dectect_apk_install">ตรวจพบ APK 1 รายการที่ติดตั้งแล้ว</string>
+    <string name="notification_ager_result">เสร็จสิ้น!</string>
+    <string name="dect_apk_install">ตรวจพบ APK 1 รายการที่ติดตั้งแล้ว</string>
     <string name="conduct_scan_virus">ดำเนินการสแกนไวรัส</string>
     <string name="dectect_apk_uninstall">ตรวจพบ APK 1 รายการที่ติดตั้งแล้ว</string>
-    <string name="conduct_cleanup">ดำเนินการทำความสะอาด</string>
+    <string name="cnct_clnup">ดำเนินการทำความสะอาด</string>
 
-    <string name="confirm_to_exit">ยืนยันที่จะออกหรือไม่?</string>
+    <string name="coirm_to_exit">ยืนยันที่จะออกหรือไม่?</string>
     <string name="exit">ออก</string>
 
     <string name="link_fb" translatable="false">https://linkyourpage.com</string>
@@ -369,9 +369,9 @@
     <string name="pro_desc_quality">* แจ้งเตือนไวรัส</string>
 
     <string name="duplicate_photos">รูปภาพที่คล้ายกัน</string>
-    <string name="duplicate_photos_desc">ตรวจจับและจัดการรูปภาพที่คล้ายกัน</string>
+    <string name="duicate_phos_desc">ตรวจจับและจัดการรูปภาพที่คล้ายกัน</string>
     <string name="duplicate_videos">วิดีโอที่คล้ายกัน</string>
-    <string name="duplicate_videos_desc">ตรวจจับและจัดการวิดีโอที่คล้ายกัน</string>
+    <string name="duate_veos_desc">ตรวจจับและจัดการวิดีโอที่คล้ายกัน</string>
 
     <string name="wifi_security">ความปลอดภัย Wi-Fi</string>
     <string name="wifi_security_desc">ปกป้องอุปกรณ์และการเชื่อมต่อแบบไร้สาย</string>

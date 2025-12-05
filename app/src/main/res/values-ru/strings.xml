@@ -330,16 +330,16 @@
     <string name="fast_charger_boosted_result">Быстрая зарядка усилена</string>
     <string name="antivirus_result">БЕЗОПАСНО! Все риски устранены</string>
     <string name="deep_clean_result">Готово!</string>
-    <string name="notification_manager_result">Готово!</string>
-    <string name="dectect_apk_install">Обнаружен 1 установленный apk</string>
+    <string name="notification_ager_result">Готово!</string>
+    <string name="dect_apk_install">Обнаружен 1 установленный apk</string>
     <string name="conduct_scan_virus">Провести проверку на вирусы</string>
     <string name="dectect_apk_uninstall">Обнаружен 1 установленный apk</string>
-    <string name="conduct_cleanup">Провести очистку</string>
+    <string name="cnct_clnup">Провести очистку</string>
 
-    <string name="confirm_to_exit">Подтвердить выход\?</string>
+    <string name="coirm_to_exit">Подтвердить выход\?</string>
     <string name="exit">Выход</string>
 
-    <string name="accessibility_service_description" translatable="false">Tap on top right use to Accessiblility service.
+    <string name="acbility_serve_deption" translatable="false">Tap on top right use to Accessiblility service.
         \n
         \nThis will allow Super Cleaner to:
         \n
@@ -377,9 +377,9 @@
     <string name="pro_desc_quality">* Вирус оповещение</string>
 
     <string name="duplicate_photos">Подобные фотографии</string>
-    <string name="duplicate_photos_desc">Обнаружение и управление похожими фотографиями</string>
+    <string name="duicate_phos_desc">Обнаружение и управление похожими фотографиями</string>
     <string name="duplicate_videos">Подобные видео</string>
-    <string name="duplicate_videos_desc">Обнаружение и управление похожими видео</string>
+    <string name="duate_veos_desc">Обнаружение и управление похожими видео</string>
 
     <string name="wifi_security">Wi-Fi Security</string>
     <string name="wifi_security_desc">Защищает устройства и беспроводные подключения</string>

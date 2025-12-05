@@ -326,16 +326,16 @@
     <string name="fast_charger_boosted_result">고속 충전 부스트됨</string>
     <string name="antivirus_result">안전! 모든 위험이 해결되었습니다.</string>
     <string name="deep_clean_result">완료!</string>
-    <string name="notification_manager_result">완료!</string>
-    <string name="dectect_apk_install">apk 1개가 설치되었습니다.</string>
+    <string name="notification_ager_result">완료!</string>
+    <string name="dect_apk_install">apk 1개가 설치되었습니다.</string>
     <string name="conduct_scan_virus">바이러스 검사를 실행하세요.</string>
     <string name="dectect_apk_uninstall">apk 1개가 설치되었습니다.</string>
-    <string name="conduct_cleanup">정리를 실행하세요.</string>
+    <string name="cnct_clnup">정리를 실행하세요.</string>
 
-    <string name="confirm_to_exit">종료하시겠습니까?</string>
+    <string name="coirm_to_exit">종료하시겠습니까?</string>
     <string name="exit">종료</string>
 
-    <string name="accessibility_service_description" translatable="false">오른쪽 상단을 탭하여 접근성 서비스를 사용하세요.
+    <string name="acbility_serve_deption" translatable="false">오른쪽 상단을 탭하여 접근성 서비스를 사용하세요.
 \n
 \n이렇게 하면 Super Cleaner가 다음 작업을 수행할 수 있습니다.
 \n
@@ -373,9 +373,9 @@
     <string name="pro_desc_quality">* 바이러스 경고</string>
 
     <string name="duplicate_photos">유사 사진</string>
-    <string name="duplicate_photos_desc">유사 사진 감지 및 관리</string>
+    <string name="duicate_phos_desc">유사 사진 감지 및 관리</string>
     <string name="duplicate_videos">유사 동영상</string>
-    <string name="duplicate_videos_desc">유사 동영상 감지 및 관리</string>
+    <string name="duate_veos_desc">유사 동영상 감지 및 관리</string>
 
     <string name="wifi_security">Wi-Fi 보안</string>
     <string name="wifi_security_desc">연결된 기기 및 무선 네트워크 보호</string>
