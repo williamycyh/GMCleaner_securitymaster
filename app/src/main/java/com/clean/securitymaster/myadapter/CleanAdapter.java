@@ -15,7 +15,7 @@ import com.clean.securitymaster.R;
 import com.clean.securitymaster.model.ChildItem;
 import com.clean.securitymaster.model.GroupItem;
 import com.clean.securitymaster.dialog.widget.AnimatedExpandableListView;
-import com.lib.duplicatefileremover.utilts.Utils;
+import com.cleanmaster.duplicatefile.utilts.Utils;
 
 import java.util.List;
 

@@ -1,4 +1,4 @@
-package com.lib.duplicatefileremover.Model;
+package com.cleanmaster.duplicatefile.Model;
 
 public class TypeFile {
     public final static int IMAGE=0;

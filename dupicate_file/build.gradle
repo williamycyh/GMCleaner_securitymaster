@@ -1,7 +1,7 @@
 apply plugin: 'com.android.library'
 
 android {
-    namespace "com.lib.duplicatefileremover"
+    namespace "com.cleanmaster.duplicatefile"
     compileSdk 33
 
     defaultConfig {

@@ -1,4 +1,4 @@
-package com.lib.duplicatefileremover;
+package com.cleanmaster.duplicatefile;
 
 import androidx.annotation.RequiresApi;
 import androidx.appcompat.app.AlertDialog;
@@ -11,7 +11,6 @@ import androidx.recyclerview.widget.RecyclerView;
 import android.annotation.TargetApi;
 import android.app.Dialog;
 import android.app.ProgressDialog;
-import android.content.ComponentName;
 import android.content.DialogInterface;
 import android.content.Intent;
 import android.content.SharedPreferences;
@@ -25,16 +24,16 @@ import android.view.View;
 import android.widget.Button;
 import android.widget.Toast;
 
-import com.lib.duplicatefileremover.Model.Duplicate;
-import com.lib.duplicatefileremover.adapter.RecyclerViewType;
-import com.lib.duplicatefileremover.adapter.SectionRecyclerViewAdapter;
-import com.lib.duplicatefileremover.task.DeleteFilesAsyncTask;
-import com.lib.duplicatefileremover.utilts.Utils;
+import com.cleanmaster.duplicatefile.Model.Duplicate;
+import com.cleanmaster.duplicatefile.adapter.RecyclerViewType;
+import com.cleanmaster.duplicatefile.adapter.SectionRecyclerViewAdapter;
+import com.cleanmaster.duplicatefile.task.DeleteFilesAsyncTask;
+import com.cleanmaster.duplicatefile.utilts.Utils;
 
 import java.io.File;
 import java.util.ArrayList;
 
-import static com.lib.duplicatefileremover.DuMainActivity.sInterfaceBack;
+import static com.cleanmaster.duplicatefile.DuMainActivity.sInterfaceBack;
 import static java.security.AccessController.getContext;
 
 

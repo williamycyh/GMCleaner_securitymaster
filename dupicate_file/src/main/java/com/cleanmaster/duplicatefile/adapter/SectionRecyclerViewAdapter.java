@@ -1,4 +1,4 @@
-package com.lib.duplicatefileremover.adapter;
+package com.cleanmaster.duplicatefile.adapter;
 
 import android.content.Context;
 import android.view.LayoutInflater;
@@ -10,8 +10,8 @@ import androidx.recyclerview.widget.GridLayoutManager;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
-import com.lib.duplicatefileremover.Model.DataModel;
-import com.lib.duplicatefileremover.R;
+import com.cleanmaster.duplicatefile.Model.DataModel;
+import com.cleanmaster.duplicatefile.R;
 
 import java.util.ArrayList;
 

@@ -1,4 +1,4 @@
-package com.lib.duplicatefileremover;
+package com.cleanmaster.duplicatefile;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.widget.Toolbar;
@@ -25,12 +25,12 @@ import android.widget.TextView;
 import android.widget.Toast;
 
 import com.airbnb.lottie.LottieAnimationView;
-import com.lib.duplicatefileremover.Model.Cont;
-import com.lib.duplicatefileremover.Model.DataModel;
-import com.lib.duplicatefileremover.Model.Duplicate;
-import com.lib.duplicatefileremover.Model.TypeFile;
-import com.lib.duplicatefileremover.utilts.Config;
-import com.lib.duplicatefileremover.utilts.Utils;
+import com.cleanmaster.duplicatefile.Model.Cont;
+import com.cleanmaster.duplicatefile.Model.DataModel;
+import com.cleanmaster.duplicatefile.Model.Duplicate;
+import com.cleanmaster.duplicatefile.Model.TypeFile;
+import com.cleanmaster.duplicatefile.utilts.Config;
+import com.cleanmaster.duplicatefile.utilts.Utils;
 import com.romainpiel.shimmer.Shimmer;
 import com.romainpiel.shimmer.ShimmerTextView;
 

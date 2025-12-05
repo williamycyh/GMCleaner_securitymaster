@@ -13,6 +13,7 @@ import android.preference.PreferenceManager;
 import android.view.View;
 import android.view.Window;
 import android.widget.TextView;
+import com.cleanmaster.control.R;
 
 import com.clean.securitymaster.ads.MyCommon;
 
@@ -47,10 +48,10 @@ public class RateApp extends Dialog {
         super.onCreate(savedInstanceState);
         requestWindowFeature(Window.FEATURE_NO_TITLE);
         getWindow().setBackgroundDrawable(new ColorDrawable(Color.TRANSPARENT));
-        setContentView(com.libad.control.R.layout.dialog_rate_app);
-        TextView btnRate = findViewById(com.libad.control.R.id.btn_good);
-        TextView btn_not_good = findViewById(com.libad.control.R.id.btn_not_good);
-        TextView btn_late = findViewById(com.libad.control.R.id.btn_late);
+        setContentView(R.layout.dialog_rate_app);
+        TextView btnRate = findViewById(R.id.btn_good);
+        TextView btn_not_good = findViewById(R.id.btn_not_good);
+        TextView btn_late = findViewById(R.id.btn_late);
         btnRate.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
@@ -95,9 +96,9 @@ public class RateApp extends Dialog {
 
 
     private void showFeedBackDialog() {
-        AlertDialog.Builder builder = new AlertDialog.Builder(mContext, com.libad.control.R.style.DialogTheme);
-        builder.setTitle(mContext.getString(com.libad.control.R.string.title_dialog_feed_back));
-        builder.setMessage(mContext.getString(com.libad.control.R.string.message_dialog_feed_back));
+        AlertDialog.Builder builder = new AlertDialog.Builder(mContext, R.style.DialogTheme);
+        builder.setTitle(mContext.getString(R.string.title_dialog_feed_back));
+        builder.setMessage(mContext.getString(R.string.message_dialog_feed_back));
 
         String positiveText = mContext.getString(android.R.string.ok);
         builder.setPositiveButton(positiveText,
@@ -112,7 +113,7 @@ public class RateApp extends Dialog {
                     }
                 });
 
-        String negativeText = mContext.getString(com.libad.control.R.string.exit_app);
+        String negativeText = mContext.getString(R.string.exit_app);
         AlertDialog.Builder builder1 = builder.setNegativeButton(negativeText,
                 new OnClickListener() {
                     @Override

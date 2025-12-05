@@ -1,4 +1,4 @@
-package com.lib.duplicatefileremover.Model;
+package com.cleanmaster.duplicatefile.Model;
 
 import java.util.ArrayList;
 

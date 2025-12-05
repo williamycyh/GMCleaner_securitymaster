@@ -1,9 +1,9 @@
-package com.lib.duplicatefileremover.dialog;
+package com.cleanmaster.duplicatefile;
 
 import android.app.Dialog;
 import android.content.Context;
 
-import com.lib.duplicatefileremover.R;
+import com.cleanmaster.duplicatefile.R;
 
 public class LoadingDialog extends Dialog {
     private Context mContext;

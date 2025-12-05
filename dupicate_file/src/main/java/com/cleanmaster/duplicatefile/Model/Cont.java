@@ -1,4 +1,4 @@
-package com.lib.duplicatefileremover.Model;
+package com.cleanmaster.duplicatefile.Model;
 
 public  class Cont {
     public final static int ALLFILE=0;

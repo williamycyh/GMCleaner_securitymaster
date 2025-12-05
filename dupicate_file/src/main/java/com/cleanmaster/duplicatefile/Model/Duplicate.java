@@ -1,8 +1,8 @@
-package com.lib.duplicatefileremover.Model;
+package com.cleanmaster.duplicatefile.Model;
 
 import java.io.File;
 
-import static com.lib.duplicatefileremover.Model.TypeFile.UNKNOWN;
+import static com.cleanmaster.duplicatefile.Model.TypeFile.UNKNOWN;
 
 public class Duplicate {
     private File file;

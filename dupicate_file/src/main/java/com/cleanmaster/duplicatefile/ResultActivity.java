@@ -1,4 +1,4 @@
-package com.lib.duplicatefileremover;
+package com.cleanmaster.duplicatefile;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.widget.Toolbar;
@@ -6,7 +6,7 @@ import androidx.appcompat.widget.Toolbar;
 import android.os.Bundle;
 import android.view.MenuItem;
 import android.widget.TextView;
-import com.lib.duplicatefileremover.utilts.Utils;
+import com.cleanmaster.duplicatefile.utilts.Utils;
 
 
 

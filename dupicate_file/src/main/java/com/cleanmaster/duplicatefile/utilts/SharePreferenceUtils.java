@@ -1,4 +1,4 @@
-package com.lib.duplicatefileremover.utilts;
+package com.cleanmaster.duplicatefile.utilts;
 
 import android.content.Context;
 import android.content.SharedPreferences;

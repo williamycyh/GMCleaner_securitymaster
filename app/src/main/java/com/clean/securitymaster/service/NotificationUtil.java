@@ -239,7 +239,7 @@ public class NotificationUtil {
             }
             remoteViews.setImageViewBitmap(R.id.im_icon, Toolbox.drawableToBitmap(mContext, mContext.getResources().getDrawable(R.drawable.ic_security_guide)));
 //            remoteViews.setViewVisibility(R.id.tv_action, View.GONE);
-            remoteViews.setTextViewText(R.id.tv_action, mContext.getString(com.lib.duplicatefileremover.R.string.scan));
+            remoteViews.setTextViewText(R.id.tv_action, mContext.getString(com.cleanmaster.duplicatefile.R.string.scan));
         }
 
 

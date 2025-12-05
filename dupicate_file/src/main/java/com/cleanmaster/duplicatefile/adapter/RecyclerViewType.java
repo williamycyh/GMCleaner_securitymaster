@@ -1,4 +1,4 @@
-package com.lib.duplicatefileremover.adapter;
+package com.cleanmaster.duplicatefile.adapter;
 
 /**
  * Created by sonu on 24/07/17.

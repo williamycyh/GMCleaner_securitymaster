@@ -1,4 +1,4 @@
-package com.lib.duplicatefileremover;
+package com.cleanmaster.duplicatefile;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.widget.Toolbar;
@@ -7,7 +7,7 @@ import android.os.Bundle;
 import android.view.MenuItem;
 import android.view.View;
 
-import com.lib.duplicatefileremover.utilts.Utils;
+import com.cleanmaster.duplicatefile.utilts.Utils;
 
 
 public class NoFileActiviy extends AppCompatActivity implements View.OnClickListener {

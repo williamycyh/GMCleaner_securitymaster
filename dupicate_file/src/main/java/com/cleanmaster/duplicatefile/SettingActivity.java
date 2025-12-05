@@ -1,4 +1,4 @@
-package com.lib.duplicatefileremover;
+package com.cleanmaster.duplicatefile;
 
 import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
@@ -14,8 +14,8 @@ import android.view.View;
 import android.widget.RelativeLayout;
 import android.widget.TextView;
 
-import com.lib.duplicatefileremover.utilts.SharePreferenceUtils;
-import com.lib.duplicatefileremover.utilts.Utils;
+import com.cleanmaster.duplicatefile.utilts.SharePreferenceUtils;
+import com.cleanmaster.duplicatefile.utilts.Utils;
 
 import java.util.Locale;
 

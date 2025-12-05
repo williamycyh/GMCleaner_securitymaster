@@ -3,7 +3,7 @@ package com.clean.securitymaster.rate;
 import android.app.Activity;
 import android.content.Context;
 import android.preference.PreferenceManager;
-import com.libad.control.R;
+import com.cleanmaster.control.R;
 
 
 public class Rate {

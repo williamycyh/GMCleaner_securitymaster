@@ -1,4 +1,4 @@
-package com.lib.duplicatefileremover.task;
+package com.cleanmaster.duplicatefile.task;
 
 import android.annotation.TargetApi;
 import android.content.ContentResolver;
@@ -15,8 +15,8 @@ import android.widget.TextView;
 import androidx.annotation.Nullable;
 import androidx.documentfile.provider.DocumentFile;
 
-import com.lib.duplicatefileremover.R;
-import com.lib.duplicatefileremover.dialog.LoadingDialog;
+import com.cleanmaster.duplicatefile.R;
+import com.cleanmaster.duplicatefile.LoadingDialog;
 
 import java.io.File;
 import java.io.IOException;

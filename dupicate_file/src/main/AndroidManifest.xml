@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.lib.duplicatefileremover">
+    package="com.cleanmaster.duplicatefile">
 
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
@@ -14,18 +14,18 @@
         android:largeHeap="true"
         android:supportsRtl="true">
         <activity
-            android:name="com.lib.duplicatefileremover.NoFileActiviy"
+            android:name="com.cleanmaster.duplicatefile.NoFileActiviy"
             android:launchMode="singleInstance" />
         <activity
-            android:name="com.lib.duplicatefileremover.DuplicateActivity"
+            android:name="com.cleanmaster.duplicatefile.DuplicateActivity"
             android:launchMode="singleInstance" />
         <activity
-            android:name="com.lib.duplicatefileremover.SettingActivity"
+            android:name="com.cleanmaster.duplicatefile.SettingActivity"
             android:launchMode="singleInstance" />
         <activity
-            android:name="com.lib.duplicatefileremover.DuMainActivity" />
+            android:name="com.cleanmaster.duplicatefile.DuMainActivity" />
         <activity
-            android:name="com.lib.duplicatefileremover.ResultActivity"
+            android:name="com.cleanmaster.duplicatefile.ResultActivity"
             android:launchMode="singleInstance" />
 
         <meta-data

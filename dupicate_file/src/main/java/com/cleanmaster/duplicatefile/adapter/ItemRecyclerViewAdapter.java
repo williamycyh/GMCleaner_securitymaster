@@ -1,4 +1,4 @@
-package com.lib.duplicatefileremover.adapter;
+package com.cleanmaster.duplicatefile.adapter;
 
 import android.content.Context;
 import android.content.Intent;
@@ -20,10 +20,10 @@ import androidx.recyclerview.widget.RecyclerView;
 import com.bumptech.glide.Glide;
 import com.bumptech.glide.Priority;
 import com.bumptech.glide.load.engine.DiskCacheStrategy;
-import com.lib.duplicatefileremover.Model.Duplicate;
-import com.lib.duplicatefileremover.Model.TypeFile;
-import com.lib.duplicatefileremover.R;
-import com.lib.duplicatefileremover.utilts.Utils;
+import com.cleanmaster.duplicatefile.Model.Duplicate;
+import com.cleanmaster.duplicatefile.Model.TypeFile;
+import com.cleanmaster.duplicatefile.R;
+import com.cleanmaster.duplicatefile.utilts.Utils;
 
 import java.io.File;
 import java.util.ArrayList;

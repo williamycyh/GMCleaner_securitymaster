@@ -1,4 +1,4 @@
-package com.lib.duplicatefileremover.view;
+package com.cleanmaster.duplicatefile;
 
 import android.content.Context;
 import android.util.AttributeSet;
