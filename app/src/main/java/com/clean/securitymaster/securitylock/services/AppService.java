@@ -36,7 +36,7 @@ import androidx.work.WorkManager;
 import com.clean.securitymaster.SecurityMasterApp;
 import com.clean.securitymaster.R;
 import com.clean.securitymaster.securitylock.uiact.lock.GestureUnlockLockViewManager;
-import com.clean.securitymaster.securitylock.uiact.main.SplashLockActivity;
+import com.clean.securitymaster.securitylock.uiact.main.FirstpageLockActivity;
 import com.clean.securitymaster.securitylock.base.AppConstants;
 import com.clean.securitymaster.securitylock.CommLockInfoManager;
 //import com.clean.securitymaster.lock.receiver.BootBroadcastReceiver;
@@ -596,7 +596,7 @@ public class AppService extends MyIntentService {
                     mFunction = Config.FUNCTION.JUNK_FILES;
                     break;
                 case R.id.ll_applock:
-                    if (SecurityMasterApp.getInstance().getTopActivity() instanceof SplashLockActivity) {
+                    if (SecurityMasterApp.getInstance().getTopActivity() instanceof FirstpageLockActivity) {
                         nothingAction = true;
                     }
                     mFunction = Config.FUNCTION.APP_LOCK;

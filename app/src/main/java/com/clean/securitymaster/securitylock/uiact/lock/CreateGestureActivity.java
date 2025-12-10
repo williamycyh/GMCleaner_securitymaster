@@ -23,7 +23,7 @@ import java.util.List;
  * Created by xian on 2017/2/17.
  */
 
-public class GestureCreateLockActivity extends BaseLockActivity implements View.OnClickListener, GestureCreateContract.View {
+public class CreateGestureActivity extends BaseLockActivity implements View.OnClickListener, GestureCreateContract.View {
 
     private static final String KEY_PATTERN_CHOICE = "chosenPattern";
     private static final String KEY_UI_STAGE = "uiStage";

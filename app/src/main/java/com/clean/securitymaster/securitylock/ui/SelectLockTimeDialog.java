@@ -10,8 +10,8 @@ import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.clean.securitymaster.R;
-import com.clean.securitymaster.securitylock.uiact.setting.LockSettingLockActivity;
-import com.clean.securitymaster.securitylock.uiact.SelectTimeAdapter;
+import com.clean.securitymaster.securitylock.uiact.AppLockSettingActivity;
+import com.clean.securitymaster.securitylock.uiact.TimeSelectAdapter;
 import com.clean.securitymaster.securitylock.model.LockAutoTime;
 
 import java.util.ArrayList;
@@ -25,7 +25,7 @@ public class SelectLockTimeDialog extends BaseDialog {
 
     private RecyclerView mRecyclerView;
     private List<LockAutoTime> mTimeList;
-    private SelectTimeAdapter mSelectTimeAdapter;
+    private TimeSelectAdapter mSelectTimeAdapter;
     private Context context;
     private String title;
 
@@ -76,16 +76,16 @@ public class SelectLockTimeDialog extends BaseDialog {
             time.setTime(timeArray[i]);
             mTimeList.add(time);
         }
-        mSelectTimeAdapter = new SelectTimeAdapter(mTimeList, context);
+        mSelectTimeAdapter = new TimeSelectAdapter(mTimeList, context);
         mRecyclerView.setAdapter(mSelectTimeAdapter);
         mSelectTimeAdapter.setTitle(title);
-        mSelectTimeAdapter.setListener(new SelectTimeAdapter.OnItemClickListener() {
+        mSelectTimeAdapter.setListener(new TimeSelectAdapter.OnItemClickListener() {
             @Override
             public void onItemClick(LockAutoTime info, boolean isLast) {
                 Intent intent = new Intent();
                 intent.putExtra("info", info);
                 intent.putExtra("isLast", isLast);
-                intent.setAction(LockSettingLockActivity.ON_ITEM_CLICK_ACTION);
+                intent.setAction(AppLockSettingActivity.ON_ITEM_CLICK_ACTION);
                 context.sendBroadcast(intent);
             }
         });

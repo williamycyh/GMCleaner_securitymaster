@@ -9,8 +9,8 @@ import androidx.annotation.NonNull;
 
 import com.clean.securitymaster.R;
 import com.clean.securitymaster.securitylock.uiact.main.MainLockActivity;
-import com.clean.securitymaster.securitylock.uiact.setting.LockSettingLockActivity;
-import com.clean.securitymaster.securitylock.uiact.setting.SecuritySettingActivity;
+import com.clean.securitymaster.securitylock.uiact.AppLockSettingActivity;
+import com.clean.securitymaster.securitylock.uiact.LockSecuritySettingActivity;
 import com.clean.securitymaster.securitylock.base.AppConstants;
 import com.clean.securitymaster.securitylock.base.BaseLockActivity;
 import com.clean.securitymaster.securitylock.CommLockInfoManager;
@@ -26,7 +26,7 @@ import java.util.List;
  * Created by xian on 2017/2/17.
  */
 
-public class GestureSelfUnlockLockActivity extends BaseLockActivity {
+public class UnLockGestureActivity extends BaseLockActivity {
 
     private LockPatternView mLockPatternView;
     private LockPatternUtils mLockPatternUtils;
@@ -64,7 +64,7 @@ public class GestureSelfUnlockLockActivity extends BaseLockActivity {
             PopupMenu popupMenu = new PopupMenu(this, imMore);
             popupMenu.getMenuInflater().inflate(R.menu.unlock_menu, popupMenu.getMenu());
             popupMenu.setOnMenuItemClickListener(item -> {
-                SecuritySettingActivity.openSettingSecurytiScreen(this, SecuritySettingActivity.TYPE_OPEN.FORGOT_PASS);
+                LockSecuritySettingActivity.openSettingSecurytiScreen(this, LockSecuritySettingActivity.TYPE_OPEN.FORGOT_PASS);
                 return true;
             });
             popupMenu.show();
@@ -81,7 +81,7 @@ public class GestureSelfUnlockLockActivity extends BaseLockActivity {
                 if (mLockPatternUtils.checkPattern(pattern)) {
                     mLockPatternView.setDisplayMode(LockPatternView.DisplayMode.Correct);
                     if (actionFrom.equals(AppConstants.LOCK_FROM_LOCK_MAIN_ACITVITY)) {
-                        Intent intent = new Intent(GestureSelfUnlockLockActivity.this, MainLockActivity.class);
+                        Intent intent = new Intent(UnLockGestureActivity.this, MainLockActivity.class);
                         startActivity(intent);
 //                        overridePendingTransition(android.R.anim.fade_in, android.R.anim.fade_out);
                         finish();
@@ -89,7 +89,7 @@ public class GestureSelfUnlockLockActivity extends BaseLockActivity {
                         mManager.unlockCommApplication(pkgName);
                         finish();
                     } else if (actionFrom.equals(AppConstants.LOCK_FROM_SETTING)) {
-                        startActivity(new Intent(GestureSelfUnlockLockActivity.this, LockSettingLockActivity.class));
+                        startActivity(new Intent(UnLockGestureActivity.this, AppLockSettingActivity.class));
 //                        overridePendingTransition(android.R.anim.fade_in, android.R.anim.fade_out);
                         finish();
                     } else if (actionFrom.equals(AppConstants.LOCK_FROM_UNLOCK)) {

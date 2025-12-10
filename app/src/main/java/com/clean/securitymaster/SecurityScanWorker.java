@@ -1,4 +1,4 @@
-package com.clean.securitymaster.receiver;
+package com.clean.securitymaster;
 
 // 1. 引入必要的包
 import android.content.Context;
@@ -26,9 +26,9 @@ import java.util.Random;
 import java.util.concurrent.TimeUnit;
 
 // 2. 定义扫描任务
-public class ScanWorker extends Worker {
+public class SecurityScanWorker extends Worker {
     Context mContext;
-    public ScanWorker(@NonNull Context context, @NonNull WorkerParameters params) {
+    public SecurityScanWorker(@NonNull Context context, @NonNull WorkerParameters params) {
         super(context, params);
         this.mContext = context;
     }
@@ -193,7 +193,7 @@ public class ScanWorker extends Worker {
 
                 // 构建周期性任务请求 :contentReference[oaicite:0]{index=0}
                 PeriodicWorkRequest scanRequest = new PeriodicWorkRequest.Builder(
-                        ScanWorker.class,
+                        SecurityScanWorker.class,
                         repeatInterval, timeUnit
                 )
                         .setConstraints(constraints)

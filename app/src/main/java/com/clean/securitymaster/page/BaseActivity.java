@@ -41,7 +41,7 @@ import com.clean.securitymaster.utils.Config;
 import com.clean.securitymaster.utils.PreferenceUtils;
 import com.clean.securitymaster.utils.SystemUtil;
 import com.clean.securitymaster.utils.Toolbox;
-import com.clean.securitymaster.securitylock.uiact.main.SplashLockActivity;
+import com.clean.securitymaster.securitylock.uiact.main.FirstpageLockActivity;
 import com.cleanmaster.duplicatefile.DuMainActivity;
 import java.util.ArrayList;
 import java.util.List;
@@ -145,9 +145,9 @@ public class BaseActivity extends AppCompatActivity {
                     checkdrawPermission(() -> {
                         askPermissionUsageSetting(() -> {
                             if(!BillCommon.isProVersion()){
-                                startActivity(new Intent(this, SplashLockActivity.class));
+                                startActivity(new Intent(this, FirstpageLockActivity.class));
                             } else {
-                                startActivity(new Intent(this, SplashLockActivity.class));
+                                startActivity(new Intent(this, FirstpageLockActivity.class));
                             }
                             return null;
                         });
@@ -155,7 +155,7 @@ public class BaseActivity extends AppCompatActivity {
                     });
                     PreferenceUtils.setFunNotifyShowTime(System.currentTimeMillis(), "applock");
                 } catch (Exception e) {
-                    startActivity(new Intent(this, SplashLockActivity.class));
+                    startActivity(new Intent(this, FirstpageLockActivity.class));
                 }
                 break;
             case DEEP_CLEAN:

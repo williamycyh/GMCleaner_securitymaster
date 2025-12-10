@@ -10,7 +10,7 @@ import androidx.annotation.Nullable;
 
 import com.clean.securitymaster.R;
 import com.clean.securitymaster.securitylock.uiact.main.MainLockActivity;
-import com.clean.securitymaster.securitylock.uiact.setting.SecuritySettingActivity;
+import com.clean.securitymaster.securitylock.uiact.LockSecuritySettingActivity;
 import com.clean.securitymaster.securitylock.base.AppConstants;
 import com.clean.securitymaster.securitylock.base.BaseLockActivity;
 import com.clean.securitymaster.securitylock.model.LockStage;
@@ -31,7 +31,7 @@ import java.util.List;
  * Created by xian on 2017/2/17.
  */
 
-public class CreatePwdLockActivity extends BaseLockActivity implements View.OnClickListener,
+public class LockPasswordCreateActivity extends BaseLockActivity implements View.OnClickListener,
         GestureCreateContract.View {
 
     @Nullable
@@ -178,7 +178,7 @@ public class CreatePwdLockActivity extends BaseLockActivity implements View.OnCl
     public void ChoiceConfirmed() {
         mLockPatternUtils.saveLockPattern(mChosenPattern);
         clearPattern();
-        SecuritySettingActivity.openSettingSecurytiScreen(this, SecuritySettingActivity.TYPE_OPEN.FIRST_SETUP);
+        LockSecuritySettingActivity.openSettingSecurytiScreen(this, LockSecuritySettingActivity.TYPE_OPEN.FIRST_SETUP);
         finish();
     }
 

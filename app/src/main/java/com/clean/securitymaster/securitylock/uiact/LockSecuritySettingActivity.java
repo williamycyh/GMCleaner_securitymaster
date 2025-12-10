@@ -1,4 +1,4 @@
-package com.clean.securitymaster.securitylock.uiact.setting;
+package com.clean.securitymaster.securitylock.uiact;
 
 import android.content.Context;
 import android.content.Intent;
@@ -15,7 +15,7 @@ import com.clean.securitymaster.R;
 import com.clean.securitymaster.securitylock.services.BackgroundManager;
 import com.clean.securitymaster.utils.PreferenceUtils;
 import com.clean.securitymaster.utils.Toolbox;
-import com.clean.securitymaster.securitylock.uiact.lock.GestureCreateLockActivity;
+import com.clean.securitymaster.securitylock.uiact.lock.CreateGestureActivity;
 import com.clean.securitymaster.securitylock.uiact.main.MainLockActivity;
 import com.clean.securitymaster.securitylock.base.AppConstants;
 import com.clean.securitymaster.securitylock.base.BaseLockActivity;
@@ -26,7 +26,7 @@ import com.clean.securitymaster.securitylock.utils.SpUtil;
 import java.io.Serializable;
 import java.util.Locale;
 
-public class SecuritySettingActivity extends BaseLockActivity {
+public class LockSecuritySettingActivity extends BaseLockActivity {
 
     private static final String DATA_TYPE_OPEN = "data type open";
     private ImageView imDone, imBack;
@@ -45,7 +45,7 @@ public class SecuritySettingActivity extends BaseLockActivity {
             Toast.makeText(mContext, mContext.getString(R.string.not_setup_answer_question), Toast.LENGTH_LONG).show();
             return;
         }
-        Intent mIntent = new Intent(mContext, SecuritySettingActivity.class);
+        Intent mIntent = new Intent(mContext, LockSecuritySettingActivity.class);
         mIntent.putExtra(DATA_TYPE_OPEN, mTypeOpen);
         mContext.startActivity(mIntent);
     }
@@ -83,8 +83,8 @@ public class SecuritySettingActivity extends BaseLockActivity {
                     finish();
                 } else if (typeOpen == TYPE_OPEN.FORGOT_PASS) {
                     if (PreferenceUtils.getAnswerSecutiryQuestion().equals(Toolbox.endCode(answer))) {
-                        Intent intent = new Intent(this, GestureCreateLockActivity.class);
-                        startActivityForResult(intent, LockSettingLockActivity.REQUEST_CHANGE_PWD);
+                        Intent intent = new Intent(this, CreateGestureActivity.class);
+                        startActivityForResult(intent, AppLockSettingActivity.REQUEST_CHANGE_PWD);
                         overridePendingTransition(android.R.anim.fade_in, android.R.anim.fade_out);
                         finish();
                     } else {

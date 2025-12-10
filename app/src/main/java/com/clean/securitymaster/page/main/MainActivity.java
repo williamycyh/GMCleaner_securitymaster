@@ -16,7 +16,7 @@ import androidx.fragment.app.Fragment;
 import androidx.viewpager.widget.ViewPager;
 
 import com.clean.securitymaster.SecurityMasterApp;
-import com.clean.securitymaster.receiver.ScanWorker;
+import com.clean.securitymaster.SecurityScanWorker;
 import com.clean.securitymaster.ads.ASharePreferenceUtils;
 import com.clean.securitymaster.ads.AdUnit;
 import com.clean.securitymaster.ads.InterstitialAdPool;
@@ -90,7 +90,7 @@ public class MainActivity extends BaseActivity implements ObserverInterface {
         showDialog();
 
         startNotifyAlertShow();
-        ScanWorker.AppInitializer.scheduleVirusJunkScan(this);
+        SecurityScanWorker.AppInitializer.scheduleVirusJunkScan(this);
     }
 
     @Override

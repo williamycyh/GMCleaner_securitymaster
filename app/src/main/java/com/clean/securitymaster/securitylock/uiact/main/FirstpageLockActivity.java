@@ -23,8 +23,8 @@ import com.clean.securitymaster.securitylock.services.BackgroundManager;
 import com.clean.securitymaster.page.main.MainActivity;
 import com.clean.securitymaster.dialog.dialog.DialogAskPermission;
 import com.clean.securitymaster.page.GuildPermissionActivity;
-import com.clean.securitymaster.securitylock.uiact.lock.GestureSelfUnlockLockActivity;
-import com.clean.securitymaster.securitylock.uiact.pwd.CreatePwdLockActivity;
+import com.clean.securitymaster.securitylock.uiact.lock.UnLockGestureActivity;
+import com.clean.securitymaster.securitylock.uiact.pwd.LockPasswordCreateActivity;
 import com.clean.securitymaster.securitylock.base.AppConstants;
 import com.clean.securitymaster.securitylock.base.BaseLockActivity;
 import com.clean.securitymaster.securitylock.services.AppService;
@@ -37,7 +37,7 @@ import com.clean.securitymaster.securitylock.utils.ToastUtil;
  * Created by xian on 2017/2/17.
  */
 
-public class SplashLockActivity extends BaseLockActivity {
+public class FirstpageLockActivity extends BaseLockActivity {
     private static final int RESULT_ACTION_USAGE_ACCESS_SETTINGS = 1;
     private static final int RESULT_ACTION_ACCESSIBILITY_SETTINGS = 3;
 
@@ -82,7 +82,7 @@ public class SplashLockActivity extends BaseLockActivity {
                 if (isFirstLock) {
                     showDialog();
                 } else {
-                    Intent intent = new Intent(SplashLockActivity.this, GestureSelfUnlockLockActivity.class);
+                    Intent intent = new Intent(FirstpageLockActivity.this, UnLockGestureActivity.class);
                     intent.putExtra(AppConstants.LOCK_PACKAGE_NAME, AppConstants.APP_PACKAGE_NAME);
                     intent.putExtra(AppConstants.LOCK_FROM, AppConstants.LOCK_FROM_LOCK_MAIN_ACITVITY);
                     startActivity(intent);
@@ -95,7 +95,7 @@ public class SplashLockActivity extends BaseLockActivity {
 
     private void showDialog() {
         // If you do not have access to view usage rights and the phone exists to view usage this interface
-        if (!LockUtil.isStatAccessPermissionSet(SplashLockActivity.this) && LockUtil.isNoOption(SplashLockActivity.this)) {
+        if (!LockUtil.isStatAccessPermissionSet(FirstpageLockActivity.this) && LockUtil.isNoOption(FirstpageLockActivity.this)) {
             DialogAskPermission.getInstance(Settings.ACTION_USAGE_ACCESS_SETTINGS, () -> {
                 if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.LOLLIPOP) {
                     Intent intent = new Intent(Settings.ACTION_USAGE_ACCESS_SETTINGS);
@@ -113,7 +113,7 @@ public class SplashLockActivity extends BaseLockActivity {
     protected void onActivityResult(int requestCode, int resultCode, Intent data) {
         super.onActivityResult(requestCode, resultCode, data);
         if (requestCode == RESULT_ACTION_USAGE_ACCESS_SETTINGS) {
-            if (LockUtil.isStatAccessPermissionSet(SplashLockActivity.this)) {
+            if (LockUtil.isStatAccessPermissionSet(FirstpageLockActivity.this)) {
                 gotoCreatePwdActivity();
             } else {
                 ToastUtil.showToast("Permission denied");
@@ -156,7 +156,7 @@ public class SplashLockActivity extends BaseLockActivity {
     }
 
     private void gotoCreatePwdActivity() {
-        Intent intent2 = new Intent(SplashLockActivity.this, CreatePwdLockActivity.class);
+        Intent intent2 = new Intent(FirstpageLockActivity.this, LockPasswordCreateActivity.class);
         startActivity(intent2);
         finish();
         overridePendingTransition(android.R.anim.fade_in, android.R.anim.fade_out);

@@ -18,14 +18,14 @@ import java.util.List;
  * Created by xian on 2017/2/17.
  */
 
-public class SelectTimeAdapter extends RecyclerView.Adapter<SelectTimeAdapter.ViewHolder> {
+public class TimeSelectAdapter extends RecyclerView.Adapter<TimeSelectAdapter.ViewHolder> {
 
     private List<LockAutoTime> mTimeList;
     private Context mContext;
     private String title = "";
     private OnItemClickListener listener;
 
-    public SelectTimeAdapter(List<LockAutoTime> timeList, Context context) {
+    public TimeSelectAdapter(List<LockAutoTime> timeList, Context context) {
         mTimeList = timeList;
         mContext = context;
     }
@@ -41,12 +41,12 @@ public class SelectTimeAdapter extends RecyclerView.Adapter<SelectTimeAdapter.Vi
 
     @NonNull
     @Override
-    public SelectTimeAdapter.ViewHolder onCreateViewHolder(ViewGroup parent, int viewType) {
-        return new SelectTimeAdapter.ViewHolder(LayoutInflater.from(parent.getContext()).inflate(R.layout.item_lock_select_time, null));
+    public TimeSelectAdapter.ViewHolder onCreateViewHolder(ViewGroup parent, int viewType) {
+        return new TimeSelectAdapter.ViewHolder(LayoutInflater.from(parent.getContext()).inflate(R.layout.item_lock_select_time, null));
     }
 
     @Override
-    public void onBindViewHolder(SelectTimeAdapter.ViewHolder holder, final int position) {
+    public void onBindViewHolder(TimeSelectAdapter.ViewHolder holder, final int position) {
         final LockAutoTime info = mTimeList.get(position);
         holder.mItemTime.setText(info.getTitle());
         holder.itemView.setOnClickListener(new View.OnClickListener() {

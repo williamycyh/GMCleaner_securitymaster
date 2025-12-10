@@ -24,7 +24,7 @@ import androidx.annotation.NonNull;
 
 import com.clean.securitymaster.R;
 import com.clean.securitymaster.securitylock.uiact.main.MainLockActivity;
-import com.clean.securitymaster.securitylock.uiact.setting.SecuritySettingActivity;
+import com.clean.securitymaster.securitylock.uiact.LockSecuritySettingActivity;
 import com.clean.securitymaster.securitylock.base.AppConstants;
 import com.clean.securitymaster.securitylock.CommLockInfoManager;
 import com.clean.securitymaster.securitylock.services.AppService;
@@ -259,7 +259,7 @@ public class GestureUnlockLockViewManager  implements View.OnClickListener {
             PopupMenu popupMenu = new PopupMenu(mContext, mIconMore);
             popupMenu.getMenuInflater().inflate(R.menu.unlock_menu, popupMenu.getMenu());
             popupMenu.setOnMenuItemClickListener(item -> {
-                SecuritySettingActivity.openSettingSecurytiScreen(mContext, SecuritySettingActivity.TYPE_OPEN.FORGOT_PASS);
+                LockSecuritySettingActivity.openSettingSecurytiScreen(mContext, LockSecuritySettingActivity.TYPE_OPEN.FORGOT_PASS);
                 return true;
             });
             popupMenu.show();

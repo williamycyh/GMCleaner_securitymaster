@@ -1,4 +1,4 @@
-package com.clean.securitymaster.securitylock.uiact.fingerprint;
+package com.clean.securitymaster.securitylock.uiact.lock;
 
 import android.app.Activity;
 import android.os.Build;
