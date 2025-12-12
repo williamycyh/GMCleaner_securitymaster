@@ -22,9 +22,9 @@ import com.clean.securitymaster.securitylock.services.BackgroundManager;
 //import com.clean.securitymaster.lock.services.AppLockerService;
 import com.clean.securitymaster.page.main.MainActivity;
 import com.clean.securitymaster.dialog.dialog.DialogAskPermission;
-import com.clean.securitymaster.page.GuildPermissionActivity;
-import com.clean.securitymaster.securitylock.uiact.lock.UnLockGestureActivity;
-import com.clean.securitymaster.securitylock.uiact.pwd.LockPasswordCreateActivity;
+import com.clean.securitymaster.page.GuildPerTranActivity;
+import com.clean.securitymaster.securitylock.uiact.lock.GesUnLockActivity;
+import com.clean.securitymaster.securitylock.uiact.LockPwdCreateActivity;
 import com.clean.securitymaster.securitylock.base.AppConstants;
 import com.clean.securitymaster.securitylock.base.BaseLockActivity;
 import com.clean.securitymaster.securitylock.services.AppService;
@@ -37,7 +37,7 @@ import com.clean.securitymaster.securitylock.utils.ToastUtil;
  * Created by xian on 2017/2/17.
  */
 
-public class FirstpageLockActivity extends BaseLockActivity {
+public class FirstLockPageActivity extends BaseLockActivity {
     private static final int RESULT_ACTION_USAGE_ACCESS_SETTINGS = 1;
     private static final int RESULT_ACTION_ACCESSIBILITY_SETTINGS = 3;
 
@@ -82,7 +82,7 @@ public class FirstpageLockActivity extends BaseLockActivity {
                 if (isFirstLock) {
                     showDialog();
                 } else {
-                    Intent intent = new Intent(FirstpageLockActivity.this, UnLockGestureActivity.class);
+                    Intent intent = new Intent(FirstLockPageActivity.this, GesUnLockActivity.class);
                     intent.putExtra(AppConstants.LOCK_PACKAGE_NAME, AppConstants.APP_PACKAGE_NAME);
                     intent.putExtra(AppConstants.LOCK_FROM, AppConstants.LOCK_FROM_LOCK_MAIN_ACITVITY);
                     startActivity(intent);
@@ -95,12 +95,12 @@ public class FirstpageLockActivity extends BaseLockActivity {
 
     private void showDialog() {
         // If you do not have access to view usage rights and the phone exists to view usage this interface
-        if (!LockUtil.isStatAccessPermissionSet(FirstpageLockActivity.this) && LockUtil.isNoOption(FirstpageLockActivity.this)) {
+        if (!LockUtil.isStatAccessPermissionSet(FirstLockPageActivity.this) && LockUtil.isNoOption(FirstLockPageActivity.this)) {
             DialogAskPermission.getInstance(Settings.ACTION_USAGE_ACCESS_SETTINGS, () -> {
                 if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.LOLLIPOP) {
                     Intent intent = new Intent(Settings.ACTION_USAGE_ACCESS_SETTINGS);
                     startActivityForResult(intent, RESULT_ACTION_USAGE_ACCESS_SETTINGS);
-                    GuildPermissionActivity.openActivityGuildPermission(this, Settings.ACTION_USAGE_ACCESS_SETTINGS);
+                    GuildPerTranActivity.openActivityGuildPermission(this, Settings.ACTION_USAGE_ACCESS_SETTINGS);
                 }
             }).show(getSupportFragmentManager(), DialogAskPermission.class.getName());
         } else {
@@ -113,7 +113,7 @@ public class FirstpageLockActivity extends BaseLockActivity {
     protected void onActivityResult(int requestCode, int resultCode, Intent data) {
         super.onActivityResult(requestCode, resultCode, data);
         if (requestCode == RESULT_ACTION_USAGE_ACCESS_SETTINGS) {
-            if (LockUtil.isStatAccessPermissionSet(FirstpageLockActivity.this)) {
+            if (LockUtil.isStatAccessPermissionSet(FirstLockPageActivity.this)) {
                 gotoCreatePwdActivity();
             } else {
                 ToastUtil.showToast("Permission denied");
@@ -156,7 +156,7 @@ public class FirstpageLockActivity extends BaseLockActivity {
     }
 
     private void gotoCreatePwdActivity() {
-        Intent intent2 = new Intent(FirstpageLockActivity.this, LockPasswordCreateActivity.class);
+        Intent intent2 = new Intent(FirstLockPageActivity.this, LockPwdCreateActivity.class);
         startActivity(intent2);
         finish();
         overridePendingTransition(android.R.anim.fade_in, android.R.anim.fade_out);

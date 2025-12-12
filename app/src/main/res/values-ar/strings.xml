@@ -1,34 +1,34 @@
 <resources>
 
     <!--main-->
-    <string name="title_home">الصفحة الرئيسية</string>
-    <string name="title_tool">أدوات</string>
-    <string name="title_persional">شخصي</string>
+    <string name="home_title">الصفحة الرئيسية</string>
+    <string name="tools_title">أدوات</string>
+    <string name="me_title">شخصي</string>
     <string name="junk_files">ملفات غير مرغوب فيها</string>
     <string name="cpu_cooler">مبرد وحدة المعالجة المركزية</string>
     <string name="phone_booster">تعزيز الهاتف</string>
-    <string name="antivirus">مكافحة الفيروسات</string>
+    <string name="antivirus_title">مكافحة الفيروسات</string>
     <string name="power_saving">توفير الطاقة</string>
-    <string name="data_manager">مدير البيانات</string>
-    <string name="app_lock">قفل التطبيق</string>
+    <string name="data_mnger_title">مدير البيانات</string>
+    <string name="applock_title">قفل التطبيق</string>
     <string name="smart_charge">الشحن الذكي</string>
-    <string name="message_security">أمان الرسائل</string>
-    <string name="smart_cleanup">التنظيف الذكي</string>
+    <string name="security_msg">أمان الرسائل</string>
+    <string name="smart_clean">التنظيف الذكي</string>
     <string name="deep_clean">تنظيف عميق</string>
-    <string name="app_uninstall">مدير التطبيقات</string>
+    <string name="uninstall_app">مدير التطبيقات</string>
 
-    <string name="main_circle_memory">الذاكرة</string>
-    <string name="main_circle_storage">التخزين</string>
-    <string name="main_circle_cpu">وحدة المعالجة المركزية</string>
-    <string name="main_category_clean">تنظيف الملفات غير المرغوب فيها</string>
+    <string name="main_pro_mem">الذاكرة</string>
+    <string name="main_pro_sto">التخزين</string>
+    <string name="main_pro_cpu">وحدة المعالجة المركزية</string>
+    <string name="main_cat_clean">تنظيف الملفات غير المرغوب فيها</string>
     <string name="main_category_speedup">إيقاف التطبيقات</string>
     <string name="main_category_batterysaver">موفر البطارية</string>
-    <string name="favorite_tools_title">الأدوات المفضلة</string>
-    <string name="app_manager_title">مدير التطبيقات</string>
-    <string name="app_manager_desc">إدارة التطبيقات</string>
+    <string name="fav_tools_title">الأدوات المفضلة</string>
+    <string name="appmanager_title">مدير التطبيقات</string>
+    <string name="appmanager_desc">إدارة التطبيقات</string>
 
 
-    <string name="notification_manager">مدير الإشعارات</string>
+    <string name="notifi_manager">مدير الإشعارات</string>
 
     <string name="file_move">نقل الملف</string>
     <string name="app_lock_des_lock">حماية خصوصيتك</string>
@@ -46,7 +46,7 @@
     <string name="percent">%</string>
 
     <string name="security_and_privacy"><![CDATA[Security & Privacy]]></string>
-    <string name="has_protected_your_phone">%s has protected your phone %s day(s)</string>
+    <string name="protect_days_title">%s has protected your phone %s day(s)</string>
     <string name="settings">الإعدادات</string>
     <string name="feedback">الملاحظات</string>
     <string name="upgrade">الترقية</string>

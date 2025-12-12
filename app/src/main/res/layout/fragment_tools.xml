@@ -281,7 +281,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:padding="@dimen/_10sdp"
-                    android:text="@string/title_tool"
+                    android:text="@string/tools_title"
                     android:textColor="@color/color_222222"
                     android:textSize="@dimen/_12sdp"
                     android:textStyle="bold" />

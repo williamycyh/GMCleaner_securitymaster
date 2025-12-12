@@ -1,4 +1,4 @@
-package com.clean.securitymaster.page.security.fragment;
+package com.clean.securitymaster.page.security;
 
 import android.content.Intent;
 import android.net.Uri;
@@ -14,12 +14,11 @@ import androidx.annotation.Nullable;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.clean.securitymaster.R;
-import com.clean.securitymaster.myadapter.AppSelectAdapter;
-import com.clean.securitymaster.dialog.dialog.DialogAppInfor;
+import com.clean.securitymaster.myadapter.VirusAdapter;
 import com.clean.securitymaster.bean.TaskInfo;
 import com.clean.securitymaster.page.BaseFragment;
-import com.clean.securitymaster.page.security.AntivirusActivity;
 import com.clean.securitymaster.utils.Config;
+import com.clean.securitymaster.utils.PreferenceUtils;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -30,8 +29,7 @@ import butterknife.OnClick;
 
 import static android.app.Activity.RESULT_OK;
 
-
-public class ListAppDangerousFragment extends BaseFragment {
+public class ListAppVirusFragment extends BaseFragment {
     @BindView(R.id.im_back_toolbar)
     ImageView imBackToolbar;
     @BindView(R.id.tv_toolbar)
@@ -41,25 +39,19 @@ public class ListAppDangerousFragment extends BaseFragment {
     @BindView(R.id.tv_title)
     TextView tvTitle;
 
-    private AppSelectAdapter mAppSelectAdapter;
-    private List<TaskInfo> lstApp = new ArrayList<>();
+    private VirusAdapter mVirusAdapter;
     private int positionSelect = -1;
-    private ClickButtonListener mClickButtonListener;
+    private List<TaskInfo> lstApp = new ArrayList<>();
 
-    public static ListAppDangerousFragment getInstance(ClickButtonListener mClickButtonListener) {
-        ListAppDangerousFragment mListAppDangerousFragment = new ListAppDangerousFragment();
-        mListAppDangerousFragment.mClickButtonListener = mClickButtonListener;
-        return mListAppDangerousFragment;
-    }
-
-    public interface ClickButtonListener {
-        void onClickSkipAllListerner();
+    public static ListAppVirusFragment getInstance() {
+        ListAppVirusFragment mListAppVirusFragment = new ListAppVirusFragment();
+        return mListAppVirusFragment;
     }
 
     @Nullable
     @Override
     public View onCreateView(@NonNull LayoutInflater inflater, @Nullable ViewGroup container, @Nullable Bundle savedInstanceState) {
-        View mView = inflater.inflate(R.layout.fragment_apps_danger, container, false);
+        View mView = inflater.inflate(R.layout.fragment_apps_virus, container, false);
         ButterKnife.bind(this, mView);
         return mView;
     }
@@ -78,30 +70,38 @@ public class ListAppDangerousFragment extends BaseFragment {
 
     private void initData() {
         lstApp.clear();
-        lstApp.addAll(((AntivirusActivity) getActivity()).getLstAppDangerous());
-        tvTitle.setText(getString(R.string.app_dangerous, String.valueOf(lstApp.size())));
-        mAppSelectAdapter = new AppSelectAdapter(getActivity(), AppSelectAdapter.TYPE_SELECT.ONLY_VIEW, lstApp);
-        mAppSelectAdapter.setmItemClickListener(position -> {
-            positionSelect = position;
-            DialogAppInfor.getInstance(lstApp.get(position), mTaskInfo -> {
+        lstApp.addAll(((AntivirusSecurityActivity) getActivity()).getLstAppVirus());
+        tvTitle.setText(String.valueOf(lstApp.size()));
+
+        mVirusAdapter = new VirusAdapter(lstApp, new VirusAdapter.ClickButtonListener() {
+            @Override
+            public void onClickUninstall(int position) {
+                positionSelect = position;
                 Intent intent = new Intent(Intent.ACTION_UNINSTALL_PACKAGE);
-                intent.setData(Uri.parse("package:" + mTaskInfo.getPackageName()));
+                intent.setData(Uri.parse("package:" + lstApp.get(position).getPackageName()));
                 intent.putExtra(Intent.EXTRA_RETURN_RESULT, true);
                 startActivityForResult(intent, Config.UNINSTALL_REQUEST_CODE);
-            }).show(getFragmentManager(), "");
+            }
+
+            @Override
+            public void onClickIgnore(int position) {
+                List<String> whilteList = PreferenceUtils.getListAppWhileVirus();
+                String pkgName = lstApp.get(position).getPackageName();
+                if (!whilteList.contains(pkgName)) {
+                    whilteList.add(pkgName);
+                }
+                PreferenceUtils.setListAppWhileVirus(whilteList);
+                positionSelect = position;
+                updateData();
+            }
         });
-        rcvApp.setAdapter(mAppSelectAdapter);
+        rcvApp.setAdapter(mVirusAdapter);
     }
 
-    @OnClick({R.id.im_back_toolbar, R.id.tv_skip_all})
+    @OnClick({R.id.im_back_toolbar})
     void click(View mView) {
         switch (mView.getId()) {
             case R.id.im_back_toolbar:
-                getFragmentManager().popBackStack();
-                break;
-            case R.id.tv_skip_all:
-                if (mClickButtonListener != null)
-                    mClickButtonListener.onClickSkipAllListerner();
                 getFragmentManager().popBackStack();
                 break;
         }
@@ -112,12 +112,17 @@ public class ListAppDangerousFragment extends BaseFragment {
         super.onActivityResult(requestCode, resultCode, data);
         if (requestCode == Config.UNINSTALL_REQUEST_CODE) {
             if (resultCode == RESULT_OK) {
-                ((AntivirusActivity) getActivity()).getLstAppDangerous().remove(positionSelect);
-                lstApp.remove(positionSelect);
-                ((AntivirusActivity) getActivity()).updateData();
-                mAppSelectAdapter.notifyItemRemoved(positionSelect);
-                tvTitle.setText(getString(R.string.app_dangerous, String.valueOf(lstApp.size())));
+                updateData();
             }
         }
     }
+
+    public void updateData() {
+        ((AntivirusSecurityActivity) getActivity()).getLstAppVirus().remove(positionSelect);
+        lstApp.remove(positionSelect);
+        ((AntivirusSecurityActivity) getActivity()).updateData();
+        mVirusAdapter.notifyItemRemoved(positionSelect);
+        tvTitle.setText(String.valueOf(lstApp.size()));
+    }
+
 }

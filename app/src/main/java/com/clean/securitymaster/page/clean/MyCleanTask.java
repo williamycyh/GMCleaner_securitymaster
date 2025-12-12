@@ -158,9 +158,9 @@ public class MyCleanTask {
 
     private class ScanApkFiles extends AsyncTask<Void, String, List<File>> {
 
-        private JunkFileActivity.OnScanApkFilesListener mOnScanLargeFilesListener;
+        private JunkCleanActivity.OnScanApkFilesListener mOnScanLargeFilesListener;
 
-        public ScanApkFiles(JunkFileActivity.OnScanApkFilesListener onActionListener) {
+        public ScanApkFiles(JunkCleanActivity.OnScanApkFilesListener onActionListener) {
             mOnScanLargeFilesListener = onActionListener;
         }
 
@@ -206,9 +206,9 @@ public class MyCleanTask {
 
     private class ScanDownLoadFiles extends AsyncTask<Void, String, File[]> {
 
-        private JunkFileActivity.OnScanDownloadFilesListener mOnScanLargeFilesListener;
+        private JunkCleanActivity.OnScanDownloadFilesListener mOnScanLargeFilesListener;
 
-        public ScanDownLoadFiles(JunkFileActivity.OnScanDownloadFilesListener onActionListener) {
+        public ScanDownLoadFiles(JunkCleanActivity.OnScanDownloadFilesListener onActionListener) {
             mOnScanLargeFilesListener = onActionListener;
         }
 
@@ -251,10 +251,10 @@ public class MyCleanTask {
 
     private class TaskScan extends AsyncTask<Void, String, List<ChildItem>> {
 
-        private JunkFileActivity.OnActionListener mOnActionListener;
+        private JunkCleanActivity.OnActionListener mOnActionListener;
         private long mTotalSize;
 
-        public TaskScan(JunkFileActivity.OnActionListener onActionListener) {
+        public TaskScan(JunkCleanActivity.OnActionListener onActionListener) {
             mOnActionListener = onActionListener;
         }
 
@@ -343,9 +343,9 @@ public class MyCleanTask {
 
     private class ScanLargeFiles extends AsyncTask<Void, String, List<File>> {
 
-        private JunkFileActivity.OnScanLargeFilesListener mOnScanLargeFilesListener;
+        private JunkCleanActivity.OnScanLargeFilesListener mOnScanLargeFilesListener;
 
-        public ScanLargeFiles(JunkFileActivity.OnScanLargeFilesListener onActionListener) {
+        public ScanLargeFiles(JunkCleanActivity.OnScanLargeFilesListener onActionListener) {
             mOnScanLargeFilesListener = onActionListener;
         }
 

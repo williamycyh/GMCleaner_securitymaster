@@ -35,7 +35,7 @@ import java.util.List;
 import butterknife.BindView;
 import butterknife.ButterKnife;
 
-public class ResultAcitvity extends BaseActivity {
+public class FunResultPageAcitvity extends BaseActivity {
 
     @BindView(R.id.rcv_funtion_suggest)
     RecyclerView rcvFunctionSuggest;
@@ -80,7 +80,7 @@ public class ResultAcitvity extends BaseActivity {
         loadNative();
 
         InterstitialAdPool.showScanFullscreen(shown -> {},
-                ResultAcitvity.this);
+                FunResultPageAcitvity.this);
     }
 
 //    MyCommon myCommon = new MyCommon();

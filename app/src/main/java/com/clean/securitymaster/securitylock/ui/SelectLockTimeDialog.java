@@ -10,7 +10,7 @@ import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.clean.securitymaster.R;
-import com.clean.securitymaster.securitylock.uiact.AppLockSettingActivity;
+import com.clean.securitymaster.securitylock.uiact.LockSettingActivity;
 import com.clean.securitymaster.securitylock.uiact.TimeSelectAdapter;
 import com.clean.securitymaster.securitylock.model.LockAutoTime;
 
@@ -85,7 +85,7 @@ public class SelectLockTimeDialog extends BaseDialog {
                 Intent intent = new Intent();
                 intent.putExtra("info", info);
                 intent.putExtra("isLast", isLast);
-                intent.setAction(AppLockSettingActivity.ON_ITEM_CLICK_ACTION);
+                intent.setAction(LockSettingActivity.ON_ITEM_CLICK_ACTION);
                 context.sendBroadcast(intent);
             }
         });

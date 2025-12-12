@@ -27,7 +27,7 @@ import butterknife.BindView;
 import butterknife.ButterKnife;
 import butterknife.OnClick;
 
-public class NotificationCleanGuildActivity extends BaseActivity {
+public class NotiCleanGuideActivity extends BaseActivity {
 
     private List<ObjectAnimator> listAnimation = new ArrayList();
     @BindView(R.id.iv_icon_1)
@@ -76,12 +76,12 @@ public class NotificationCleanGuildActivity extends BaseActivity {
         setContentView(R.layout.activity_page_clean_noti_guide);
         ButterKnife.bind(this);
         imBackToolbar.setVisibility(View.VISIBLE);
-        tvToolbar.setText(getString(R.string.notification_manager));
+        tvToolbar.setText(getString(R.string.notifi_manager));
         this.mLayoutItem0.getViewTreeObserver().addOnGlobalLayoutListener(new ViewTreeObserver.OnGlobalLayoutListener() {
             public void onGlobalLayout() {
                 BaseApp.a(() -> {
-                    if (!NotificationCleanGuildActivity.this.isFinishing()) {
-                        NotificationCleanGuildActivity.this.u();
+                    if (!NotiCleanGuideActivity.this.isFinishing()) {
+                        NotiCleanGuideActivity.this.u();
                     }
                 }, 500);
                 mLayoutItem0.getViewTreeObserver().removeOnGlobalLayoutListener(this);
@@ -108,8 +108,8 @@ public class NotificationCleanGuildActivity extends BaseActivity {
             }
 
             public void onAnimationEnd(Animator animator) {
-                if (!NotificationCleanGuildActivity.this.isFinishing() && mIvItem1 != null) {
-                    NotificationCleanGuildActivity.this.a(mIvItem1, 0);
+                if (!NotiCleanGuideActivity.this.isFinishing() && mIvItem1 != null) {
+                    NotiCleanGuideActivity.this.a(mIvItem1, 0);
                 }
             }
         });
@@ -146,15 +146,15 @@ public class NotificationCleanGuildActivity extends BaseActivity {
                 }
 
                 public void onAnimationEnd(Animator animator) {
-                    if (!NotificationCleanGuildActivity.this.isFinishing()) {
-                        NotificationCleanGuildActivity.this.d(i);
+                    if (!NotiCleanGuideActivity.this.isFinishing()) {
+                        NotiCleanGuideActivity.this.d(i);
                         int tmp = i + 1;
                         if (tmp > 2) {
-                            BaseApp.a(() -> NotificationCleanGuildActivity.this.v(), 400);
+                            BaseApp.a(() -> NotiCleanGuideActivity.this.v(), 400);
                         } else {
                             BaseApp.a(() -> {
-                                if (!NotificationCleanGuildActivity.this.isFinishing()) {
-                                    NotificationCleanGuildActivity.this.a(tmp == 1 ? mIvItem2 : mIvItem3, tmp);
+                                if (!NotiCleanGuideActivity.this.isFinishing()) {
+                                    NotiCleanGuideActivity.this.a(tmp == 1 ? mIvItem2 : mIvItem3, tmp);
                                 }
                             }, 300);
                         }
@@ -206,7 +206,7 @@ public class NotificationCleanGuildActivity extends BaseActivity {
                 }
 
                 public void onAnimationEnd(Animator animator) {
-                    if (!NotificationCleanGuildActivity.this.isFinishing()) {
+                    if (!NotiCleanGuideActivity.this.isFinishing()) {
                         BaseApp.a(new Runnable() {
                             public final void run() {
                                 aaa();
@@ -216,8 +216,8 @@ public class NotificationCleanGuildActivity extends BaseActivity {
                 }
 
                 public void aaa() {
-                    if (!NotificationCleanGuildActivity.this.isFinishing()) {
-                        NotificationCleanGuildActivity.this.A();
+                    if (!NotiCleanGuideActivity.this.isFinishing()) {
+                        NotiCleanGuideActivity.this.A();
                     }
                 }
             });
@@ -279,7 +279,7 @@ public class NotificationCleanGuildActivity extends BaseActivity {
     public void open() {
         try {
             askPermissionNotificaitonSetting(() -> {
-                startActivity(new Intent(NotificationCleanGuildActivity.this, NotificationCleanSettingActivity.class));
+                startActivity(new Intent(NotiCleanGuideActivity.this, NotiCleanSettingActivity.class));
                 finish();
                 return null;
             });

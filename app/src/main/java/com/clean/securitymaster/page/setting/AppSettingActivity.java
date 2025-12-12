@@ -22,11 +22,11 @@ import butterknife.BindView;
 import butterknife.ButterKnife;
 import butterknife.OnClick;
 
-public class MySettingActivity extends BaseActivity {
+public class AppSettingActivity extends BaseActivity {
 
     public static void startMe(Activity activity){
         Intent intent = new Intent();
-        intent.setClass(activity, MySettingActivity.class);
+        intent.setClass(activity, AppSettingActivity.class);
         activity.startActivity(intent);
     }
 

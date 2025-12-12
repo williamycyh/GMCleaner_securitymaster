@@ -32,7 +32,7 @@ import butterknife.BindView;
 import butterknife.ButterKnife;
 import butterknife.OnClick;
 
-public class AppSelectActivity extends BaseActivity {
+public class ChooseAppActivity extends BaseActivity {
 
     private static final String TYPE_DATA = "type data sceen";
     @BindView(R.id.im_back_toolbar)
@@ -59,7 +59,7 @@ public class AppSelectActivity extends BaseActivity {
     }
 
     public static void openSelectAppScreen(Context mContext, TYPE_SCREEN mTypeScreen) {
-        Intent mIntent = new Intent(mContext, AppSelectActivity.class);
+        Intent mIntent = new Intent(mContext, ChooseAppActivity.class);
         mIntent.putExtra(TYPE_DATA, mTypeScreen);
         mContext.startActivity(mIntent);
     }

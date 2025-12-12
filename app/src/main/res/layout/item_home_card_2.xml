@@ -16,7 +16,7 @@
             android:layout_weight="1"
             android:layout_width="0dp"
             android:layout_height="match_parent"
-            card:card_name="@string/app_lock"
+            card:card_name="@string/applock_title"
             card:card_image="@drawable/m_applock" />
 
         <com.clean.securitymaster.dialog.widget.ItemCardView

@@ -4,11 +4,11 @@
     <item
         android:id="@+id/navigation_home"
         android:icon="@drawable/ic_nav_home"
-        android:title="@string/title_home"
+        android:title="@string/home_title"
         app:showAsAction="ifRoom" />
     <item
         android:id="@+id/navigation_tools"
         android:icon="@drawable/tools_nav"
-        android:title="@string/title_tool"
+        android:title="@string/tools_title"
         app:showAsAction="ifRoom" />
 </menu>

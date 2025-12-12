@@ -19,10 +19,10 @@ import com.applovin.sdk.AppLovinCmpService;
 import com.applovin.sdk.AppLovinSdk;
 import com.applovin.sdk.AppLovinSdkConfiguration;
 import com.clean.securitymaster.R;
+import com.clean.securitymaster.page.NoDisrbActivity;
 import com.clean.securitymaster.securitylock.services.BackgroundManager;
 import com.clean.securitymaster.securitylock.services.AppService;
 import com.clean.securitymaster.page.BaseActivity;
-import com.clean.securitymaster.page.NotDissturbActivity;
 //import com.clean.securitymaster.service.ServiceManager;
 import com.clean.securitymaster.utils.AlarmUtils;
 import com.clean.securitymaster.utils.PreferenceUtils;
@@ -252,7 +252,7 @@ public class SettingActivity extends BaseActivity {
                 selectTimeJunkFile();
                 break;
             case R.id.ll_dissturb:
-                startActivity(new Intent(this, NotDissturbActivity.class));
+                startActivity(new Intent(this, NoDisrbActivity.class));
                 break;
 //            case R.id.premium_version:
 //                ProActivity.startMe(this);

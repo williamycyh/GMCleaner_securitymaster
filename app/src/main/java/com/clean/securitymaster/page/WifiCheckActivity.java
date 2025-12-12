@@ -46,7 +46,7 @@ import butterknife.BindView;
 import butterknife.ButterKnife;
 import butterknife.OnClick;
 
-public class WifiSafeActivity extends BaseActivity {
+public class WifiCheckActivity extends BaseActivity {
 
 
     @BindView(R.id.btnChangeWifi)
@@ -94,7 +94,7 @@ public class WifiSafeActivity extends BaseActivity {
 
 
     public static void startActivityWithData(Context mContext) {
-        Intent mIntent = new Intent(mContext, WifiSafeActivity.class);
+        Intent mIntent = new Intent(mContext, WifiCheckActivity.class);
         mContext.startActivity(mIntent);
     }
 

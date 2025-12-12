@@ -22,9 +22,6 @@ import com.clean.securitymaster.bean.TaskInfo;
 import com.clean.securitymaster.ads.InterstitialAdPool;
 import com.clean.securitymaster.ads.NativeCacheHelper;
 import com.clean.securitymaster.page.BaseActivity;
-import com.clean.securitymaster.page.security.fragment.ListAppDangerousFragment;
-import com.clean.securitymaster.page.security.fragment.ListAppSuspiciousSignFragment;
-import com.clean.securitymaster.page.security.fragment.ListAppVirusFragment;
 import com.clean.securitymaster.page.main.MainActivity;
 import com.clean.securitymaster.utils.Config;
 import com.clean.securitymaster.dialog.widget.AntivirusScanView;
@@ -39,7 +36,7 @@ import butterknife.BindView;
 import butterknife.ButterKnife;
 import butterknife.OnClick;
 
-public class AntivirusActivity extends BaseActivity {
+public class AntivirusSecurityActivity extends BaseActivity {
 
     @BindView(R.id.im_back_toolbar)
     ImageView imBackToolbar;
@@ -170,7 +167,7 @@ public class AntivirusActivity extends BaseActivity {
                 updateData();
 //                MyCommon.showFullScreen(AntivirusActivity.this);
                 InterstitialAdPool.showScanFullscreen(shown -> {},
-                        AntivirusActivity.this);
+                        AntivirusSecurityActivity.this);
             }
 
             @Override

@@ -1,32 +1,32 @@
 <resources>
     <!--main-->
-    <string name="title_home">होम</string>
-    <string name="title_tool">टूल</string>
-    <string name="title_persional">पर्सनल</string>
+    <string name="home_title">होम</string>
+    <string name="tools_title">टूल</string>
+    <string name="me_title">पर्सनल</string>
     <string name="junk_files">जंक फ़ाइलें</string>
     <string name="cpu_cooler">CPU कूलर</string>
     <string name="phone_booster">फ़ोन बूस्ट</string>
-    <string name="antivirus">एंटीवायरस</string>
+    <string name="antivirus_title">एंटीवायरस</string>
     <string name="power_saving">पावर सेविंग</string>
-    <string name="data_manager">डेटा मैनेजर</string>
-    <string name="app_lock">ऐप लॉक</string>
+    <string name="data_mnger_title">डेटा मैनेजर</string>
+    <string name="applock_title">ऐप लॉक</string>
     <string name="smart_charge">स्मार्ट चार्ज</string>
-    <string name="message_security">संदेश सुरक्षा</string>
-    <string name="smart_cleanup">स्मार्ट क्लीनअप</string>
+    <string name="security_msg">संदेश सुरक्षा</string>
+    <string name="smart_clean">स्मार्ट क्लीनअप</string>
     <string name="deep_clean">डीप क्लीन</string>
-    <string name="app_uninstall">ऐप मैनेजर</string>
+    <string name="uninstall_app">ऐप मैनेजर</string>
 
-    <string name="main_circle_memory">मेमोरी</string>
-    <string name="main_circle_storage">स्टोरेज</string>
-    <string name="main_circle_cpu">Cpu</string>
-    <string name="main_category_clean">जंक साफ़ करें</string>
+    <string name="main_pro_mem">मेमोरी</string>
+    <string name="main_pro_sto">स्टोरेज</string>
+    <string name="main_pro_cpu">Cpu</string>
+    <string name="main_cat_clean">जंक साफ़ करें</string>
     <string name="main_category_speedup">ऐप्स को खत्म करें</string>
     <string name="main_category_batterysaver">बैटरी सेवर</string>
-    <string name="favorite_tools_title">पसंदीदा उपकरण</string>
-    <string name="app_manager_title">ऐप मैनेजर</string>
-    <string name="app_manager_desc">अपने ऐप्स को मैनेज करें</string>
+    <string name="fav_tools_title">पसंदीदा उपकरण</string>
+    <string name="appmanager_title">ऐप मैनेजर</string>
+    <string name="appmanager_desc">अपने ऐप्स को मैनेज करें</string>
 
-    <string name="notification_manager">अधिसूचना प्रबंधक</string>
+    <string name="notifi_manager">अधिसूचना प्रबंधक</string>
 
     <string name="file_move">फ़ाइल मूव</string>
     <string name="app_lock_des_lock">अपनी गोपनीयता की रक्षा करें</string>
@@ -43,7 +43,7 @@
 
     <string name="percent">%</string>
     <string name="security_and_privacy"><![CDATA[सुरक्षा और गोपनीयता]]></string>
-    <string name="has_protected_your_phone">%s ने आपके फ़ोन को %s दिन(दिनों) तक सुरक्षित रखा है</string>
+    <string name="protect_days_title">%s ने आपके फ़ोन को %s दिन(दिनों) तक सुरक्षित रखा है</string>
     <string name="settings">सेटिंग्स</string>
     <string name="feedback">फीडबैक</string>
     <string name="upgrade">अपग्रेड</string>

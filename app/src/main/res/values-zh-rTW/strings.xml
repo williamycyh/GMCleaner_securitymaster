@@ -1,32 +1,32 @@
 <resources>
-    <string name="title_home">首頁</string>
-    <string name="title_tool">工具</string>
-    <string name="title_persional">個人</string>
+    <string name="home_title">首頁</string>
+    <string name="tools_title">工具</string>
+    <string name="me_title">個人</string>
     <string name="junk_files">垃圾檔案</string>
     <string name="cpu_cooler">CPU 散熱器</string>
     <string name="phone_booster">電話增強</string>
-    <string name="antivirus">防毒</string>
-    <string name="data_manager">資料管理器</string>
-    <string name="app_lock">應用程式鎖定</string>
+    <string name="antivirus_title">防毒</string>
+    <string name="data_mnger_title">資料管理器</string>
+    <string name="applock_title">應用程式鎖定</string>
     <string name="smart_charge">智慧充電</string>
-    <string name="message_security">訊息安全性</string>
-    <string name="smart_cleanup">智慧清理</string>
+    <string name="security_msg">訊息安全性</string>
+    <string name="smart_clean">智慧清理</string>
     <string name="deep_clean">深度清潔</string>
-    <string name="app_uninstall">應用程式管理器</string>
+    <string name="uninstall_app">應用程式管理器</string>
 
 
-    <string name="main_circle_memory">記憶體</string>
-    <string name="main_circle_storage">儲存</string>
-    <string name="main_circle_cpu">CPU</string>
-    <string name="main_category_clean">清理垃圾</string>
+    <string name="main_pro_mem">記憶體</string>
+    <string name="main_pro_sto">儲存</string>
+    <string name="main_pro_cpu">CPU</string>
+    <string name="main_cat_clean">清理垃圾</string>
     <string name="main_category_speedup">殺死應用程式</string>
     <string name="main_category_batterysaver">省電模式</string>
-    <string name="favorite_tools_title">最喜歡的工具</string>
-    <string name="app_manager_title">應用程式管理器</string>
-    <string name="app_manager_desc">管理您的應用程式</string>
+    <string name="fav_tools_title">最喜歡的工具</string>
+    <string name="appmanager_title">應用程式管理器</string>
+    <string name="appmanager_desc">管理您的應用程式</string>
 
 
-    <string name="notification_manager">通知管理器</string>
+    <string name="notifi_manager">通知管理器</string>
 
     <string name="file_move">檔案移動</string>
     <string name="app_lock_des_lock">保護您的隱私</string>
@@ -43,7 +43,7 @@
     <string name="storage_used">已使用的儲存空間</string>
 
     <string name="security_and_privacy"><![CDATA[安全性與隱私權]]></string>
-    <string name="has_protected_your_phone">%s 已保護您的手機 %s 天</string>
+    <string name="protect_days_title">%s 已保護您的手機 %s 天</string>
     <string name="settings">設定</string>
     <string name="feedback">回饋</string>
     <string name="upgrade">升級</string>

@@ -1,33 +1,33 @@
 <resources>
 
     <!--main-->
-    <string name="title_home">Inicio</string>
-    <string name="title_tool">Herramientas</string>
-    <string name="title_persional">Personal</string>
+    <string name="home_title">Inicio</string>
+    <string name="tools_title">Herramientas</string>
+    <string name="me_title">Personal</string>
     <string name="junk_files">Archivos basura</string>
     <string name="cpu_cooler">Refrigerador de CPU</string>
     <string name="phone_booster">Aumento de potencia del teléfono</string>
-    <string name="antivirus">Antivirus</string>
+    <string name="antivirus_title">Antivirus</string>
     <string name="power_saving">Ahorro de energía</string>
-    <string name="data_manager">Administrador de datos</string>
-    <string name="app_lock">Bloqueo de aplicaciones</string>
+    <string name="data_mnger_title">Administrador de datos</string>
+    <string name="applock_title">Bloqueo de aplicaciones</string>
     <string name="smart_charge">Carga inteligente</string>
-    <string name="message_security">Seguridad de mensajes</string>
-    <string name="smart_cleanup">Limpieza inteligente</string>
+    <string name="security_msg">Seguridad de mensajes</string>
+    <string name="smart_clean">Limpieza inteligente</string>
     <string name="deep_clean">Limpieza profunda</string>
-    <string name="app_uninstall">Administrador de aplicaciones</string>
+    <string name="uninstall_app">Administrador de aplicaciones</string>
 
-    <string name="main_circle_memory">Memoria</string>
-    <string name="main_circle_storage">Almacenamiento</string>
-    <string name="main_circle_cpu">CPU</string>
-    <string name="main_category_clean">Limpiar basura</string>
+    <string name="main_pro_mem">Memoria</string>
+    <string name="main_pro_sto">Almacenamiento</string>
+    <string name="main_pro_cpu">CPU</string>
+    <string name="main_cat_clean">Limpiar basura</string>
     <string name="main_category_speedup">Cerrar aplicaciones</string>
     <string name="main_category_batterysaver">Ahorrador de batería</string>
-    <string name="favorite_tools_title">Herramientas favoritas</string>
-    <string name="app_manager_title">Administrador de aplicaciones</string>
-    <string name="app_manager_desc">Administra tus aplicaciones</string>
+    <string name="fav_tools_title">Herramientas favoritas</string>
+    <string name="appmanager_title">Administrador de aplicaciones</string>
+    <string name="appmanager_desc">Administra tus aplicaciones</string>
 
-    <string name="notification_manager">Administrador de notificaciones</string>
+    <string name="notifi_manager">Administrador de notificaciones</string>
 
     <string name="file_move">Traslado de archivos</string>
     <string name="app_lock_des_lock">Protege tu privacidad</string>
@@ -45,7 +45,7 @@
     <string name="storage_used">Almacenamiento usado</string>
     <string name="percent">%</string>
     <string name="security_and_privacy"><![CDATA[Seguridad y privacidad]]></string>
-    <string name="has_protected_your_phone">%s ha protegido tu teléfono %s día(s)</string>
+    <string name="protect_days_title">%s ha protegido tu teléfono %s día(s)</string>
     <string name="settings">Configuración</string>
     <string name="feedback">Comentarios</string>
     <string name="upgrade">Actualizar</string>

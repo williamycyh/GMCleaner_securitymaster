@@ -28,7 +28,7 @@ import butterknife.BindView;
 import butterknife.ButterKnife;
 import butterknife.OnClick;
 
-public class ScanAppUninstallActivity extends BaseActivity {
+public class ScanUninstallListActivity extends BaseActivity {
 
     @BindView(R.id.ll_deleting)
     View llDeleting;

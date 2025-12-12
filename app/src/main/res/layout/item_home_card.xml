@@ -16,7 +16,7 @@
             android:id="@+id/card_antivirus"
             android:layout_width="0dp"
             android:layout_height="match_parent"
-            card:card_name="@string/antivirus"
+            card:card_name="@string/antivirus_title"
             card:card_image="@drawable/m_antivirus" />
 
 
@@ -52,7 +52,7 @@
             android:id="@+id/card_notification"
             android:layout_width="0dp"
             android:layout_height="match_parent"
-            card:card_name="@string/notification_manager"
+            card:card_name="@string/notifi_manager"
             card:card_image="@drawable/m_notification" />
     </LinearLayout>
 </FrameLayout>

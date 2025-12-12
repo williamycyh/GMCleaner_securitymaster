@@ -27,7 +27,7 @@
             android:layout_height="wrap_content"
             android:layout_margin="@dimen/_3sdp"
             android:gravity="center"
-            android:text="@string/title_home"
+            android:text="@string/home_title"
             android:textColor="@color/color_222222"
             android:textSize="@dimen/_8sdp" />
     </LinearLayout>
@@ -58,7 +58,7 @@
             android:layout_height="wrap_content"
             android:layout_margin="@dimen/_3sdp"
             android:gravity="center"
-            android:text="@string/antivirus"
+            android:text="@string/antivirus_title"
             android:textColor="@color/color_222222"
             android:textSize="@dimen/_8sdp" />
     </LinearLayout>
@@ -108,7 +108,7 @@
             android:layout_height="wrap_content"
             android:layout_margin="@dimen/_3sdp"
             android:gravity="center"
-            android:text="@string/app_lock"
+            android:text="@string/applock_title"
             android:textColor="@color/color_222222"
             android:textSize="@dimen/_8sdp" />
     </LinearLayout>

@@ -6,7 +6,6 @@ import android.preference.PreferenceManager;
 
 import com.clean.securitymaster.SecurityMasterApp;
 import com.clean.securitymaster.bean.LstPkgNameTaskInfo;
-import com.clean.securitymaster.bill.BillCommon;
 import com.clean.securitymaster.ads.MyCommon;
 import com.google.gson.Gson;
 
@@ -250,7 +249,7 @@ public class PreferenceUtils {
 
     public static boolean isJunkAuto() {
         boolean defaultValue = false;
-        if(BillCommon.isProVersion()){
+        if(BillUtils.isProVersion()){
             defaultValue = true;
         }
         return preferences.getBoolean("junk_auto_enable", defaultValue);
@@ -258,7 +257,7 @@ public class PreferenceUtils {
 
     public static boolean isProtectionRealTime() {
         boolean defaultValue = false;
-        if(BillCommon.isProVersion()){
+        if(BillUtils.isProVersion()){
             defaultValue = true;
         }
         return preferences.getBoolean(RPOTECTION_REAL_TIME, defaultValue);

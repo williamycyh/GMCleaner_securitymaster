@@ -1,33 +1,33 @@
 <resources>
 
     <!--main-->
-    <string name="title_home">Главная</string>
-    <string name="title_tool">Инструменты</string>
-    <string name="title_persional">Личное</string>
+    <string name="home_title">Главная</string>
+    <string name="tools_title">Инструменты</string>
+    <string name="me_title">Личное</string>
     <string name="junk_files">Ненужные файлы</string>
     <string name="cpu_cooler">Охладитель ЦП</string>
     <string name="phone_booster">Ускорение телефона</string>
-    <string name="antivirus">Антивирус</string>
+    <string name="antivirus_title">Антивирус</string>
     <string name="power_saving">Экономия энергии</string>
-    <string name="data_manager">Диспетчер данных</string>
-    <string name="app_lock">Блокировка приложения</string>
+    <string name="data_mnger_title">Диспетчер данных</string>
+    <string name="applock_title">Блокировка приложения</string>
     <string name="smart_charge">Умная зарядка</string>
-    <string name="message_security">Безопасность сообщений</string>
-    <string name="smart_cleanup">Умная очистка</string>
+    <string name="security_msg">Безопасность сообщений</string>
+    <string name="smart_clean">Умная очистка</string>
     <string name="deep_clean">Глубокая очистка</string>
-    <string name="app_uninstall">Менеджер приложений</string>
+    <string name="uninstall_app">Менеджер приложений</string>
 
-    <string name="main_circle_memory">Память</string>
-    <string name="main_circle_storage">Хранилище</string>
-    <string name="main_circle_cpu">ЦП</string>
-    <string name="main_category_clean">Очистка мусора</string>
+    <string name="main_pro_mem">Память</string>
+    <string name="main_pro_sto">Хранилище</string>
+    <string name="main_pro_cpu">ЦП</string>
+    <string name="main_cat_clean">Очистка мусора</string>
     <string name="main_category_speedup">Завершение приложений</string>
     <string name="main_category_batterysaver">Экономия заряда батареи</string>
-    <string name="favorite_tools_title">Избранные инструменты</string>
-    <string name="app_manager_title">ПРИЛОЖЕНИЕ Менеджер</string>
-    <string name="app_manager_desc">Управляйте приложениями</string>
+    <string name="fav_tools_title">Избранные инструменты</string>
+    <string name="appmanager_title">ПРИЛОЖЕНИЕ Менеджер</string>
+    <string name="appmanager_desc">Управляйте приложениями</string>
 
-    <string name="notification_manager">Менеджер уведомлений</string>
+    <string name="notifi_manager">Менеджер уведомлений</string>
 
     <string name="file_move">Перемещение файлов</string>
     <string name="app_lock_des_lock">Защитите свою конфиденциальность</string>
@@ -45,7 +45,7 @@
     <string name="storage_used">Используемое хранилище</string>
     <string name="percent">%</string>
     <string name="security_and_privacy"><![CDATA[Security & Privacy]]></string>
-    <string name="has_protected_your_phone">%s защитил ваш телефон %s дн.(дн.)</string>
+    <string name="protect_days_title">%s защитил ваш телефон %s дн.(дн.)</string>
     <string name="settings">Настройки</string>
     <string name="feedback">Отзыв</string>
     <string name="upgrade">Обновить</string>

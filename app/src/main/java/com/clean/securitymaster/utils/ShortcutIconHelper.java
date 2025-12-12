@@ -69,7 +69,7 @@ public class ShortcutIconHelper {
             ShortcutManager shortcutManager = context.getSystemService(ShortcutManager.class);
 
             ShortcutInfo scanShortcut = new ShortcutInfo.Builder(context, "scan_id")
-                    .setShortLabel(context.getString(R.string.antivirus))
+                    .setShortLabel(context.getString(R.string.antivirus_title))
 //                    .setLongLabel("快速病毒扫描")
                     .setIcon(ShortcutIconHelper.getTintedIcon(context, R.drawable.m_anti_virus_2, R.color.colorPrimaryDark))
                     .setIntent(getIntent(context, Config.FUNCTION.ANTIVIRUS))
@@ -88,7 +88,7 @@ public class ShortcutIconHelper {
                     .build();
 
             ShortcutInfo appManagerShortcut = new ShortcutInfo.Builder(context, "appmanager_id")
-                    .setShortLabel(context.getString(R.string.app_manager_title))
+                    .setShortLabel(context.getString(R.string.appmanager_title))
                     .setIcon(ShortcutIconHelper.getTintedIcon(context, R.drawable.m_app_manager, R.color.colorPrimaryDark))
                     .setIntent(getIntent(context, Config.FUNCTION.APP_UNINSTALL))
                     .build();

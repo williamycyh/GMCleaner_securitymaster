@@ -1,4 +1,4 @@
-package com.clean.securitymaster.page.security.fragment;
+package com.clean.securitymaster.page.security;
 
 import android.content.Intent;
 import android.net.Uri;
@@ -14,10 +14,9 @@ import androidx.annotation.Nullable;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.clean.securitymaster.R;
-import com.clean.securitymaster.myadapter.VirusAdapter;
+import com.clean.securitymaster.myadapter.SuspiciousAdapter;
 import com.clean.securitymaster.bean.TaskInfo;
 import com.clean.securitymaster.page.BaseFragment;
-import com.clean.securitymaster.page.security.AntivirusActivity;
 import com.clean.securitymaster.utils.Config;
 import com.clean.securitymaster.utils.PreferenceUtils;
 
@@ -30,7 +29,7 @@ import butterknife.OnClick;
 
 import static android.app.Activity.RESULT_OK;
 
-public class ListAppVirusFragment extends BaseFragment {
+public class ListAppSuspiciousSignFragment extends BaseFragment {
     @BindView(R.id.im_back_toolbar)
     ImageView imBackToolbar;
     @BindView(R.id.tv_toolbar)
@@ -40,12 +39,12 @@ public class ListAppVirusFragment extends BaseFragment {
     @BindView(R.id.tv_title)
     TextView tvTitle;
 
-    private VirusAdapter mVirusAdapter;
+    private SuspiciousAdapter mVirusAdapter;
     private int positionSelect = -1;
     private List<TaskInfo> lstApp = new ArrayList<>();
 
-    public static ListAppVirusFragment getInstance() {
-        ListAppVirusFragment mListAppVirusFragment = new ListAppVirusFragment();
+    public static ListAppSuspiciousSignFragment getInstance() {
+        ListAppSuspiciousSignFragment mListAppVirusFragment = new ListAppSuspiciousSignFragment();
         return mListAppVirusFragment;
     }
 
@@ -71,10 +70,10 @@ public class ListAppVirusFragment extends BaseFragment {
 
     private void initData() {
         lstApp.clear();
-        lstApp.addAll(((AntivirusActivity) getActivity()).getLstAppVirus());
+        lstApp.addAll(((AntivirusSecurityActivity) getActivity()).lstAppSuspiciousError);
         tvTitle.setText(String.valueOf(lstApp.size()));
 
-        mVirusAdapter = new VirusAdapter(lstApp, new VirusAdapter.ClickButtonListener() {
+        mVirusAdapter = new SuspiciousAdapter(lstApp, new SuspiciousAdapter.ClickButtonListener() {
             @Override
             public void onClickUninstall(int position) {
                 positionSelect = position;
@@ -119,9 +118,14 @@ public class ListAppVirusFragment extends BaseFragment {
     }
 
     public void updateData() {
-        ((AntivirusActivity) getActivity()).getLstAppVirus().remove(positionSelect);
+        if(getActivity() == null){
+            return;
+        }
+        if(!((AntivirusSecurityActivity) getActivity()).getLstAppVirus().isEmpty()){
+            ((AntivirusSecurityActivity) getActivity()).getLstAppVirus().remove(positionSelect);
+        }
         lstApp.remove(positionSelect);
-        ((AntivirusActivity) getActivity()).updateData();
+        ((AntivirusSecurityActivity) getActivity()).updateData();
         mVirusAdapter.notifyItemRemoved(positionSelect);
         tvTitle.setText(String.valueOf(lstApp.size()));
     }

@@ -53,7 +53,7 @@
             android:textColor="@color/color_9E9E9E"
             android:textSize="@dimen/_11sdp"
             android:lines="2"
-            tools:text="@string/data_manager" />
+            tools:text="@string/data_mnger_title" />
     </LinearLayout>
 
     <!-- 右侧按钮 -->

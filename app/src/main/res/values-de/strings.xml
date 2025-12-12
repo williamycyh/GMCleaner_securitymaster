@@ -1,31 +1,31 @@
 <resources>
-    <string name="title_home">Startseite</string>
-    <string name="title_tool">Tools</string>
-    <string name="title_persional">Persönlich</string>
+    <string name="home_title">Startseite</string>
+    <string name="tools_title">Tools</string>
+    <string name="me_title">Persönlich</string>
     <string name="junk_files">Junk-Dateien</string>
     <string name="cpu_cooler">CPU-Kühler</string>
     <string name="phone_booster">Telefon-Boost</string>
-    <string name="antivirus">Antivirus</string>
+    <string name="antivirus_title">Antivirus</string>
     <string name="power_saving">Energiesparen</string>
-    <string name="data_manager">Datenmanager</string>
-    <string name="app_lock">App-Sperre</string>
+    <string name="data_mnger_title">Datenmanager</string>
+    <string name="applock_title">App-Sperre</string>
     <string name="smart_charge">Smart Charge</string>
-    <string name="message_security">Nachrichtensicherheit</string>
-    <string name="smart_cleanup">Smart Cleanup</string>
+    <string name="security_msg">Nachrichtensicherheit</string>
+    <string name="smart_clean">Smart Cleanup</string>
     <string name="deep_clean">Tiefenreinigung</string>
-    <string name="app_uninstall">App-Manager</string>
+    <string name="uninstall_app">App-Manager</string>
 
-    <string name="main_circle_memory">Speicher</string>
-    <string name="main_circle_storage">Speicher</string>
-    <string name="main_circle_cpu">CPU</string>
-    <string name="main_category_clean">Müll löschen</string>
+    <string name="main_pro_mem">Speicher</string>
+    <string name="main_pro_sto">Speicher</string>
+    <string name="main_pro_cpu">CPU</string>
+    <string name="main_cat_clean">Müll löschen</string>
     <string name="main_category_speedup">Apps beenden</string>
     <string name="main_category_batterysaver">Akkusparmodus</string>
-    <string name="favorite_tools_title">Lieblingstools</string>
-    <string name="app_manager_title">APP-Manager</string>
-    <string name="app_manager_desc">Apps verwalten</string>
+    <string name="fav_tools_title">Lieblingstools</string>
+    <string name="appmanager_title">APP-Manager</string>
+    <string name="appmanager_desc">Apps verwalten</string>
 
-    <string name="notification_manager">Benachrichtigungsmanager</string>
+    <string name="notifi_manager">Benachrichtigungsmanager</string>
     <string name="file_move">Datei verschieben</string>
     <string name="app_lock_des_lock">Schützen Sie Ihre Privatsphäre</string>
     <string name="app_lock_des">Schützen Sie Ihre privaten Daten und Ihr Eigentum</string>
@@ -40,7 +40,7 @@
 
     <string name="percent">%</string>
     <string name="security_and_privacy"><![CDATA[Security & Privacy]]></string>
-    <string name="has_protected_your_phone">%s hat Ihr Telefon %s Tag(e) geschützt</string>
+    <string name="protect_days_title">%s hat Ihr Telefon %s Tag(e) geschützt</string>
     <string name="settings">Einstellungen</string>
     <string name="feedback">Feedback</string>
     <string name="upgrade">Upgrade</string>

@@ -19,7 +19,7 @@ import butterknife.BindView;
 import butterknife.ButterKnife;
 import butterknife.OnClick;
 
-public class NotDissturbActivity extends BaseActivity {
+public class NoDisrbActivity extends BaseActivity {
 
     @BindView(R.id.im_back_toolbar)
     ImageView imBack;

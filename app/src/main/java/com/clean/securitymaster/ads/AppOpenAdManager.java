@@ -15,7 +15,7 @@ import androidx.lifecycle.ProcessLifecycleOwner;
 
 
 import com.clean.securitymaster.SecurityMasterApp;
-import com.clean.securitymaster.page.GuildPermissionActivity;
+import com.clean.securitymaster.page.GuildPerTranActivity;
 import com.clean.securitymaster.page.main.MainActivity;
 import com.clean.securitymaster.page.SplashActivity;
 //import com.applovin.mediation.ads.MaxAppOpenAd;
@@ -171,7 +171,7 @@ public class AppOpenAdManager implements LifecycleObserver, Application.Activity
         currentActivity = activity;
         if(mCanShowForegroundedAd){
             if(currentActivity instanceof SplashActivity
-                || preCurrentActivity instanceof GuildPermissionActivity){
+                || preCurrentActivity instanceof GuildPerTranActivity){
                 //直接为false,本次这里不展示插屏，而去SplashOpenAdManager展示开屏广告
                 //https://support.google.com/admob/answer/6201362
                 mCanShowForegroundedAd = false;

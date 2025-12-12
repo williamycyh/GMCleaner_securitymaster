@@ -30,7 +30,7 @@ import butterknife.BindView;
 import butterknife.ButterKnife;
 import butterknife.OnClick;
 
-public class ScanAppInstallActivity extends BaseActivity {
+public class ScanInstallListActivity extends BaseActivity {
 
     @BindView(R.id.av_scan)
     LottieAnimationView avScanView;

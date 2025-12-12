@@ -1,12 +1,8 @@
 package com.clean.securitymaster.page.main;
 
-import android.app.AlertDialog;
 import android.app.ComponentCaller;
-import android.app.Dialog;
 import android.content.Intent;
-import android.net.Uri;
 import android.os.Bundle;
-import android.view.LayoutInflater;
 import android.view.View;
 import android.widget.TextView;
 
@@ -17,7 +13,6 @@ import androidx.viewpager.widget.ViewPager;
 
 import com.clean.securitymaster.SecurityMasterApp;
 import com.clean.securitymaster.SecurityScanWorker;
-import com.clean.securitymaster.ads.ASharePreferenceUtils;
 import com.clean.securitymaster.ads.AdUnit;
 import com.clean.securitymaster.ads.InterstitialAdPool;
 //import com.clean.securitymaster.service.ServiceManager;
@@ -42,8 +37,6 @@ import com.google.android.material.bottomnavigation.BottomNavigationView;
 
 import butterknife.BindView;
 import butterknife.ButterKnife;
-
-import static com.clean.securitymaster.ads.MyCommon.appCon;
 
 public class MainActivity extends BaseActivity implements ObserverInterface {
     public static final String MAIN_FROM_TAG = "from";
@@ -117,8 +110,8 @@ public class MainActivity extends BaseActivity implements ObserverInterface {
 
         mCustomFragmentPagerAdapter = new CustomFragmentPagerAdapter(getSupportFragmentManager());
         mFragmentHome = FragmentMainPage.getInstance();
-        mCustomFragmentPagerAdapter.addFragment(mFragmentHome, getString(R.string.title_home));
-        mCustomFragmentPagerAdapter.addFragment(FragmentTool.getInstance(), getString(R.string.title_tool));
+        mCustomFragmentPagerAdapter.addFragment(mFragmentHome, getString(R.string.home_title));
+        mCustomFragmentPagerAdapter.addFragment(FragmentTool.getInstance(), getString(R.string.tools_title));
         mViewPagerHome.setPagingEnabled(true);
         mViewPagerHome.setOffscreenPageLimit(mCustomFragmentPagerAdapter.getCount());
         mViewPagerHome.setAdapter(mCustomFragmentPagerAdapter);
@@ -213,7 +206,7 @@ public class MainActivity extends BaseActivity implements ObserverInterface {
                     mViewPagerHome.setCurrentItem(0);
                     return true;
                 case R.id.navigation_tools:
-                    tvTitleToolbar.setText(getString(R.string.title_tool));
+                    tvTitleToolbar.setText(getString(R.string.tools_title));
                     mViewPagerHome.setCurrentItem(1);
                     return true;
             }

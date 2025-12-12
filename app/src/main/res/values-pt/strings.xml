@@ -1,33 +1,33 @@
 <resources>
 
-    <string name="title_home">Página inicial</string>
-    <string name="title_tool">Ferramentas</string>
-    <string name="title_persional">Pessoal</string>
+    <string name="home_title">Página inicial</string>
+    <string name="tools_title">Ferramentas</string>
+    <string name="me_title">Pessoal</string>
     <string name="junk_files">Ficheiros indesejados</string>
     <string name="cpu_cooler">Refrigerador de CPU</string>
     <string name="phone_booster">Aumento do telefone</string>
-    <string name="antivirus">Antivírus</string>
+    <string name="antivirus_title">Antivírus</string>
     <string name="power_saving">Economia de energia</string>
-    <string name="data_manager">Gestor de dados</string>
-    <string name="app_lock">Bloqueio de aplicações</string>
+    <string name="data_mnger_title">Gestor de dados</string>
+    <string name="applock_title">Bloqueio de aplicações</string>
     <string name="smart_charge">Carga inteligente</string>
-    <string name="message_security">Segurança das mensagens</string>
-    <string name="smart_cleanup">Limpeza inteligente</string>
+    <string name="security_msg">Segurança das mensagens</string>
+    <string name="smart_clean">Limpeza inteligente</string>
     <string name="deep_clean">Limpeza profunda</string>
-    <string name="app_uninstall">Gestor de aplicações</string>
+    <string name="uninstall_app">Gestor de aplicações</string>
 
 
-    <string name="main_circle_memory">Memória</string>
-    <string name="main_circle_storage">Armazenamento</string>
-    <string name="main_circle_cpu">CPU</string>
-    <string name="main_category_clean">Limpar lixo</string>
+    <string name="main_pro_mem">Memória</string>
+    <string name="main_pro_sto">Armazenamento</string>
+    <string name="main_pro_cpu">CPU</string>
+    <string name="main_cat_clean">Limpar lixo</string>
     <string name="main_category_speedup">Eliminar aplicações</string>
     <string name="main_category_batterysaver">Economia de bateria</string>
-    <string name="favorite_tools_title">Ferramentas favoritas</string>
-    <string name="app_manager_title">Gestor de APP</string>
-    <string name="app_manager_desc">Gerencie as suas aplicações</string>
+    <string name="fav_tools_title">Ferramentas favoritas</string>
+    <string name="appmanager_title">Gestor de APP</string>
+    <string name="appmanager_desc">Gerencie as suas aplicações</string>
 
-    <string name="notification_manager">Gestor de Notificações</string>
+    <string name="notifi_manager">Gestor de Notificações</string>
 
     <string name="file_move">Mover ficheiro</string>
     <string name="app_lock_des_lock">Proteja a sua privacidade</string>
@@ -44,7 +44,7 @@
     <string name="storage_used">Armazenamento utilizado</string>
     <string name="percent">%</string>
     <string name="security_and_privacy"><![CDATA[Segurança e privacidade]]></string>
-    <string name="has_protected_your_phone">%s protegeu o seu telemóvel %s dia(s)</string>
+    <string name="protect_days_title">%s protegeu o seu telemóvel %s dia(s)</string>
     <string name="settings">Definições</string>
     <string name="feedback">Comentários</string>
     <string name="upgrade">Actualizar</string>

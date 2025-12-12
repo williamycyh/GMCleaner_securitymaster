@@ -17,10 +17,10 @@ import androidx.core.app.NotificationCompat;
 
 import com.clean.securitymaster.SecurityMasterApp;
 import com.clean.securitymaster.R;
-import com.clean.securitymaster.bill.BillCommon;
+import com.clean.securitymaster.utils.BillUtils;
 import com.clean.securitymaster.ads.MyCommon;
-import com.clean.securitymaster.page.security.ScanAppInstallActivity;
-import com.clean.securitymaster.page.security.ScanAppUninstallActivity;
+import com.clean.securitymaster.page.security.ScanInstallListActivity;
+import com.clean.securitymaster.page.security.ScanUninstallListActivity;
 import com.clean.securitymaster.page.main.MainActivity;
 import com.clean.securitymaster.utils.Config;
 import com.clean.securitymaster.utils.NotificationCountUtils;
@@ -195,8 +195,8 @@ public class NotificationUtil {
         int smallIcon = 0;
         Intent resultIntent = null;
         if (notificationID == ID_NOTIFICATTION_UNINSTALL) {
-            if(BillCommon.isProVersion()){
-                resultIntent = new Intent(mContext, ScanAppUninstallActivity.class);
+            if(BillUtils.isProVersion()){
+                resultIntent = new Intent(mContext, ScanUninstallListActivity.class);
                 resultIntent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
             } else {
                 resultIntent = new Intent(mContext, MainActivity.class);
@@ -212,8 +212,8 @@ public class NotificationUtil {
 //            remoteViews.setViewVisibility(R.id.tv_action, View.GONE);
             remoteViews.setTextViewText(R.id.tv_action, mContext.getString(R.string.clean_up));
         } else if (notificationID == ID_NOTIFICATTION_INSTALL) {
-            if(BillCommon.isProVersion()){
-                resultIntent = new Intent(mContext, ScanAppInstallActivity.class);
+            if(BillUtils.isProVersion()){
+                resultIntent = new Intent(mContext, ScanInstallListActivity.class);
                 resultIntent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
             } else {
                 resultIntent = new Intent(mContext, MainActivity.class);

@@ -20,7 +20,7 @@ import androidx.fragment.app.FragmentStatePagerAdapter;
 import androidx.viewpager.widget.ViewPager;
 
 import com.clean.securitymaster.R;
-import com.clean.securitymaster.securitylock.uiact.AppLockSettingActivity;
+import com.clean.securitymaster.securitylock.uiact.LockSettingActivity;
 import com.clean.securitymaster.securitylock.base.BaseLockActivity;
 import com.clean.securitymaster.securitylock.model.CommLockInfo;
 import com.clean.securitymaster.securitylock.mvp.contract.LockMainContract;
@@ -166,7 +166,7 @@ public class MainLockActivity extends BaseLockActivity implements LockMainContra
     public void onClick(@NonNull View view) {
         int id = view.getId();
         if (id == R.id.btn_setting) {
-            startActivity(new Intent(this, AppLockSettingActivity.class));
+            startActivity(new Intent(this, LockSettingActivity.class));
         } else if (id == R.id.edit_search) {
             mDialogSearch.show();
         }

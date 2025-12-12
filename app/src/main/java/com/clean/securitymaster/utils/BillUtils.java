@@ -1,4 +1,4 @@
-package com.clean.securitymaster.bill;
+package com.clean.securitymaster.utils;
 
 import android.app.Activity;
 import android.content.Context;
@@ -28,7 +28,7 @@ import org.json.JSONException;
 import java.util.ArrayList;
 import java.util.List;
 
-public class BillCommon {
+public class BillUtils {
 //            skuList.add("one_month_pro");//2.99$
 ////        skuList.add("six_months_pro");
 ////        skuList.add("three_month_pro");
@@ -41,9 +41,9 @@ public class BillCommon {
 //    public static final String INAPP_PRO = "all_life_pro_id";
 
 
-    private static BillCommon instance = new BillCommon();
-    private BillCommon(){}
-    public static BillCommon getInstance(){
+    private static BillUtils instance = new BillUtils();
+    private BillUtils(){}
+    public static BillUtils getInstance(){
         return instance;
     }
 

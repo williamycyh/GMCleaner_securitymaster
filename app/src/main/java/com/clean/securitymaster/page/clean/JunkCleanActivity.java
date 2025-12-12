@@ -55,7 +55,7 @@ import butterknife.BindView;
 import butterknife.ButterKnife;
 import butterknife.OnClick;
 
-public class JunkFileActivity extends BaseActivity {
+public class JunkCleanActivity extends BaseActivity {
 
     @BindView(R.id.recyclerView)
     AnimatedExpandableListView mRecyclerView;
@@ -97,7 +97,7 @@ public class JunkFileActivity extends BaseActivity {
     private Boolean flagExit = false;
 
     public static void startActivityWithData(Context mContext) {
-        Intent mIntent = new Intent(mContext, JunkFileActivity.class);
+        Intent mIntent = new Intent(mContext, JunkCleanActivity.class);
         mContext.startActivity(mIntent);
     }
 
@@ -256,7 +256,7 @@ public class JunkFileActivity extends BaseActivity {
                 for (File currentFile : result) {
                     if (currentFile.getName().endsWith(".apk")) {
                         ChildItem childItem = new ChildItem(currentFile.getName(),
-                                currentFile.getName(), ContextCompat.getDrawable(JunkFileActivity.this,
+                                currentFile.getName(), ContextCompat.getDrawable(JunkCleanActivity.this,
                                 R.drawable.ic_android_white_24dp),
                                 currentFile.length(), ChildItem.TYPE_APKS,
                                 currentFile.getPath(), true);
@@ -303,7 +303,7 @@ public class JunkFileActivity extends BaseActivity {
                 for (File currentFile : result) {
                     size += currentFile.length();
                     ChildItem childItem = new ChildItem(currentFile.getName(),
-                            currentFile.getName(), ContextCompat.getDrawable(JunkFileActivity.this,
+                            currentFile.getName(), ContextCompat.getDrawable(JunkCleanActivity.this,
                             R.drawable.ic_android_white_24dp),
                             currentFile.length(), ChildItem.TYPE_DOWNLOAD_FILE,
                             currentFile.getPath(), false);
@@ -329,7 +329,7 @@ public class JunkFileActivity extends BaseActivity {
                 long size = 0;
                 for (File currentFile : result) {
                     ChildItem childItem = new ChildItem(currentFile.getName(),
-                            currentFile.getName(), ContextCompat.getDrawable(JunkFileActivity.this,
+                            currentFile.getName(), ContextCompat.getDrawable(JunkCleanActivity.this,
                             R.drawable.ic_android_white_24dp),
                             currentFile.length(), ChildItem.TYPE_LARGE_FILES,
                             currentFile.getPath(), false);
@@ -365,7 +365,7 @@ public class JunkFileActivity extends BaseActivity {
             mAdapter.notifyDataSetChanged();
 
             InterstitialAdPool.showScanFullscreen(shown -> {},
-                    JunkFileActivity.this);
+                    JunkCleanActivity.this);
         } else {
             mRecyclerView.setVisibility(View.GONE);
             mBtnCleanUp.setVisibility(View.GONE);
@@ -681,7 +681,7 @@ public class JunkFileActivity extends BaseActivity {
         if (!lstChildItems.isEmpty())
             cleanUp(lstChildItems);
         else
-            Toast.makeText(JunkFileActivity.this, getString(R.string.selcet_file_to_clean), Toast.LENGTH_LONG).show();
+            Toast.makeText(JunkCleanActivity.this, getString(R.string.selcet_file_to_clean), Toast.LENGTH_LONG).show();
     }
 
 }

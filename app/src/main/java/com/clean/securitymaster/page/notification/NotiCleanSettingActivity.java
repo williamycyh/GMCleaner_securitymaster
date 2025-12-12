@@ -34,7 +34,7 @@ import butterknife.BindView;
 import butterknife.ButterKnife;
 import butterknife.OnClick;
 
-public class NotificationCleanSettingActivity extends BaseActivity {
+public class NotiCleanSettingActivity extends BaseActivity {
 
     @BindView(R.id.im_back_toolbar)
     ImageView imBackToolbar;
@@ -80,7 +80,7 @@ public class NotificationCleanSettingActivity extends BaseActivity {
 
     private void initView() {
         imBackToolbar.setVisibility(View.VISIBLE);
-        tvToolbar.setText(getString(R.string.notification_manager));
+        tvToolbar.setText(getString(R.string.notifi_manager));
         imActionToolbar.setVisibility(View.VISIBLE);
         imActionToolbar.setImageResource(R.drawable.ic_check_white_24dp);
         /**/

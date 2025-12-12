@@ -1,32 +1,32 @@
 <resources>
 
-    <string name="title_home">홈</string>
-    <string name="title_tool">도구</string>
-    <string name="title_persional">개인</string>
+    <string name="home_title">홈</string>
+    <string name="tools_title">도구</string>
+    <string name="me_title">개인</string>
     <string name="junk_files">정크 파일</string>
     <string name="cpu_cooler">CPU 쿨러</string>
     <string name="phone_booster">휴대폰 부스트</string>
-    <string name="antivirus">바이러스 백신</string>
+    <string name="antivirus_title">바이러스 백신</string>
     <string name="power_saving">절전</string>
-    <string name="data_manager">데이터 관리자</string>
-    <string name="app_lock">앱 잠금</string>
+    <string name="data_mnger_title">데이터 관리자</string>
+    <string name="applock_title">앱 잠금</string>
     <string name="smart_charge">스마트 충전</string>
-    <string name="message_security">메시지 보안</string>
-    <string name="smart_cleanup">스마트 정리</string>
+    <string name="security_msg">메시지 보안</string>
+    <string name="smart_clean">스마트 정리</string>
     <string name="deep_clean">심층 정리</string>
-    <string name="app_uninstall">앱 관리자</string>
+    <string name="uninstall_app">앱 관리자</string>
 
-    <string name="main_circle_memory">메모리</string>
-    <string name="main_circle_storage">저장 공간</string>
-    <string name="main_circle_cpu">CPU</string>
-    <string name="main_category_clean">불필요한 프로그램 정리</string>
+    <string name="main_pro_mem">메모리</string>
+    <string name="main_pro_sto">저장 공간</string>
+    <string name="main_pro_cpu">CPU</string>
+    <string name="main_cat_clean">불필요한 프로그램 정리</string>
     <string name="main_category_speedup">앱 종료</string>
     <string name="main_category_batterysaver">배터리 절약</string>
-    <string name="favorite_tools_title">즐겨찾는 도구</string>
-    <string name="app_manager_title">앱 관리자</string>
-    <string name="app_manager_desc">앱 관리</string>
+    <string name="fav_tools_title">즐겨찾는 도구</string>
+    <string name="appmanager_title">앱 관리자</string>
+    <string name="appmanager_desc">앱 관리</string>
 
-    <string name="notification_manager">알림 관리자</string>
+    <string name="notifi_manager">알림 관리자</string>
 
     <string name="file_move">파일 이동</string>
     <string name="app_lock_des_lock">개인 정보 보호</string>
@@ -41,7 +41,7 @@
     <string name="storage_used">사용된 저장 공간</string>
     <string name="percent">%</string>
     <string name="security_and_privacy"><![CDATA[보안 및 개인정보 보호]]></string>
-    <string name="has_protected_your_phone">%s님이 %s일 동안 휴대전화를 보호했습니다.</string>
+    <string name="protect_days_title">%s님이 %s일 동안 휴대전화를 보호했습니다.</string>
     <string name="settings">설정</string>
     <string name="feedback">피드백</string>
     <string name="upgrade">업그레이드</string>

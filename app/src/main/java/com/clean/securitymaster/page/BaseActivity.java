@@ -26,22 +26,21 @@ import com.clean.securitymaster.SecurityMasterApp;
 import com.clean.securitymaster.R;
 //import com.clean.securitymaster.lock.activities.lock.GestureUnlockLockActivity;
 import com.clean.securitymaster.securitylock.services.AppService;
-import com.clean.securitymaster.bill.BillCommon;
+import com.clean.securitymaster.utils.BillUtils;
 import com.clean.securitymaster.ads.NativeCacheHelper;
 import com.clean.securitymaster.dialog.dialog.DialogAskPermission;
-import com.clean.securitymaster.page.security.AntivirusActivity;
-import com.clean.securitymaster.page.appManager.AppManagerActivity;
-import com.clean.securitymaster.page.notification.NotificationCleanActivity;
-import com.clean.securitymaster.page.notification.NotificationCleanGuildActivity;
-import com.clean.securitymaster.page.notification.NotificationCleanSettingActivity;
-import com.clean.securitymaster.page.clean.JunkFileActivity;
+import com.clean.securitymaster.page.security.AntivirusSecurityActivity;
+import com.clean.securitymaster.page.notification.NotiCleanActivity;
+import com.clean.securitymaster.page.notification.NotiCleanGuideActivity;
+import com.clean.securitymaster.page.notification.NotiCleanSettingActivity;
+import com.clean.securitymaster.page.clean.JunkCleanActivity;
 //import com.clean.securitymaster.screen.phoneboost.PhoneBoostActivity;
 import com.clean.securitymaster.service.NotificationListener;
 import com.clean.securitymaster.utils.Config;
 import com.clean.securitymaster.utils.PreferenceUtils;
 import com.clean.securitymaster.utils.SystemUtil;
 import com.clean.securitymaster.utils.Toolbox;
-import com.clean.securitymaster.securitylock.uiact.main.FirstpageLockActivity;
+import com.clean.securitymaster.securitylock.uiact.main.FirstLockPageActivity;
 import com.cleanmaster.duplicatefile.DuMainActivity;
 import java.util.ArrayList;
 import java.util.List;
@@ -119,7 +118,7 @@ public class BaseActivity extends AppCompatActivity {
                 try {
                     askPermissionUsageSetting(() -> {
                         askPermissionStorage(() -> {
-                            JunkFileActivity.startActivityWithData(BaseActivity.this);
+                            JunkCleanActivity.startActivityWithData(BaseActivity.this);
                             return null;
                         });
                         return null;
@@ -131,11 +130,11 @@ public class BaseActivity extends AppCompatActivity {
             case ANTIVIRUS:
                 try {
                     askPermissionStorage(() -> {
-                        startActivity(new Intent(this, AntivirusActivity.class));
+                        startActivity(new Intent(this, AntivirusSecurityActivity.class));
                         return null;
                     });
                 } catch (Exception e) {
-                    startActivity(new Intent(this, AntivirusActivity.class));
+                    startActivity(new Intent(this, AntivirusSecurityActivity.class));
                 }
                 break;
 
@@ -144,10 +143,10 @@ public class BaseActivity extends AppCompatActivity {
                 try {
                     checkdrawPermission(() -> {
                         askPermissionUsageSetting(() -> {
-                            if(!BillCommon.isProVersion()){
-                                startActivity(new Intent(this, FirstpageLockActivity.class));
+                            if(!BillUtils.isProVersion()){
+                                startActivity(new Intent(this, FirstLockPageActivity.class));
                             } else {
-                                startActivity(new Intent(this, FirstpageLockActivity.class));
+                                startActivity(new Intent(this, FirstLockPageActivity.class));
                             }
                             return null;
                         });
@@ -155,7 +154,7 @@ public class BaseActivity extends AppCompatActivity {
                     });
                     PreferenceUtils.setFunNotifyShowTime(System.currentTimeMillis(), "applock");
                 } catch (Exception e) {
-                    startActivity(new Intent(this, FirstpageLockActivity.class));
+                    startActivity(new Intent(this, FirstLockPageActivity.class));
                 }
                 break;
             case DEEP_CLEAN:
@@ -209,24 +208,24 @@ public class BaseActivity extends AppCompatActivity {
             case APP_UNINSTALL:
                 try {
                     askPermissionUsageSetting(() -> {
-                        startActivity(new Intent(this, AppManagerActivity.class));
+                        startActivity(new Intent(this, UninstallAppActivity.class));
                         PreferenceUtils.setFunNotifyShowTime(System.currentTimeMillis(), "appmanager");
                         return null;
                     });
                 } catch (Exception e) {
-                    startActivity(new Intent(this, AppManagerActivity.class));
+                    startActivity(new Intent(this, UninstallAppActivity.class));
                 }
 
                 break;
             case WIFI_SAFE:
                 try {
                     askPermissionLocationFine(() -> {
-                        startActivity(new Intent(this, WifiSafeActivity.class));
+                        startActivity(new Intent(this, WifiCheckActivity.class));
                         PreferenceUtils.setFunNotifyShowTime(System.currentTimeMillis(), "wifi");
                         return null;
                     });
                 } catch (Exception e) {
-                    startActivity(new Intent(this, WifiSafeActivity.class));
+                    startActivity(new Intent(this, WifiCheckActivity.class));
                 }
 
                 break;
@@ -236,18 +235,18 @@ public class BaseActivity extends AppCompatActivity {
 //                break;
             case NOTIFICATION_MANAGER:
                 if (PreferenceUtils.isFirstUsedFunction(mFunction)) {
-                    startActivity(new Intent(this, NotificationCleanGuildActivity.class));
+                    startActivity(new Intent(this, NotiCleanGuideActivity.class));
                 } else {
                     try {
                         askPermissionNotificaitonSetting(() -> {
                             if (NotificationListener.getInstance() != null) {
                                 if (NotificationListener.getInstance().getLstSave().isEmpty()) {
-                                    startActivity(new Intent(BaseActivity.this, NotificationCleanSettingActivity.class));
+                                    startActivity(new Intent(BaseActivity.this, NotiCleanSettingActivity.class));
                                 } else {
-                                    startActivity(new Intent(BaseActivity.this, NotificationCleanActivity.class));
+                                    startActivity(new Intent(BaseActivity.this, NotiCleanActivity.class));
                                 }
                             } else {
-                                startActivity(new Intent(BaseActivity.this, NotificationCleanSettingActivity.class));
+                                startActivity(new Intent(BaseActivity.this, NotiCleanSettingActivity.class));
                             }
                             PreferenceUtils.setFunNotifyShowTime(System.currentTimeMillis(), "notimanage");
                             return null;
@@ -278,15 +277,15 @@ public class BaseActivity extends AppCompatActivity {
     }
 
     public void openIgnoreScreen() {
-        AppSelectActivity.openSelectAppScreen(this, AppSelectActivity.TYPE_SCREEN.IGNORE);
+        ChooseAppActivity.openSelectAppScreen(this, ChooseAppActivity.TYPE_SCREEN.IGNORE);
     }
 
     public void openWhileListVirusSceen() {
-        AppSelectActivity.openSelectAppScreen(this, AppSelectActivity.TYPE_SCREEN.WHILE_LIST_VIRUS);
+        ChooseAppActivity.openSelectAppScreen(this, ChooseAppActivity.TYPE_SCREEN.WHILE_LIST_VIRUS);
     }
 
     public void openScreenResult(Config.FUNCTION mFunction) {
-        Intent mIntent = new Intent(this, ResultAcitvity.class);
+        Intent mIntent = new Intent(this, FunResultPageAcitvity.class);
         if (mFunction != null)
             mIntent.putExtra(Config.DATA_OPEN_RESULT, mFunction.id);
         startActivity(mIntent);
@@ -336,7 +335,7 @@ public class BaseActivity extends AppCompatActivity {
                     Intent intent = new Intent(Settings.ACTION_MANAGE_APP_ALL_FILES_ACCESS_PERMISSION);
                     intent.setData(Uri.parse("package:" + getPackageName()));
                     startActivityForResult(intent, Config.MY_PERMISSIONS_REQUEST_STORAGE);
-                    GuildPermissionActivity.openActivityGuildPermission(this, Settings.ACTION_MANAGE_APP_ALL_FILES_ACCESS_PERMISSION);
+                    GuildPerTranActivity.openActivityGuildPermission(this, Settings.ACTION_MANAGE_APP_ALL_FILES_ACCESS_PERMISSION);
                 }).show(getSupportFragmentManager(), DialogAskPermission.class.getName());
 
             }
@@ -362,7 +361,7 @@ public class BaseActivity extends AppCompatActivity {
         if ((Build.VERSION.SDK_INT >= Build.VERSION_CODES.LOLLIPOP) && !SystemUtil.isUsageAccessAllowed(this)) {
             DialogAskPermission.getInstance(Settings.ACTION_USAGE_ACCESS_SETTINGS, () -> {
                 startActivityForResult(new Intent(Settings.ACTION_USAGE_ACCESS_SETTINGS), Config.PERMISSIONS_USAGE);
-                GuildPermissionActivity.openActivityGuildPermission(this, Settings.ACTION_USAGE_ACCESS_SETTINGS);
+                GuildPerTranActivity.openActivityGuildPermission(this, Settings.ACTION_USAGE_ACCESS_SETTINGS);
             }).show(getSupportFragmentManager(), DialogAskPermission.class.getName());
         } else {
             callable.call();
@@ -415,7 +414,7 @@ public class BaseActivity extends AppCompatActivity {
                 Intent intent = new Intent(Settings.ACTION_MANAGE_WRITE_SETTINGS);
                 intent.setData(Uri.parse("package:" + getPackageName()));
                 startActivityForResult(intent, Config.PERMISSIONS_WRITE_SETTINGS);
-                GuildPermissionActivity.openActivityGuildPermission(this, Settings.ACTION_MANAGE_WRITE_SETTINGS);
+                GuildPerTranActivity.openActivityGuildPermission(this, Settings.ACTION_MANAGE_WRITE_SETTINGS);
             }).show(getSupportFragmentManager(), DialogAskPermission.class.getName());
         } else {
             callable.call();
@@ -428,7 +427,7 @@ public class BaseActivity extends AppCompatActivity {
         if ((Build.VERSION.SDK_INT >= Build.VERSION_CODES.LOLLIPOP_MR1) && !SystemUtil.isNotificationListenerEnabled(this)) {
             DialogAskPermission.getInstance(Settings.ACTION_NOTIFICATION_LISTENER_SETTINGS, () -> {
                 startActivityForResult(new Intent(Settings.ACTION_NOTIFICATION_LISTENER_SETTINGS), Config.PERMISSIONS_NOTIFICATION_LISTENER);
-                GuildPermissionActivity.openActivityGuildPermission(this, Settings.ACTION_NOTIFICATION_LISTENER_SETTINGS);
+                GuildPerTranActivity.openActivityGuildPermission(this, Settings.ACTION_NOTIFICATION_LISTENER_SETTINGS);
             }).show(getSupportFragmentManager(), DialogAskPermission.class.getName());
         } else {
             callable.call();
@@ -443,7 +442,7 @@ public class BaseActivity extends AppCompatActivity {
                 Intent intent = new Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION,
                         Uri.parse("package:" + getPackageName()));
                 startActivityForResult(intent, Config.PERMISSIONS_DRAW_APPICATION);
-                GuildPermissionActivity.openActivityGuildPermission(this, Settings.ACTION_MANAGE_OVERLAY_PERMISSION);
+                GuildPerTranActivity.openActivityGuildPermission(this, Settings.ACTION_MANAGE_OVERLAY_PERMISSION);
             }).show(getSupportFragmentManager(), DialogAskPermission.class.getName());
         } else {
             callable.call();
@@ -453,7 +452,7 @@ public class BaseActivity extends AppCompatActivity {
     public void requestDetectHome() {
         DialogAskPermission.getInstance(Settings.ACTION_ACCESSIBILITY_SETTINGS, () -> {
             startActivity(new Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS));
-            GuildPermissionActivity.openActivityGuildPermission(this, Settings.ACTION_ACCESSIBILITY_SETTINGS);
+            GuildPerTranActivity.openActivityGuildPermission(this, Settings.ACTION_ACCESSIBILITY_SETTINGS);
         }).show(getSupportFragmentManager(), DialogAskPermission.class.getName());
     }
 

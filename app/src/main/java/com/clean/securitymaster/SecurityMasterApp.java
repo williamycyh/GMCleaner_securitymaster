@@ -2,7 +2,7 @@ package com.clean.securitymaster;
 
 import androidx.multidex.MultiDexApplication;
 
-import com.clean.securitymaster.bill.BillCommon;
+import com.clean.securitymaster.utils.BillUtils;
 import com.clean.securitymaster.ads.AdCenter;
 import com.clean.securitymaster.ads.AdUnit;
 import com.clean.securitymaster.ads.AppOpenAdManager;
@@ -57,7 +57,7 @@ public class SecurityMasterApp extends MultiDexApplication {
         SpUtil.getInstance().init(instance);
         activityList = new ArrayList<>();
 
-        BillCommon.getInstance().initBill(this);
+        BillUtils.getInstance().initBill(this);
 
         analytics = FirebaseAnalytics.getInstance(this);
         openAdManager = new AppOpenAdManager(this);

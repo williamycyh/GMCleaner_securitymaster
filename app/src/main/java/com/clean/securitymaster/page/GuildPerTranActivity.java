@@ -11,14 +11,14 @@ import com.clean.securitymaster.R;
 import butterknife.BindView;
 import butterknife.ButterKnife;
 
-public class GuildPermissionActivity extends BaseActivity {
+public class GuildPerTranActivity extends BaseActivity {
 
     private static final String PERMISSION_NAME = "permission name";
     @BindView(R.id.tv_content)
     TextView tvContent;
 
     public static void openActivityGuildPermission(Context mContext, String permissionName) {
-        Intent mIntent = new Intent(mContext, GuildPermissionActivity.class);
+        Intent mIntent = new Intent(mContext, GuildPerTranActivity.class);
         mIntent.putExtra(PERMISSION_NAME, permissionName);
         mContext.startActivity(mIntent);
     }

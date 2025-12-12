@@ -1,4 +1,4 @@
-package com.clean.securitymaster.page.appManager;
+package com.clean.securitymaster.page;
 
 import android.app.usage.StorageStats;
 import android.app.usage.StorageStatsManager;
@@ -26,7 +26,6 @@ import com.clean.securitymaster.bean.AppInfoWithSize;
 import com.clean.securitymaster.bean.GroupItemAppManager;
 import com.clean.securitymaster.ads.InterstitialAdPool;
 import com.clean.securitymaster.ads.InterstitialHelper;
-import com.clean.securitymaster.page.BaseActivity;
 import com.clean.securitymaster.page.main.MainActivity;
 import com.clean.securitymaster.utils.Toolbox;
 import com.clean.securitymaster.dialog.widget.AnimatedExpandableListView;
@@ -45,7 +44,7 @@ import java.util.List;
 import butterknife.BindView;
 import butterknife.ButterKnife;
 
-public class AppManagerActivity extends BaseActivity {
+public class UninstallAppActivity extends BaseActivity {
 
     private static final int UNINSTALL_REQUEST_CODE = 1;
 
@@ -90,7 +89,7 @@ public class AppManagerActivity extends BaseActivity {
 
     private void initView() {
         imBackToolbar.setVisibility(View.VISIBLE);
-        tvToolbar.setText(getString(R.string.app_uninstall));
+        tvToolbar.setText(getString(R.string.uninstall_app));
         /**/
         Drawable drawable = new ChromeFloatingCirclesDrawable.Builder(this)
                 .colors(Toolbox.getProgressDrawableColors(this))
@@ -138,7 +137,7 @@ public class AppManagerActivity extends BaseActivity {
                 List<AppInfoWithSize> appInfoWithSizeList = new ArrayList<>();
                 for (ApplicationInfo app : result) {
 //                    long apkSize = new File(app.publicSourceDir).length(); // 获取 APK 文件大小
-                    long size = getAppSize(AppManagerActivity.this, app);
+                    long size = getAppSize(UninstallAppActivity.this, app);
                     AppInfoWithSize appInfoWithSize = new AppInfoWithSize(app, formatSize(size));
                     appInfoWithSizeList.add(appInfoWithSize);
                 }
@@ -245,7 +244,7 @@ public class AppManagerActivity extends BaseActivity {
                     @Override
                     public void onFinish(boolean shown) {
                     }
-                }, AppManagerActivity.this);
+                }, UninstallAppActivity.this);
             }
         }
     }

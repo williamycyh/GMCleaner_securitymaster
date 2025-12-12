@@ -34,7 +34,7 @@ import butterknife.BindView;
 import butterknife.ButterKnife;
 import butterknife.OnClick;
 
-public class NotificationCleanActivity extends BaseActivity implements ObserverInterface {
+public class NotiCleanActivity extends BaseActivity implements ObserverInterface {
 
     @BindView(R.id.im_back_toolbar)
     ImageView imBackToolbar;
@@ -62,7 +62,7 @@ public class NotificationCleanActivity extends BaseActivity implements ObserverI
 
     private void initView() {
         imBackToolbar.setVisibility(View.VISIBLE);
-        tvToolbar.setText(getString(R.string.notification_manager));
+        tvToolbar.setText(getString(R.string.notifi_manager));
         imActionToolbar.setVisibility(View.VISIBLE);
         imActionToolbar.setImageResource(R.drawable.ic_settings);
         imActionToolbar.setColorFilter(getResources().getColor(R.color.white), PorterDuff.Mode.SRC_IN);
@@ -119,7 +119,7 @@ public class NotificationCleanActivity extends BaseActivity implements ObserverI
     void click(View mView) {
         switch (mView.getId()) {
             case R.id.id_menu_toolbar:
-                startActivity(new Intent(this, NotificationCleanSettingActivity.class));
+                startActivity(new Intent(this, NotiCleanSettingActivity.class));
                 break;
             case R.id.tv_clean:
                 cleanAll();

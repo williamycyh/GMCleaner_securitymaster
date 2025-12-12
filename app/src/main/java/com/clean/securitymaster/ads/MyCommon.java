@@ -23,7 +23,7 @@ import androidx.annotation.NonNull;
 
 import com.clean.securitymaster.BuildConfig;
 import com.clean.securitymaster.SecurityMasterApp;
-import com.clean.securitymaster.bill.BillCommon;
+import com.clean.securitymaster.utils.BillUtils;
 import com.google.android.gms.tasks.OnCompleteListener;
 import com.google.android.gms.tasks.Task;
 import com.google.android.play.core.review.ReviewInfo;
@@ -155,7 +155,7 @@ public class MyCommon {
 //    }
 
     private void loadNativeInternal(Activity activity, FrameLayout containner, FrameLayout containerParent, String adID){
-        if(BillCommon.isProVersion()){
+        if(BillUtils.isProVersion()){
             containner.setVisibility(View.GONE);
             containerParent.setVisibility(View.GONE);
             return;
@@ -304,7 +304,7 @@ public class MyCommon {
         if(!isShowByDev(activity) && installInOneDay(activity)){
             return false;
         }
-        if(BillCommon.isProVersion()){
+        if(BillUtils.isProVersion()){
             return false;
         }
         if(appCon.v_version == BuildConfig.VERSION_CODE){
@@ -761,7 +761,7 @@ public class MyCommon {
     }
 
     public static boolean useTrustlook(){
-        if(appCon.pro_trust != 2 && BillCommon.isProVersion()){
+        if(appCon.pro_trust != 2 && BillUtils.isProVersion()){
             return true;
         }
         return ASharePreferenceUtils.getBoolean(SecurityMasterApp.getInstance(), "trust_look_use", false);
@@ -827,7 +827,7 @@ public class MyCommon {
         if(BuildConfig.DEBUG){
             return false;
         }
-        if(BillCommon.isProVersion()){
+        if(BillUtils.isProVersion()){
             return false;
         }
         return true;

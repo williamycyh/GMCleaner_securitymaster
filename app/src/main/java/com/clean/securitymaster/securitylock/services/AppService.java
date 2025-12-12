@@ -35,18 +35,18 @@ import androidx.work.WorkManager;
 
 import com.clean.securitymaster.SecurityMasterApp;
 import com.clean.securitymaster.R;
+import com.clean.securitymaster.page.UninstallAppActivity;
+import com.clean.securitymaster.page.notification.NotiCleanActivity;
 import com.clean.securitymaster.securitylock.uiact.lock.GestureUnlockLockViewManager;
-import com.clean.securitymaster.securitylock.uiact.main.FirstpageLockActivity;
+import com.clean.securitymaster.securitylock.uiact.main.FirstLockPageActivity;
 import com.clean.securitymaster.securitylock.base.AppConstants;
 import com.clean.securitymaster.securitylock.CommLockInfoManager;
 //import com.clean.securitymaster.lock.receiver.BootBroadcastReceiver;
 import com.clean.securitymaster.securitylock.utils.NotificationUtil;
 import com.clean.securitymaster.securitylock.utils.SpUtil;
 //import com.clean.securitymaster.lock.activities.lock.GestureUnlockLockActivity;
-import com.clean.securitymaster.page.security.AntivirusActivity;
-import com.clean.securitymaster.page.appManager.AppManagerActivity;
-import com.clean.securitymaster.page.notification.NotificationCleanActivity;
-import com.clean.securitymaster.page.clean.JunkFileActivity;
+import com.clean.securitymaster.page.security.AntivirusSecurityActivity;
+import com.clean.securitymaster.page.clean.JunkCleanActivity;
 import com.clean.securitymaster.page.main.MainActivity;
 import com.clean.securitymaster.utils.Config;
 import com.clean.securitymaster.utils.PreferenceUtils;
@@ -590,32 +590,32 @@ public class AppService extends MyIntentService {
                     }
                     break;
                 case R.id.ll_cleanup:
-                    if (SecurityMasterApp.getInstance().getTopActivity() instanceof JunkFileActivity) {
+                    if (SecurityMasterApp.getInstance().getTopActivity() instanceof JunkCleanActivity) {
                         nothingAction = true;
                     }
                     mFunction = Config.FUNCTION.JUNK_FILES;
                     break;
                 case R.id.ll_applock:
-                    if (SecurityMasterApp.getInstance().getTopActivity() instanceof FirstpageLockActivity) {
+                    if (SecurityMasterApp.getInstance().getTopActivity() instanceof FirstLockPageActivity) {
                         nothingAction = true;
                     }
                     mFunction = Config.FUNCTION.APP_LOCK;
                     break;
                 case R.id.ll_appmanager:
-                    if (SecurityMasterApp.getInstance().getTopActivity() instanceof AppManagerActivity) {
+                    if (SecurityMasterApp.getInstance().getTopActivity() instanceof UninstallAppActivity) {
                         nothingAction = true;
                     }
                     mFunction = Config.FUNCTION.APP_UNINSTALL;
                     break;
                 case R.id.virus_clean:
-                    if (SecurityMasterApp.getInstance().getTopActivity() instanceof AntivirusActivity) {
+                    if (SecurityMasterApp.getInstance().getTopActivity() instanceof AntivirusSecurityActivity) {
                         nothingAction = true;
                     }
                     mFunction = Config.FUNCTION.ANTIVIRUS;
                     break;
                 case R.id.ll_notification:
                 case R.id.tv_clean_spam:
-                    if (SecurityMasterApp.getInstance().getTopActivity() instanceof NotificationCleanActivity) {
+                    if (SecurityMasterApp.getInstance().getTopActivity() instanceof NotiCleanActivity) {
                         nothingAction = true;
                     }
                     mFunction = Config.FUNCTION.NOTIFICATION_MANAGER;

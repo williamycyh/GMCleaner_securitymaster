@@ -1,31 +1,31 @@
 <resources>
-    <string name="title_home">主页</string>
-    <string name="title_tool">工具</string>
-    <string name="title_persional">个人</string>
+    <string name="home_title">主页</string>
+    <string name="tools_title">工具</string>
+    <string name="me_title">个人</string>
     <string name="junk_files">垃圾文件</string>
     <string name="cpu_cooler">CPU 冷却器</string>
     <string name="phone_booster">手机加速</string>
-    <string name="antivirus">防病毒</string>
+    <string name="antivirus_title">防病毒</string>
     <string name="power_saving">省电</string>
-    <string name="data_manager">数据管理器</string>
-    <string name="app_lock">应用锁</string>
+    <string name="data_mnger_title">数据管理器</string>
+    <string name="applock_title">应用锁</string>
     <string name="smart_charge">智能充电</string>
-    <string name="message_security">消息安全</string>
-    <string name="smart_cleanup">智能清理</string>
+    <string name="security_msg">消息安全</string>
+    <string name="smart_clean">智能清理</string>
     <string name="deep_clean">深度清理</string>
-    <string name="app_uninstall">应用管理器</string>
+    <string name="uninstall_app">应用管理器</string>
 
-    <string name="main_circle_memory">内存</string>
-    <string name="main_circle_storage">存储</string>
-    <string name="main_circle_cpu">CPU</string>
-    <string name="main_category_clean">清理垃圾</string>
+    <string name="main_pro_mem">内存</string>
+    <string name="main_pro_sto">存储</string>
+    <string name="main_pro_cpu">CPU</string>
+    <string name="main_cat_clean">清理垃圾</string>
     <string name="main_category_speedup">关闭应用程序</string>
     <string name="main_category_batterysaver">省电</string>
-    <string name="favorite_tools_title">收藏工具</string>
-    <string name="app_manager_title">应用程序管理器</string>
-    <string name="app_manager_desc">管理您的应用程序</string>
+    <string name="fav_tools_title">收藏工具</string>
+    <string name="appmanager_title">应用程序管理器</string>
+    <string name="appmanager_desc">管理您的应用程序</string>
 
-    <string name="notification_manager">通知管理器</string>
+    <string name="notifi_manager">通知管理器</string>
 
     <string name="file_move">文件移动</string>
     <string name="app_lock_des_lock">保护您的隐私</string>
@@ -39,7 +39,7 @@
     <string name="storage_used">已用存储空间</string>
     <string name="percent">%</string>
     <string name="security_and_privacy"><![CDATA[安全与隐私]]></string>
-    <string name="has_protected_your_phone">%s 已保护您的手机 %s 天</string>
+    <string name="protect_days_title">%s 已保护您的手机 %s 天</string>
     <string name="settings">设置</string>
     <string name="feedback">反馈</string>
     <string name="share">分享</string>

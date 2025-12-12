@@ -15,7 +15,7 @@
         android:layout_marginBottom="@dimen/_20sdp"
         android:fontFamily="@font/rubik_regular"
         android:gravity="center"
-        android:text="@string/has_protected_your_phone"
+        android:text="@string/protect_days_title"
         android:textColor="@color/black"
         android:textSize="@dimen/_11sdp"
         android:textStyle="bold" />

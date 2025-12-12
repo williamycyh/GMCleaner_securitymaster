@@ -1,35 +1,35 @@
 <resources>
 
     <!--main-->
-    <string name="title_home">ホーム</string>
-    <string name="title_tool">ツール</string>
-    <string name="title_persional">個人的</string>
+    <string name="home_title">ホーム</string>
+    <string name="tools_title">ツール</string>
+    <string name="me_title">個人的</string>
     <string name="junk_files">ジャンクファイル</string>
     <string name="cpu_cooler">CPUクーラー</string>
     <string name="phone_booster">電話ブースト</string>
-    <string name="antivirus">ウイルス対策</string>
+    <string name="antivirus_title">ウイルス対策</string>
     <string name="power_saving">省電力</string>
-    <string name="data_manager">データマネージャー</string>
-    <string name="app_lock">アプリロック</string>
+    <string name="data_mnger_title">データマネージャー</string>
+    <string name="applock_title">アプリロック</string>
     <string name="smart_charge">スマートチャージ</string>
-    <string name="message_security">メッセージのセキュリティ</string>
-    <string name="smart_cleanup">スマートクリーンアップ</string>
+    <string name="security_msg">メッセージのセキュリティ</string>
+    <string name="smart_clean">スマートクリーンアップ</string>
     <string name="deep_clean">ディープクリーン</string>
-    <string name="app_uninstall">アプリマネージャー</string>
+    <string name="uninstall_app">アプリマネージャー</string>
 
 
-    <string name="main_circle_memory">メモリ</string>
-    <string name="main_circle_storage">ストレージ</string>
-    <string name="main_circle_cpu">CPU</string>
-    <string name="main_category_clean">クリーンジャンク</string>
+    <string name="main_pro_mem">メモリ</string>
+    <string name="main_pro_sto">ストレージ</string>
+    <string name="main_pro_cpu">CPU</string>
+    <string name="main_cat_clean">クリーンジャンク</string>
     <string name="main_category_speedup">アプリを強制終了する</string>
     <string name="main_category_batterysaver">バッテリーセーバー</string>
-    <string name="favorite_tools_title">お気に入りのツール</string>
-    <string name="app_manager_title">アプリマネージャー</string>
-    <string name="app_manager_desc">アプリを管理する</string>
+    <string name="fav_tools_title">お気に入りのツール</string>
+    <string name="appmanager_title">アプリマネージャー</string>
+    <string name="appmanager_desc">アプリを管理する</string>
 
 
-    <string name="notification_manager">通知マネージャー</string>
+    <string name="notifi_manager">通知マネージャー</string>
     <string name="file_move">ファイルの移動</string>
     <string name="app_lock_des_lock">プライバシーを保護する</string>
     <string name="app_lock_des">プライバシー データと財産を保護する</string>
@@ -43,7 +43,7 @@
     <string name="storage_used">使用ストレージ</string>
     <string name="percent">%</string>
     <string name="security_and_privacy"><![CDATA[セキュリティとプライバシー]]></string>
-    <string name="has_protected_your_phone">%s はあなたの電話を %s 日間保護しました</string>
+    <string name="protect_days_title">%s はあなたの電話を %s 日間保護しました</string>
     <string name="settings">設定</string>
     <string name="feedback">フィードバック</string>
     <string name="share">共有</string>

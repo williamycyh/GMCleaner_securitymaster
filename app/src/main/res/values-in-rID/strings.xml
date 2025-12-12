@@ -1,34 +1,34 @@
 <resources>
     <!--main-->
-    <string name="title_home">Rumah</string>
-    <string name="title_tool">Peralatan</string>
-    <string name="title_persional">Pribadi</string>
+    <string name="home_title">Rumah</string>
+    <string name="tools_title">Peralatan</string>
+    <string name="me_title">Pribadi</string>
     <string name="junk_files">File sampah</string>
     <string name="cpu_cooler">Pendingin CPU</string>
     <string name="phone_booster">Peningkatan telepon</string>
-    <string name="antivirus">Anti Virus</string>
+    <string name="antivirus_title">Anti Virus</string>
     <string name="power_saving">Hemat Daya</string>
-    <string name="data_manager">Manajer data</string>
-    <string name="app_lock">Kunci Aplikasi</string>
+    <string name="data_mnger_title">Manajer data</string>
+    <string name="applock_title">Kunci Aplikasi</string>
     <string name="smart_charge">Biaya cerdas</string>
-    <string name="message_security">Keamanan pesan</string>
-    <string name="smart_cleanup">Pembersihan cerdas</string>
+    <string name="security_msg">Keamanan pesan</string>
+    <string name="smart_clean">Pembersihan cerdas</string>
     <string name="deep_clean">Sangat bersih</string>
-    <string name="app_uninstall">App Manager</string>
+    <string name="uninstall_app">App Manager</string>
 
 
-    <string name="main_circle_memory">Ingatan</string>
-    <string name="main_circle_storage">Penyimpanan</string>
-    <string name="main_circle_cpu">CPU</string>
-    <string name="main_category_clean">Bersihkan Sampah</string>
+    <string name="main_pro_mem">Ingatan</string>
+    <string name="main_pro_sto">Penyimpanan</string>
+    <string name="main_pro_cpu">CPU</string>
+    <string name="main_cat_clean">Bersihkan Sampah</string>
     <string name="main_category_speedup">Bunuh Aplikasi</string>
     <string name="main_category_batterysaver">Penghemat Baterai</string>
-    <string name="favorite_tools_title">Alat Favorit</string>
-    <string name="app_manager_title">Manajer APLIKASI</string>
-    <string name="app_manager_desc">Kelola aplikasi Anda</string>
+    <string name="fav_tools_title">Alat Favorit</string>
+    <string name="appmanager_title">Manajer APLIKASI</string>
+    <string name="appmanager_desc">Kelola aplikasi Anda</string>
 
 
-    <string name="notification_manager">Manajer Pemberitahuan</string>
+    <string name="notifi_manager">Manajer Pemberitahuan</string>
     <string name="file_move">Pemindahan Berkas</string>
     <string name="app_lock_des_lock">Lindungi privasi Anda</string>
     <string name="app_lock_des">Lindungi data privasi dan properti</string>
@@ -44,7 +44,7 @@
     <string name="storage_used">Penyimpanan yang digunakan</string>
     <string name="percent">%</string>
     <string name="security_and_privacy"><![CDATA[Keamanan & Privasi]]></string>
-    <string name="has_protected_your_phone">%s telah melindungi ponsel Anda %s hari</string>
+    <string name="protect_days_title">%s telah melindungi ponsel Anda %s hari</string>
     <string name="settings">Pengaturan</string>
     <string name="feedback">Masukan</string>
     <string name="upgrade">Meningkatkan</string>

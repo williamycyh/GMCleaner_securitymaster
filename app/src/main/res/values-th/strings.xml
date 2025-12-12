@@ -1,32 +1,32 @@
 <resources>
 
     <!--main-->
-    <string name="title_home">หน้าแรก</string>
-    <string name="title_tool">เครื่องมือ</string>
-    <string name="title_persional">ส่วนตัว</string>
+    <string name="home_title">หน้าแรก</string>
+    <string name="tools_title">เครื่องมือ</string>
+    <string name="me_title">ส่วนตัว</string>
     <string name="junk_files">ไฟล์ขยะ</string>
     <string name="cpu_cooler">เครื่องลดความร้อน CPU</string>
     <string name="phone_booster">เพิ่มความเร็วโทรศัพท์</string>
-    <string name="antivirus">แอนตี้ไวรัส</string>
+    <string name="antivirus_title">แอนตี้ไวรัส</string>
     <string name="power_saving">ประหยัดพลังงาน</string>
-    <string name="data_manager">จัดการข้อมูล</string>
-    <string name="app_lock">ล็อกแอป</string>
+    <string name="data_mnger_title">จัดการข้อมูล</string>
+    <string name="applock_title">ล็อกแอป</string>
     <string name="smart_charge">ชาร์จอัจฉริยะ</string>
-    <string name="message_security">ความปลอดภัยข้อความ</string>
-    <string name="smart_cleanup">ทำความสะอาดอัจฉริยะ</string>
+    <string name="security_msg">ความปลอดภัยข้อความ</string>
+    <string name="smart_clean">ทำความสะอาดอัจฉริยะ</string>
     <string name="deep_clean">ทำความสะอาดลึก</string>
-    <string name="app_uninstall">จัดการแอป</string>
-    <string name="main_circle_memory">หน่วยความจำ</string>
-    <string name="main_circle_storage">พื้นที่เก็บข้อมูล</string>
-    <string name="main_circle_cpu">ซีพียู</string>
-    <string name="main_category_clean">ล้างไฟล์ขยะ</string>
+    <string name="uninstall_app">จัดการแอป</string>
+    <string name="main_pro_mem">หน่วยความจำ</string>
+    <string name="main_pro_sto">พื้นที่เก็บข้อมูล</string>
+    <string name="main_pro_cpu">ซีพียู</string>
+    <string name="main_cat_clean">ล้างไฟล์ขยะ</string>
     <string name="main_category_speedup">ปิดแอป</string>
     <string name="main_category_batterysaver">ประหยัดแบตเตอรี่</string>
-    <string name="favorite_tools_title">เครื่องมือที่ชื่นชอบ</string>
-    <string name="app_manager_title">จัดการแอป</string>
-    <string name="app_manager_desc">จัดการแอปของคุณ</string>
+    <string name="fav_tools_title">เครื่องมือที่ชื่นชอบ</string>
+    <string name="appmanager_title">จัดการแอป</string>
+    <string name="appmanager_desc">จัดการแอปของคุณ</string>
 
-    <string name="notification_manager">ผู้จัดการการแจ้งเตือน</string>
+    <string name="notifi_manager">ผู้จัดการการแจ้งเตือน</string>
 
     <string name="file_move">ย้ายไฟล์</string>
     <string name="app_lock_des_lock">ปกป้องความเป็นส่วนตัวของคุณ</string>
@@ -41,7 +41,7 @@
     <string name="storage_used">พื้นที่เก็บข้อมูลที่ใช้</string>
     <string name="percent">%</string>
     <string name="security_and_privacy"><![CDATA[ความปลอดภัย & ความเป็นส่วนตัว]]></string>
-    <string name="has_protected_your_phone">%s ได้ปกป้องโทรศัพท์ของคุณเป็นเวลา %s วัน</string>
+    <string name="protect_days_title">%s ได้ปกป้องโทรศัพท์ของคุณเป็นเวลา %s วัน</string>
     <string name="settings">การตั้งค่า</string>
     <string name="feedback">ความคิดเห็น</string>
     <string name="share">แชร์</string>

@@ -17,7 +17,7 @@ import androidx.annotation.NonNull;
 import androidx.appcompat.widget.SwitchCompat;
 
 import com.clean.securitymaster.R;
-import com.clean.securitymaster.securitylock.uiact.lock.CreateGestureActivity;
+import com.clean.securitymaster.securitylock.uiact.lock.CreateGestActivity;
 import com.clean.securitymaster.securitylock.base.AppConstants;
 import com.clean.securitymaster.securitylock.base.BaseLockActivity;
 import com.clean.securitymaster.securitylock.model.LockAutoTime;
@@ -33,7 +33,7 @@ import com.clean.securitymaster.securitylock.ui.SelectLockTimeDialog;
  * Created by xian on 2017/2/17.
  */
 
-public class AppLockSettingActivity extends BaseLockActivity implements View.OnClickListener
+public class LockSettingActivity extends BaseLockActivity implements View.OnClickListener
         , DialogInterface.OnDismissListener, CompoundButton.OnCheckedChangeListener {
 
     public static final String ON_ITEM_CLICK_ACTION = "on_item_click_action";
@@ -110,7 +110,7 @@ public class AppLockSettingActivity extends BaseLockActivity implements View.OnC
     public void onClick(@NonNull View view) {
         int id = view.getId();
         if (id == R.id.btn_change_pwd) {
-            Intent intent = new Intent(AppLockSettingActivity.this, CreateGestureActivity.class);
+            Intent intent = new Intent(LockSettingActivity.this, CreateGestActivity.class);
             startActivityForResult(intent, REQUEST_CHANGE_PWD);
             overridePendingTransition(android.R.anim.fade_in, android.R.anim.fade_out);
         } else if (id == R.id.lock_when) {
@@ -118,7 +118,7 @@ public class AppLockSettingActivity extends BaseLockActivity implements View.OnC
             dialog.setTitle(title);
             dialog.show();
         } else if (id == R.id.security_settings) {
-            LockSecuritySettingActivity.openSettingSecurytiScreen(this, LockSecuritySettingActivity.TYPE_OPEN.SET_PASS);
+            LockSecuSetActivity.openSettingSecurytiScreen(this, LockSecuSetActivity.TYPE_OPEN.SET_PASS);
         }
     }
 
@@ -129,23 +129,23 @@ public class AppLockSettingActivity extends BaseLockActivity implements View.OnC
         if (id == R.id.checkbox_app_lock_on_off) {
             SpUtil.getInstance().putBoolean(AppConstants.LOCK_STATE, b);
             if (b) {
-                BackgroundManager.getInstance().init(AppLockSettingActivity.this).stopService(AppService.class);
-                BackgroundManager.getInstance().init(AppLockSettingActivity.this).startService(AppService.class);
+                BackgroundManager.getInstance().init(LockSettingActivity.this).stopService(AppService.class);
+                BackgroundManager.getInstance().init(LockSettingActivity.this).startService(AppService.class);
 //                BackgroundManager.getInstance().init(LockSettingLockActivity.this).startAlarmManager();
             } else {
-                BackgroundManager.getInstance().init(AppLockSettingActivity.this).stopService(AppService.class);
+                BackgroundManager.getInstance().init(LockSettingActivity.this).stopService(AppService.class);
 //                BackgroundManager.getInstance().init(LockSettingLockActivity.this).stopAlarmManager();
             }
         } else if (id == R.id.checkbox_lock_screen_switch_on_phone_lock) {
             SpUtil.getInstance().putBoolean(AppConstants.LOCK_AUTO_SCREEN, b);
         } else if (id == R.id.checkbox_intruder_selfie) {
             SpUtil.getInstance().putBoolean(AppConstants.LOCK_AUTO_RECORD_PIC, b);
-            Toast.makeText(AppLockSettingActivity.this, "Not implemented yet", Toast.LENGTH_SHORT).show();
+            Toast.makeText(LockSettingActivity.this, "Not implemented yet", Toast.LENGTH_SHORT).show();
         } else if (id == R.id.checkbox_show_hide_pattern) {
             SpUtil.getInstance().putBoolean(AppConstants.LOCK_IS_HIDE_LINE, b);
         } else if (id == R.id.checkbox_vibrate) {
             SpUtil.getInstance().putBoolean(AppConstants.PATTERN_VIBRATION, b);
-            Toast.makeText(AppLockSettingActivity.this, "Not implemented yet", Toast.LENGTH_SHORT).show();
+            Toast.makeText(LockSettingActivity.this, "Not implemented yet", Toast.LENGTH_SHORT).show();
         }
 
     }

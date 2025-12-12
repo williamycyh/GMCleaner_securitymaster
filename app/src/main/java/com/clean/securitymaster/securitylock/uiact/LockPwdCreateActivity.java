@@ -1,5 +1,6 @@
-package com.clean.securitymaster.securitylock.uiact.lock;
+package com.clean.securitymaster.securitylock.uiact;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.TextView;
@@ -8,14 +9,20 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
 import com.clean.securitymaster.R;
+import com.clean.securitymaster.securitylock.uiact.main.MainLockActivity;
+import com.clean.securitymaster.securitylock.base.AppConstants;
 import com.clean.securitymaster.securitylock.base.BaseLockActivity;
 import com.clean.securitymaster.securitylock.model.LockStage;
 import com.clean.securitymaster.securitylock.mvp.contract.GestureCreateContract;
 import com.clean.securitymaster.securitylock.mvp.p.GestureCreatePresenter;
+//import com.clean.securitymaster.lock.services.BackgroundManager;
+import com.clean.securitymaster.securitylock.services.BackgroundManager;
+import com.clean.securitymaster.securitylock.services.AppService;
 import com.clean.securitymaster.securitylock.utils.LockPatternUtils;
-import com.clean.securitymaster.securitylock.utils.ToastUtil;
+import com.clean.securitymaster.securitylock.utils.SpUtil;
 import com.clean.securitymaster.securitylock.ui.LockPatternView;
 import com.clean.securitymaster.securitylock.ui.LockPatternViewPattern;
+import com.clean.securitymaster.page.main.MainActivity;
 
 import java.util.List;
 
@@ -23,48 +30,43 @@ import java.util.List;
  * Created by xian on 2017/2/17.
  */
 
-public class CreateGestureActivity extends BaseLockActivity implements View.OnClickListener, GestureCreateContract.View {
+public class LockPwdCreateActivity extends BaseLockActivity implements View.OnClickListener,
+        GestureCreateContract.View {
 
-    private static final String KEY_PATTERN_CHOICE = "chosenPattern";
-    private static final String KEY_UI_STAGE = "uiStage";
     @Nullable
-    protected List<LockPatternView.Cell> mChosenPattern = null;
-    private LockPatternView mLockPatternView;
+    private List<LockPatternView.Cell> mChosenPattern = null;
+
     private TextView mLockTip;
-    private LockStage mUiStage = LockStage.Introduction;
-    private LockPatternUtils mLockPatternUtils;
-    private LockPatternViewPattern mPatternViewPattern;
-    private GestureCreatePresenter mGestureCreatePresenter;
+    private LockPatternView mLockPatternView;
     @NonNull
-    private Runnable mClearPatternRunnable = new Runnable() {
+    private final Runnable mClearPatternRunnable = new Runnable() {
         public void run() {
             mLockPatternView.clearPattern();
         }
     };
+    private TextView mBtnReset;
+    private LockStage mUiStage = LockStage.Introduction;
+    private LockPatternUtils mLockPatternUtils;
+    private LockPatternViewPattern mPatternViewPattern;
+    private GestureCreatePresenter mGestureCreatePresenter;
 
     @Override
     public int getLayoutId() {
-        return R.layout.activity_lock_gesture_page;
+        return R.layout.activity_lock_create_password;
     }
 
     @Override
-    protected void initViews(@Nullable Bundle savedInstanceState) {
-        mLockTip = findViewById(R.id.lock_tip);
+    protected void initViews(Bundle savedInstanceState) {
         mLockPatternView = findViewById(R.id.lock_pattern_view);
-
-        mGestureCreatePresenter = new GestureCreatePresenter(this, this);
-        initLockPatternView();
-        if (savedInstanceState == null) {
-            mGestureCreatePresenter.updateStage(LockStage.Introduction);
-        } else {
-            final String patternString = savedInstanceState.getString(KEY_PATTERN_CHOICE);
-            if (patternString != null) {
-                mChosenPattern = LockPatternUtils.stringToPattern(patternString);
-            }
-            mGestureCreatePresenter.updateStage(LockStage.values()[savedInstanceState.getInt(KEY_UI_STAGE)]);
-        }
+        mLockTip = findViewById(R.id.lock_tip);
+        mBtnReset = findViewById(R.id.btn_reset);
     }
 
+    @Override
+    protected void initData() {
+        mGestureCreatePresenter = new GestureCreatePresenter(this, this);
+        initLockPatternView();
+    }
 
     private void initLockPatternView() {
         mLockPatternUtils = new LockPatternUtils(this);
@@ -80,18 +82,28 @@ public class CreateGestureActivity extends BaseLockActivity implements View.OnCl
     }
 
     @Override
-    protected void initData() {
-
-    }
-
-    @Override
     protected void initAction() {
-
+        mBtnReset.setOnClickListener(this);
     }
 
     @Override
-    public void onClick(View view) {
+    public void onClick(@NonNull View view) {
+        if (view.getId() == R.id.btn_reset) {
+            setStepOne();
+        }
+    }
 
+    private void setStepOne() {
+        mGestureCreatePresenter.updateStage(LockStage.Introduction);
+        mLockTip.setText(getString(R.string.lock_tro_header));
+    }
+
+    private void gotoLockMainActivity() {
+        SpUtil.getInstance().putBoolean(AppConstants.LOCK_STATE, true);
+        BackgroundManager.getInstance().init(this).startService(AppService.class);
+        SpUtil.getInstance().putBoolean(AppConstants.LOCK_IS_FIRST_LOCK, false);
+        startActivity(new Intent(this, MainLockActivity.class));
+        finish();
     }
 
     @Override
@@ -106,11 +118,7 @@ public class CreateGestureActivity extends BaseLockActivity implements View.OnCl
 
     @Override
     public void updateLockTip(String text, boolean isToast) {
-        if (isToast) {
-            ToastUtil.showToast(text);
-        } else {
-            mLockTip.setText(text);
-        }
+        mLockTip.setText(text);
     }
 
     @Override
@@ -142,7 +150,7 @@ public class CreateGestureActivity extends BaseLockActivity implements View.OnCl
     public void ChoiceTooShort() {
         mLockPatternView.setDisplayMode(LockPatternView.DisplayMode.Wrong);
         mLockPatternView.removeCallbacks(mClearPatternRunnable);
-        mLockPatternView.postDelayed(mClearPatternRunnable, 1000);
+        mLockPatternView.postDelayed(mClearPatternRunnable, 500);
     }
 
     @Override
@@ -150,22 +158,39 @@ public class CreateGestureActivity extends BaseLockActivity implements View.OnCl
 
     }
 
+
     @Override
     public void clearPattern() {
         mLockPatternView.clearPattern();
     }
 
+
     @Override
     public void ConfirmWrong() {
-        mChosenPattern = null;
-        clearPattern();
+        mLockPatternView.setDisplayMode(LockPatternView.DisplayMode.Wrong);
+        mLockPatternView.removeCallbacks(mClearPatternRunnable);
+        mLockPatternView.postDelayed(mClearPatternRunnable, 500);
     }
+
 
     @Override
     public void ChoiceConfirmed() {
         mLockPatternUtils.saveLockPattern(mChosenPattern);
         clearPattern();
-        setResult(RESULT_OK);
+        LockSecuSetActivity.openSettingSecurytiScreen(this, LockSecuSetActivity.TYPE_OPEN.FIRST_SETUP);
         finish();
+    }
+
+
+    @Override
+    protected void onDestroy() {
+        super.onDestroy();
+        mGestureCreatePresenter.onDestroy();
+    }
+
+    @Override
+    public void onBackPressed() {
+        MainActivity.setCanMainFullShow(true);
+        super.onBackPressed();
     }
 }

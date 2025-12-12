@@ -1,34 +1,34 @@
 <resources>
 
     <!--main-->
-    <string name="title_home">Casa</string>
-    <string name="title_tool">Utensili</string>
-    <string name="title_persional">Personale</string>
+    <string name="home_title">Casa</string>
+    <string name="tools_title">Utensili</string>
+    <string name="me_title">Personale</string>
     <string name="junk_files">File spazzatura</string>
     <string name="cpu_cooler">Dispositivo di raffreddamento della CPU</string>
     <string name="phone_booster">Potenziamento telefonico</string>
-    <string name="antivirus">antivirus</string>
+    <string name="antivirus_title">antivirus</string>
     <string name="power_saving">Risparmio energetico</string>
-    <string name="data_manager">Gestore dei dati</string>
-    <string name="app_lock">Blocco dell\'app</string>
+    <string name="data_mnger_title">Gestore dei dati</string>
+    <string name="applock_title">Blocco dell\'app</string>
     <string name="smart_charge">Carica intelligente</string>
-    <string name="message_security">Sicurezza dei messaggi</string>
-    <string name="smart_cleanup">Pulizia intelligente</string>
+    <string name="security_msg">Sicurezza dei messaggi</string>
+    <string name="smart_clean">Pulizia intelligente</string>
     <string name="deep_clean">Pulizia profonda</string>
-    <string name="app_uninstall">Gestore dell\'app</string>
+    <string name="uninstall_app">Gestore dell\'app</string>
 
 
-    <string name="main_circle_memory">Memoria</string>
-    <string name="main_circle_storage">Magazzinaggio</string>
-    <string name="main_circle_cpu">Processore</string>
-    <string name="main_category_clean">Pulisci la spazzatura</string>
+    <string name="main_pro_mem">Memoria</string>
+    <string name="main_pro_sto">Magazzinaggio</string>
+    <string name="main_pro_cpu">Processore</string>
+    <string name="main_cat_clean">Pulisci la spazzatura</string>
     <string name="main_category_speedup">Uccidi le app</string>
     <string name="main_category_batterysaver">Risparmio batteria</string>
-    <string name="favorite_tools_title">Strumenti preferiti</string>
-    <string name="app_manager_title">Gestore dell\'APP</string>
-    <string name="app_manager_desc">Gestisci le tue app</string>
+    <string name="fav_tools_title">Strumenti preferiti</string>
+    <string name="appmanager_title">Gestore dell\'APP</string>
+    <string name="appmanager_desc">Gestisci le tue app</string>
 
-    <string name="notification_manager">Gestore delle notifiche</string>
+    <string name="notifi_manager">Gestore delle notifiche</string>
 
     <string name="file_move">Sposta file</string>
     <string name="app_lock_des_lock">Proteggi la tua privacy</string>
@@ -46,7 +46,7 @@
     <string name="storage_used">Spazio di archiviazione utilizzato</string>
     <string name="percent">%</string>
     <string name="security_and_privacy"><![CDATA[Security & Privacy]]></string>
-    <string name="has_protected_your_phone">%s ha protetto il tuo telefono %s giorno/i</string>
+    <string name="protect_days_title">%s ha protetto il tuo telefono %s giorno/i</string>
     <string name="settings">Impostazioni</string>
     <string name="feedback">Feedback</string>
     <string name="upgrade">Aggiorna</string>
