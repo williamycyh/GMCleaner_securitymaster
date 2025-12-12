@@ -1,14 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="colorindicator">#14d0d8</color>
+    <color name="colorindicator">#1934E8</color>
     <color name="white_blur">#bf9c9c9c</color>
 
 
     <color name="text_color">#ff666666</color>
-    <color name="color_ads">#14d0d8</color>
+    <color name="color_ads">#1934E8</color>
     <color name="color_white">#ffffffff</color>
     <color name="color_gray_2_ads">#fff8f8f8</color>
     <color name="stocke_card">#5E58595A</color>
 
     <color name="light_transparent">#16000000</color>
+    <color name="color_222222">#222222</color>
+    <color name="color_a8a8a8">#a8a8a8</color>
+    <color name="white">#ffffff</color>
 </resources>

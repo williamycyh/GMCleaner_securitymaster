@@ -81,17 +81,19 @@ public class ShortcutIconHelper {
                     .setIntent(getIntent(context, Config.FUNCTION.JUNK_FILES))
                     .build();
 
+            ShortcutInfo appManagerShortcut = new ShortcutInfo.Builder(context, "appmanager_id")
+                    .setShortLabel(context.getString(R.string.appmanager_title))
+                    .setIcon(ShortcutIconHelper.getTintedIcon(context, R.drawable.m_app_manager, R.color.colorPrimaryDark))
+                    .setIntent(getIntent(context, Config.FUNCTION.APP_UNINSTALL))
+                    .build();
+
+
             ShortcutInfo wifiShortcut = new ShortcutInfo.Builder(context, "wifi_id")
                     .setShortLabel(context.getString(R.string.wifi_security))
                     .setIcon(ShortcutIconHelper.getTintedIcon(context, R.drawable.icon_grant_wifi, R.color.colorPrimaryDark))
                     .setIntent(getIntent(context, Config.FUNCTION.WIFI_SAFE))
                     .build();
 
-            ShortcutInfo appManagerShortcut = new ShortcutInfo.Builder(context, "appmanager_id")
-                    .setShortLabel(context.getString(R.string.appmanager_title))
-                    .setIcon(ShortcutIconHelper.getTintedIcon(context, R.drawable.m_app_manager, R.color.colorPrimaryDark))
-                    .setIntent(getIntent(context, Config.FUNCTION.APP_UNINSTALL))
-                    .build();
 
 //            ShortcutInfo fileVaultShortcut = new ShortcutInfo.Builder(context, "filevault_id")
 //                    .setShortLabel(context.getString(R.string.file_vault))

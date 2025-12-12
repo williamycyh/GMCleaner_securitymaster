@@ -8,7 +8,7 @@
     <string name="rate_msg">We are very hard to give you the best free application. Your 5-star review is worth more than all money.</string>
     <string name="remind_later">Remind later</string>
     <string name="good_5_stars">5 stars</string>
-    <string name="not_good">Not good</string>
+    <string name="not_good">Feedback &amp; Improve</string>
     <string name="title_dialog_feed_back">Send a feed back</string>
     <string name="message_dialog_feed_back">Request bug fix and implement new features via email</string>
     <string name="exit_app">Exit</string>
@@ -20,7 +20,7 @@
 
     // Title mail and email feed back
     <string name="Title_email" translatable="false">Title FeedBack</string>
-    <string name="email_feedback" translatable="false">wanying7211@gmail.com</string>
+    <string name="email_feedback" translatable="false">wualex373@gmail.com</string>
 
     //Info id admob, you can change
 <!--    <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>-->

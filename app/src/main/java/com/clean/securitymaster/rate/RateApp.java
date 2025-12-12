@@ -48,7 +48,7 @@ public class RateApp extends Dialog {
         super.onCreate(savedInstanceState);
         requestWindowFeature(Window.FEATURE_NO_TITLE);
         getWindow().setBackgroundDrawable(new ColorDrawable(Color.TRANSPARENT));
-        setContentView(R.layout.dialog_rate_app);
+        setContentView(R.layout.rate_dialog_app);
         TextView btnRate = findViewById(R.id.btn_good);
         TextView btn_not_good = findViewById(R.id.btn_not_good);
         TextView btn_late = findViewById(R.id.btn_late);
@@ -76,7 +76,8 @@ public class RateApp extends Dialog {
                 SharedPreferences.Editor editor = preferences.edit();
                 editor.putBoolean("Show_rate", true);
                 editor.commit();
-                showFeedBackDialog();
+                // 直接打开邮件反馈，不再显示对话框
+                UtilsApp.SendFeedBack(mContext, mEmail, mTitleEmail);
                 dismiss();
             }
         });
