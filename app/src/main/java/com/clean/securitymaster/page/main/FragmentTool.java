@@ -50,7 +50,7 @@ public class FragmentTool extends BaseFragment implements FunctionAdapter.ClickI
     @Nullable
     @Override
     public View onCreateView(@NonNull LayoutInflater inflater, @Nullable ViewGroup container, @Nullable Bundle savedInstanceState) {
-        View mView = inflater.inflate(R.layout.fragment_tool_new, container, false);
+        View mView = inflater.inflate(R.layout.fragment_tools, container, false);
         ButterKnife.bind(this, mView);
         initView();
         initData();

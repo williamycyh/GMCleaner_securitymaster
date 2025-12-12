@@ -47,7 +47,7 @@ public class FirstpageLockActivity extends BaseLockActivity {
 
     @Override
     public int getLayoutId() {
-        return R.layout.activity_lock_splash;
+        return R.layout.activity_lockapp_guide;
     }
 
     @Override

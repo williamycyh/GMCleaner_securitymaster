@@ -68,7 +68,7 @@ public class AppManagerActivity extends BaseActivity {
     @Override
     protected void onCreate(@Nullable Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.acitivity_work_app_manager);
+        setContentView(R.layout.acitivity_appmanager);
         try {
             mGetPackageSizeInfoMethod = getPackageManager().getClass().getMethod(
                     "getPackageSizeInfo", String.class, IPackageStatsObserver.class);

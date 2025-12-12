@@ -26,7 +26,7 @@ public class SplashActivity extends BaseActivity {
     @Override
     protected void onCreate(@Nullable Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_splash_new);
+        setContentView(R.layout.activity_splash_page);
         MyCommon.fetchConfig();
         AdmobHelp.getInstance().init(this);
         ButterKnife.bind(this);

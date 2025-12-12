@@ -40,7 +40,7 @@ public class VirusAdapter extends RecyclerView.Adapter<VirusAdapter.ViewHolder> 
     @NonNull
     @Override
     public VirusAdapter.ViewHolder onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {
-        View mView = LayoutInflater.from(parent.getContext()).inflate(R.layout.item_virus, parent, false);
+        View mView = LayoutInflater.from(parent.getContext()).inflate(R.layout.item_virus_apps, parent, false);
         this.packageManager = parent.getContext().getPackageManager();
         return new ViewHolder(mView);
     }

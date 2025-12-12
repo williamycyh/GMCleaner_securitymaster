@@ -94,7 +94,7 @@ public class NotificationUtil {
         NotificationManager manager = (NotificationManager) mContext.getSystemService(Context.NOTIFICATION_SERVICE);
         Intent resultIntent = new Intent(mContext, MainActivity.class);
         resultIntent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_NEW_TASK);
-        RemoteViews remoteViews = new RemoteViews(mContext.getPackageName(), R.layout.layout_notification_alarm);
+        RemoteViews remoteViews = new RemoteViews(mContext.getPackageName(), R.layout.layout_notif_alarm);
         int smallIcon = 0;
             if (notificationID == ID_NOTIFICATTION_JUNK_FILE) {
                 smallIcon = R.drawable.ic_notifi_small_junk_file;
@@ -191,7 +191,7 @@ public class NotificationUtil {
 
     public void showNotificationInstallUninstallApk(Context mContext, String pkgName, int notificationID) {
         NotificationManager manager = (NotificationManager) mContext.getSystemService(Context.NOTIFICATION_SERVICE);
-        RemoteViews remoteViews = new RemoteViews(mContext.getPackageName(), R.layout.layout_notification_alarm);
+        RemoteViews remoteViews = new RemoteViews(mContext.getPackageName(), R.layout.layout_notif_alarm);
         int smallIcon = 0;
         Intent resultIntent = null;
         if (notificationID == ID_NOTIFICATTION_UNINSTALL) {
@@ -291,7 +291,7 @@ public class NotificationUtil {
                 ncb = new NotificationCompat.Builder(context);
             }
             if (ncb != null) {
-                RemoteViews rv = new RemoteViews(context.getPackageName(), R.layout.layout_notification_hide_normal);
+                RemoteViews rv = new RemoteViews(context.getPackageName(), R.layout.layout_noti_hide_normal);
                 rv.setImageViewBitmap(R.id.icon_iv, Toolbox.loadAppIcon(context, sbn.getPackageName()));
                 rv.setTextViewText(R.id.title_tv, title);
                 rv.setTextViewText(R.id.content_tv, contextdesc);
@@ -320,7 +320,7 @@ public class NotificationUtil {
         } else {
             ncb = new NotificationCompat.Builder(context);
         }
-        RemoteViews rv = new RemoteViews(context.getPackageName(), R.layout.layout_notification_clean);
+        RemoteViews rv = new RemoteViews(context.getPackageName(), R.layout.layout_noti_clean);
         rv.setImageViewBitmap(R.id.icon_iv, Toolbox.loadAppIcon(context, sbn.getPackageName()));
         rv.setTextViewText(R.id.tv_content, numberNotifi + "");
         rv.setOnClickPendingIntent(R.id.tv_clean_spam,

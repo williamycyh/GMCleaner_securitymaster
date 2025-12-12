@@ -105,7 +105,7 @@
             android:layout_height="@dimen/_150sdp"
             app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
             android:orientation="vertical"
-            tools:listitem="@layout/item_permission_app"
+            tools:listitem="@layout/item_perm_app"
             android:layout_below="@+id/tv_request_permission"
             android:layout_marginTop="@dimen/_5sdp" />
 

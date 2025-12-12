@@ -40,7 +40,7 @@ public class AppIconAdapter extends RecyclerView.Adapter<AppIconAdapter.ViewHold
     @Override
     public AppIconAdapter.ViewHolder onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {
         this.mContext = parent.getContext();
-        View mView = LayoutInflater.from(mContext).inflate(R.layout.item_app_icon, parent, false);
+        View mView = LayoutInflater.from(mContext).inflate(R.layout.item_appicon, parent, false);
         return new ViewHolder(mView);
     }
 

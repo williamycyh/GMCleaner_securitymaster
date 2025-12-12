@@ -42,7 +42,7 @@ public class SelectLockTimeDialog extends BaseDialog {
 
     @Override
     protected int getContentViewId() {
-        return R.layout.dialog_lock_select_time;
+        return R.layout.dialog_lockapp_choose_time;
     }
 
     @Override

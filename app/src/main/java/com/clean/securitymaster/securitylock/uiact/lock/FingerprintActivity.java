@@ -21,7 +21,7 @@ public class FingerprintActivity extends Activity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_lock_gesture_unlock);
+        setContentView(R.layout.activity_lockgst_unlock);
         setFinishOnTouchOutside(false);
 
         final String packageName = getIntent().getStringExtra("app");

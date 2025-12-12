@@ -52,7 +52,7 @@ public class AppSelectAdapter extends RecyclerView.Adapter<AppSelectAdapter.View
     @NonNull
     @Override
     public AppSelectAdapter.ViewHolder onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {
-        View mView = LayoutInflater.from(mContext).inflate(R.layout.item_app_select, parent, false);
+        View mView = LayoutInflater.from(mContext).inflate(R.layout.item_appchoose, parent, false);
         return new ViewHolder(mView);
     }
 

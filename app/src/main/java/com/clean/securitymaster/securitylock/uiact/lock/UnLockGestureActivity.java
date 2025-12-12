@@ -46,7 +46,7 @@ public class UnLockGestureActivity extends BaseLockActivity {
 
     @Override
     public int getLayoutId() {
-        return R.layout.activity_lock_gesture_self_unlock;
+        return R.layout.activity_lockgesture_selfunlock;
     }
 
     @Override

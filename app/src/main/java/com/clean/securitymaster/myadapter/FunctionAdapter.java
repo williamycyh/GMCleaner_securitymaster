@@ -46,11 +46,11 @@ public class FunctionAdapter extends RecyclerView.Adapter<FunctionAdapter.ViewHo
         LayoutInflater mLayoutInflater = LayoutInflater.from(mContext);
         View mView = null;
         if (typeDisplay == Config.TYPE_DISPLAY_ADAPTER.HORIZOLTAL) {
-            mView = mLayoutInflater.inflate(R.layout.item_function_horizontal, parent, false);
+            mView = mLayoutInflater.inflate(R.layout.item_fun_hori, parent, false);
         } else if (typeDisplay == Config.TYPE_DISPLAY_ADAPTER.VERTICAL) {
-            mView = mLayoutInflater.inflate(R.layout.item_function_vertical, parent, false);
+            mView = mLayoutInflater.inflate(R.layout.item_fun_v, parent, false);
         } else if (typeDisplay == Config.TYPE_DISPLAY_ADAPTER.SUGGEST) {
-            mView = mLayoutInflater.inflate(R.layout.item_function_suggest, parent, false);
+            mView = mLayoutInflater.inflate(R.layout.item_fun_sug, parent, false);
         }
         return new ViewHolder(mView);
     }

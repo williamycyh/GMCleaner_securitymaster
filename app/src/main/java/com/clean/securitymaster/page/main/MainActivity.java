@@ -75,7 +75,7 @@ public class MainActivity extends BaseActivity implements ObserverInterface {
     protected void onCreate(@Nullable Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         firstCreate = true;
-        setContentView(R.layout.activity_main);
+        setContentView(R.layout.activity_main_page);
         ButterKnife.bind(this);
         ObserverUtils.getInstance().registerObserver(this);
 
@@ -331,52 +331,6 @@ public class MainActivity extends BaseActivity implements ObserverInterface {
 //            showOpenAd();
 //        }
         showOpenAd();
-    }
-
-    Dialog trustDialog;
-    private boolean showTrustLookDialog(){
-        if(trustDialog != null && trustDialog.isShowing()){
-            return true;
-        }
-        if(appCon.trust_dialog == 2){
-            return false;
-        }
-        boolean showed = ASharePreferenceUtils.getBoolean(this, "trust_dialog_agreed", false);
-        if(showed){
-            return false;
-        }
-
-        AlertDialog.Builder builder = new AlertDialog.Builder(this);
-        View view = LayoutInflater.from(this).inflate(R.layout.trustlook_dialog, null);
-        builder.setView(view);
-
-        builder.setCancelable(false);
-        view.findViewById(R.id.privacy_open).setOnClickListener(new View.OnClickListener(){
-            @Override
-            public void onClick(View view) {
-                String url = "https://sites.google.com/view/oneappmobile/home";
-                Intent urlIntent = new Intent(Intent.ACTION_VIEW, Uri.parse(url));
-                startActivity(urlIntent);
-            }
-        });
-
-        view.findViewById(R.id.trust_deny).setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View view) {
-                trustDialog.dismiss();
-                finish();
-            }
-        });
-        view.findViewById(R.id.trust_agree).setOnClickListener(new View.OnClickListener(){
-            @Override
-            public void onClick(View view) {
-                trustDialog.dismiss();
-                ASharePreferenceUtils.putBoolean(MainActivity.this, "trust_dialog_agreed", true);
-            }
-        });
-        trustDialog = builder.create();
-        trustDialog.show();
-        return true;
     }
 
     @Override

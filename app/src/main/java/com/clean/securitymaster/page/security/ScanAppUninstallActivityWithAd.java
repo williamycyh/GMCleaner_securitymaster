@@ -60,7 +60,7 @@ public class ScanAppUninstallActivityWithAd extends BaseActivity {
     @Override
     protected void onCreate(@Nullable Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activiti_work_app_uninstall_withad);
+        setContentView(R.layout.activiti_scan_uninstall_withad);
         ButterKnife.bind(this);
         loadNative();
         NotificationUtil.getInstance().cancelNotificationClean(NotificationUtil.ID_NOTIFICATTION_UNINSTALL);

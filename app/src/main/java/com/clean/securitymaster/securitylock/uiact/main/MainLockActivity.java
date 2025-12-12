@@ -60,7 +60,7 @@ public class MainLockActivity extends BaseLockActivity implements LockMainContra
 
     @Override
     public int getLayoutId() {
-        return R.layout.activity_lock_main;
+        return R.layout.activity_lockapp_main;
     }
 
     @Override

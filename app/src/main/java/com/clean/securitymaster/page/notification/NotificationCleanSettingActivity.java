@@ -70,7 +70,7 @@ public class NotificationCleanSettingActivity extends BaseActivity {
     @Override
     protected void onCreate(@Nullable Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_work_clean_notification_setting);
+        setContentView(R.layout.activity_page_noti_settings);
         ButterKnife.bind(this);
         PreferenceUtils.setFirstUsedFunction(Config.FUNCTION.NOTIFICATION_MANAGER);
         initView();

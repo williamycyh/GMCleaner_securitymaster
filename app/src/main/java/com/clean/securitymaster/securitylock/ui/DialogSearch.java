@@ -101,7 +101,7 @@ public class DialogSearch extends BaseDialog implements LockMainContract.View {
 
     @Override
     protected int getContentViewId() {
-        return R.layout.dialog_lock_search;
+        return R.layout.dialog_lockapp_search;
     }
 
 

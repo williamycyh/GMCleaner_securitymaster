@@ -152,7 +152,7 @@
                     android:nestedScrollingEnabled="false"
                     android:orientation="vertical"
                     app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
-                    tools:listitem="@layout/item_function_suggest" />
+                    tools:listitem="@layout/item_fun_sug" />
             </LinearLayout>
         </androidx.core.widget.NestedScrollView>
     </RelativeLayout>

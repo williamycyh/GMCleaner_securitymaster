@@ -1,7 +1,5 @@
 <resources>
 
-    <string name="facebook_app_id">652651480663475</string>
-
     <string name="title_home">홈</string>
     <string name="title_tool">도구</string>
     <string name="title_persional">개인</string>
@@ -17,8 +15,6 @@
     <string name="smart_cleanup">스마트 정리</string>
     <string name="deep_clean">심층 정리</string>
     <string name="app_uninstall">앱 관리자</string>
-    <string name="game_booster">게임 부스터</string>
-    <string name="game">게임</string>
 
     <string name="main_circle_memory">메모리</string>
     <string name="main_circle_storage">저장 공간</string>
@@ -29,72 +25,35 @@
     <string name="favorite_tools_title">즐겨찾는 도구</string>
     <string name="app_manager_title">앱 관리자</string>
     <string name="app_manager_desc">앱 관리</string>
-    <string name="cpu_cooler_title">CPU 쿨러</string>
-    <string name="cpu_cooler_desc">휴대폰 냉각</string>
 
     <string name="notification_manager">알림 관리자</string>
-    <string name="harassment_fillter">괴롭힘 방지 필터</string>
-    <string name="speend_protector">스피엔드 보호기</string>
-    <string name="payment_safe">결제 안전</string>
+
     <string name="file_move">파일 이동</string>
     <string name="app_lock_des_lock">개인 정보 보호</string>
     <string name="app_lock_des">개인 정보 및 재산 보호</string>
-    <string name="smart_charge_des">과충전 방지를 위해 충전 상태 알림</string>
     <string name="message_security_des">개인 메시지는 보호되고 여기에 저장됩니다.</string>
-    <string name="smart_cleanup_des">휴대전화를 항상 최상의 상태로 유지하기 위해 휴대폰을 자동으로 정리합니다.</string>
     <string name="deep_clean_des">더 많은 공간을 확보하기 위해 파일을 더욱 철저하게 정리합니다.</string>
     <string name="app_uninstall_des">쓸모없는 앱을 빠르게 삭제하세요</string>
-    <string name="game_booster_des">더 빠르고 향상된 게임 경험을 제공하세요</string>
     <string name="notification_manager_des">개인 메시지는 여기에 보호되고 저장됩니다</string>
-    <string name="harassment_fillter_des">괴롭힘으로부터 보호하세요</string>
-    <string name="speend_protector_des">사용자의 99%보다 빠르게</string>
-    <string name="payment_safe_des">결제 보안을 완벽하게 보호하세요</string>
-    <string name="file_move_des">한 번의 탭으로 파일을 SD 카드로 이동하세요. 더 많은 공간 확보</string>
     <string name="junk_files_des">불필요한 데이터, 파일, 중복, 광고 삭제</string>
-    <string name="cpu_cooler_des">배터리 절약을 위해 기기 온도 낮추기</string>
-    <string name="phone_booster_des">성능 향상, 메모리 확보</string>
     <string name="antivirus_des">실시간으로 휴대폰 검사 및 보호</string>
-    <string name="power_saving_des">배터리 절약을 위해 사용하지 않는 앱 중지</string>
-    <string name="data_manager_des">애플리케이션 제거 및 관리</string>
     <string name="memory_used">사용된 메모리</string>
     <string name="storage_used">사용된 저장 공간</string>
-    <string name="deep_clean_des_deep">더 많은 공간 확보</string>
     <string name="percent">%</string>
-    <string name="clean_and_boost"><![CDATA[부스트 & 정리]]></string>
     <string name="security_and_privacy"><![CDATA[보안 및 개인정보 보호]]></string>
     <string name="has_protected_your_phone">%s님이 %s일 동안 휴대전화를 보호했습니다.</string>
     <string name="settings">설정</string>
     <string name="feedback">피드백</string>
     <string name="upgrade">업그레이드</string>
     <string name="share">공유</string>
-    <string name="like_facebook">페이스북에서 좋아요를 눌러주세요.</string>
     <string name="scaning">스캔 중……</string>
     <string name="apps">앱</string>
-    <string name="memory_kill_found">메모리 킬러 발견됨</string>
-    <string name="boost">부스트</string>
-    <string name="running_app">앱 실행 중</string>
-    <string name="empty_item_select">최소 1개 항목을 선택해야 합니다.</string>
     <string name="sm_edge_device_optimized">잘되었습니다! 전원 문제가 해결되었습니다.</string>
     <string name="clean">청소</string>
-    <string name="cooling">냉각</string>
     <string name="try_it">시도</string>
 
     <string name="done">완료</string>
     <string name="protect_now">지금 보호</string>
-    <string name="save_now">지금 저장</string>
-    <string name="further_optimize_cpu">CPU 최적화</string>
-    <string name="cpu_heating_app">Cpu - 발열 앱</string>
-    <string name="cool_down">냉각</string>
-    <string name="scaning_cpu">CPU 스캔 중...</string>
-    <string name="secretly_consuming_battery">배터리를 몰래 소모하고 있습니다</string>
-    <string name="extend_battery_life">배터리 파일 확장</string>
-    <string name="battery_draining_app">배터리 소모 앱</string>
-    <string name="analyzing_battery_usage">배터리 사용량 분석 중</string>
-    <string name="hibernation">"최대 절전 모드..... "</string>
-    <string name="find_and_grant">%s을(를) 찾아서 %s에 권한을 부여하세요</string>
-    <string name="deep_boost">심층 저장</string>
-    <string name="content_permission_1">다음 자동 시작 앱을 닫을 수 있는 접근성 권한을 부여해 주세요. 가속도를 50% 높일 수 있습니다.</string>
-    <string name="normal_boost">일반 저장</string>
     <string name="grant_now">지금 승인</string>
     <string name="grant_app_permission">포괄적인 휴대폰 스캔 효과를 위한 앱 사용 권한 승인</string>
     <string name="permission_needed">권한 필요</string>
@@ -264,14 +223,7 @@
     <string name="notification_setting">알림 설정</string>
     <string name="junk_reminder">정크 메일 알림 빈도</string>
     <string name="every_3days">3일마다</string>
-    <string name="phone_boost_reminder">휴대전화 성능 향상 알림</string>
-    <string name="remind_when_memory">메모리 과다 사용 시 알림</string>
-    <string name="cpu_cooler_reminder">CPU 쿨러 알림</string>
-    <string name="remind_me_when_cpu">CPU 과열 시 알림</string>
-    <string name="battery_saver">배터리 절약 모드</string>
-    <string name="remind_me_when_app_draing">앱 배터리 소모 시 알림</string>
-    <string name="app_install">앱 설치</string>
-    <string name="delete_the_apk">앱 설치 후 APK 파일 삭제</string>
+
     <string name="delete_the_residual">앱 제거 후 남은 불필요한 파일 삭제</string>
     <string name="antivirus_settings">바이러스 백신 설정</string>
     <string name="real_time_protection">실시간 보호</string>
@@ -288,12 +240,8 @@
     <string name="app_virus_contain">이 애플리케이션에는 바이러스가 포함되어 있습니다</string>
     <string name="ram_going_full">RAM이 가득 찰 예정입니다</string>
     <string name="use_phone_boost">Phone Boost를 사용하여 공간을 확보하세요</string>
-    <string name="phone_is_hot">휴대전화가 뜨거워집니다</string>
-    <string name="use_cpu_cleaner">Cpu 클리너를 사용하여 식히세요</string>
-    <string name="use_save_battery">배터리 절약 기능을 사용하세요</string>
-    <string name="battery_low">배터리 부족</string>
+
     <string name="note">참고</string>
-    <string name="note_turn_off_notifi">일부 기기에서. 알림 토글이 꺼져 있으면 %s가 불안정해집니다.</string>
     <string name="turn_off">끄기</string>
     <string name="junk_reminder_frequency">정크 알림 빈도</string>
     <string name="every_day">매일</string>
@@ -320,10 +268,7 @@
     <string name="accessibility_setting_permission">접근성 서비스 사용 권한 부여</string>
     <string name="splash_content">가볍고 빠르며 스마트함</string>
 
-    <string name="result_cooler">훌륭합니다! 냉각이 성공적으로 완료되었습니다.</string>
-    <string name="boost_result">완료! 부스트됨</string>
-    <string name="clean_result">완료! 세척됨</string>
-    <string name="fast_charger_boosted_result">고속 충전 부스트됨</string>
+
     <string name="antivirus_result">안전! 모든 위험이 해결되었습니다.</string>
     <string name="deep_clean_result">완료!</string>
     <string name="notification_ager_result">완료!</string>
@@ -334,43 +279,6 @@
 
     <string name="coirm_to_exit">종료하시겠습니까?</string>
     <string name="exit">종료</string>
-
-    <string name="acbility_serve_deption" translatable="false">오른쪽 상단을 탭하여 접근성 서비스를 사용하세요.
-\n
-\n이렇게 하면 Super Cleaner가 다음 작업을 수행할 수 있습니다.
-\n
-\n- 숨겨진 정크 파일 정밀 정리
-\n- 메모리를 고갈시키는 앱 최대 절전 모드
-\n
-\n접근성 서비스를 활성화할 때 Android 시스템 경고를 허용해야 합니다. Clean Master는 여기에 명시된 용도 외에는 이러한 정보를 사용하지 않습니다.</string>
-
-    <string name="link_fb" translatable="false">https://linkyourpage.com</string>
-    <string name="link_store_more_app" translatable="false">https://play.google.com/store/apps/developer?id=your+store</string>
-
-    <string name="premium_version">프로페셔널 에디션</string>
-    <string name="subscription_pro_desc_01">프리미엄 버전 구독</string>
-    <string name="subscription_pro_desc_02">더 많은 기능을 즐겨보세요</string>
-    <string name="purchases_now">지금 구매</string>
-    <string name="purchases_desc">(유료 구독은 언제든지 취소할 수 있습니다)</string>
-    <string name="have_purchased">이미 구매하셨습니다</string>
-    <string name="have_pending">구매 완료 대기 중</string>
-    <string name="monthly">월간</string>
-    <string name="monthly_billed">매월 청구</string>
-    <string name="yearly">매년</string>
-    <string name="yearly_billed">매년 청구</string>
-    <string name="subs_now">지금 구독하세요</string>
-    <string name="subs_title">프리미엄 기능</string>
-    <string name="subs_1">광고 없는 경험</string>
-    <string name="subs_2">모든 기능 무제한 이용</string>
-    <string name="subs_3">자동 바이러스 검사</string>
-    <string name="subs_4">개인정보 위험 모니터링</string>
-
-    <string name="per_month_jian">월</string>
-    <string name="pro_desc_dialog">단 한 명의 보안 전문가를 통해 휴대폰을 더욱 안전하게 보호하세요!</string>
-
-    <string name="pro_desc_noad">* 광고 없음</string>
-    <string name="pro_desc_unlimited">* 자동 보호</string>
-    <string name="pro_desc_quality">* 바이러스 경고</string>
 
     <string name="duplicate_photos">유사 사진</string>
     <string name="duicate_phos_desc">유사 사진 감지 및 관리</string>
@@ -415,18 +323,6 @@
     <string name="injection_detected">현재 디버그 빌드입니다. 보안상의 이유로 정식 릴리스 버전을 설치해 주세요.</string>
     <string name="device_bootloader">기기의 부트로더가 언락되어 있습니다. 시스템 무결성이 손상될 수 있습니다.</string>
 
-    <string name="net_speed_template">네트워크 속도: %1$s %2$s</string>
-    <string name="unit_bps">bps</string>
-    <string name="unit_kbps">Kbps</string>
-    <string name="unit_mbps">Mbps</string>
-    <string name="unit_gbps">Gbps</string>
-
-    <string name="start_test">테스트 시작</string>
-    <string name="restart_test">테스트 다시 시작</string>
-    <string name="speed_test">속도 테스트</string>
-    <string name="speed_test_desc">인터넷 속도 테스트</string>
-
-    <string name="unlock_all_features">모든 기능 잠금 해제</string>
     <string name="file_vault">사진 보관함</string>
     <string name="file_vault_desc">사진과 동영상을 안전하게 보관하세요</string>
 

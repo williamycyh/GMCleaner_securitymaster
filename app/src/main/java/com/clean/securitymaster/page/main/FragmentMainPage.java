@@ -80,7 +80,7 @@ public class FragmentMainPage extends BaseFragment {
     public View onCreateView(LayoutInflater inflater,
                              @Nullable ViewGroup container, @Nullable Bundle savedInstanceState) {
 
-        View view = inflater.inflate(R.layout.fragment_main_page, container, false);
+        View view = inflater.inflate(R.layout.fragment_main, container, false);
         ButterKnife.bind(this, view);
         mContext = getActivity();
         initViewHolder(view);
@@ -129,12 +129,12 @@ public class FragmentMainPage extends BaseFragment {
         openScreenFunction(Config.FUNCTION.ANTIVIRUS);
     }
 
-    private void getInfoView(View view, InfoViewHolder infoViewHolder){
-        infoViewHolder.capacity_num = (TextView) view.findViewById(R.id.capacity_num);
-        infoViewHolder.percent_num = (TextView) view.findViewById(R.id.percent_num);
-        infoViewHolder.type_name = (TextView) view.findViewById(R.id.type_name);
-        infoViewHolder.unit = (TextView) view.findViewById(R.id.info_unit);
-    }
+//    private void getInfoView(View view, InfoViewHolder infoViewHolder){
+//        infoViewHolder.capacity_num = (TextView) view.findViewById(R.id.capacity_num);
+//        infoViewHolder.percent_num = (TextView) view.findViewById(R.id.percent_num);
+//        infoViewHolder.type_name = (TextView) view.findViewById(R.id.type_name);
+//        infoViewHolder.unit = (TextView) view.findViewById(R.id.info_unit);
+//    }
 
     @Override
     public void onResume() {
@@ -327,10 +327,10 @@ public class FragmentMainPage extends BaseFragment {
         openScreenFunction(Config.FUNCTION.WIFI_SAFE);
     }
 
-    @OnClick({R.id.card_notification_manager, R.id.card_notification})
-    void cardNotification() {
-        openScreenFunction(Config.FUNCTION.NOTIFICATION_MANAGER);
-    }
+//    @OnClick({R.id.card_notification_manager, R.id.card_notification})
+//    void cardNotification() {
+//        openScreenFunction(Config.FUNCTION.NOTIFICATION_MANAGER);
+//    }
 
 //    @OnClick({ R.id.card_app_manager})
 //    void softwareManage() {
@@ -346,15 +346,15 @@ public class FragmentMainPage extends BaseFragment {
         openScreenFunction(Config.FUNCTION.DEEP_CLEAN);
     }
 
-    @OnClick({R.id.card_duplicate_photo})
-    void simlarPhotoClean(){
-        openScreenFunction(Config.FUNCTION.DEEP_CLEAN_PHOTO);
-    }
-
-    @OnClick({R.id.card_duplicate_video})
-    void simlarVideoClean(){
-        openScreenFunction(Config.FUNCTION.DEEP_CLEAN_VIDEO);
-    }
+//    @OnClick({R.id.card_duplicate_photo})
+//    void simlarPhotoClean(){
+//        openScreenFunction(Config.FUNCTION.DEEP_CLEAN_PHOTO);
+//    }
+//
+//    @OnClick({R.id.card_duplicate_video})
+//    void simlarVideoClean(){
+//        openScreenFunction(Config.FUNCTION.DEEP_CLEAN_VIDEO);
+//    }
 
 //    @OnClick({R.id.card_speed_test})
 //    void speedTest(){

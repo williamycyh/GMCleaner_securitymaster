@@ -42,7 +42,7 @@ public class TimeSelectAdapter extends RecyclerView.Adapter<TimeSelectAdapter.Vi
     @NonNull
     @Override
     public TimeSelectAdapter.ViewHolder onCreateViewHolder(ViewGroup parent, int viewType) {
-        return new TimeSelectAdapter.ViewHolder(LayoutInflater.from(parent.getContext()).inflate(R.layout.item_lock_select_time, null));
+        return new TimeSelectAdapter.ViewHolder(LayoutInflater.from(parent.getContext()).inflate(R.layout.item_lock_choose_time, null));
     }
 
     @Override

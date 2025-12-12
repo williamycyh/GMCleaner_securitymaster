@@ -36,7 +36,7 @@
             android:layout_above="@+id/tv_clean"
             android:orientation="vertical"
             app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
-            tools:listitem="@layout/item_notification_clean" />
+            tools:listitem="@layout/item_noti_clean" />
 
         <TextView
             android:id="@+id/tv_clean"
@@ -53,7 +53,7 @@
 
         <include
             android:id="@+id/ll_empty"
-            layout="@layout/layout_view_empty"
+            layout="@layout/layout_page_empty"
             android:visibility="gone" />
 
     </RelativeLayout>

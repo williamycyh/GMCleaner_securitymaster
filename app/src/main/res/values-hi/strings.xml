@@ -15,8 +15,7 @@
     <string name="smart_cleanup">स्मार्ट क्लीनअप</string>
     <string name="deep_clean">डीप क्लीन</string>
     <string name="app_uninstall">ऐप मैनेजर</string>
-    <string name="game_booster">गेम बूस्टर</string>
-    <string name="game">गेम</string>
+
     <string name="main_circle_memory">मेमोरी</string>
     <string name="main_circle_storage">स्टोरेज</string>
     <string name="main_circle_cpu">Cpu</string>
@@ -26,71 +25,39 @@
     <string name="favorite_tools_title">पसंदीदा उपकरण</string>
     <string name="app_manager_title">ऐप मैनेजर</string>
     <string name="app_manager_desc">अपने ऐप्स को मैनेज करें</string>
-    <string name="cpu_cooler_title">सीपीयू कूलर</string>
-    <string name="cpu_cooler_desc">अपने फोन को ठंडा करें</string>
+
     <string name="notification_manager">अधिसूचना प्रबंधक</string>
-    <string name="harassment_fillter">उत्पीड़न भराव</string>
-    <string name="speend_protector">स्पीड प्रोटेक्टर</string>
-    <string name="payment_safe">भुगतान सुरक्षित</string>
+
     <string name="file_move">फ़ाइल मूव</string>
     <string name="app_lock_des_lock">अपनी गोपनीयता की रक्षा करें</string>
     <string name="app_lock_des">सुरक्षा करें गोपनीयता डेटा और संपत्ति</string>
-    <string name="smart_charge_des">ओवरचार्ज से बचने के लिए आपको चार्जिंग स्थिति याद दिलाएँ</string>
     <string name="message_security_des">निजी संदेश सुरक्षित रहेंगे और यहाँ संग्रहीत किए जाएँगे</string>
-    <string name="smart_cleanup_des">अपने फ़ोन को हमेशा बेहतर तरीके से चलाने के लिए अपने फ़ोन को स्वचालित रूप से साफ़ करें</string>
     <string name="deep_clean_des">अधिक स्थान खाली करने के लिए फ़ाइलों को अधिक गहराई से साफ़ करें</string>
     <string name="app_uninstall_des">बेकार ऐप्स को तेज़ी से अनइंस्टॉल करें</string>
-    <string name="game_booster_des">आपको तेज़ और बेहतर गेम अनुभव प्रदान करें</string>
     <string name="notification_manager_des">गंदे नोटिफ़िकेशन बार को फिर से ताज़ा बनाएँ</string>
-    <string name="harassment_fillter_des">उत्पीड़न से दूर</string>
-    <string name="speend_protector_des">99% उपयोगकर्ताओं से ज़्यादा तेज़</string>
-    <string name="payment_safe_des">अपनी भुगतान सुरक्षा को हर तरह से सुरक्षित रखें</string>
-    <string name="file_move_des">एक-टैप से फ़ाइलें SD कार्ड में ले जाएँ। ज़्यादा जगह खाली करें</string>
     <string name="junk_files_des">अनावश्यक डेटा, कैश फ़ाइलें, अतिरेक, विज्ञापन हटाएं</string>
-    <string name="cpu_cooler_des">बैटरी बचाने के लिए डिवाइस का तापमान कम करें</string>
-    <string name="phone_booster_des">प्रदर्शन में सुधार करें, मेमोरी खाली करें</string>
     <string name="antivirus_des">अपने फ़ोन को वास्तविक समय में स्कैन करें और सुरक्षित रखें</string>
-    <string name="power_saving_des">बैटरी बचाने के लिए अप्रयुक्त ऐप्स को रोकें</string>
-    <string name="data_manager_des">एप्लिकेशन अनइंस्टॉल करें, प्रबंधित करें</string>
+
     <string name="memory_used">मेमोरी का उपयोग किया गया</string>
     <string name="storage_used">स्टोरेज का उपयोग किया गया</string>
-    <string name="deep_clean_des_deep">ज़्यादा जगह खाली करें</string>
 
     <string name="percent">%</string>
-    <string name="clean_and_boost"><![CDATA[बूस्ट और क्लीन]]></string>
     <string name="security_and_privacy"><![CDATA[सुरक्षा और गोपनीयता]]></string>
     <string name="has_protected_your_phone">%s ने आपके फ़ोन को %s दिन(दिनों) तक सुरक्षित रखा है</string>
     <string name="settings">सेटिंग्स</string>
     <string name="feedback">फीडबैक</string>
     <string name="upgrade">अपग्रेड</string>
     <string name="share">शेयर करें</string>
-    <string name="like_facebook">फेसबुक पर हमें लाइक करें</string>
     <string name="scaning">स्कैनिंग……</string>
     <string name="apps">ऐप्स</string>
-    <string name="memory_kill_found">मेमोरी किलियर पाया गया</string>
-    <string name="boost">बूस्ट</string>
-    <string name="running_app">रनिंग ऐप्स</string>
-    <string name="empty_item_select">आपको कम से कम 1 आइटम चुनना होगा</string>
+
     <string name="sm_edge_device_optimized">बढ़िया! बिजली की समस्या हल हो गई।</string>
     <string name="clean">साफ़ करें</string>
     <string name="cooling">कूलिंग</string>
     <string name="try_it">कोशिश करें</string>
     <string name="done">संपन्न</string>
     <string name="protect_now">अभी सुरक्षा करें</string>
-    <string name="save_now">अभी सहेजें</string>
-    <string name="further_optimize_cpu">अपने CPU को और बेहतर बनाने के लिए</string>
-    <string name="cpu_heating_app">Cpu - हीटिंग ऐप्स</string>
-    <string name="cool_down">कूल डाउन करें</string>
-    <string name="scaning_cpu">CPU को स्कैन कर रहा है ...</string>
-    <string name="secretly_consuming_battery">अपनी बैटरी को गुप्त रूप से खर्च करना</string>
-    <string name="extend_battery_life">बैटरी फ़ाइल का विस्तार करें</string>
-    <string name="battery_draining_app">बैटरी - ड्रेनिंग ऐप्स</string>
-    <string name="analyzing_battery_usage">बैटरी उपयोग का विश्लेषण करना</string>
-    <string name="hibernation">"हाइबरनेशन....."</string>
-    <string name="find_and_grant">%s ढूँढें और %s प्रदान करें</string>
-    <string name="deep_boost">डीप सेव</string>
-    <string name="content_permission_1">कृपया निम्न ऑटो स्टार्ट ऐप्स को बंद करने के लिए एक्सेसिबिलिटी प्रदान करें। त्वरण को 50% तक बढ़ाया जा सकता है</string>
-    <string name="normal_boost">सामान्य बचत</string>
+
     <string name="grant_now">अभी अनुदान दें</string>
     <string name="grant_app_permission">व्यापक फ़ोन स्कैन प्रभाव के लिए ऐप उपयोग अनुमति प्रदान करें</string>
     <string name="permission_needed">अनुमति की आवश्यकता है</string>
@@ -259,14 +226,7 @@
     <string name="notification_setting">अधिसूचना सेटिंग</string>
     <string name="junk_reminder">जंक रिमाइंडर आवृत्ति</string>
     <string name="every_3days">हर 3 दिन</string>
-    <string name="phone_boost_reminder">फ़ोन बूस्ट रिमाइंडर</string>
-    <string name="remind_when_memory">मेमोरी ओवरयूज़िंग होने पर याद दिलाएँ</string>
-    <string name="cpu_cooler_reminder">CPU कूलर रिमाइंडर</string>
-    <string name="remind_me_when_cpu">CPU के ज़्यादा गर्म होने पर मुझे याद दिलाएँ</string>
-    <string name="battery_saver">बैटरी सेवर</string>
-    <string name="remind_me_when_app_draing">जब ऐप्स बैटरी खत्म कर रहे हों तो मुझे याद दिलाएँ</string>
-    <string name="app_install">ऐप इंस्टॉल</string>
-    <string name="delete_the_apk">ऐप इंस्टॉल होने के बाद APK फ़ाइल को डिलीट करें</string>
+
     <string name="delete_the_residual">ऐप अनइंस्टॉल होने के बाद बचे हुए जंक को डिलीट करें</string>
     <string name="antivirus_settings">एंटीवायरस सेटिंग्स</string>
     <string name="real_time_protection">रीयल-टाइम प्रोटेक्शन</string>
@@ -283,12 +243,8 @@
     <string name="app_virus_contain">इस एप्लिकेशन में वायरस है</string>
     <string name="ram_going_full">रैम फुल होने वाला है</string>
     <string name="use_phone_boost">स्पेस खाली करने के लिए फ़ोन बूस्ट का उपयोग करें</string>
-    <string name="phone_is_hot">फ़ोन गर्म है</string>
-    <string name="use_cpu_cleaner">ठंडा करने के लिए Cpu क्लीनर का उपयोग करें</string>
-    <string name="use_save_battery">बैटरी सेव का उपयोग करें</string>
-    <string name="battery_low">बैटरी कम है</string>
+
     <string name="note">नोट</string>
-    <string name="note_turn_off_notifi">कुछ डिवाइस में। यदि अधिसूचना टॉगल बंद है तो %s स्थिर नहीं रहेगा।</string>
     <string name="turn_off">बंद करें</string>
     <string name="junk_reminder_frequency">जंक रिमाइंडर आवृत्ति</string>
     <string name="every_day">हर दिन</string>
@@ -313,12 +269,8 @@
     <string name="listen_notification_permission">डिवाइस नोटिफिकेशन सुनने की अनुमति दें</string>
     <string name="overlay_permission">अन्य एप्लिकेशन पर प्रदर्शित करने की अनुमति दें</string>
     <string name="accessibility_setting_permission">एक्सेसिबिलिटी सेवा का उपयोग करने की अनुमति दें</string>
-    <string name="splash_content">लाइट, फास्ट और स्मार्ट</string>
-    <string name="click_back">कृपया बाहर निकलने के लिए फिर से बैक पर क्लिक करें</string>
-    <string name="result_cooler">बहुत बढ़िया! सफलतापूर्वक ठंडा हो गया।</string>
-    <string name="boost_result">हो गया! बूस्ट किया गया</string>
+
     <string name="clean_result">समाप्त! साफ किया गया</string>
-    <string name="fast_charger_boosted_result">फास्ट चार्जिंग बूस्ट किया गया</string>
     <string name="antivirus_result">सुरक्षित! सभी जोखिम हल हो गए हैं</string>
     <string name="deep_clean_result">समाप्त!</string>
     <string name="notification_ager_result">समाप्त!</string>
@@ -326,30 +278,6 @@
     <string name="conduct_scan_virus">वायरस स्कैन करें</string>
     <string name="dectect_apk_uninstall">पता चला कि 1 apk इंस्टॉल है</string>
     <string name="cnct_clnup">सफाई करें</string>
-
-
-    <string name="premium_version">प्रोफेशनल एडिशन</string>
-    <string name="subscription_pro_desc_01">प्रीमियम वर्जन सब्सक्राइब करें</string>
-    <string name="subscription_pro_desc_02">अधिक सुविधाओं का आनंद लें</string>
-    <string name="purchases_now">अभी खरीदें</string>
-    <string name="purchases_desc">(आप किसी भी समय अपनी सशुल्क सदस्यता रद्द कर सकते हैं)</string>
-    <string name="have_purchased">आपने पहले ही खरीद लिया है</string>
-    <string name="have_pending">आपकी खरीदी लंबित है</string>
-    <string name="monthly">मासिक</string>
-    <string name="monthly_billed">मासिक बिल किया गया</string>
-    <string name="yearly">वार्षिक</string>
-    <string name="yearly_billed">बिल किया गया वार्षिक</string>
-    <string name="subs_now">अभी सदस्यता लें</string>
-    <string name="subs_title">प्रीमियम सुविधाएँ</string>
-    <string name="subs_1">विज्ञापन-मुक्त अनुभव</string>
-    <string name="subs_2">सभी कार्यों तक असीमित पहुँच</string>
-    <string name="subs_3">स्वचालित वायरस स्कैनिंग</string>
-    <string name="subs_4">गोपनीयता जोखिम निगरानी</string>
-    <string name="per_month_jian">माह</string>
-    <string name="pro_desc_dialog">अपने फ़ोन की बेहतर सुरक्षा के लिए ONE Security Professional आज़माएँ!</string>
-    <string name="pro_desc_noad">* कोई विज्ञापन नहीं</string>
-    <string name="pro_desc_unlimited">* ऑटो-प्रोटेक्शन</string>
-    <string name="pro_desc_quality">* वायरस अलर्ट</string>
 
     <string name="duplicate_photos">समान फ़ोटो</string>
     <string name="duicate_phos_desc">समान फ़ोटो का पता लगाएँ और उन्हें प्रबंधित करें</string>
@@ -384,14 +312,6 @@
     <string name="device_protection">डिवाइस सुरक्षा</string>
     <string name="automatic_junk">स्वचालित जंक स्कैन</string>
 
-    <string name="start_test">परीक्षण शुरू करें</string>
-    <string name="restart_test">परीक्षण पुनः आरंभ करें</string>
-    <string name="speed_test">गति परीक्षण</string>
-    <string name="speed_test_desc">इंटरनेट गति परीक्षण</string>
-    <string name="unlock_all_features">सभी सुविधाएँ अनलॉक करें</string>
-    <string name="file_vault">फ़ोटो वॉल्ट</string>
-    <string name="file_vault_desc">अपनी फ़ोटो और फ़ोटो सुरक्षित रखें वीडियो सुरक्षित</string>
-
     <string name="safe_apps">सुरक्षित ऐप्स: %s</string>
     <string name="system_app_exclude">(सिस्टम ऐप्स बहिष्कृत)</string>
     <string name="high_risk_app">उच्च जोखिम वाले ऐप्स: %s</string>
@@ -423,11 +343,6 @@
     <string name="notifon_de_scn_thats">खतरों को स्कैन करने और हटाने के लिए टैप करें।</string>
     <string name="notifion_butn_full_scan">पूर्ण स्कैन</string>
 
-    <string name="notification_title_data_monitor_reminder">डेटा उपयोग अलर्ट:</string>
-    <string name="notification_desc_save_data">डेटा को वास्तविक समय में मॉनिटर करें, अतिरिक्त शुल्क से बचें!</string>
-    <string name="notification_button_view_now">अभी देखें</string>
-    <string name="notification_title_data_consumption_report">डेटा खपत रिपोर्ट:</string>
-    <string name="notification_desc_manage_apps">कौन सा ऐप चुपके से डेटा इस्तेमाल कर रहा है? अभी देखें और प्रबंधित करें।</string>
     <string name="notiation_buon_mae_now">अभी प्रबंधित करें</string>
 
     <string name="notion_title_mge_aoying_notions">परेशान करने वाली सूचनाओं को अलविदा कहें!</string>
@@ -446,9 +361,6 @@
     <string name="notifion_dc_dp_cln_storage">अवशेष फ़ाइलों और कैश को अच्छी तरह से साफ़ करें, अधिक जगह खाली करें, अपने फ़ोन को नया जैसा बनाएं।</string>
     <string name="notifon_bon_dp_clean_now">अभी डीप क्लीन करें</string>
 
-    <string name="notification_title_photo_lock_secure_photos">क्या आपकी निजी तस्वीरें सुरक्षित हैं?</string>
-    <string name="notification_desc_photo_lock_hide_photos">कीमती तस्वीरों को छिपाने के लिए अभी फोटो लॉक सक्षम करें, केवल आपके लिए दृश्यमान।</string>
-    <string name="notification_button_lock_now">अभी लॉक करें</string>
 
     <string name="notion_tie_ar_pos_low_space">कम जगह है? समान तस्वीरें साफ करें!</string>
     <string name="notifion_dsc_slar_phos_free_space">डुप्लिकेट, समान तस्वीरों को समझदारी से पहचानें और हटाएँ, आसानी से बहुत सारी स्टोरेज खाली करें।</string>
@@ -458,15 +370,4 @@
     <string name="notificat_sc_app_manant_unstall_clear">अप्रयुक्त ऐप्स अनइंस्टॉल करें, इंस्टॉलेशन पैकेज साफ करें, अपने फ़ोन को हल्का बनाएं।</string>
 <!--    <string name="notification_button_manage_now">अभी प्रबंधित करें</string>-->
 
-    <string name="reward_being_cache">वीडियो कैश हो रहा है, कृपया बाद में पुनः प्रयास करें।</string>
-    <string name="reward_unlock_title">प्रीमियम सुविधाएँ अनलॉक करें</string>
-    <string name="reward_rule_1">1. सभी प्रीमियम सुविधाओं को अनलॉक करने के लिए 2 पुरस्कृत वीडियो देखें!</string>
-    <string name="reward_rule_2">2. सभी प्रीमियम सुविधाओं + विज्ञापन-मुक्त को अनलॉक करने के लिए 4 पुरस्कृत वीडियो देखें!</string>
-    <string name="reward_rule_3">3. समय सीमा: 48 घंटे।</string>
-    <string name="reward_ad_count">देखे गए: %s</string>
-    <string name="watch_ads">विज्ञापन देखें</string>
-    <string name="watch_ad_unlock">इस सुविधा को मुफ्त में अनलॉक करने के लिए एक छोटा वीडियो देखें!</string>
-    <string name="congra_all_unlock">बधाई हो! सभी प्रीमियम सुविधाएँ अनलॉक हो गई हैं।</string>
-    <string name="congra_got_reward">बधाई हो! आपको इनाम मिला!</string>
-    <string name="upgrade_to_premium">प्रीमियम पर अपग्रेड करें</string>
 </resources>

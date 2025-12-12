@@ -40,7 +40,7 @@ public class SysAppFragment extends BaseFragment {
 
     @Override
     protected int getContentViewId() {
-        return R.layout.fragment_lock_app_list;
+        return R.layout.fragment_lock_apps;
     }
 
     @Override

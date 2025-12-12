@@ -91,7 +91,7 @@ public class DialogAppInfor extends DialogFragment {
     public Dialog onCreateDialog(@Nullable Bundle savedInstanceState) {
         AlertDialog.Builder dialogBuilder = new AlertDialog.Builder(getActivity());
         LayoutInflater inflater = getActivity().getLayoutInflater();
-        View mView = inflater.inflate(R.layout.dialog_app_infor, null);
+        View mView = inflater.inflate(R.layout.dialog_information, null);
         ButterKnife.bind(this, mView);
         dialogBuilder.setView(mView);
         try {

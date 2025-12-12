@@ -1,5 +1,4 @@
 <resources>
-    <string name="facebook_app_id">652651480663475</string>
 
     <!--main-->
     <string name="title_home">Главная</string>
@@ -17,9 +16,6 @@
     <string name="smart_cleanup">Умная очистка</string>
     <string name="deep_clean">Глубокая очистка</string>
     <string name="app_uninstall">Менеджер приложений</string>
-    <string name="game_booster">Ускоритель игр</string>
-    <string name="game">Игра</string>
-
 
     <string name="main_circle_memory">Память</string>
     <string name="main_circle_storage">Хранилище</string>
@@ -30,73 +26,40 @@
     <string name="favorite_tools_title">Избранные инструменты</string>
     <string name="app_manager_title">ПРИЛОЖЕНИЕ Менеджер</string>
     <string name="app_manager_desc">Управляйте приложениями</string>
-    <string name="cpu_cooler_title">Охладитель ЦП</string>
-    <string name="cpu_cooler_desc">Охлаждайте свой телефон</string>
-
 
     <string name="notification_manager">Менеджер уведомлений</string>
-    <string name="harassment_fillter">Заполнитель для преследования</string>
-    <string name="speend_protector">Защитник скорости</string>
-    <string name="payment_safe">Безопасность платежей</string>
+
     <string name="file_move">Перемещение файлов</string>
     <string name="app_lock_des_lock">Защитите свою конфиденциальность</string>
     <string name="app_lock_des">Защитите конфиденциальные данные и имущество</string>
-    <string name="smart_charge_des">Напомните о состоянии зарядки чтобы избежать перегрузки</string>
     <string name="message_security_des">Личные сообщения будут защищены и сохранены здесь</string>
-    <string name="smart_cleanup_des">автоматически очищать ваш телефон, чтобы он всегда работал наилучшим образом</string>
     <string name="deep_clean_des">более тщательно очищать файлы, чтобы освободить больше места</string>
     <string name="app_uninstall_des">быстро удалять бесполезные приложения</string>
-    <string name="game_booster_des">обеспечивать более быструю и лучшую игру</string>
     <string name="notification_manager_des">сделать грязную панель уведомлений снова свежей</string>
-    <string name="harassment_fillter_des">подальше от преследований</string>
-    <string name="speend_protector_des">быстрее, чем 99% пользователей</string>
-    <string name="payment_safe_des">Защитите безопасность своих платежей на всем пути</string>
-    <string name="file_move_des">Перемещайте файлы на SD-карту одним нажатием. Освободите больше места</string>
+
     <string name="junk_files_des">Удалите ненужные данные, файлы кэша, избыточность, рекламу</string>
-    <string name="cpu_cooler_des">Снизьте температуру устройства для экономии заряда батареи</string>
-    <string name="phone_booster_des">Повысьте производительность, освободите память</string>
+
     <string name="antivirus_des">Сканируйте и защищайте свой телефон в режиме реального времени</string>
-    <string name="power_saving_des">Остановите неиспользуемые приложения для экономии заряда батареи</string>
-    <string name="data_manager_des">Удалите, управляйте приложениями</string>
+
     <string name="memory_used">Используемая память</string>
     <string name="storage_used">Используемое хранилище</string>
-    <string name="deep_clean_des_deep">Освободите больше места</string>
     <string name="percent">%</string>
-    <string name="clean_and_boost"><![CDATA[Boost & Clean]]></string>
     <string name="security_and_privacy"><![CDATA[Security & Privacy]]></string>
     <string name="has_protected_your_phone">%s защитил ваш телефон %s дн.(дн.)</string>
     <string name="settings">Настройки</string>
     <string name="feedback">Отзыв</string>
     <string name="upgrade">Обновить</string>
     <string name="share">Поделиться</string>
-    <string name="like_facebook">Нравится нам на Facebook</string>
     <string name="scaning">Сканирование……</string>
     <string name="apps">Приложения</string>
-    <string name="memory_kill_found">Убийца памяти found</string>
-    <string name="boost">Ускорение</string>
-    <string name="running_app">Запущенные приложения</string>
-    <string name="empty_item_select">Необходимо выбрать хотя бы 1 элемент</string>
+
     <string name="sm_edge_device_optimized">Отлично! Решено проблемы с питанием.</string>
     <string name="clean">Очистка</string>
-    <string name="cooling">Охлаждение</string>
     <string name="try_it">Попробовать</string>
 
     <string name="done">Готово</string>
     <string name="protect_now">Защитить сейчас</string>
-    <string name="save_now">Сохранить сейчас</string>
-    <string name="further_optimize_cpu">Для дальнейшей оптимизации вашего ЦП</string>
-    <string name="cpu_heating_app">ЦП - приложения для нагрева</string>
-    <string name="cool_down">Охлаждение</string>
-    <string name="scaning_cpu">Сканирование ЦП ...</string>
-    <string name="secretly_consuming_battery">Намочительно потребляя батарею</string>
-    <string name="extend_battery_life">Продлить файл батареи</string>
-    <string name="battery_draining_app">Батарея - приложения для разрядки</string>
-    <string name="analyzing_battery_usage">Анализ батареи Использование</string>
-    <string name="hibernation">"Гибернация....."</string>
-    <string name="find_and_grant">Найти %s и предоставить %s</string>
-    <string name="deep_boost">Глубокое сохранение</string>
-    <string name="content_permission_1">Предоставьте доступ, чтобы закрыть разрешающие автозапуск приложений. Ускорение может быть увеличено на 50%</string>
-    <string name="normal_boost">Обычное сохранение</string>
+
     <string name="grant_now">Предоставить сейчас</string>
     <string name="grant_app_permission">Предоставить разрешение на использование приложения для эффекта комплексного сканирования телефона</string>
     <string name="permission_needed">Требуется разрешение</string>
@@ -267,14 +230,7 @@
     <string name="notification_setting">Настройки уведомлений</string>
     <string name="junk_reminder">Частота напоминаний о нежелательной почте</string>
     <string name="every_3days">Каждые 3 дня</string>
-    <string name="phone_boost_reminder">Напоминание об ускорении телефона</string>
-    <string name="remind_when_memory">Напоминать при чрезмерном использовании памяти</string>
-    <string name="cpu_cooler_reminder">Напоминание об кулере ЦП</string>
-    <string name="remind_me_when_cpu">Напоминать при перегреве ЦП</string>
-    <string name="battery_saver">Экономия заряда батареи</string>
-    <string name="remind_me_when_app_draing">Напомнить, когда приложения разряжают батарею</string>
-    <string name="app_install">Установка приложения</string>
-    <string name="delete_the_apk">Удалить файл APK после установки приложения</string>
+
     <string name="delete_the_residual">Удалить остаточный мусор после удаления приложения</string>
     <string name="antivirus_settings">Настройки антивируса</string>
     <string name="real_time_protection">Защита в реальном времени</string>
@@ -291,12 +247,6 @@
     <string name="app_virus_contain">Это приложение содержит вирус</string>
     <string name="ram_going_full">Оперативная память скоро будет заполнена</string>
     <string name="use_phone_boost">Используйте Phone Boost для освобождения места</string>
-    <string name="phone_is_hot">Телефон горячий</string>
-    <string name="use_cpu_cleaner">Используйте Cpu Cleaner для охлаждения</string>
-    <string name="use_save_battery">Использовать режим экономии заряда батареи</string>
-    <string name="battery_low">Низкий заряд батареи</string>
-    <string name="note">Примечание</string>
-    <string name="note_turn_off_notifi">В некоторых устройствах. %s НЕ будет стабильным, если переключатель уведомлений выключен.</string>
     <string name="turn_off">Отключить</string>
     <string name="junk_reminder_frequency">Частота напоминания о нежелательной почте</string>
     <string name="every_day">Каждый день</string>
@@ -321,13 +271,7 @@
     <string name="listen_notification_permission">Предоставить разрешение на прослушивание уведомлений устройства</string>
     <string name="overlay_permission">Предоставить разрешение на отображение в других приложениях</string>
     <string name="accessibility_setting_permission">Предоставить разрешение на использование службы специальных возможностей</string>
-    <string name="splash_content">Легкий, быстрый и умный</string>
-    <string name="click_back">Нажмите НАЗАД еще раз, чтобы выйти</string>
 
-    <string name="result_cooler">Отлично! Успешное охлаждение.</string>
-    <string name="boost_result">Готово! Ускорено</string>
-    <string name="clean_result">Готово! Очищено</string>
-    <string name="fast_charger_boosted_result">Быстрая зарядка усилена</string>
     <string name="antivirus_result">БЕЗОПАСНО! Все риски устранены</string>
     <string name="deep_clean_result">Готово!</string>
     <string name="notification_ager_result">Готово!</string>
@@ -339,42 +283,6 @@
     <string name="coirm_to_exit">Подтвердить выход\?</string>
     <string name="exit">Выход</string>
 
-    <string name="acbility_serve_deption" translatable="false">Tap on top right use to Accessiblility service.
-        \n
-        \nThis will allow Super Cleaner to:
-        \n
-    \n- Deep clean hidden junk
-    \n- Hibernate draining apps
-        \n
-    \nYou will have to accept Android system warinings when enabling Accessibility service. Clean master will not use these for any orther purpose than listed here.</string>
-
-    <string name="link_fb" translatable="false">https://linkyourpage.com</string>
-    <string name="link_store_more_app" translatable="false">hhttps://play.google.com/store/apps/developer?id=your+store</string>
-
-    <string name="premium_version">Профессиональное издание</string>
-    <string name="subscription_pro_desc_01">Подпишитесь на премиум -версию</string>
-    <string name="subscription_pro_desc_02">Наслаждайтесь большим количеством функций</string>
-    <string name="purchases_now">Покупки сейчас</string>
-    <string name="purchases_desc">(Вы можете отменить свою платную подписку в любое время)</string>
-    <string name="have_purchased">Вы уже купили</string>
-    <string name="have_pending">Вы купили в ожидании</string>
-    <string name="monthly">Ежемесячно</string>
-    <string name="monthly_billed">Выставляется ежемесячно</string>
-    <string name="yearly">Ежегодно</string>
-    <string name="yearly_billed">Выставляется ежегодно</string>
-    <string name="subs_now">Подписаться сейчас</string>
-    <string name="subs_title">Премиальные особенности</string>
-    <string name="subs_1">Без рекламы опыт</string>
-    <string name="subs_2">Неограниченный доступ ко всем функциям</string>
-    <string name="subs_3">Автоматическое сканирование вируса</string>
-    <string name="subs_4">Конфиденциальность мониторинг рисков</string>
-
-    <string name="per_month_jian">МО</string>
-   <string name="pro_desc_dialog">Попробуйте одного специалиста по безопасности, чтобы лучше защитить свой телефон!</string>
-
-    <string name="pro_desc_noad">* Нет рекламы</string>
-    <string name="pro_desc_unlimited">* Автопротив</string>
-    <string name="pro_desc_quality">* Вирус оповещение</string>
 
     <string name="duplicate_photos">Подобные фотографии</string>
     <string name="duicate_phos_desc">Обнаружение и управление похожими фотографиями</string>
@@ -411,14 +319,6 @@
 
     <string name="device_protection">Защита устройства</string>
     <string name="automatic_junk">Автоматическое мусорное сканирование</string>
-
-    <string name="start_test">Начать тест</string>
-    <string name="restart_test">Перезапустить тест</string>
-
-    <string name="speed_test">Тест скорости</string>
-    <string name="speed_test_desc">Тестирование скорости интернета</string>
-
-    <string name="unlock_all_features">Разблокировать все функции</string>
 
     <string name="file_vault">Фотохранилище</string>
     <string name="file_vault_desc">Сохраните свои фотографии и видео безопасны</string>

@@ -53,7 +53,7 @@ public class LockPasswordCreateActivity extends BaseLockActivity implements View
 
     @Override
     public int getLayoutId() {
-        return R.layout.activity_work_lock_create_pwd;
+        return R.layout.activity_lock_create_password;
     }
 
     @Override

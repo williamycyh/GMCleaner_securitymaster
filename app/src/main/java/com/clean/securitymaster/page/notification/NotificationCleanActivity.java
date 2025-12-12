@@ -53,7 +53,7 @@ public class NotificationCleanActivity extends BaseActivity implements ObserverI
     @Override
     protected void onCreate(@Nullable Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_work_clean_notification);
+        setContentView(R.layout.activity_page_clean_noti);
         ButterKnife.bind(this);
         ObserverUtils.getInstance().registerObserver(this);
         initView();

@@ -22,7 +22,7 @@
             android:orientation="vertical"
             android:paddingBottom="@dimen/_10sdp">
 
-            <include layout="@layout/layout_setting_my" />
+            <include layout="@layout/layout_me_settings" />
 
 
         </LinearLayout>

@@ -14,8 +14,6 @@
     <string name="smart_cleanup">Smart Cleanup</string>
     <string name="deep_clean">Tiefenreinigung</string>
     <string name="app_uninstall">App-Manager</string>
-    <string name="game_booster">Game Booster</string>
-    <string name="game">Spiel</string>
 
     <string name="main_circle_memory">Speicher</string>
     <string name="main_circle_storage">Speicher</string>
@@ -26,73 +24,36 @@
     <string name="favorite_tools_title">Lieblingstools</string>
     <string name="app_manager_title">APP-Manager</string>
     <string name="app_manager_desc">Apps verwalten</string>
-    <string name="cpu_cooler_title">CPU-Kühler</string>
-    <string name="cpu_cooler_desc">Telefon abkühlen</string>
 
     <string name="notification_manager">Benachrichtigungsmanager</string>
-    <string name="harassment_fillter">Belästigungsfilter</string>
-    <string name="speend_protector">Geschwindigkeitsschutz</string>
-    <string name="payment_safe">Zahlungsschutz</string>
     <string name="file_move">Datei verschieben</string>
     <string name="app_lock_des_lock">Schützen Sie Ihre Privatsphäre</string>
     <string name="app_lock_des">Schützen Sie Ihre privaten Daten und Ihr Eigentum</string>
-    <string name="smart_charge_des">Erinnern Sie sich an Ihren Ladezustand, um eine Überladung zu vermeiden</string>
     <string name="message_security_des">Private Nachrichten werden geschützt und hier gespeichert</string>
-    <string name="smart_cleanup_des">Bereinigen Sie Ihr Telefon automatisch, damit es immer optimal läuft</string>
     <string name="deep_clean_des">Bereinigen Sie Dateien gründlicher, um mehr Speicherplatz freizugeben</string>
     <string name="app_uninstall_des">Deinstallieren Sie nutzlose Apps schnell</string>
-    <string name="game_booster_des">Sorgt für ein schnelleres und besseres Spielerlebnis</string>
     <string name="notification_manager_des">Macht die chaotische Benachrichtigungsleiste wieder frisch</string>
-    <string name="harassment_fillter_des">Weg von Belästigung</string>
-    <string name="speend_protector_des">Schneller als 99 % der Benutzer</string>
-    <string name="payment_safe_des">Schützt Ihre Zahlungssicherheit rundum</string>
-    <string name="file_move_des">Verschieben Sie Dateien mit einem Fingertipp auf die SD-Karte. Geben Sie mehr Speicherplatz frei</string>
     <string name="junk_files_des">Löschen Sie unnötige Daten, Cache-Dateien, Redundanz, Anzeigen</string>
-    <string name="cpu_cooler_des">Reduzieren Sie die Gerätetemperatur, um Akku zu sparen</string>
-    <string name="phone_booster_des">Verbessern Sie die Leistung, geben Sie Speicher frei</string>
     <string name="antivirus_des">Scannen und schützen Sie Ihr Telefon in Echtzeit</string>
-    <string name="power_saving_des">Stoppen Sie nicht verwendete Apps, um Akku zu sparen</string>
-    <string name="data_manager_des">Deinstallieren und verwalten Sie Anwendungen</string>
     <string name="memory_used">Verwendeter Speicher</string>
     <string name="storage_used">Verwendeter Speicher</string>
 
-    <string name="deep_clean_des_deep">Mehr Speicherplatz freigeben</string>
     <string name="percent">%</string>
-    <string name="clean_and_boost"><![CDATA[Boost & Clean]]></string>
     <string name="security_and_privacy"><![CDATA[Security & Privacy]]></string>
     <string name="has_protected_your_phone">%s hat Ihr Telefon %s Tag(e) geschützt</string>
     <string name="settings">Einstellungen</string>
     <string name="feedback">Feedback</string>
     <string name="upgrade">Upgrade</string>
     <string name="share">Teilen</string>
-    <string name="like_facebook">Liken Sie uns auf Facebook</string>
     <string name="scaning">Scannen……</string>
     <string name="apps">Apps</string>
-    <string name="memory_kill_found">Speicherkiller gefunden</string>
-    <string name="boost">Boost</string>
-    <string name="running_app">Laufende Apps</string>
-    <string name="empty_item_select">Sie müssen mindestens 1 Element auswählen</string>
     <string name="sm_edge_device_optimized">Großartig! Das Stromproblem wurde gelöst.</string>
     <string name="clean">Reinigen</string>
-    <string name="cooling">Kühlen</string>
     <string name="try_it">Ausprobieren</string>
 
     <string name="done">Fertig</string>
     <string name="protect_now">Jetzt schützen</string>
-    <string name="save_now">Jetzt speichern</string>
-    <string name="further_optimize_cpu">So optimieren Sie Ihre CPU weiter</string>
-    <string name="cpu_heating_app">CPU - Heiz-Apps</string>
-    <string name="cool_down">Abkühlen</string>
-    <string name="scaning_cpu">CPU wird gescannt ...</string>
-    <string name="secretly_consuming_battery">Akku wird heimlich verbraucht</string>
-    <string name="extend_battery_life">Akku-Datei verlängern</string>
-    <string name="battery_draining_app">Akku - entladende Apps</string>
-    <string name="analyzing_battery_usage">Batterieverbrauch analysieren</string>
-    <string name="hibernation">"Ruhezustand... "</string>
     <string name="find_and_grant">%s suchen und %s gewähren</string>
-    <string name="deep_boost">Tiefes Speichern</string>
-    <string name="content_permission_1">Bitte gewähren Sie Zugriff, um zulässige Autostart-Apps zu schließen. Beschleunigung könnte um 50 % erhöht werden</string>
-    <string name="normal_boost">Normales Speichern</string>
     <string name="grant_now">Jetzt gewähren</string>
     <string name="grant_app_permission">Berechtigung zur App-Nutzung für umfassenden Telefonscan-Effekt gewähren</string>
     <string name="permission_needed">Berechtigung erforderlich</string>
@@ -266,14 +227,7 @@
     <string name="notification_setting">Benachrichtigungseinstellungen</string>
     <string name="junk_reminder">Frequenz der Junk-Erinnerung</string>
     <string name="every_3days">Alle 3 Tage</string>
-    <string name="phone_boost_reminder">Erinnerung an Telefon-Boost</string>
-    <string name="remind_when_memory">Erinnerung bei Speicherüberbeanspruchung</string>
-    <string name="cpu_cooler_reminder">Erinnerung an CPU-Kühler</string>
-    <string name="remind_me_when_cpu">Erinnere mich, wenn die CPU überhitzt</string>
-    <string name="battery_saver">Akkusparmodus</string>
-    <string name="remind_me_when_app_draing">Erinnere mich, wenn Apps den Akku entladen</string>
-    <string name="app_install">App installieren</string>
-    <string name="delete_the_apk">APK-Datei nach App-Installation löschen</string>
+
     <string name="delete_the_residual">Resten Datenmüll nach App-Deinstallation löschen</string>
     <string name="antivirus_settings">Antivirus-Einstellungen</string>
     <string name="real_time_protection">Echtzeitschutz</string>
@@ -291,10 +245,7 @@
     <string name="app_virus_contain">Diese Anwendung enthält Viren</string>
     <string name="ram_going_full">Der RAM wird voll</string>
     <string name="use_phone_boost">Verwenden Sie Phone Boost, um Speicherplatz freizugeben</string>
-    <string name="phone_is_hot">Telefon ist heiß</string>
-    <string name="use_cpu_cleaner">Verwenden Sie CPU-Cleaner, um abzukühlen</string>
-    <string name="use_save_battery">Verwenden Sie Batteriesparmodus</string>
-    <string name="battery_low">Batterie schwach</string>
+
     <string name="note">Hinweis</string>
     <string name="note_turn_off_notifi">Bei manchen Geräten. %s wird NICHT stabil sein, wenn die Benachrichtigungsfunktion ausgeschaltet ist.</string>
     <string name="turn_off">Ausschalten</string>
@@ -324,10 +275,7 @@
     <string name="splash_content">Leicht, schnell und intelligent</string>
     <string name="click_back">Bitte klicken Sie erneut auf ZURÜCK, um beenden</string>
 
-    <string name="result_cooler">Ausgezeichnet! Erfolgreich abgekühlt.</string>
-    <string name="boost_result">Fertig! Gesteigert</string>
     <string name="clean_result">Fertig! Gereinigt</string>
-    <string name="fast_charger_boosted_result">Schnellladung gesteiger</string>
     <string name="antivirus_result">SICHER! Alle Risiken sind behoben</string>
     <string name="deep_clean_result">Fertig!</string>
     <string name="notification_ager_result">Fertig!</string>
@@ -335,32 +283,6 @@
     <string name="conduct_scan_virus">Virenscan durchführen</string>
     <string name="dectect_apk_uninstall">1 installierte APK erkannt</string>
     <string name="cnct_clnup">Bereinigung durchführen</string>
-
-
-    <string name="premium_version">Professional Edition</string>
-    <string name="subscription_pro_desc_01">Premium-Version abonnieren</string>
-    <string name="subscription_pro_desc_02">Mehr Funktionen</string>
-    <string name="purchases_now">Jetzt kaufen</string>
-    <string name="purchases_desc">(Sie können Ihr kostenpflichtiges Abonnement jederzeit kündigen)</string>
-    <string name="have_purchased">Bereits gekauft</string>
-    <string name="have_pending">Ausstehender Kauf</string>
-    <string name="monthly">Monatlich</string>
-    <string name="monthly_billed">Monatliche Abrechnung</string>
-    <string name="yearly">Jährlich</string>
-    <string name="yearly_billed">Jährliche Abrechnung</string>
-    <string name="subs_now">Jetzt abonnieren</string>
-    <string name="subs_title">Premium-Funktionen</string>
-    <string name="subs_1">Werbefreies Erlebnis</string>
-    <string name="subs_2">Unbegrenzter Zugriff auf alle Funktionen</string>
-    <string name="subs_3">Automatischer Virenscan</string>
-    <string name="subs_4">Überwachung von Datenschutzrisiken</string>
-
-    <string name="per_month_jian">Monat</string>
-    <string name="pro_desc_dialog">Testen Sie ONE Security Professional für besseren Schutz Ihres Smartphones!</string>
-
-    <string name="pro_desc_noad">* KEINE Werbung</string>
-    <string name="pro_desc_unlimited">* Automatischer Schutz</string>
-    <string name="pro_desc_quality">* Virenwarnung</string>
 
     <string name="duplicate_photos">Ähnliche Fotos</string>
     <string name="duicate_phos_desc">Ähnliche Fotos erkennen und verwalten</string>
@@ -398,14 +320,6 @@
     <string name="device_protection">Geräteschutz</string>
     <string name="automatic_junk">Automatischer Junk-Scan</string>
 
-    <string name="start_test">Test starten</string>
-    <string name="restart_test">Test neu starten</string>
-
-    <string name="speed_test">Geschwindigkeitstest</string>
-    <string name="speed_test_desc">Internet-Geschwindigkeitstest</string>
-
-    <string name="unlock_all_features">Alle Funktionen freischalten</string>
-
     <string name="file_vault">Fototresor</string>
     <string name="file_vault_desc">Bewahren Sie Ihre Fotos &amp; Videos sicher</string>
 
@@ -420,15 +334,4 @@
     <string name="dectect_apk_install_1">%s installiert erkannt</string>
     <string name="dectect_apk_uninstall_1">1 APK deinstalliert</string>
 
-    <string name="reward_being_cache">Das Video wird zwischengespeichert. Bitte versuchen Sie es später erneut.</string>
-    <string name="reward_unlock_title">Premium-Funktionen freischalten</string>
-    <string name="reward_rule_1">1. Sehen Sie 2 belohnte Videos an, um alle Premium-Funktionen freizuschalten!</string>
-    <string name="reward_rule_2">2. Sehen Sie 4 belohnte Videos an, um alle Premium-Funktionen + WERBEFREI freizuschalten!</string>
-    <string name="reward_rule_3">3. Gültigkeit: 48 Stunden.</string>
-    <string name="reward_ad_count">Angesehen: %s</string>
-    <string name="watch_ads">Werbung ansehen</string>
-    <string name="watch_ad_unlock">Sehen Sie sich ein kurzes Video an, um diese Funktion kostenlos freizuschalten!</string>
-    <string name="congra_all_unlock">Herzlichen Glückwunsch! Alle Premium-Funktionen wurden freigeschaltet.</string>
-    <string name="congra_got_reward">Herzlichen Glückwunsch! Sie haben die Belohnung erhalten!</string>
-    <string name="upgrade_to_premium">Auf Premium upgraden</string>
 </resources>

@@ -17,7 +17,7 @@
         android:textSize="@dimen/_12sdp" />
 
 
-    <include layout="@layout/layout_setting_my" />
+    <include layout="@layout/layout_me_settings" />
 
     <LinearLayout
         android:layout_width="match_parent"

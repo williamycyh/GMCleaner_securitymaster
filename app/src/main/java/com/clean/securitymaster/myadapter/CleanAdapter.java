@@ -49,7 +49,7 @@ public class CleanAdapter extends AnimatedExpandableListView.AnimatedExpandableL
         ChildItem item = getChild(groupPosition, childPosition);
         if (convertView == null) {
             holder = new ChildHolder();
-            convertView = inflater.inflate(R.layout.item_junk, parent, false);
+            convertView = inflater.inflate(R.layout.item_junk_layout, parent, false);
             holder.tvName = convertView.findViewById(R.id.tvName);
             holder.tvName.setSelected(true);
             holder.tvSize = convertView.findViewById(R.id.tvSize);
@@ -136,7 +136,7 @@ public class CleanAdapter extends AnimatedExpandableListView.AnimatedExpandableL
         GroupItem item = getGroup(groupPosition);
         if (convertView == null) {
             holder = new GroupHolder();
-            convertView = inflater.inflate(R.layout.item_junk_header, parent, false);
+            convertView = inflater.inflate(R.layout.item_junkpage_header, parent, false);
             holder.tvHeaderSize = convertView.findViewById(R.id.tvHeaderSize);
             holder.tvName = convertView.findViewById(R.id.item_header_name);
             holder.ckHeader = convertView.findViewById(R.id.ckHeader);

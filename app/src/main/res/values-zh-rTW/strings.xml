@@ -13,8 +13,6 @@
     <string name="smart_cleanup">智慧清理</string>
     <string name="deep_clean">深度清潔</string>
     <string name="app_uninstall">應用程式管理器</string>
-    <string name="game_booster">遊戲助推器</string>
-    <string name="game">遊戲</string>
 
 
     <string name="main_circle_memory">記憶體</string>
@@ -26,70 +24,40 @@
     <string name="favorite_tools_title">最喜歡的工具</string>
     <string name="app_manager_title">應用程式管理器</string>
     <string name="app_manager_desc">管理您的應用程式</string>
-    <string name="cpu_cooler_title">CPU 散熱器</string>
-    <string name="cpu_cooler_desc">降溫手機</string>
 
 
     <string name="notification_manager">通知管理器</string>
-    <string name="harassment_fillter">騷擾填充</string>
-    <string name="speend_protector">支出保護器</string>
-    <string name="payment_safe">付款安全</string>
+
     <string name="file_move">檔案移動</string>
     <string name="app_lock_des_lock">保護您的隱私</string>
     <string name="app_lock_des">保護隱私資料和財產</string>
-    <string name="smart_charge_des">提醒您充電狀態，避免過度充電</string>
     <string name="message_security_des">私人訊息將受到保護並儲存在此</string>
-    <string name="smart_cleanup_des">自動清潔您的手機，讓您的手機始終保持最佳運作狀態</string>
     <string name="deep_clean_des">更深入地清理檔案以釋放更多空間</string>
     <string name="app_uninstall_des">快速卸載無用的應用程式</string>
-    <string name="game_booster_des">提供您更快、更好的遊戲體驗</string>
     <string name="notification_manager_des">讓雜亂的通知欄重新煥然一新</string>
-    <string name="harassment_fillter_des">遠離騷擾</string>
-    <string name="speend_protector_des">比 99% 的使用者更快</string>
-    <string name="file_move_des">一鍵將檔案移到 SD 卡。釋放更多空間</string>
+
     <string name="junk_files_des">刪除不必要的資料、快取檔案、冗餘、廣告</string>
-    <string name="cpu_cooler_des">降低設備溫度以節省電池</string>
-    <string name="phone_booster_des">提高效能，釋放記憶體</string>
     <string name="antivirus_des">即時掃描並保護您的手機</string>
-    <string name="data_manager_des">卸載、管理應用程式</string>
+
     <string name="memory_used">已使用的記憶體</string>
     <string name="storage_used">已使用的儲存空間</string>
-    <string name="deep_clean_des_deep">釋放更多空間</string>
-    <string name="clean_and_boost"><![CDATA[Boost & Clean]]></string>
+
     <string name="security_and_privacy"><![CDATA[安全性與隱私權]]></string>
     <string name="has_protected_your_phone">%s 已保護您的手機 %s 天</string>
     <string name="settings">設定</string>
     <string name="feedback">回饋</string>
     <string name="upgrade">升級</string>
     <string name="share">分享</string>
-    <string name="like_facebook">在 Facebook 上按讚</string>
     <string name="scaning">掃描…</string>
     <string name="apps">應用</string>
-    <string name="memory_kill_found">發現記憶體殺手</string>
-    <string name="boost">提升</string>
-    <string name="running_app">正在運行的應用程式</string>
-    <string name="empty_item_select">您必須至少選擇 1 個項目</string>
+
     <string name="sm_edge_device_optimized">太棒了！解決了電源問題。</string>
      <string name="clean">乾淨</string>
-     <string name="cooling">冷卻</string>
      <string name="try_it">嘗試</string>
 
     <string name="done">完成</string>
     <string name="protect_now">立即保護</string>
-    <string name="save_now">立即儲存</string>
-    <string name="further_optimize_cpu">進一步最佳化您的CPU</string>
-    <string name="cpu_heating_app">CPU - 加熱應用</string>
-    <string name="cool_down">冷靜下來</string>
-    <string name="scaning_cpu">掃描CPU ...</string>
-    <string name="secretly_consuming_battery">秘密消耗你的電池</string>
-    <string name="extend_battery_life">擴充電池檔</string>
-    <string name="battery_draining_app">電池 - 耗盡應用程式</string>
-    <string name="analyzing_battery_usage">分析電池使用</string>
-    <string name="hibernation">"休眠......"</string>
-    <string name="find_and_grant">找出 %s 並授予 %s</string>
-    <string name="deep_boost">深度保存</string>
-    <string name="content_permission_1">請授予可關閉以下自動啟動應用程式的權限。加速度可提高 50%</string>
-    <string name="normal_boost">正常儲存</string>
+
     <string name="grant_now">立即授予</string>
     <string name="grant_app_permission">授予應用程式使用權限以實現全面的手機掃描效果</string>
     <string name="permission_needed">需要權限</string>
@@ -246,21 +214,13 @@
     <string name="notification_setting">通知設定</string>
     <string name="junk_reminder">垃圾郵件提醒頻率</string>
     <string name="every_3days">每 3 天</string>
-    <string name="phone_boost_reminder">電話增強提醒</string>
-    <string name="remind_when_memory">記憶體超用提醒</string>
-    <string name="cpu_cooler_reminder">CPU冷卻提醒</string>
-    <string name="remind_me_when_cpu">CPU過熱時提醒我</string>
-    <string name="battery_saver">電池保護程式</string>
-    <string name="remind_me_when_app_draing">當應用程式耗盡電池時提醒我</string>
-    <string name="app_install">應用程式安裝</string>
-    <string name="delete_the_apk">安裝應用程式後刪除APK檔案</string>
+
     <string name="delete_the_residual">刪除應用卸載後殘留的垃圾</string>
     <string name="antivirus_settings">防毒設定</string>
     <string name="real_time_protection">即時保護</string>
     <string name="ignore_list">忽略清單</string>
     <string name="do_not_distub">請勿打擾</string>
     <string name="general_settings">常規設定</string>
-    <string name="create_home_shortcut">建立主畫面捷徑</string>
     <string name="remove_app_unstall">已刪除，發現多餘，刪除檔案以釋放更多空間。</string>
     <string name="deleting">正在刪除，請稍候...</string>
     <string name="scan_virus">掃描病毒.....</string>
@@ -271,12 +231,8 @@
     <string name="app_virus_contain">此應用程式包含病毒</string>
     <string name="ram_going_full">記憶體即將滿</string>
     <string name="use_phone_boost">使用 Phone Boost 釋放空間</string>
-    <string name="phone_is_hot">手機很熱</string>
-    <string name="use_cpu_cleaner">使用CPU清潔劑冷卻</string>
-    <string name="use_save_battery">使用省電模式</string>
-    <string name="battery_low">電池電量低</string>
+
     <string name="note">註解</string>
-    <string name="note_turn_off_notifi">在某些裝置。如果關閉通知開關，%s 將不穩定。</string>
     <string name="turn_off">關閉</string>
     <string name="every_day">每天</string>
     <string name="every_7days">每 7 天</string>
@@ -299,13 +255,7 @@
     <string name="listen_notification_permission">授予收聽設備通知的權限</string>
     <string name="overlay_permission">授予在其他應用程式上顯示的權限</string>
     <string name="accessibility_setting_permission">授予使用無障礙服務的權限</string>
-    <string name="splash_content">輕巧、快速、聰明</string>
-    <string name="click_back">請再點選「返回」退出</string>
 
-    <string name="result_cooler">非常好！成功冷卻。</string>
-    <string name="boost_result">完成！提升</string>
-    <string name="clean_result">完成！已清理</string>
-    <string name="fast_charger_boosted_result">增強快速充電</string>
     <string name="antivirus_result">安全！所有風險已解決</string>
     <string name="deep_clean_result">完成！</string>
     <string name="notification_ager_result">完成！</string>
@@ -314,31 +264,6 @@
     <string name="dectect_apk_uninstall">偵測到已安裝 1 個 apk</string>
     <string name="cnct_clnup">進行清理</string>
 
-
-    <string name="premium_version">專業版</string>
-    <string name="subscription_pro_desc_01">訂閱進階版</string>
-    <string name="subscription_pro_desc_02">享受更多功能</string>
-    <string name="purchases_now">立即購買</string>
-    <string name="purchases_desc">（您可以隨時取消付費訂閱）</string>
-    <string name="have_purchased">您已經購買</string>
-    <string name="have_pending">您購買的商品待處理</string>
-    <string name="monthly">每月</string>
-    <string name="monthly_billed">按月計費</string>
-    <string name="yearly">每年</string>
-    <string name="yearly_billed">按年計費</string>
-    <string name="subs_now">立即訂閱</string>
-    <string name="subs_title">進階功能</string>
-    <string name="subs_1">無廣告體驗</string>
-    <string name="subs_2">無限制存取所有功能</string>
-    <string name="subs_3">自動病毒掃描</string>
-    <string name="subs_4">隱私權風險監控</string>
-
-    <string name="per_month_jian">月</string>
-    <string name="pro_desc_dialog">嘗試 ONE Security Professional 來更好地保護您的手機！ </string>
-
-    <string name="pro_desc_noad">* 無廣告</string>
-    <string name="pro_desc_unlimited">* 自動保護</string>
-    <string name="pro_desc_quality">* 病毒警報</string>
 
     <string name="duplicate_photos">相似照片</string>
     <string name="duicate_phos_desc">偵測並管理相似的照片</string>
@@ -376,14 +301,6 @@
     <string name="device_protection">裝置保護</string>
     <string name="automatic_junk">自動垃圾掃描</string>
 
-    <string name="start_test">開始測試</string>
-    <string name="restart_test">重新啟動測試</string>
-
-    <string name="speed_test">速度測試</string>
-    <string name="speed_test_desc">網際網路速度測試</string>
-
-    <string name="unlock_all_features">解鎖所有功能</string>
-
     <string name="file_vault">照片庫</string>
     <string name="file_vault_desc">保留您的照片 &amp;影片安全性</string>
 
@@ -417,13 +334,6 @@
     <string name="notifon_de_scn_thats">輕觸掃描，清除安全威脅。</string>
     <string name="notifion_butn_full_scan">全面掃描</string>
 
-    <string name="notification_title_data_monitor_reminder">流量使用提醒：</string>
-    <string name="notification_desc_save_data">即時監控流量，避免超額費用！</string>
-    <string name="notification_button_view_now">立即查看</string>
-    <string name="notification_title_data_consumption_report">流量消耗報告：</string>
-    <string name="notification_desc_manage_apps">哪個應用程式在偷跑流量？立即查看並管理。</string>
-    <string name="notiation_buon_mae_now">立即管理</string>
-
     <string name="notion_title_mge_aoying_notions">告別騷擾通知！</string>
     <string name="notion_dc_clan_nocation_bar">您的通知欄是否太亂？一鍵管理，讓手機更清靜。</string>
 <!--    <string name="notification_button_manage_now">立即管理</string>-->
@@ -440,9 +350,6 @@
     <string name="notifion_dc_dp_cln_storage">徹底清除殘留檔案與快取，釋放更多空間，讓手機煥然一新。</string>
     <string name="notifon_bon_dp_clean_now">立即深度清理</string>
 
-    <string name="notification_title_photo_lock_secure_photos">您的私密照片安全嗎？</string>
-    <string name="notification_desc_photo_lock_hide_photos">立即啟用照片鎖，將珍貴照片隱藏起來，只為您可見。</string>
-    <string name="notification_button_lock_now">立即鎖定</string>
 
     <string name="notion_tie_ar_pos_low_space">手機空間不足？清理相似照片！</string>
     <string name="notifion_dsc_slar_phos_free_space">智能識別並刪除重複、相似照片，輕鬆釋放大量儲存空間。</string>
@@ -452,15 +359,4 @@
     <string name="notificat_sc_app_manant_unstall_clear">卸載不常用App、清理安裝包，讓手機輕裝上陣。</string>
 <!--    <string name="notification_button_manage_now">立即管理</string>-->
 
-    <string name="reward_being_cache">視頻正在快取中，請稍後再試。</string>
-    <string name="reward_unlock_title">解鎖進階功能</string>
-    <string name="reward_rule_1">1. 觀看 2 個獎勵視頻，即可解鎖所有進階功能！</string>
-    <string name="reward_rule_2">2. 觀看 4 個獎勵視頻，即可解鎖所有進階功能 + 無廣告！</string>
-    <string name="reward_rule_3">3. 有效期：48小時。</string>
-    <string name="reward_ad_count">已觀看：%s</string>
-    <string name="watch_ads">觀看廣告</string>
-    <string name="watch_ad_unlock">觀看一段短視頻，即可免費解鎖此功能！</string>
-    <string name="congra_all_unlock">恭喜！所有進階功能已解鎖。</string>
-    <string name="congra_got_reward">恭喜！您已獲得獎勵！</string>
-    <string name="upgrade_to_premium">升級至進階版</string>
 </resources>

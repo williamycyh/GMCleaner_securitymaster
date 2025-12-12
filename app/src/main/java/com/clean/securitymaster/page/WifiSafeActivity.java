@@ -101,7 +101,7 @@ public class WifiSafeActivity extends BaseActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_wifi_safe_check);
+        setContentView(R.layout.activity_wifisafe);
         ButterKnife.bind(this);
         initView();
         initData();

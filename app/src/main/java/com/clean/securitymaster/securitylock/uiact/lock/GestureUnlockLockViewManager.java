@@ -96,7 +96,7 @@ public class GestureUnlockLockViewManager  implements View.OnClickListener {
     }
 
     public int getLayoutId() {
-        return R.layout.activity_lock_gesture_unlock;
+        return R.layout.activity_lockgst_unlock;
     }
 
 

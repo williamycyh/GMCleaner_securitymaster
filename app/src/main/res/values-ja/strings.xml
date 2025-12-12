@@ -16,8 +16,6 @@
     <string name="smart_cleanup">スマートクリーンアップ</string>
     <string name="deep_clean">ディープクリーン</string>
     <string name="app_uninstall">アプリマネージャー</string>
-    <string name="game_booster">ゲームブースター</string>
-    <string name="game">ゲーム</string>
 
 
     <string name="main_circle_memory">メモリ</string>
@@ -29,72 +27,37 @@
     <string name="favorite_tools_title">お気に入りのツール</string>
     <string name="app_manager_title">アプリマネージャー</string>
     <string name="app_manager_desc">アプリを管理する</string>
-    <string name="cpu_cooler_title">CPUクーラー</string>
-    <string name="cpu_cooler_desc">携帯電話を冷やしてください</string>
 
 
     <string name="notification_manager">通知マネージャー</string>
-    <string name="harassment_fillter">ハラスメントフィッター</string>
-    <string name="speend_protector">支出プロテクター</string>
-    <string name="payment_safe">支払い金庫</string>
     <string name="file_move">ファイルの移動</string>
     <string name="app_lock_des_lock">プライバシーを保護する</string>
     <string name="app_lock_des">プライバシー データと財産を保護する</string>
-    <string name="smart_charge_des">過充電を避けるために充電状態を通知します</string>
     <string name="message_security_des">プライベートメッセージはここに保護され、保存されます</string>
-    <string name="smart_cleanup_des">携帯電話を自動的にクリーニングして、携帯電話を常に最高の状態に保ちます</string>
     <string name="deep_clean_des">ファイルをより深くクリーンアップして、より多くのスペースを解放します</string>
     <string name="app_uninstall_des">不要なアプリを素早くアンインストールする</string>
-    <string name="game_booster_des">より速く、より良いゲーム体験を提供します</string>
     <string name="notification_manager_des">乱雑な通知バーを再び新鮮にします</string>
-    <string name="harassment_fillter_des">ハラスメントから離れる</string>
-    <string name="speend_protector_des">ユーザーの 99% より速い</string>
-    <string name="payment_safe_des">支払いのセキュリティを全面的に保護</string>
-    <string name="file_move_des">ワンタップでファイルを SD カードに移動します。より多くのスペースを解放する</string>
     <string name="junk_files_des">不要なデータ、キャッシュ ファイル、冗長性、広告を削除します</string>
-    <string name="cpu_cooler_des">デバイスの温度を下げてバッテリーを節約します</string>
-    <string name="phone_booster_des">パフォーマンスを向上させ、メモリを解放します</string>
     <string name="antivirus_des">電話をリアルタイムでスキャンして保護します</string>
-    <string name="power_saving_des">使用していないアプリを停止してバッテリーを節約します</string>
-    <string name="data_manager_des">アプリケーションをアンインストールして管理します</string>
     <string name="memory_used">使用メモリ</string>
     <string name="storage_used">使用ストレージ</string>
-    <string name="deep_clean_des_deep">さらにスペースを解放します</string>
     <string name="percent">%</string>
-    <string name="clean_and_boost"><![CDATA[Boost & Clean]]></string>
     <string name="security_and_privacy"><![CDATA[セキュリティとプライバシー]]></string>
     <string name="has_protected_your_phone">%s はあなたの電話を %s 日間保護しました</string>
     <string name="settings">設定</string>
     <string name="feedback">フィードバック</string>
-    <string name="upgrade">アップグレード</string>
     <string name="share">共有</string>
-    <string name="like_facebook">Facebook で「いいね！」する</string>
     <string name="scaning">スキャン中……</string>
     <string name="apps">アプリ</string>
-    <string name="memory_kill_found">​​メモリキラーが見つかりました</string>
-    <string name="boost">ブースト</string>
-    <string name="running_app">実行中のアプリ</string>
-    <string name="empty_item_select">少なくとも 1 つの項目を選択する必要があります</string>
     <string name="sm_edge_device_optimized">素晴らしい!電源の問題を解決しました。</string>
     <string name="clean">クリーン</string>
-    <string name="cooling">冷却</string>
     <string name="try_it">試す</string>
 
     <string name="done">完了</string>
     <string name="protect_now">今すぐ保護</string>
-    <string name="save_now">今すぐ保存</string>
-    <string name="further_optimize_cpu">CPU をさらに最適化するには</string>
-    <string name="cpu_heating_app">CPU - 加熱アプリ</string>
-    <string name="cool_down">冷却</string>
-    <string name="scaning_cpu">CPU をスキャンしています...</string>
-    <string name="extend_battery_life">バッテリー ファイルの拡張</string>
-    <string name="battery_draining_app">バッテリー - 消耗中アプリ</string>
-    <string name="analyzing_battery_usage">バッテリー使用量を分析中</string>
-    <string name="hibernation">「休止状態.....」</string>
+
     <string name="find_and_grant">%s を検索して %s を許可</string>
-    <string name="deep_boost">ディープセーブ</string>
-    <string name="content_permission_1">次の自動起動アプリを閉じるには、アクセシビリティを許可してください。加速が 50% 向上する可能性があります</string>
-    <string name="normal_boost">通常セーブ</string>
+
     <string name="grant_now">今すぐ許可</string>
     <string name="grant_app_permission">包括的な電話スキャン効果のためにアプリ使用許可を許可</string>
     <string name="permission_needed">許可が必要</string>
@@ -160,7 +123,6 @@
 
     <string name="intruder_selfie">侵入者セルフィー</string>
     <string name="vibrate">バイブレーション</string>
-    <string name="app_runing_background">​​アプリはバックグラウンドで実行されています</string>
     <string name="app_background_task">このアプリはバックグラウンド タスクです</string>
     <string name="create_password">パスワードを作成</string>
     <string name="create_pattern_lock">パターン ロックを作成</string>
@@ -263,21 +225,13 @@
     <string name="notification_setting">通知設定</string>
     <string name="junk_reminder">迷惑メール通知の頻度</string>
     <string name="every_3days">3 日ごと</string>
-    <string name="phone_boost_reminder">電話ブースト通知</string>
-    <string name="remind_when_memory">メモリの過剰使用時に通知</string>
-    <string name="cpu_cooler_reminder">CPU クーラー通知</string>
-    <string name="remind_me_when_cpu">CPU が過熱したときに通知</string>
-    <string name="battery_saver">バッテリーセーバー</string>
-    <string name="remind_me_when_app_draing">アプリがバッテリーを消費しているときに通知</string>
-    <string name="app_install">アプリのインストール</string>
-    <string name="delete_the_apk">アプリのインストール後に APK ファイルを削除する</string>
+
     <string name="delete_the_residual">アプリのアンインストール後に残りのジャンクを削除する</string>
     <string name="antivirus_settings">ウイルス対策設定</string>
     <string name="real_time_protection">リアルタイム保護</string>
     <string name="ignore_list">無視リスト</string>
     <string name="do_not_distub">通知しない</string>
     <string name="general_settings">一般設定</string>
-    <string name="create_home_shortcut">ホーム画面のショートカットを作成する</string>
     <string name="remove_app_unstall">削除された、不要なファイルが見つかった、空き容量を増やすためにファイルを削除しました。</string>
     <string name="deleting">削除しています。お待ちください....</string>
     <string name="scan_virus">ウイルスをスキャン.....</string>
@@ -287,10 +241,7 @@
     <string name="app_virus_contain">このアプリケーションにはウイルスが含まれています</string>
     <string name="ram_going_full">RAM がいっぱいになります</string>
     <string name="use_phone_boost">Phone Boost を使用してスペースを解放します</string>
-    <string name="phone_is_hot">電話が熱くなっています</string>
-    <string name="use_cpu_cleaner">CPU クリーナーを使用して冷却します</string>
-    <string name="use_save_battery">バッテリー節約機能を使用します</string>
-    <string name="battery_low">バッテリー残量が少なくなっています</string>
+
     <string name="note">注意</string>
     <string name="note_turn_off_notifi">一部のデバイスでは。通知トグルがオフになっている場合、%s は安定しません。</string>
     <string name="turn_off">オフにする</string>
@@ -317,13 +268,7 @@
     <string name="listen_notification_permission">デバイス通知を聞く許可を許可</string>
     <string name="overlay_permission">他のアプリケーションに表示する許可を許可</string>
     <string name="accessibility_setting_permission">アクセシビリティ サービスを使用する許可を許可</string>
-    <string name="splash_content">軽量、高速、スマート</string>
-    <string name="click_back">終了するにはもう一度「戻る」をクリックしてください</string>
-
-    <string name="result_cooler">素晴らしい! 冷却に成功しました。</string>
-    <string name="boost_result">完了! ブーストしました</string>
     <string name="clean_result">完了! クリーニングしました</string>
-    <string name="fast_charger_boosted_result">急速充電がブーストされました</string>
     <string name="antivirus_result">安全です! すべてのリスクが解決されました</string>
     <string name="deep_clean_result">完了しました!</string>
     <string name="notification_ager_result">完了しました!</string>
@@ -331,31 +276,6 @@
     <string name="conduct_scan_virus">ウイルス スキャンを実行します</string>
     <string name="dectect_apk_uninstall">1 つの APK がインストールされていることを検出しました</string>
     <string name="cnct_clnup">クリーンアップを実行します</string>
-
-    <string name="premium_version">プロフェッショナル版</string>
-    <string name="subscription_pro_desc_01">プレミアム版を購読する</string>
-    <string name="subscription_pro_desc_02">さらに多くの機能をお楽しみください</string>
-    <string name="purchases_now">今すぐ購入</string>
-    <string name="purchases_desc">(有料サブスクリプションはいつでもキャンセルできます)</string>
-    <string name="have_purchased">購入済み</string>
-    <string name="have_pending">購入保留中</string>
-    <string name="monthly">月額</string>
-    <string name="monthly_billed">月額請求</string>
-    <string name="yearly">年額</string>
-    <string name="yearly_billed">年額請求</string>
-    <string name="subs_now">今すぐ購読する</string>
-    <string name="subs_title">プレミアム機能</string>
-    <string name="subs_1">広告なし</string>
-    <string name="subs_2">全機能への無制限アクセス</string>
-    <string name="subs_3">自動ウイルススキャン</string>
-    <string name="subs_4">プライバシーリスクモニタリング</string>
-
-    <string name="per_month_jian">月</string>
-    <string name="pro_desc_dialog">ONE Security Professional で、お使いのスマートフォンをより安全に保護しましょう！</string>
-
-    <string name="pro_desc_noad">* 広告なし</string>
-    <string name="pro_desc_unlimited">* 自動保護</string>
-    <string name="pro_desc_quality">* ウイルスアラート</string>
 
     <string name="duplicate_photos">類似写真</string>
     <string name="duicate_phos_desc">類似写真の検出と管理</string>
@@ -400,18 +320,6 @@
     <string name="injection_detected">サードパーティの動的注入ツールが検出されました。ツールを停止してから再試行してください。</string>
     <string name="device_bootloader">デバイスのブートローダーがアンロックされています。システムの完全性が損なわれる可能性があります。</string>
 
-    <string name="net_speed_template">ネット速度：%1$s %2$s</string>
-    <string name="unit_bps">bps</string>
-    <string name="unit_kbps">Kbps</string>
-    <string name="unit_mbps">Mbps</string>
-    <string name="unit_gbps">Gbps</string>
-
-    <string name="start_test">テストを開始</string>
-    <string name="restart_test">テストを再開</string>
-
-    <string name="speed_test">スピードテスト</string>
-    <string name="speed_test_desc">インターネット速度テスト</string>
-    <string name="unlock_all_features">すべての機能のロックを解除</string>
 
     <string name="file_vault">フォトボールト</string>
     <string name="file_vault_desc">写真と動画を安全に保管</string>

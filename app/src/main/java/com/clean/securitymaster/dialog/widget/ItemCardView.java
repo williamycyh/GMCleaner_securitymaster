@@ -39,7 +39,7 @@ public class ItemCardView extends RelativeLayout {
     }
 
     private void initView(Context context) {
-        View view = View.inflate(context, R.layout.item_card_view, this);
+        View view = View.inflate(context, R.layout.item_cardview, this);
         cardImage = (ImageView) view.findViewById(R.id.card_image);
         cardName = (TextView) view.findViewById(R.id.card_name);
     }

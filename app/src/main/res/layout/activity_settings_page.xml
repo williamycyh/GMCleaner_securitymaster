@@ -24,11 +24,9 @@
 
             <include layout="@layout/layout_setting_phone_boost" />
 
-            <include layout="@layout/layout_setting_reminder" />
+            <include layout="@layout/layout_setting_rmnder" />
 
-            <include layout="@layout/layout_setting_notification" />
-
-            <include layout="@layout/layout_license_app"/>
+            <include layout="@layout/layout_setting_noti" />
 
         </LinearLayout>
     </androidx.core.widget.NestedScrollView>

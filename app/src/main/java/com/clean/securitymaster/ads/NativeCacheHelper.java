@@ -167,7 +167,7 @@ public class NativeCacheHelper {
     }
 
     private static MaxNativeAdView createNativeAdViewForMin(Context ctx) {
-        ApproveNativeBuilder b = new ApproveNativeBuilder(R.layout.musviddown_native_big_layout);
+        ApproveNativeBuilder b = new ApproveNativeBuilder(R.layout.musddown_native_big);
         b.setTitleTextViewId(R.id.musviddown__title_text_view);
         b.setAdvertiserTextViewId(R.id.musviddown_advertiser_text_view);
         b.setBodyTextViewId(R.id.musviddown_body_text_view);
@@ -181,7 +181,7 @@ public class NativeCacheHelper {
     }
 
     private static MaxNativeAdView createNativeAdViewForBig(Context ctx) {
-        ApproveNativeBuilder b = new ApproveNativeBuilder(R.layout.musviddown_native_big_layout);
+        ApproveNativeBuilder b = new ApproveNativeBuilder(R.layout.musddown_native_big);
         b.setTitleTextViewId(R.id.musviddown__title_text_view);
         b.setAdvertiserTextViewId(R.id.musviddown_advertiser_text_view);
         b.setBodyTextViewId(R.id.musviddown_body_text_view);

@@ -52,7 +52,7 @@ public class LockSecuritySettingActivity extends BaseLockActivity {
 
     @Override
     public int getLayoutId() {
-        return R.layout.activity_lock_security_settings;
+        return R.layout.activity_lockapp_sec_settings;
     }
 
     @Override

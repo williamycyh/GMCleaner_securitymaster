@@ -24,7 +24,7 @@
         android:textStyle="bold" />
 
     <TextView
-        android:id="@+id/tv_total_issues_app"
+        android:id="@+id/tv_total_issues"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_margin="@dimen/_5sdp"
@@ -46,7 +46,7 @@
             android:layout_weight="1"
             android:orientation="vertical"
             app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
-            tools:listitem="@layout/item_app_select" />
+            tools:listitem="@layout/item_appchoose" />
 
     </LinearLayout>
 </LinearLayout>

@@ -44,7 +44,7 @@ public class ScanAppUninstallActivity extends BaseActivity {
     @Override
     protected void onCreate(@Nullable Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activiti_work_app_uninstall);
+        setContentView(R.layout.activiti_scan_uninstall);
         ButterKnife.bind(this);
         NotificationUtil.getInstance().cancelNotificationClean(NotificationUtil.ID_NOTIFICATTION_UNINSTALL);
         initData();

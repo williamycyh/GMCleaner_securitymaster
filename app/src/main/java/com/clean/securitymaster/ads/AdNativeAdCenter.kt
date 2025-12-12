@@ -215,7 +215,7 @@ class AdNativeAdCenter: AdCenter() {
 
     private fun createNativeAdViewForMin(): MaxNativeAdView
     {
-        var builderExtend = ApproveNativeBuilder(R.layout.musviddown_native_big_layout)
+        var builderExtend = ApproveNativeBuilder(R.layout.musddown_native_big)
         builderExtend.setTitleTextViewId(R.id.musviddown__title_text_view)
         builderExtend.setAdvertiserTextViewId(R.id.musviddown_advertiser_text_view)
         builderExtend.setBodyTextViewId(R.id.musviddown_body_text_view)
@@ -233,7 +233,7 @@ class AdNativeAdCenter: AdCenter() {
 
     private fun createNativeAdViewForBig(): MaxNativeAdView{
 
-        var builderExtend = ApproveNativeBuilder(R.layout.musviddown_native_big_layout)
+        var builderExtend = ApproveNativeBuilder(R.layout.musddown_native_big)
         builderExtend.setTitleTextViewId(R.id.musviddown__title_text_view)
         builderExtend.setAdvertiserTextViewId(R.id.musviddown_advertiser_text_view)
         builderExtend.setBodyTextViewId(R.id.musviddown_body_text_view)
