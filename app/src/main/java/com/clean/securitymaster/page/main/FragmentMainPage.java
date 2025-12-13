@@ -5,6 +5,7 @@ import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.Button;
 import android.widget.FrameLayout;
 import android.widget.TextView;
 
@@ -15,8 +16,10 @@ import com.clean.securitymaster.ads.NativeCacheHelper;
 import com.clean.securitymaster.page.BaseFragment;
 import com.clean.securitymaster.R;
 import com.clean.securitymaster.utils.Config;
+import com.clean.securitymaster.utils.PreferenceUtils;
 
 import java.util.Timer;
+import java.util.concurrent.TimeUnit;
 
 import butterknife.BindView;
 import butterknife.ButterKnife;
@@ -45,6 +48,13 @@ public class FragmentMainPage extends BaseFragment {
 
     @BindView(R.id.native_ad_layout)
     FrameLayout native_ad_layout;
+
+    @BindView(R.id.tv_home_risk_title)
+    TextView tvHomeRiskTitle;
+    @BindView(R.id.tv_home_risk_desc)
+    TextView tvHomeRiskDesc;
+    @BindView(R.id.btn_one_key_check)
+    Button btnOneKeyCheck;
 
 
 //    @BindView(R.id.crpv_cpu)
@@ -89,6 +99,7 @@ public class FragmentMainPage extends BaseFragment {
 //        initSwitch(sw_protection_real_time,  tools_real_time_view,
 //                sw_automatic_junk,  tools_junk_view,
 //                sw_lock_apps,  tools_applock_view);
+        updateRiskStatus();
         return view;
     }
 
@@ -142,6 +153,7 @@ public class FragmentMainPage extends BaseFragment {
 
 //        fillData();
         loadNative();
+        updateRiskStatus();
     }
 
     @Override
@@ -400,6 +412,55 @@ public class FragmentMainPage extends BaseFragment {
         } catch (Exception e){
         }
         super.onDestroy();
+    }
+
+    /**
+     * 根据上次病毒扫描时间更新首页风险文案
+     */
+    private void updateRiskStatus() {
+        if (tvHomeRiskTitle == null || tvHomeRiskDesc == null) {
+            return;
+        }
+
+        // 默认按钮：一键体检 -> 病毒扫描
+        setOneKeyAction(Config.FUNCTION.ANTIVIRUS, getString(R.string.home_one_key_check));
+
+        long lastAnti = PreferenceUtils.getLastAntivirusTime();
+        if (lastAnti <= 0) {
+            tvHomeRiskTitle.setText(getString(R.string.home_risk_title));
+            tvHomeRiskDesc.setText(getString(R.string.home_risk_not_scanned));
+            return;
+        }
+
+        long antiDays = TimeUnit.MILLISECONDS.toDays(System.currentTimeMillis() - lastAnti);
+        if (antiDays >= 2) {
+            tvHomeRiskTitle.setText(getString(R.string.home_risk_title));
+            tvHomeRiskDesc.setText(getString(R.string.home_risk_days_no_scan, antiDays));
+            return;
+        }
+
+        // 病毒扫描 2 天内完成，检查垃圾清理
+        long lastClean = PreferenceUtils.getLastCleanTime();
+        long cleanDays = TimeUnit.MILLISECONDS.toDays(System.currentTimeMillis() - lastClean);
+        if (lastClean <= 0 || cleanDays >= 1) {
+            tvHomeRiskTitle.setText(getString(R.string.home_risk_junk_found));
+            tvHomeRiskDesc.setText("");
+            setOneKeyAction(Config.FUNCTION.JUNK_FILES, getString(R.string.home_clean_now));
+            return;
+        }
+
+        // 安全状态
+        tvHomeRiskTitle.setText(getString(R.string.home_safe_title));
+        tvHomeRiskDesc.setText("");
+    }
+
+    /**
+     * 设置底部按钮的动作与文案
+     */
+    private void setOneKeyAction(Config.FUNCTION function, String text) {
+        if (btnOneKeyCheck == null) return;
+        btnOneKeyCheck.setText(text);
+        btnOneKeyCheck.setOnClickListener(v -> openScreenFunction(function));
     }
     // PRO 相关开关视图已从布局中移除，对应绑定字段删除
 }

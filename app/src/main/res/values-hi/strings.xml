@@ -370,4 +370,13 @@
     <string name="notificat_sc_app_manant_unstall_clear">अप्रयुक्त ऐप्स अनइंस्टॉल करें, इंस्टॉलेशन पैकेज साफ करें, अपने फ़ोन को हल्का बनाएं।</string>
 <!--    <string name="notification_button_manage_now">अभी प्रबंधित करें</string>-->
 
+    <string name="home_risk_title">जोखिम</string>
+    <string name="home_safe_title">सुरक्षित</string>
+    <string name="home_risk_not_scanned">अभी तक स्कैन नहीं किया गया</string>
+    <string name="home_risk_days_no_scan">%1$d दिन बिना स्कैन</string>
+    <string name="home_risk_junk_found">जंक फ़ाइलें मिलीं</string>
+    <string name="home_clean_now">अभी साफ़ करें</string>
+    <string name="home_risk_subtitle">अभी तक स्कैन नहीं किया गया</string>
+    <string name="home_one_key_check">एक-टैप जांच</string>
+
 </resources>

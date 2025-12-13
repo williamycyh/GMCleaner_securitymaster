@@ -382,4 +382,13 @@
     <string name="notificat_sc_app_manant_unstall_clear">Copot pemasangan aplikasi yang tidak digunakan, bersihkan paket instalasi, buat ponsel Anda lebih ringan.</string>
 <!--    <string name="notification_button_manage_now">Kelola Sekarang</string>-->
 
+    <string name="home_risk_title">Risiko</string>
+    <string name="home_safe_title">Aman</string>
+    <string name="home_risk_not_scanned">Belum dipindai</string>
+    <string name="home_risk_days_no_scan">%1$d hari tidak dipindai</string>
+    <string name="home_risk_junk_found">File sampah terdeteksi</string>
+    <string name="home_clean_now">Bersihkan sekarang</string>
+    <string name="home_risk_subtitle">Belum dipindai</string>
+    <string name="home_one_key_check">Pemeriksaan sekali ketuk</string>
+
 </resources>

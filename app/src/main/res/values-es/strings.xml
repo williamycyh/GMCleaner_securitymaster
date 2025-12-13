@@ -396,4 +396,13 @@
     <string name="notificat_sc_app_manant_unstall_clear">Desinstala aplicaciones no usadas, limpia paquetes de instalación, haz tu teléfono más ligero.</string>
 <!--    <string name="notification_button_manage_now">Administrar Ahora</string>-->
 
+    <string name="home_risk_title">Riesgo</string>
+    <string name="home_safe_title">Seguro</string>
+    <string name="home_risk_not_scanned">Aún no escaneado</string>
+    <string name="home_risk_days_no_scan">%1$d días sin escanear</string>
+    <string name="home_risk_junk_found">Archivos basura detectados</string>
+    <string name="home_clean_now">Limpiar ahora</string>
+    <string name="home_risk_subtitle">Aún no escaneado</string>
+    <string name="home_one_key_check">Revisión con un toque</string>
+
 </resources>

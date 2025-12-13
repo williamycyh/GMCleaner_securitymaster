@@ -381,7 +381,14 @@
 
     <string name="notifon_tle_ap_mant_easy_manage">إدارة تطبيقات الهاتف بسهولة!</string>
     <string name="notificat_sc_app_manant_unstall_clear">إلغاء تثبيت التطبيقات غير المستخدمة، مسح حزم التثبيت، اجعل هاتفك أخف وزنًا.</string>
-<!--    <string name="notification_button_manage_now">إدارة الآن</string>-->
 
+    <string name="home_risk_title">خطر</string>
+    <string name="home_safe_title">آمن</string>
+    <string name="home_risk_not_scanned">لم يتم الفحص بعد</string>
+    <string name="home_risk_days_no_scan">%1$d يومًا بدون فحص</string>
+    <string name="home_risk_junk_found">تم اكتشاف ملفات غير مرغوب فيها</string>
+    <string name="home_clean_now">تنظيف الآن</string>
+    <string name="home_risk_subtitle">لم يتم الفحص بعد</string>
+    <string name="home_one_key_check">فحص بنقرة واحدة</string>
 
 </resources>

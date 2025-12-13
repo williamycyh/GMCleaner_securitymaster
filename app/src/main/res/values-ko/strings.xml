@@ -336,4 +336,14 @@
     <string name="this_suspicious">의심스러운 앱 발견됨</string>
     <string name="dectect_apk_install_1">%s 설치됨 감지됨</string>
     <string name="dectect_apk_uninstall_1">apk 1개 제거됨 감지됨</string>
+
+    <string name="home_risk_title">위험</string>
+    <string name="home_safe_title">안전</string>
+    <string name="home_risk_not_scanned">아직 검사하지 않음</string>
+    <string name="home_risk_days_no_scan">%1$d일 미검사</string>
+    <string name="home_risk_junk_found">정크 파일 감지됨</string>
+    <string name="home_clean_now">지금 정리</string>
+    <string name="home_risk_subtitle">미검사 상태</string>
+    <string name="home_one_key_check">원탭 검사</string>
+
 </resources>

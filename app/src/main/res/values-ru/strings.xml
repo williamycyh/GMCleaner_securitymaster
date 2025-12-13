@@ -333,4 +333,14 @@
     <string name="this_suspicious">Найдено подозрительное приложение</string>
     <string name="dectect_apk_install_1">Обнаружено %s установленных</string>
     <string name="dectect_apk_uninstall_1">Обнаружено 1 apk удаленных</string>
+
+    <string name="home_risk_title">Риск</string>
+    <string name="home_safe_title">Безопасно</string>
+    <string name="home_risk_not_scanned">Еще не проверено</string>
+    <string name="home_risk_days_no_scan">%1$d дней без проверки</string>
+    <string name="home_risk_junk_found">Обнаружен мусор</string>
+    <string name="home_clean_now">Очистить сейчас</string>
+    <string name="home_risk_subtitle">Еще не проверено</string>
+    <string name="home_one_key_check">Проверка одним нажатием</string>
+
 </resources>

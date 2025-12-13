@@ -358,6 +358,11 @@
 
     <!-- 首页新 UI -->
     <string name="home_risk_title">风险</string>
+    <string name="home_safe_title">安全</string>
+    <string name="home_risk_not_scanned">未检测</string>
+    <string name="home_risk_days_no_scan">%1$d天未检测</string>
+    <string name="home_risk_junk_found">发现垃圾</string>
+    <string name="home_clean_now">立即清理</string>
     <string name="home_risk_subtitle">从未扫描</string>
     <string name="home_one_key_check">一键体检</string>
 

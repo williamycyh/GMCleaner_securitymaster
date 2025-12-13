@@ -340,6 +340,11 @@
     <string name="phone_security_detect">Security Risk</string>
     <!-- Home new UI -->
     <string name="home_risk_title">Risk</string>
+    <string name="home_safe_title">Safe</string>
+    <string name="home_risk_not_scanned">Not scanned yet</string>
+    <string name="home_risk_days_no_scan">%1$d days unscanned</string>
+    <string name="home_risk_junk_found">Junk detected</string>
+    <string name="home_clean_now">Clean now</string>
     <string name="home_risk_subtitle">Not scanned yet</string>
     <string name="home_one_key_check">One-tap Checkup</string>
 

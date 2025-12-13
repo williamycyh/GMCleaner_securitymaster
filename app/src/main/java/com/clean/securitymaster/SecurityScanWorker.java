@@ -198,13 +198,13 @@ public class SecurityScanWorker extends Worker {
                 )
                         .setConstraints(constraints)
                         .setInitialDelay(fistInterval, timeUnit)
-                        .addTag("ONEVirusJunkScan")
+                        .addTag("SecMasterJunkScan")
                         .build();
 
                 // 保持任务唯一性：若已存在则保留旧任务 :contentReference[oaicite:1]{index=1}
                 WorkManager.getInstance(context)
                         .enqueueUniquePeriodicWork(
-                                "ONEVirusJunkScanWork",
+                                "SecMasterJunkScanWork",
                                 ExistingPeriodicWorkPolicy.KEEP,
                                 scanRequest
                         );
@@ -217,7 +217,7 @@ public class SecurityScanWorker extends Worker {
         public static void cancelScheduleVirusJunkScan(Context context) {
             try{
                 WorkManager.getInstance(context)
-                        .cancelUniqueWork("ONEVirusJunkScanWork");
+                        .cancelUniqueWork("SecMasterJunkScanWork");
             }catch (Exception e){
 
             }

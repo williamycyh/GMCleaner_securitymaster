@@ -17,7 +17,6 @@
     <string name="deep_clean">ディープクリーン</string>
     <string name="uninstall_app">アプリマネージャー</string>
 
-
     <string name="main_pro_mem">メモリ</string>
     <string name="main_pro_sto">ストレージ</string>
     <string name="main_pro_cpu">CPU</string>
@@ -335,7 +334,13 @@
     <string name="dectect_apk_install_1">%s個のアプリがインストールされていることを検出しました</string>
     <string name="dectect_apk_uninstall_1">1個のAPKがアンインストールされていることを検出しました</string>
 
-    <string name="go_premium">プレミアムにアップグレード</string>
-    <string name="use_free_with_ads">広告付きで無料で使う</string>
+    <string name="home_risk_title">危険</string>
+    <string name="home_safe_title">安全</string>
+    <string name="home_risk_not_scanned">未スキャン</string>
+    <string name="home_risk_days_no_scan">%1$d日未スキャン</string>
+    <string name="home_risk_junk_found">ジャンクを検出</string>
+    <string name="home_clean_now">今すぐクリーン</string>
+    <string name="home_risk_subtitle">未スキャン</string>
+    <string name="home_one_key_check">ワンタップチェック</string>
 
 </resources>

@@ -359,4 +359,13 @@
     <string name="notificat_sc_app_manant_unstall_clear">卸載不常用App、清理安裝包，讓手機輕裝上陣。</string>
 <!--    <string name="notification_button_manage_now">立即管理</string>-->
 
+    <string name="home_risk_title">風險</string>
+    <string name="home_safe_title">安全</string>
+    <string name="home_risk_not_scanned">未檢測</string>
+    <string name="home_risk_days_no_scan">%1$d天未檢測</string>
+    <string name="home_risk_junk_found">發現垃圾</string>
+    <string name="home_clean_now">立即清理</string>
+    <string name="home_risk_subtitle">從未掃描</string>
+    <string name="home_one_key_check">一鍵體檢</string>
+
 </resources>
