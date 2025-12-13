@@ -1,0 +1,421 @@
+<resources>
+
+    <!--main-->
+    <string name="home_title">Ana Sayfa</string>
+    <string name="tools_title">Araçlar</string>
+    <string name="me_title">Kişisel</string>
+    <string name="junk_files">Gereksiz dosyalar</string>
+    <string name="antivirus_title">Antivirüs</string>
+    <string name="data_mnger_title">Veri yöneticisi</string>
+    <string name="applock_title">Uygulama Kilidi</string>
+    <string name="security_msg">Mesaj güvenliği</string>
+    <string name="smart_clean">Akıllı temizlik</string>
+    <string name="deep_clean">Derin temizlik</string>
+    <string name="uninstall_app">Uygulama Yöneticisi</string>
+
+    <string name="main_pro_mem">Bellek</string>
+    <string name="main_pro_sto">Depolama</string>
+    <string name="main_pro_cpu">CPU</string>
+    <string name="main_cat_clean">Gereksizleri Temizle</string>
+    <string name="fav_tools_title">Favori Araçlar</string>
+    <string name="appmanager_title">Uygulama Yöneticisi</string>
+    <string name="appmanager_desc">Uygulamalarınızı yönetin</string>
+
+    <string name="notifi_manager">Bildirim Yöneticisi</string>
+
+    <string name="share">Paylaş</string>
+    <string name="scaning">Taranıyor……</string>
+    <string name="apps">Uygulamalar</string>
+    <string name="sm_edge_device_optimized">Harika! Güç sorunu çözüldü.</string>
+    <string name="clean">Temizle</string>
+    <string name="try_it">Dene</string>
+
+    <string name="done">Bitti</string>
+    <string name="protect_now">Şimdi koru</string>
+    <string name="find_and_grant">%s bulun ve %s iznini verin</string>
+    <string name="grant_now">Şimdi İzin Ver</string>
+    <string name="grant_app_permission">Kapsamlı bir telefon taraması için Uygulama Kullanım İznini verin</string>
+    <string name="permission_needed">İzin Gerekli</string>
+    <string name="file_move">Dosya Taşıma</string>
+    <string name="app_lock_des_lock">Gizliliğinizi koruyun</string>
+    <string name="app_lock_des">Gizli verileri ve mülkü koruyun</string>
+    <string name="message_security_des">Özel mesajlar korunacak ve burada saklanacaktır</string>
+    <string name="deep_clean_des">Daha fazla alan açmak için dosyaları daha derinlemesine temizleyin</string>
+    <string name="app_uninstall_des">Gereksiz uygulamaları hızlıca kaldırın</string>
+    <string name="notification_manager_des">Özel mesajlar korunacak ve burada saklanacaktır</string>
+    <string name="junk_files_des">Gereksiz verileri, dosyaları, yinelenenleri ve reklamları silin</string>
+    <string name="antivirus_des">Telefonunuzu gerçek zamanlı olarak tarayın ve koruyun</string>
+    <string name="memory_used">Kullanılan bellek</string>
+    <string name="storage_used">Kullanılan depolama</string>
+    <string name="percent">%</string>
+    <string name="security_and_privacy"><![CDATA[Güvenlik & Gizlilik]]></string>
+    <string name="protect_days_title">%s, telefonunuzu %s gün korudu</string>
+    <string name="settings">Ayarlar</string>
+    <string name="feedback">Geri Bildirim</string>
+
+    <!-- Tools page: system info card -->
+    <string name="tools_system_info">Sistem bilgisi</string>
+    <string name="tools_battery_info">Pil bilgisi</string>
+    <string name="tools_storage_info">Depolama kullanımı</string>
+
+    <!-- Result page: more tools title -->
+    <string name="more_tools">Daha fazla araç</string>
+
+    <!--App lock-->
+    <string name="lockrn_cell_added">Hücre eklendi</string>
+    <string name="lock_pattern_start">Kilit açma desenini çizin</string>
+    <string name="locktern_detected">Desen kaydedildi</string>
+    <string name="locks_pattern_cleared">Desen silindi</string>
+    <string name="lock_tro_header">Uygulama kilidi desenini ayarlayın</string>
+    <string name="lock_to_record">Kilit açma deseni nasıl çizilir</string>
+    <string name="lock_too_short">En az 4 nokta bağlamalısınız.</string>
+
+    <string name="lock_tered_header">Deseni kaydet</string>
+    <string name="lock_needconfirm">Onaylamak için deseni tekrar çizin</string>
+    <string name="lock_nlck_wrong">Desen eşleşmiyor. Lütfen tekrar deneyin.</string>
+
+    <string name="passw_estrue_tips">Kilidi açmak için deseni çizin</string>
+    <string name="passw_rror_count">Desen eşleşmiyor. Lütfen tekrar deneyin.</string>
+    <string name="lock_ttern_nfird_header">Desen Onaylandı</string>
+
+    <string name="pass_quion_01">Sizin için en unutulmaz şey nedir?</string>
+    <string name="pass_quion_02">En sevdiğiniz evcil hayvanın adı nedir?</string>
+    <string name="pass_qtion_03">Kız arkadaşınız kim?</string>
+    <string name="pass_quion_04">Çocukken hayaliniz neydi?</string>
+    <string name="pass_quion_05">Aynı cinsiyetten birine ilginiz olsaydı, o kim olurdu?</string>
+    <string name="pass_quion_06">Lisedeki en sevdiğiniz öğretmenin adı nedir?</string>
+    <string name="pass_qtion_07">Çocukken nereye gitmek isterdiniz?</string>
+    <string name="pass_qtion_08">Zamanda geri gidebilseydiniz, hangi zamana gitmek isterdiniz?</string>
+    <string name="pass_qtion_09">Erkek arkadaşınız kim?</string>
+
+    <string name="security_settings">Güvenlik Ayarları</string>
+    <string name="sercurity_question">Güvenlik Sorusu:</string>
+    <string name="answer">Cevap:</string>
+    <string name="input_your_answer">Cevabınızı girin</string>
+    <string name="answer_blank">Cevap boş olamaz</string>
+    <string name="password_answer_set_toast">Güvenlik sorusu ve cevabı ayarlandı.</string>
+    <string name="forgot_gesture">Deseni Unuttum</string>
+    <string name="answer_question_error">Güvenlik sorusu cevabı hatalı</string>
+    <string name="not_setup_answer_question">Güvenlik sorusu ve cevabı ayarlamadınız</string>
+
+    <string-array name="lock_time_array">
+        <item>15 saniye</item>
+        <item>30 saniye</item>
+        <item>1 dakika</item>
+        <item>3 dakika</item>
+        <item>5 dakika</item>
+        <item>10 dakika</item>
+        <item>30 dakika</item>
+        <item>Anında</item>
+    </string-array>
+
+    <string name="wele_to_te__lock">Uygulama Kilidine Hoş Geldiniz</string>
+    <string name="reset">Sıfırla</string>
+    <string name="search_application">Uygulama Ara</string>
+    <string name="lock_settings">Kilit Ayarları</string>
+    <string name="lock_immediately_after_locking_the_screen">Ekran kilitlendiğinde uygulamayı hemen kilitle</string>
+    <string name="change_the_password">Deseni değiştir</string>
+    <string name="hide_pattern">Deseni gizle</string>
+    <string name="search_applications">Uygulamaları Ara&#8230;</string>
+    <string name="search_for">Ara&#8230;</string>
+    <string name="_1_minute">1 dakika</string>
+
+    <string name="intruder_selfie">İzinsiz Giriş Selfiesi</string>
+    <string name="vibrate">Titreşim</string>
+    <string name="app_ruround_protected">Cihazınız korunuyor</string>
+    <string name="app_background_task">Bu uygulama arka planda çalışıyor</string>
+    <string name="create_password">Parola Oluştur</string>
+    <string name="create_pattern_lock">Desen kilidi oluştur</string>
+    <string name="on_off">AÇIK / KAPALI</string>
+    <string name="skip_app_title">Seçilen uygulamalar temizlik sırasında iptal edilmeyecek</string>
+    <string name="app_protect">Uygulama korundu</string>
+    <string name="list_app_skip">Yoksayma Listesi</string>
+    <string name="ram">RAM</string>
+    <string name="ready_boost">Hızlandırmaya hazır</string>
+    <string name="create_shortcut">Kısayol oluştur</string>
+    <string name="notification_created_shortcut">%s kısayolu oluşturuldu</string>
+    <string name="list_game">Oyun listesi</string>
+    <string name="select_game_to_boost">Hızlandırmak için oyun seçin</string>
+    <string name="app_not_exist">Uygulama mevcut değil</string>
+    <string name="game_add">Eklenen oyunlar: %s</string>
+    <string name="not_distub">Rahatsız Etmeyin</string>
+    <string name="hide_notification_all">Oyun oynarken tüm uygulamaların bildirimlerini gizle</string>
+    <string name="smart_charger_can_help">Akıllı şarj size yardımcı olabilir</string>
+    <string name="optimize_chargin_progress">Şarj sürecinizi optimize edin</string>
+    <string name="remind_charger">Aşırı şarjdan kaçınmanıza yardımcı olmak için\n gerçek zamanlı hatırlatma</string>
+    <string name="turn_on">Şimdi aç</string>
+    <string name="wifi">Wi-Fi</string>
+    <string name="on">Açık</string>
+    <string name="brightness">Parlaklık</string>
+    <string name="auto">Otomatik</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="off">Kapalı</string>
+    <string name="synchronize">Senkronize edildi</string>
+    <string name="charging_finished">Şarj Tamamlandı</string>
+    <string name="auto_optimized">Otomatik olarak optimize edildi</string>
+    <string name="clean_up">Temizle</string>
+    <string name="pin">PIN</string>
+    <string name="data">Veri</string>
+    <string name="power_full">Pil dolu</string>
+    <string name="battery_full_des">Şarj sona erdi. Lütfen güç kaynağını çıkarın.</string>
+    <string name="uninstall">Kaldır</string>
+    <string name="system_app">Sistem Uygulaması</string>
+    <string name="user_app">Kullanıcı Uygulaması</string>
+    <string name="other_app">Diğer uygulama</string>
+    <string name="clean_notifi">Bildirimleri temizle</string>
+    <string name="social_app">Sosyal ağ uygulaması</string>
+    <string name="third_app">Üçüncü taraf uygulaması</string>
+    <string name="spam_notification">Spam bildirimleri:</string>
+    <string name="no_data">Veri yok</string>
+    <string name="just_now_time">az önce</string>
+    <string name="minute_ago">%s dakika önce</string>
+    <string name="Notificationbar_Spamnotification">Spam bildirimleri:</string>
+    <string name="Notificationbarcleanup_Guide1">Spam bildirimlerini ayıklayın ve tek dokunuşla temizleyin</string>
+    <string name="Notificationbarcleanup_RightNow">Şimdi etkinleştir</string>
+    <string name="safety_scanning">Güvenlik &amp; Gizlilik Taraması</string>
+    <string name="security">Güvenlik</string>
+
+    <string name="per_read_phone_title">Telefon verileri paylaşılıyor</string>
+    <string name="per_access_location_title">Konum paylaşılıyor</string>
+    <string name="per_read_sms_title">SMS’lerinizi okuyabilir</string>
+    <string name="per_send_sms_title">SMS gönderebilir</string>
+    <string name="per_call_phone_title">Arama yapabilir</string>
+    <string name="per_outgoing_call_title">Giden aramaları kontrol edebilir</string>
+    <string name="per_record_audio_title">Ses kaydedebilir</string>
+    <string name="per_camera_title">Kameraya erişebilir</string>
+
+    <string name="per_read_phone_des">Bu uygulama SIM kart bilgilerini (rehber, mobil PIN ve arama geçmişi dahil) toplar ve gönderir. Bu, veri planına ek ücretler getirebilir ve YÜKSEK gizlilik riskidir.</string>
+    <string name="per_access_location_des">Bu uygulama tam konumunuza erişebilir ve gizliliğiniz için risk oluşturur.</string>
+    <string name="per_read_sms_des">Bu uygulama özel SMS’lerinizi okuyabilir ve gizliliğiniz için risk oluşturur.</string>
+    <string name="per_send_sms_des">Bu uygulama SMS gönderebilir. Bu, veri planına ek ücretler getirebilir ve YÜKSEK gizlilik riskidir.</string>
+    <string name="per_call_phone_des">Bu uygulama, aramayı onaylamanız için çevirici arayüzünden geçmeden telefon araması başlatabilir. Bu, veri planına ek ücretler getirebilir ve YÜKSEK gizlilik riskidir.</string>
+    <string name="per_outgoing_call_des">Bu uygulama, giden arama sırasında çevrilen numarayı görebilir ve aramayı başka bir numaraya yönlendirme veya iptal etme seçeneğine sahiptir. Bu, veri planına ek ücretler getirebilir ve YÜKSEK gizlilik riskidir.</string>
+    <string name="per_record_audio_des">Bu uygulama ses kaydedebilir ve gizliliğiniz için risk oluşturur.</string>
+    <string name="per_camera_des">Bu uygulama kamera cihazına erişebilir ve gizliliğiniz için risk oluşturur.</string>
+    <string name="in_danger">Eylem Gerekli</string>
+    <string name="resolve_all">Tümünü çöz</string>
+    <string name="virus_app">Virüs Tespit Edildi</string>
+    <string name="app_virus_content">Cihazınıza zarar verebilecek veya verilerinizi çalabilecek kötü amaçlı uygulamalar bulundu</string>
+    <string name="check">Kontrol et</string>
+    <string name="dangerous_app">Hassas İzinler</string>
+    <string name="app_dangerous_content">Hassas verilere erişen ve gizlilik riski oluşturabilecek uygulamalar</string>
+    <string name="skip">Atla</string>
+    <string name="issues_found">%s sorun bulundu</string>
+    <string name="skip_all">Tümünü atla</string>
+    <string name="some_app_use_permission">Bazı uygulamalar hassas izinler kullanıyor</string>
+    <string name="app_dangerous">%s Uygulama Kontrol Gerektiriyor</string>
+    <string name="version">Sürüm</string>
+    <string name="date">Tarih : %s</string>
+    <string name="size">Boyut : %s</string>
+    <string name="request_permission">İzin isteği</string>
+    <string name="cancel">İptal</string>
+    <string name="security_threats">Güvenlik tehditleri</string>
+    <string name="ignore">Yoksay</string>
+    <string name="skip_app_virus">Seçilen uygulama virüs taraması sırasında yok sayılacaktır</string>
+    <string name="while_list">Beyaz liste taraması</string>
+    <string name="no_junk">Gereksiz dosya bulunamadı</string>
+    <string name="obsolete_apk">Artık APK’ler</string>
+    <string name="system_cache">Önbellek Dosyaları</string>
+    <string name="downloader_files">Geçici Dosyalar</string>
+    <string name="large_files">Büyük Dosyalar</string>
+    <string name="ad_junk">Reklam Önbelleği</string>
+    <string name="op_clean">Şimdi temizle</string>
+    <string name="mb">MB</string>
+    <string name="notification_toggle">Bildirim Anahtarı</string>
+    <string name="Calculating">Hesaplanıyor....</string>
+    <string name="notification_setting">Bildirim Ayarları</string>
+    <string name="junk_reminder">Gereksiz Hatırlatma Sıklığı</string>
+    <string name="every_3days">Her 3 günde bir</string>
+    <string name="delete_the_residual">Uygulama kaldırıldıktan sonra kalan gereksizleri sil</string>
+    <string name="antivirus_settings">Antivirüs Ayarları</string>
+    <string name="real_time_protection">Gerçek Zamanlı Koruma</string>
+    <string name="ignore_list">Yoksayma Listesi</string>
+    <string name="do_not_distub">Rahatsız Etmeyin</string>
+    <string name="general_settings">Genel Ayarlar</string>
+    <string name="remove_app_unstall">kaldırıldı, gereksiz bulunan dosyalar silinerek daha fazla alan açıldı.</string>
+    <string name="deleting">Siliniyor, lütfen bekleyin ....</string>
+    <string name="scan_virus">Virüs taranıyor .....</string>
+    <string name="start_use">Kullanmaya başla</string>
+    <string name="ok">Tamam</string>
+    <string name="app_safe">Bu uygulama güvenlidir</string>
+    <string name="app_virus_contain">Bu uygulama virüs içeriyor</string>
+    <string name="ram_going_full">RAM dolmak üzere</string>
+    <string name="use_phone_boost">Alan açmak için Telefon Hızlandırmayı kullanın</string>
+    <string name="note">Not</string>
+    <string name="turn_off">Kapat</string>
+    <string name="junk_reminder_frequency">Gereksiz Hatırlatma Sıklığı</string>
+    <string name="every_day">Her gün</string>
+    <string name="every_7days">Her 7 günde bir</string>
+    <string name="never_reminder">Asla hatırlatma</string>
+    <string name="start_at">Başlangıç</string>
+    <string name="stop_at">Bitiş</string>
+    <string name="detect_junk_file">Tespit edilen gereksiz dosyalar</string>
+    <string name="use_junk_file">Tek Dokunuşla Gereksizleri Temizle</string>
+    <string name="fix">Düzelt</string>
+    <string name="optimize">Optimize et</string>
+    <string name="save">Kaydet</string>
+    <string name="selcet_file_to_clean">Temizlenecek dosya seçmediniz</string>
+
+    <string name="floatint_windown_per">Yüzen pencere izni</string>
+    <string name="accessibility_permission">Erişilebilirlik izni</string>
+    <string name="listener_notification_per">Bildirimleri dinleme izni</string>
+    <string name="write_setting_per">Ayarları yazma izni</string>
+    <string name="usage_access_permission">Kullanım erişim izni</string>
+    <string name="external_storage_permission">Cihazdaki harici depolama alanına erişim izni verin</string>
+    <string name="write_setting_permission">Cihaz ayarlarını değiştirme izni verin</string>
+    <string name="listen_notification_permission">Cihaz bildirimlerini dinleme izni verin</string>
+    <string name="overlay_permission">Diğer uygulamaların üzerinde görüntüleme izni verin</string>
+    <string name="accessibility_setting_permission">Erişilebilirlik hizmetini kullanma izni verin</string>
+
+    <string name="clean_result">Bitti! Temizlendi</string>
+    <string name="antivirus_result">GÜVENLİ! Tüm riskler giderildi</string>
+    <string name="deep_clean_result">Bitti!</string>
+    <string name="notification_ager_result">Bitti!</string>
+    <string name="dect_apk_install">1 APK yüklü olarak tespit edildi</string>
+    <string name="conduct_scan_virus">Virüs taraması yap</string>
+    <string name="dectect_apk_uninstall">1 APK yüklü olarak tespit edildi</string>
+    <string name="cnct_clnup">Temizlik gerçekleştir</string>
+
+    <string name="coirm_to_exit">Çıkışı onaylıyor musunuz?</string>
+    <string name="exit">Çıkış</string>
+
+    <string name="acbility_serve_deption" translatable="false">Sağ üst köşeye dokunarak Erişilebilirlik hizmetine erişin. Clean Master, burada listelenenler dışında bu hizmetleri başka bir amaçla kullanmaz.</string>
+
+    <string name="duplicate_photos">Benzer fotoğraflar</string>
+    <string name="duicate_phos_desc">Benzer fotoğrafları tespit edin ve yönetin</string>
+    <string name="duplicate_videos">Benzer videolar</string>
+    <string name="duate_veos_desc">Benzer videoları tespit edin ve yönetin</string>
+
+    <string name="wifi_security">Wi-Fi Güvenliği</string>
+    <string name="wifi_security_desc">Cihazları ve kablosuz bağlantıları korur</string>
+    <string name="wifi_encry_dect">Şifreleme tespiti</string>
+    <string name="public_wifi_dect">Herkese açık Wi-Fi tespiti</string>
+    <string name="dns_hijack">DNS Güvenlik Kontrolü</string>
+    <string name="https_check">HTTPS sertifika kontrolü</string>
+    <string name="grant_loacation_fine_permission">Wi-Fi bilgilerini almak için konum izni gereklidir. Konum bilginizi toplamaz veya kullanmayız.</string>
+
+    <string name="grant_notification_permission">Telefonunuzu daha iyi korumak için lütfen bildirim iznini ve ön plan hizmeti kalıcı bildirimini verin.</string>
+    <string name="deny">Reddet</string>
+    <string name="change_wifi">Wi-Fi Değiştir</string>
+    <string name="unknown_wifi">Bilinmeyen Wi-Fi</string>
+
+    <string name="wifi_security_excellent">Wi-Fi Güvenliği: Mükemmel</string>
+    <string name="wifi_security_good">Wi-Fi Güvenliği: Güvenli</string>
+    <string name="wifi_security_poor">Wi-Fi Güvenliği: Zayıf</string>
+    <string name="wifi_security_fail">Wi-Fi Güvenliği: Başarısız</string>
+
+    <string name="per_query_pkg">Yüklü uygulama listesini alabilir</string>
+    <string name="per_query_pkg_des">Bu uygulama tüm yüklü uygulama listesini alıp toplayabilir ve bu gizliliğiniz için bir risktir.</string>
+    <string name="per_read_contact">Kişileri okuyabilir</string>
+    <string name="per_read_contact_des">Bu uygulama tüm kişileri okuyup toplayabilir ve bu gizliliğiniz için bir risktir.</string>
+
+    <string name="per_access_storage">Tüm dosyalara erişebilir</string>
+    <string name="per_access_storage_des">Bu uygulama telefonunuzdaki tüm dosyalara (resimler, videolar, belgeler vb.) erişebilir ve bu gizliliğiniz için bir risktir.</string>
+    <string name="pro_version_title">Korumanızı en üst düzeye çıkarın</string>
+    <string name="pro_version_desc">Maksimum gizlilik ve güvenlik için tüm premium özelliklerin kilidini açın.</string>
+
+    <string name="device_protection">Cihaz Koruması</string>
+    <string name="automatic_junk">Otomatik Gereksiz Tarama</string>
+
+    <string name="root_devices">Cihazınız rootlanmış; bu veri güvenliği riskleri oluşturabilir.</string>
+    <string name="vpn_running">Bir VPN bağlantısı tespit edildi; bazı özellikler etkilenebilir.</string>
+    <string name="proxy_running">Ağ proxy’si tespit edildi. Güvenli bağlantı için devre dışı bırakın.</string>
+    <string name="emulator_detected">Emülatör ortamı tespit edildi; bazı işlemler desteklenmeyebilir.</string>
+    <string name="injection_detected">Üçüncü taraf enjeksiyon araçları tespit edildi; lütfen kapatıp tekrar deneyin.</string>
+    <string name="device_bootloader">Cihaz önyükleyicisi kilidi açık; sistem bütünlüğü tehlikeye girebilir.</string>
+    <string name="debuggable_check">Bu bir debug sürümüdür; güvenli bir deneyim için resmi sürümü yükleyin.</string>
+    <string name="no_lock_pass">Kilit ekranı parolası veya deseni ayarlı değil. Verilerinizi korumak için Ayarlar’dan etkinleştirin.</string>
+
+    <string name="developer_options_enabled">Geliştirici seçenekleri şu anda etkin; bu, yetkisiz hata ayıklama veya yapılandırma değişikliklerine izin verebilir. Lütfen Ayarlar &gt; Geliştirici seçenekleri’nden devre dışı bırakın.</string>
+    <string name="usb_debugging_enabled">USB hata ayıklama şu anda etkin; bu, verilerinizi güvenlik risklerine maruz bırakabilir. Daha güvenli bir deneyim için Ayarlar &gt; Geliştirici seçenekleri’nden devre dışı bırakın.</string>
+
+    <string name="app_sign_suspicious">Doğrulanmamış imzalara sahip uygulamalar tespit edildi</string>
+    <string name="suspicious_app_found">Şüpheli Uygulamalar</string>
+    <string name="app_debugable_suspicious">Bu uygulama debug edilebilir ve güvenli değildir.</string>
+    <string name="suspicious_signature">Şüpheli imza</string>
+
+    <string name="device_security_detect">Güvenlik Riski</string>
+    <string name="phone_security_detect">Güvenlik Riski</string>
+
+    <!-- Home new UI -->
+    <string name="home_risk_title">Risk</string>
+    <string name="home_safe_title">Güvenli</string>
+    <string name="home_risk_not_scanned">Henüz taranmadı</string>
+    <string name="home_risk_days_no_scan">%1$d gündür taranmadı</string>
+    <string name="home_risk_junk_found">Gereksiz dosya tespit edildi</string>
+    <string name="home_clean_now">Şimdi temizle</string>
+    <string name="home_risk_subtitle">Henüz taranmadı</string>
+    <string name="home_one_key_check">Tek Dokunuşla Kontrol</string>
+
+    <string name="file_vault">Fotoğraf Kasası</string>
+    <string name="file_vault_desc">Fotoğraflarınızı ve videolarınızı güvende tutun</string>
+
+    <string name="safe_apps">Güvenli uygulamalar: %s</string>
+    <string name="system_app_exclude">(sistem uygulamaları hariç)</string>
+    <string name="high_risk_app">Yüksek riskli uygulamalar: %s</string>
+    <string name="suspicious_apps">Şüpheli uygulamalar: %s</string>
+    <string name="all_safe_found">Tüm uygulamalar güvenli</string>
+
+    <string name="this_high_risk">Yüksek Riskli Uygulama Bulundu</string>
+    <string name="this_suspicious">Şüpheli Uygulama Bulundu</string>
+    <string name="dectect_apk_install_1">%s yüklü olarak tespit edildi</string>
+    <string name="dectect_apk_uninstall_1">1 APK kaldırılmış olarak tespit edildi</string>
+
+    <string name="subs_5">Gerçek zamanlı koruma</string>
+    <string name="pro_desc_dialog_1">Virüsleri otomatik olarak taramak için gerçek zamanlı korumayı etkinleştirin.</string>
+    <string name="title_persional_1">Ben</string>
+
+    <string name="scan_all_apps">Tüm Uygulamaları Tara</string>
+    <string name="full_device_clean">Tam Cihaz Temizliği</string>
+    <string name="watch_ad_title">Bir reklam izlerken mola verin.</string>
+
+    <string name="real_time_scan">Bulut Gerçek Zamanlı Tarama</string>
+    <string name="real_time_scan_desc">Cihazınızı 7/24 gerçek zamanlı korumak için bulut taramasını etkinleştirin.</string>
+
+    <string name="last_scan_virus_notify">Son virüs taramanızın üzerinden %s gün geçti!</string>
+    <string name="last_scan_virus_notify_title">Cihazınız korunuyor mu?</string>
+    <string name="last_scan_virus_notify_btn">Şimdi Tara</string>
+
+    <string name="junk_notify_title">%s gereksiz dosya bulundu</string>
+    <string name="junk_notify_desc">Alan açmak için şimdi temizleyin</string>
+
+    <string name="go_premium">Premium’a Geç</string>
+    <string name="use_free_with_ads">Reklamlı Ücretsiz Kullan</string>
+
+    <string name="notifon_tie_vus_uate">Virüs Veritabanı Güncellendi!</string>
+    <string name="notifon_de_scn_thats">Tehditleri taramak ve kaldırmak için dokunun.</string>
+    <string name="notifion_butn_full_scan">Tam Tarama</string>
+
+    <string name="notiation_buon_mae_now">Şimdi Yönet</string>
+
+    <string name="notion_title_mge_aoying_notions">Rahatsız Edici Bildirimlere Elveda Deyin!</string>
+    <string name="notion_dc_clan_nocation_bar">Bildirim çubuğunuz mu karışık? Daha temiz bir telefon için tek dokunuşla yönetin.</string>
+
+    <string name="notifion_tile_apck_prcy_upgrade">Gizlilik Koruması Yükseltmesi!</string>
+    <string name="notification_desc_applock_secure_apps">Özel uygulamalarınızı ve verilerinizi meraklı gözlerden korumak için AppLock’u şimdi etkinleştirin.</string>
+    <string name="notification_button_applock_set_now">Şimdi Ayarla</string>
+
+    <string name="notificatitle_wifiecurity_alert">Wi-Fi Güvenlik Riski Uyarısı!</string>
+    <string name="notificc_check_wifi_privacy">Ağınız güvenli mi? Çevrimiçi gizliliğinizi taramak ve korumak için dokunun.</string>
+    <string name="notifictton_check_now">Şimdi Kontrol Et</string>
+
+    <string name="notiion_tie_dp_cln_lagging">Telefon yavaş mı? Derin Temizlik yardımcı olur!</string>
+    <string name="notifion_dc_dp_cln_storage">Kalan dosyaları ve önbelleği kapsamlı şekilde temizleyin, daha fazla alan açın, telefonunuzu yeni gibi yapın.</string>
+    <string name="notifon_bon_dp_clean_now">Şimdi Derin Temizlik</string>
+
+    <string name="notion_tie_ar_pos_low_space">Alan mı az? Benzer fotoğrafları temizleyin!</string>
+    <string name="notifion_dsc_slar_phos_free_space">Yinelenen ve benzer fotoğrafları akıllıca tespit edip silin, depolama alanını kolayca boşaltın.</string>
+    <string name="notition_bton_cln_now">Şimdi Temizle</string>
+
+    <string name="notifon_tle_ap_mant_easy_manage">Uygulamalarınızı ve Alanı Optimize Edin!</string>
+    <string name="notificat_sc_app_manant_unstall_clear">Kullanılmayan uygulamaları veya alanı dolduranları görüntüleyin ve kolayca yönetin.</string>
+
+    <string name="detect_privacy_risk">Gizlilik Riskini Tespit Et</string>
+    <string name="virus_threat">Virüs Tehdidi</string>
+    <string name="vulnerability_threat">Güvenlik Açığı Tehdidi</string>
+    <string name="privacy_threat">Gizlilik Tehdidi</string>
+    <string name="scanning_virus">Virüsler taranıyor...</string>
+    <string name="scanning_vulnerability">Güvenlik açıkları taranıyor...</string>
+    <string name="scanning_privacy">Gizlilik riskleri taranıyor...</string>
+
+</resources>

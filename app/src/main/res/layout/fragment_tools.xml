@@ -130,7 +130,6 @@
                                 android:id="@+id/tv_tools_storage"
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="22.5 GB / 50 GB  45%"
                                 android:textColor="@color/color_222222"
                                 android:textSize="@dimen/_11sdp" />
                         </LinearLayout>
@@ -186,7 +185,6 @@
                                 android:id="@+id/tv_tools_ram"
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="21.3 MB / 1.2 GB  30%"
                                 android:textColor="@color/color_222222"
                                 android:textSize="@dimen/_11sdp" />
                         </LinearLayout>

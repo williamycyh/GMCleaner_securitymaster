@@ -1,0 +1,253 @@
+<resources>
+    <!--main-->
+    <string name="home_title">হোম</string>
+    <string name="tools_title">টুলস</string>
+    <string name="me_title">ব্যক্তিগত</string>
+    <string name="junk_files">অপ্রয়োজনীয় ফাইল</string>
+    <string name="antivirus_title">অ্যান্টিভাইরাস</string>
+    <string name="data_mnger_title">ডেটা ম্যানেজার</string>
+    <string name="applock_title">অ্যাপ লক</string>
+    <string name="security_msg">বার্তা সুরক্ষা</string>
+    <string name="smart_clean">স্মার্ট ক্লিনআপ</string>
+    <string name="deep_clean">গভীর পরিষ্কার</string>
+    <string name="uninstall_app">অ্যাপ ম্যানেজার</string>
+
+    <string name="main_pro_mem">মেমরি</string>
+    <string name="main_pro_sto">স্টোরেজ</string>
+    <string name="main_pro_cpu">CPU</string>
+    <string name="main_cat_clean">জাঙ্ক পরিষ্কার</string>
+    <string name="fav_tools_title">প্রিয় টুলস</string>
+    <string name="appmanager_title">অ্যাপ ম্যানেজার</string>
+    <string name="appmanager_desc">আপনার অ্যাপ পরিচালনা করুন</string>
+
+    <string name="notifi_manager">নোটিফিকেশন ম্যানেজার</string>
+
+    <string name="share">শেয়ার</string>
+    <string name="scaning">স্ক্যান করা হচ্ছে……</string>
+    <string name="apps">অ্যাপস</string>
+    <string name="sm_edge_device_optimized">দারুণ! বিদ্যুৎ সমস্যা সমাধান হয়েছে।</string>
+    <string name="clean">পরিষ্কার</string>
+    <string name="try_it">চেষ্টা করুন</string>
+
+    <string name="done">সম্পন্ন</string>
+    <string name="protect_now">এখনই সুরক্ষা দিন</string>
+    <string name="find_and_grant">%s খুঁজে %s অনুমতি দিন</string>
+    <string name="grant_now">এখনই অনুমতি দিন</string>
+    <string name="grant_app_permission">সম্পূর্ণ স্ক্যানের জন্য অ্যাপ ব্যবহারের অনুমতি দিন</string>
+    <string name="permission_needed">অনুমতি প্রয়োজন</string>
+    <string name="file_move">ফাইল স্থানান্তর</string>
+    <string name="app_lock_des_lock">আপনার গোপনীয়তা সুরক্ষিত রাখুন</string>
+    <string name="app_lock_des">গোপন তথ্য ও সম্পদ সুরক্ষিত করুন</string>
+    <string name="message_security_des">ব্যক্তিগত বার্তা এখানে সুরক্ষিত থাকবে</string>
+    <string name="deep_clean_des">আরও জায়গা খালি করতে গভীরভাবে পরিষ্কার করুন</string>
+    <string name="app_uninstall_des">অপ্রয়োজনীয় অ্যাপ দ্রুত আনইনস্টল করুন</string>
+    <string name="notification_manager_des">ব্যক্তিগত বার্তা এখানে সুরক্ষিত থাকবে</string>
+    <string name="junk_files_des">অপ্রয়োজনীয় ডেটা, ফাইল, পুনরাবৃত্তি ও বিজ্ঞাপন মুছুন</string>
+    <string name="antivirus_des">রিয়েল-টাইমে আপনার ফোন স্ক্যান ও সুরক্ষা দিন</string>
+    <string name="memory_used">ব্যবহৃত মেমরি</string>
+    <string name="storage_used">ব্যবহৃত স্টোরেজ</string>
+    <string name="percent">%</string>
+    <string name="security_and_privacy"><![CDATA[নিরাপত্তা ও গোপনীয়তা]]></string>
+    <string name="protect_days_title">%s আপনার ফোন %s দিন সুরক্ষিত রেখেছে</string>
+    <string name="settings">সেটিংস</string>
+    <string name="feedback">মতামত</string>
+
+    <!-- Tools page -->
+    <string name="tools_system_info">সিস্টেম তথ্য</string>
+    <string name="tools_battery_info">ব্যাটারি তথ্য</string>
+    <string name="tools_storage_info">স্টোরেজ ব্যবহার</string>
+
+    <string name="more_tools">আরও টুলস</string>
+
+    <!--App lock-->
+    <string name="lockrn_cell_added">সেল যোগ করা হয়েছে</string>
+    <string name="lock_pattern_start">আনলক প্যাটার্ন আঁকুন</string>
+    <string name="locktern_detected">প্যাটার্ন সংরক্ষিত হয়েছে</string>
+    <string name="locks_pattern_cleared">প্যাটার্ন মুছে ফেলা হয়েছে</string>
+    <string name="lock_tro_header">অ্যাপ আনলক প্যাটার্ন সেট করুন</string>
+    <string name="lock_to_record">আনলক প্যাটার্ন আঁকার নিয়ম</string>
+    <string name="lock_too_short">অন্তত ৪টি পয়েন্ট যুক্ত করুন</string>
+
+    <string name="lock_tered_header">প্যাটার্ন রেকর্ড করুন</string>
+    <string name="lock_needconfirm">নিশ্চিত করতে আবার আঁকুন</string>
+    <string name="lock_nlck_wrong">প্যাটার্ন মিলছে না। আবার চেষ্টা করুন।</string>
+
+    <string name="passw_estrue_tips">আনলক করতে প্যাটার্ন আঁকুন</string>
+    <string name="passw_rror_count">প্যাটার্ন মিলছে না। আবার চেষ্টা করুন।</string>
+    <string name="lock_ttern_nfird_header">প্যাটার্ন নিশ্চিত হয়েছে</string>
+
+    <string name="pass_quion_01">আপনার সবচেয়ে স্মরণীয় ঘটনা কী?</string>
+    <string name="pass_quion_02">আপনার প্রিয় পোষা প্রাণীর নাম কী?</string>
+    <string name="pass_qtion_03">আপনার বান্ধবীর নাম কী?</string>
+    <string name="pass_quion_04">শৈশবে আপনার স্বপ্ন কী ছিল?</string>
+    <string name="pass_quion_05">একই লিঙ্গের কাউকে পছন্দ করলে তিনি কে?</string>
+    <string name="pass_quion_06">হাই স্কুলের প্রিয় শিক্ষকের নাম কী?</string>
+    <string name="pass_qtion_07">শৈশবে কোথায় যেতে চাইতেন?</string>
+    <string name="pass_qtion_08">সময়ে ফিরে যেতে পারলে কখন যেতে চাইতেন?</string>
+    <string name="pass_qtion_09">আপনার প্রেমিক কে?</string>
+
+    <string name="security_settings">নিরাপত্তা সেটিংস</string>
+    <string name="sercurity_question">নিরাপত্তা প্রশ্ন:</string>
+    <string name="answer">উত্তর:</string>
+    <string name="input_your_answer">আপনার উত্তর লিখুন</string>
+    <string name="answer_blank">উত্তর ফাঁকা হতে পারে না</string>
+    <string name="password_answer_set_toast">নিরাপত্তা প্রশ্ন ও উত্তর সেট করা হয়েছে</string>
+    <string name="forgot_gesture">জেসচার ভুলে গেছেন</string>
+    <string name="answer_question_error">নিরাপত্তা উত্তরে ভুল</string>
+    <string name="not_setup_answer_question">নিরাপত্তা প্রশ্ন সেট করা হয়নি</string>
+
+    <string name="wele_to_te__lock">অ্যাপ লকে স্বাগতম</string>
+    <string name="reset">রিসেট</string>
+    <string name="search_application">অ্যাপ অনুসন্ধান</string>
+    <string name="lock_settings">লক সেটিংস</string>
+    <string name="change_the_password">প্যাটার্ন পরিবর্তন করুন</string>
+    <string name="hide_pattern">প্যাটার্ন লুকান</string>
+
+    <string name="intruder_selfie">অনুপ্রবেশকারীর ছবি</string>
+    <string name="vibrate">কম্পন</string>
+    <string name="app_ruround_protected">আপনার ডিভাইস সুরক্ষিত</string>
+    <string name="app_background_task">এই অ্যাপ ব্যাকগ্রাউন্ডে চলছে</string>
+    <string name="create_password">পাসওয়ার্ড তৈরি করুন</string>
+    <string name="create_pattern_lock">প্যাটার্ন লক তৈরি করুন</string>
+    <string name="on_off">চালু / বন্ধ</string>
+
+    <string name="wifi">ওয়াই-ফাই</string>
+    <string name="bluetooth">ব্লুটুথ</string>
+    <string name="charging_finished">চার্জ সম্পন্ন</string>
+    <string name="clean_up">পরিষ্কার করুন</string>
+    <string name="uninstall">আনইনস্টল</string>
+    <string name="no_data">কোনো ডেটা নেই</string>
+    <string name="just_now_time">এইমাত্র</string>
+
+    <string name="security">নিরাপত্তা</string>
+    <string name="virus_app">ভাইরাস শনাক্ত হয়েছে</string>
+    <string name="check">পরীক্ষা করুন</string>
+    <string name="skip">এড়িয়ে যান</string>
+    <string name="ok">ঠিক আছে</string>
+
+    <string name="floatint_windown_per">ফ্লোটিং উইন্ডো অনুমতি</string>
+    <string name="accessibility_permission">অ্যাক্সেসিবিলিটি অনুমতি</string>
+    <string name="listener_notification_per">নোটিফিকেশন শোনার অনুমতি</string>
+    <string name="write_setting_per">সেটিংস লেখার অনুমতি</string>
+    <string name="usage_access_permission">ব্যবহার অ্যাক্সেস অনুমতি</string>
+    <string name="external_storage_permission">ডিভাইসের বাহ্যিক স্টোরেজে অ্যাক্সেসের অনুমতি দিন</string>
+    <string name="write_setting_permission">ডিভাইস সেটিংস পরিবর্তনের অনুমতি দিন</string>
+    <string name="listen_notification_permission">ডিভাইস নোটিফিকেশন শোনার অনুমতি দিন</string>
+    <string name="overlay_permission">অন্যান্য অ্যাপের উপর প্রদর্শনের অনুমতি দিন</string>
+    <string name="accessibility_setting_permission">অ্যাক্সেসিবিলিটি সার্ভিস ব্যবহারের অনুমতি দিন</string>
+
+    <string name="clean_result">সম্পন্ন! পরিষ্কার করা হয়েছে</string>
+    <string name="antivirus_result">নিরাপদ! সব ঝুঁকি সমাধান হয়েছে</string>
+    <string name="deep_clean_result">সম্পন্ন!</string>
+    <string name="notification_ager_result">সম্পন্ন!</string>
+    <string name="dect_apk_install">১টি APK ইনস্টল শনাক্ত হয়েছে</string>
+    <string name="conduct_scan_virus">ভাইরাস স্ক্যান চালান</string>
+    <string name="dectect_apk_uninstall">১টি APK ইনস্টল শনাক্ত হয়েছে</string>
+    <string name="cnct_clnup">পরিষ্কার প্রক্রিয়া চালান</string>
+
+    <string name="coirm_to_exit">বের হতে নিশ্চিত করবেন?</string>
+    <string name="exit">বের হন</string>
+
+    <string name="duplicate_photos">একই ধরনের ছবি</string>
+    <string name="duicate_phos_desc">একই ধরনের ছবি শনাক্ত ও পরিচালনা করুন</string>
+    <string name="duplicate_videos">একই ধরনের ভিডিও</string>
+    <string name="duate_veos_desc">একই ধরনের ভিডিও শনাক্ত ও পরিচালনা করুন</string>
+
+    <string name="wifi_security">Wi-Fi নিরাপত্তা</string>
+    <string name="wifi_security_desc">ডিভাইস ও ওয়্যারলেস সংযোগ সুরক্ষিত রাখে</string>
+    <string name="wifi_encry_dect">এনক্রিপশন শনাক্তকরণ</string>
+    <string name="public_wifi_dect">পাবলিক Wi-Fi শনাক্তকরণ</string>
+    <string name="dns_hijack">DNS নিরাপত্তা পরীক্ষা</string>
+    <string name="https_check">HTTPS সার্টিফিকেট পরীক্ষা</string>
+    <string name="grant_loacation_fine_permission">Wi-Fi তথ্য পেতে লোকেশন অনুমতি প্রয়োজন। আমরা আপনার লোকেশন সংগ্রহ করি না।</string>
+
+    <string name="grant_notification_permission">আপনার ফোন আরও ভালোভাবে সুরক্ষিত করতে নোটিফিকেশন অনুমতি দিন।</string>
+    <string name="deny">অস্বীকার</string>
+    <string name="change_wifi">Wi-Fi পরিবর্তন করুন</string>
+    <string name="unknown_wifi">অজানা Wi-Fi</string>
+
+    <string name="wifi_security_excellent">Wi-Fi নিরাপত্তা: চমৎকার</string>
+    <string name="wifi_security_good">Wi-Fi নিরাপত্তা: নিরাপদ</string>
+    <string name="wifi_security_poor">Wi-Fi নিরাপত্তা: দুর্বল</string>
+    <string name="wifi_security_fail">Wi-Fi নিরাপত্তা: ব্যর্থ</string>
+
+    <string name="per_query_pkg">ইনস্টল করা অ্যাপের তালিকা পেতে পারে</string>
+    <string name="per_query_pkg_des">এই অ্যাপ সব ইনস্টল করা অ্যাপের তালিকা সংগ্রহ করতে পারে, যা আপনার গোপনীয়তার জন্য ঝুঁকিপূর্ণ।</string>
+    <string name="per_read_contact">কনট্যাক্ট পড়তে পারে</string>
+    <string name="per_read_contact_des">এই অ্যাপ আপনার সব কনট্যাক্ট পড়তে ও সংগ্রহ করতে পারে, যা গোপনীয়তার ঝুঁকি।</string>
+
+    <string name="per_access_storage">সব ফাইলে অ্যাক্সেস করতে পারে</string>
+    <string name="per_access_storage_des">এই অ্যাপ আপনার ফোনের সব ফাইল (ছবি, ভিডিও, ডকুমেন্ট ইত্যাদি) অ্যাক্সেস করতে পারে, যা গোপনীয়তার ঝুঁকি।</string>
+
+    <string name="pro_version_title">সর্বোচ্চ সুরক্ষা নিশ্চিত করুন</string>
+    <string name="pro_version_desc">সম্পূর্ণ গোপনীয়তা ও নিরাপত্তার জন্য সব প্রিমিয়াম ফিচার আনলক করুন।</string>
+
+    <string name="device_protection">ডিভাইস সুরক্ষা</string>
+    <string name="automatic_junk">স্বয়ংক্রিয় জাঙ্ক স্ক্যান</string>
+
+    <string name="root_devices">আপনার ডিভাইস রুট করা হয়েছে, এতে ডেটা নিরাপত্তার ঝুঁকি থাকতে পারে।</string>
+    <string name="vpn_running">VPN সংযোগ শনাক্ত হয়েছে; কিছু ফিচার প্রভাবিত হতে পারে।</string>
+    <string name="proxy_running">নেটওয়ার্ক প্রক্সি শনাক্ত হয়েছে। নিরাপদ সংযোগের জন্য বন্ধ করুন।</string>
+    <string name="emulator_detected">এমুলেটর পরিবেশ শনাক্ত হয়েছে; কিছু অপারেশন সমর্থিত নাও হতে পারে।</string>
+    <string name="injection_detected">থার্ড-পার্টি ইনজেকশন টুল শনাক্ত হয়েছে; অনুগ্রহ করে বন্ধ করে পুনরায় চেষ্টা করুন।</string>
+    <string name="device_bootloader">ডিভাইস বুটলোডার আনলক করা হয়েছে; সিস্টেম নিরাপত্তা ক্ষতিগ্রস্ত হতে পারে।</string>
+    <string name="debuggable_check">এটি একটি ডিবাগ বিল্ড; নিরাপদ অভিজ্ঞতার জন্য অফিসিয়াল সংস্করণ ইনস্টল করুন।</string>
+    <string name="no_lock_pass">লক স্ক্রিন পাসওয়ার্ড বা প্যাটার্ন সেট করা নেই। ডেটা সুরক্ষার জন্য সেটিংসে গিয়ে চালু করুন।</string>
+
+    <string name="developer_options_enabled">ডেভেলপার অপশন চালু আছে, যা অননুমোদিত ডিবাগিংয়ের সুযোগ দিতে পারে। সেটিংস > ডেভেলপার অপশন থেকে বন্ধ করুন।</string>
+    <string name="usb_debugging_enabled">USB ডিবাগিং চালু আছে, যা নিরাপত্তা ঝুঁকি তৈরি করতে পারে। নিরাপত্তার জন্য বন্ধ করুন।</string>
+
+    <string name="app_sign_suspicious">অযাচাইকৃত সিগনেচারযুক্ত অ্যাপ শনাক্ত হয়েছে</string>
+    <string name="suspicious_app_found">সন্দেহজনক অ্যাপ</string>
+    <string name="app_debugable_suspicious">এই অ্যাপটি ডিবাগযোগ্য এবং নিরাপদ নয়।</string>
+    <string name="suspicious_signature">সন্দেহজনক সিগনেচার</string>
+
+    <string name="device_security_detect">নিরাপত্তা ঝুঁকি</string>
+    <string name="phone_security_detect">নিরাপত্তা ঝুঁকি</string>
+
+    <string name="home_risk_title">ঝুঁকি</string>
+    <string name="home_safe_title">নিরাপদ</string>
+    <string name="home_risk_not_scanned">এখনও স্ক্যান করা হয়নি</string>
+    <string name="home_risk_days_no_scan">%1$d দিন স্ক্যান হয়নি</string>
+    <string name="home_risk_junk_found">জাঙ্ক শনাক্ত হয়েছে</string>
+    <string name="home_clean_now">এখনই পরিষ্কার করুন</string>
+    <string name="home_risk_subtitle">এখনও স্ক্যান করা হয়নি</string>
+    <string name="home_one_key_check">এক-ট্যাপ চেকআপ</string>
+
+    <string name="file_vault">ফটো ভল্ট</string>
+    <string name="file_vault_desc">আপনার ছবি ও ভিডিও নিরাপদ রাখুন</string>
+
+    <string name="safe_apps">নিরাপদ অ্যাপ: %s</string>
+    <string name="system_app_exclude">(সিস্টেম অ্যাপ বাদ দেওয়া হয়েছে)</string>
+    <string name="high_risk_app">উচ্চ ঝুঁকির অ্যাপ: %s</string>
+    <string name="suspicious_apps">সন্দেহজনক অ্যাপ: %s</string>
+    <string name="all_safe_found">সব অ্যাপ নিরাপদ</string>
+
+    <string name="this_high_risk">উচ্চ ঝুঁকির অ্যাপ পাওয়া গেছে</string>
+    <string name="this_suspicious">সন্দেহজনক অ্যাপ পাওয়া গেছে</string>
+
+    <string name="subs_5">রিয়েল-টাইম সুরক্ষা</string>
+    <string name="pro_desc_dialog_1">স্বয়ংক্রিয় ভাইরাস স্ক্যানের জন্য রিয়েল-টাইম সুরক্ষা চালু করুন।</string>
+
+    <string name="scan_all_apps">সব অ্যাপ স্ক্যান করুন</string>
+    <string name="full_device_clean">সম্পূর্ণ ডিভাইস পরিষ্কার</string>
+
+    <string name="real_time_scan">ক্লাউড রিয়েল-টাইম স্ক্যান</string>
+    <string name="real_time_scan_desc">২৪/৭ সুরক্ষার জন্য ক্লাউড স্ক্যান চালু করুন।</string>
+
+    <string name="last_scan_virus_notify">শেষ ভাইরাস স্ক্যানের পর %s দিন হয়ে গেছে!</string>
+    <string name="last_scan_virus_notify_title">আপনার ডিভাইস কি সুরক্ষিত?</string>
+    <string name="last_scan_virus_notify_btn">এখন স্ক্যান করুন</string>
+
+    <string name="go_premium">প্রিমিয়াম নিন</string>
+    <string name="use_free_with_ads">বিজ্ঞাপনসহ ফ্রি ব্যবহার করুন</string>
+
+    <string name="detect_privacy_risk">গোপনীয়তার ঝুঁকি শনাক্ত করুন</string>
+    <string name="virus_threat">ভাইরাস হুমকি</string>
+    <string name="vulnerability_threat">দুর্বলতার হুমকি</string>
+    <string name="privacy_threat">গোপনীয়তার হুমকি</string>
+    <string name="scanning_virus">ভাইরাস স্ক্যান করা হচ্ছে...</string>
+    <string name="scanning_vulnerability">দুর্বলতা স্ক্যান করা হচ্ছে...</string>
+    <string name="scanning_privacy">গোপনীয়তার ঝুঁকি স্ক্যান করা হচ্ছে...</string>
+
+</resources>

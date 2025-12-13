@@ -19,7 +19,9 @@ import com.android.billingclient.api.PurchaseHistoryResponseListener;
 import com.android.billingclient.api.PurchasesResponseListener;
 import com.android.billingclient.api.PurchasesUpdatedListener;
 import com.android.billingclient.api.QueryProductDetailsParams;
+import com.android.billingclient.api.QueryProductDetailsResult;
 import com.android.billingclient.api.QueryPurchasesParams;
+import com.android.billingclient.api.PendingPurchasesParams;
 import com.clean.securitymaster.SecurityMasterApp;
 import com.clean.securitymaster.ads.ASharePreferenceUtils;
 
@@ -116,9 +118,14 @@ public class BillUtils {
     private BillingClient billingClient;
     public void initBill(Context context){
 
+        // 在 Billing Library 8.x 中，必须明确启用一次性产品的待处理购买
+        PendingPurchasesParams pendingPurchasesParams = PendingPurchasesParams.newBuilder()
+                .enableOneTimeProducts()
+                .build();
+        
         billingClient =  BillingClient.newBuilder(context)
                 .setListener(purchaseUpdateListener)
-                .enablePendingPurchases()
+                .enablePendingPurchases(pendingPurchasesParams)
                 .build();
 
         billingClient.startConnection(new BillingClientStateListener() {
@@ -185,11 +192,12 @@ public class BillUtils {
         billingClient.queryProductDetailsAsync(
                 params,
                 new ProductDetailsResponseListener() {
-                    public void onProductDetailsResponse(BillingResult billingResult, List<ProductDetails> productDetailsList) {
+                    @Override
+                    public void onProductDetailsResponse(BillingResult billingResult, QueryProductDetailsResult productDetailsResult) {
                         // Process the result
                         Log.d(TAG,"queryProList onSkuDetailsResponse");
-                        if(productDetailsList != null && productDetailsList.size() > 0){
-                            mSkuDetailsList = productDetailsList;
+                        if(productDetailsResult != null && productDetailsResult.getProductDetailsList() != null && productDetailsResult.getProductDetailsList().size() > 0){
+                            mSkuDetailsList = productDetailsResult.getProductDetailsList();
                         }
                     }
                 }
@@ -373,40 +381,12 @@ public class BillUtils {
     }
 
     //查询最近的购买交易，并消耗商品
+    // 注意：在 Billing Library 8.x 中，queryPurchaseHistoryAsync 已被移除
+    // 购买历史记录现在通过 queryPurchasesAsync 来获取
     private void queryAndConsumePurchase() {
-        //queryPurchases() 方法会使用 Google Play 商店应用的缓存，而不会发起网络请求
-        billingClient.queryPurchaseHistoryAsync(BillingClient.SkuType.INAPP,
-                new PurchaseHistoryResponseListener() {
-                    @Override
-                    public void onPurchaseHistoryResponse(BillingResult billingResult,
-                                                          List<PurchaseHistoryRecord> purchaseHistoryRecordList) {
-                        {
-                            if (billingResult.getResponseCode() == BillingClient.BillingResponseCode.OK && purchaseHistoryRecordList != null) {
-                                for (PurchaseHistoryRecord purchaseHistoryRecord : purchaseHistoryRecordList) {
-                                    // Process the result.
-                                    //确认购买交易，不然三天后会退款给用户
-                                    try {
-                                        Purchase purchase = new Purchase(purchaseHistoryRecord.getOriginalJson(), purchaseHistoryRecord.getSignature());
-//                                        Log.d("yanghui","history id:"+purchase.getOrderId()
-//                                                +" " +purchase.getPurchaseTime() +" " +purchase.getDeveloperPayload()
-//                                                +" " +purchase.isAutoRenewing() + " " +purchase.isAcknowledged() +" " +purchase.getPurchaseToken());
-
-                                        if (purchase.getPurchaseState() == Purchase.PurchaseState.PURCHASED) {
-                                            //消耗品 开始消耗
-//                                            consumePuchase(purchase, consumeImmediately);
-                                            //确认购买交易
-                                            if (!purchase.isAcknowledged()) {
-                                                acknowledgePurchase(purchase);
-                                            }
-                                            //TODO：这里可以添加订单找回功能，防止变态用户付完钱就杀死App的这种
-                                        }
-                                    } catch (JSONException e) {
-                                        e.printStackTrace();
-                                    }
-                                }
-                            }
-                        }
-                    }
-                });
+        // 在 Billing Library 8.x 中，购买历史记录功能已被移除
+        // 如果需要查询历史记录，应该使用 queryPurchasesAsync 方法
+        // 这个方法已经在 queryPurchases() 中实现了
+        Log.d(TAG, "queryAndConsumePurchase: Purchase history query is no longer available in Billing Library 8.x");
     }
 }

@@ -1,0 +1,309 @@
+<resources>
+    <!--main-->
+    <string name="home_title">Trang chủ</string>
+    <string name="tools_title">Công cụ</string>
+    <string name="me_title">Cá nhân</string>
+    <string name="junk_files">Tệp rác</string>
+    <string name="antivirus_title">Diệt virus</string>
+    <string name="data_mnger_title">Quản lý dữ liệu</string>
+    <string name="applock_title">Khóa ứng dụng</string>
+    <string name="security_msg">Bảo mật tin nhắn</string>
+    <string name="smart_clean">Dọn dẹp thông minh</string>
+    <string name="deep_clean">Dọn dẹp sâu</string>
+    <string name="uninstall_app">Quản lý ứng dụng</string>
+
+    <string name="main_pro_mem">Bộ nhớ</string>
+    <string name="main_pro_sto">Lưu trữ</string>
+    <string name="main_pro_cpu">CPU</string>
+    <string name="main_cat_clean">Dọn rác</string>
+    <string name="fav_tools_title">Công cụ yêu thích</string>
+    <string name="appmanager_title">Quản lý ứng dụng</string>
+    <string name="appmanager_desc">Quản lý các ứng dụng của bạn</string>
+
+    <string name="notifi_manager">Quản lý thông báo</string>
+
+    <string name="share">Chia sẻ</string>
+    <string name="scaning">Đang quét…</string>
+    <string name="apps">Ứng dụng</string>
+    <string name="sm_edge_device_optimized">Tuyệt vời! Đã giải quyết vấn đề pin.</string>
+    <string name="clean">Dọn dẹp</string>
+    <string name="try_it">Thử ngay</string>
+
+    <string name="done">Hoàn tất</string>
+    <string name="protect_now">Bảo vệ ngay</string>
+    <string name="find_and_grant">Tìm %s và cấp %s</string>
+    <string name="grant_now">Cấp quyền ngay</string>
+    <string name="grant_app_permission">Cấp quyền sử dụng ứng dụng để quét điện thoại toàn diện</string>
+    <string name="permission_needed">Cần quyền</string>
+    <string name="file_move">Di chuyển tệp</string>
+    <string name="app_lock_des_lock">Bảo vệ quyền riêng tư</string>
+    <string name="app_lock_des">Bảo vệ dữ liệu riêng tư và tài sản</string>
+    <string name="message_security_des">Tin nhắn riêng tư sẽ được bảo vệ và lưu trữ tại đây</string>
+    <string name="deep_clean_des">Dọn dẹp sâu hơn để giải phóng thêm dung lượng</string>
+    <string name="app_uninstall_des">Gỡ nhanh các ứng dụng không cần thiết</string>
+    <string name="notification_manager_des">Tin nhắn riêng tư sẽ được bảo vệ và lưu trữ tại đây</string>
+    <string name="junk_files_des">Xóa dữ liệu không cần thiết, tệp dư thừa và quảng cáo</string>
+    <string name="antivirus_des">Quét và bảo vệ điện thoại theo thời gian thực</string>
+    <string name="memory_used">Bộ nhớ đã dùng</string>
+    <string name="storage_used">Dung lượng đã dùng</string>
+    <string name="percent">%</string>
+    <string name="security_and_privacy"><![CDATA[Bảo mật & Quyền riêng tư]]></string>
+    <string name="protect_days_title">%s đã bảo vệ điện thoại của bạn trong %s ngày</string>
+    <string name="settings">Cài đặt</string>
+    <string name="feedback">Phản hồi</string>
+
+    <!-- Tools page: system info card -->
+    <string name="tools_system_info">Thông tin hệ thống</string>
+    <string name="tools_battery_info">Thông tin pin</string>
+    <string name="tools_storage_info">Sử dụng bộ nhớ</string>
+
+    <!-- Result page: more tools title -->
+    <string name="more_tools">Thêm công cụ</string>
+
+    <!--App lock-->
+    <string name="lockrn_cell_added">Đã thêm điểm</string>
+    <string name="lock_pattern_start">Vẽ mẫu mở khóa</string>
+    <string name="locktern_detected">Mẫu đã được lưu</string>
+    <string name="locks_pattern_cleared">Mẫu đã bị xóa</string>
+    <string name="lock_tro_header">Thiết lập mẫu mở khóa ứng dụng</string>
+    <string name="lock_to_record">Cách vẽ mẫu mở khóa</string>
+    <string name="lock_too_short">Bạn cần nối ít nhất 4 điểm.</string>
+
+    <string name="lock_tered_header">Ghi lại mẫu</string>
+    <string name="lock_needconfirm">Vẽ lại mẫu để xác nhận</string>
+    <string name="lock_nlck_wrong">Mẫu không khớp. Vui lòng thử lại.</string>
+
+    <string name="passw_estrue_tips">Vẽ mẫu để mở khóa</string>
+    <string name="passw_rror_count">Mẫu không khớp. Vui lòng thử lại.</string>
+    <string name="lock_ttern_nfird_header">Mẫu đã xác nhận</string>
+
+    <string name="pass_quion_01">Điều đáng nhớ nhất của bạn là gì?</string>
+    <string name="pass_quion_02">Tên thú cưng yêu thích của bạn là gì?</string>
+    <string name="pass_qtion_03">Bạn gái của bạn là ai?</string>
+    <string name="pass_quion_04">Ước mơ thời thơ ấu của bạn là gì?</string>
+    <string name="pass_quion_05">Nếu bạn từng thích người cùng giới, đó là ai?</string>
+    <string name="pass_quion_06">Tên giáo viên trung học yêu thích của bạn là gì?</string>
+    <string name="pass_qtion_07">Nơi bạn muốn đến khi còn nhỏ là đâu?</string>
+    <string name="pass_qtion_08">Nếu có thể quay về quá khứ, bạn muốn quay lại khi nào?</string>
+    <string name="pass_qtion_09">Bạn trai của bạn là ai?</string>
+
+    <string name="security_settings">Cài đặt bảo mật</string>
+    <string name="sercurity_question">Câu hỏi bảo mật:</string>
+    <string name="answer">Trả lời:</string>
+    <string name="input_your_answer">Nhập câu trả lời</string>
+    <string name="answer_blank">Câu trả lời không được để trống</string>
+    <string name="password_answer_set_toast">Đã thiết lập câu hỏi và câu trả lời bảo mật.</string>
+    <string name="forgot_gesture">Quên mẫu khóa</string>
+    <string name="answer_question_error">Câu trả lời bảo mật không đúng</string>
+    <string name="not_setup_answer_question">Bạn chưa thiết lập câu hỏi bảo mật</string>
+
+    <string-array name="lock_time_array">
+        <item>15 giây</item>
+        <item>30 giây</item>
+        <item>1 phút</item>
+        <item>3 phút</item>
+        <item>5 phút</item>
+        <item>10 phút</item>
+        <item>30 phút</item>
+        <item>Ngay lập tức</item>
+    </string-array>
+
+    <string name="wele_to_te__lock">Chào mừng đến với Khóa ứng dụng</string>
+    <string name="reset">Đặt lại</string>
+    <string name="search_application">Tìm ứng dụng</string>
+    <string name="lock_settings">Cài đặt khóa</string>
+    <string name="lock_immediately_after_locking_the_screen">Khóa ứng dụng ngay khi khóa màn hình</string>
+    <string name="change_the_password">Đổi mẫu khóa</string>
+    <string name="hide_pattern">Ẩn mẫu khóa</string>
+    <string name="search_applications">Tìm ứng dụng…</string>
+    <string name="search_for">Tìm kiếm…</string>
+    <string name="_1_minute">1 phút</string>
+
+    <string name="intruder_selfie">Ảnh kẻ xâm nhập</string>
+    <string name="vibrate">Rung</string>
+    <string name="app_ruround_protected">Thiết bị của bạn đã được bảo vệ</string>
+    <string name="app_background_task">Tác vụ nền của ứng dụng</string>
+    <string name="create_password">Tạo mật khẩu</string>
+    <string name="create_pattern_lock">Tạo mẫu khóa</string>
+    <string name="on_off">BẬT / TẮT</string>
+    <string name="skip_app_title">Ứng dụng đã chọn sẽ không bị xóa khi dọn dẹp</string>
+    <string name="app_protect">Ứng dụng được bảo vệ</string>
+    <string name="list_app_skip">Danh sách bỏ qua</string>
+    <string name="ram">RAM</string>
+    <string name="ready_boost">Sẵn sàng tăng tốc</string>
+    <string name="create_shortcut">Tạo lối tắt</string>
+    <string name="notification_created_shortcut">Đã tạo lối tắt %s</string>
+    <string name="list_game">Danh sách game</string>
+    <string name="select_game_to_boost">Chọn game để tăng tốc</string>
+    <string name="app_not_exist">Ứng dụng không tồn tại</string>
+    <string name="game_add">Game đã thêm: %s</string>
+    <string name="not_distub">Không làm phiền</string>
+    <string name="hide_notification_all">Ẩn thông báo khi chơi game</string>
+    <string name="smart_charger_can_help">Sạc thông minh giúp bạn</string>
+    <string name="optimize_chargin_progress">Tối ưu quá trình sạc</string>
+    <string name="remind_charger">Nhắc nhở thời gian thực để tránh sạc quá mức</string>
+    <string name="turn_on">Bật ngay</string>
+    <string name="wifi">Wi-Fi</string>
+    <string name="on">Bật</string>
+    <string name="brightness">Độ sáng</string>
+    <string name="auto">Tự động</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="off">Tắt</string>
+    <string name="synchronize">Đồng bộ</string>
+    <string name="charging_finished">Đã sạc xong</string>
+    <string name="auto_optimized">Tự động tối ưu</string>
+    <string name="clean_up">Dọn dẹp</string>
+    <string name="pin">Pin</string>
+    <string name="data">Dữ liệu</string>
+    <string name="power_full">Pin đã đầy</string>
+    <string name="battery_full_des">Đã kết thúc sạc. Vui lòng rút nguồn.</string>
+    <string name="uninstall">Gỡ cài đặt</string>
+    <string name="system_app">Ứng dụng hệ thống</string>
+    <string name="user_app">Ứng dụng người dùng</string>
+    <string name="other_app">Ứng dụng khác</string>
+    <string name="clean_notifi">Dọn thông báo</string>
+    <string name="social_app">Ứng dụng mạng xã hội</string>
+    <string name="third_app">Ứng dụng bên thứ ba</string>
+    <string name="spam_notification">Thông báo rác:</string>
+    <string name="no_data">Không có dữ liệu</string>
+    <string name="just_now_time">vừa xong</string>
+    <string name="minute_ago">%s phút trước</string>
+    <string name="Notificationbar_Spamnotification">Thông báo rác:</string>
+    <string name="Notificationbarcleanup_Guide1">Sắp xếp và xóa thông báo rác chỉ với một chạm</string>
+    <string name="Notificationbarcleanup_RightNow">Bật ngay</string>
+    <string name="safety_scanning">Quét Bảo mật &amp; Quyền riêng tư</string>
+    <string name="security">Bảo mật</string>
+
+    <string name="wifi_security">Bảo mật Wi-Fi</string>
+    <string name="wifi_security_desc">Bảo vệ thiết bị và kết nối không dây</string>
+    <string name="wifi_encry_dect">Phát hiện mã hóa</string>
+    <string name="public_wifi_dect">Phát hiện Wi-Fi công cộng</string>
+    <string name="dns_hijack">Kiểm tra bảo mật DNS</string>
+    <string name="https_check">Kiểm tra chứng chỉ HTTPS</string>
+    <string name="grant_loacation_fine_permission">Cần quyền vị trí để lấy thông tin Wi-Fi. Chúng tôi không thu thập hay lưu trữ dữ liệu vị trí của bạn.</string>
+
+    <string name="grant_notification_permission">Để bảo vệ điện thoại tốt hơn, vui lòng cấp quyền thông báo và thông báo thường trực của dịch vụ tiền cảnh.</string>
+    <string name="deny">Từ chối</string>
+    <string name="change_wifi">Đổi Wi-Fi</string>
+    <string name="unknown_wifi">Wi-Fi không xác định</string>
+
+    <string name="wifi_security_excellent">Bảo mật Wi-Fi: Tuyệt vời</string>
+    <string name="wifi_security_good">Bảo mật Wi-Fi: An toàn</string>
+    <string name="wifi_security_poor">Bảo mật Wi-Fi: Kém</string>
+    <string name="wifi_security_fail">Bảo mật Wi-Fi: Thất bại</string>
+
+    <string name="per_query_pkg">Có thể lấy danh sách ứng dụng đã cài</string>
+    <string name="per_query_pkg_des">Ứng dụng này có thể thu thập danh sách ứng dụng đã cài đặt, gây rủi ro cho quyền riêng tư của bạn.</string>
+    <string name="per_read_contact">Có thể đọc danh bạ</string>
+    <string name="per_read_contact_des">Ứng dụng này có thể đọc và thu thập toàn bộ danh bạ, gây rủi ro cho quyền riêng tư.</string>
+
+    <string name="per_access_storage">Có thể truy cập tất cả tệp</string>
+    <string name="per_access_storage_des">Ứng dụng này có thể truy cập tất cả tệp (ảnh, video, tài liệu, v.v.) trên điện thoại và gây rủi ro cho quyền riêng tư.</string>
+    <string name="pro_version_title">Tối đa hóa bảo vệ</string>
+    <string name="pro_version_desc">Mở khóa tất cả tính năng cao cấp để bảo vệ quyền riêng tư và bảo mật tối đa.</string>
+
+    <string name="device_protection">Bảo vệ thiết bị</string>
+    <string name="automatic_junk">Tự động quét rác</string>
+
+    <string name="root_devices">Thiết bị của bạn đã bị root; điều này có thể gây rủi ro bảo mật dữ liệu.</string>
+    <string name="vpn_running">Đã phát hiện kết nối VPN; một số tính năng có thể bị ảnh hưởng.</string>
+    <string name="proxy_running">Đã phát hiện proxy mạng. Hãy tắt để đảm bảo kết nối an toàn.</string>
+    <string name="emulator_detected">Phát hiện môi trường giả lập; một số thao tác có thể không được hỗ trợ.</string>
+    <string name="injection_detected">Phát hiện công cụ can thiệp của bên thứ ba; vui lòng đóng và thử lại.</string>
+    <string name="device_bootloader">Bootloader của thiết bị đã mở khóa; tính toàn vẹn hệ thống có thể bị ảnh hưởng.</string>
+    <string name="debuggable_check">Đây là bản debug; vui lòng cài bản chính thức để đảm bảo an toàn.</string>
+    <string name="no_lock_pass">Chưa đặt mật khẩu hoặc mẫu khóa màn hình. Vào Cài đặt để bật nhằm bảo vệ dữ liệu.</string>
+
+    <string name="developer_options_enabled">Tùy chọn nhà phát triển đang bật, có thể cho phép gỡ lỗi hoặc thay đổi cấu hình trái phép. Vui lòng tắt tại Cài đặt &gt; Tùy chọn nhà phát triển.</string>
+    <string name="usb_debugging_enabled">Gỡ lỗi USB đang bật, có thể gây rủi ro bảo mật dữ liệu. Để an toàn hơn, hãy tắt tại Cài đặt &gt; Tùy chọn nhà phát triển.</string>
+
+    <string name="app_sign_suspicious">Phát hiện ứng dụng có chữ ký chưa xác minh</string>
+    <string name="suspicious_app_found">Ứng dụng đáng ngờ</string>
+    <string name="app_debugable_suspicious">Ứng dụng này có thể gỡ lỗi và không an toàn.</string>
+    <string name="suspicious_signature">Chữ ký đáng ngờ</string>
+
+    <string name="device_security_detect">Rủi ro bảo mật</string>
+    <string name="phone_security_detect">Rủi ro bảo mật</string>
+
+    <!-- Home new UI -->
+    <string name="home_risk_title">Rủi ro</string>
+    <string name="home_safe_title">An toàn</string>
+    <string name="home_risk_not_scanned">Chưa quét</string>
+    <string name="home_risk_days_no_scan">%1$d ngày chưa quét</string>
+    <string name="home_risk_junk_found">Phát hiện rác</string>
+    <string name="home_clean_now">Dọn dẹp ngay</string>
+    <string name="home_risk_subtitle">Chưa quét</string>
+    <string name="home_one_key_check">Kiểm tra một chạm</string>
+
+    <string name="file_vault">Kho ảnh riêng tư</string>
+    <string name="file_vault_desc">Giữ ảnh &amp; video của bạn an toàn</string>
+
+    <string name="safe_apps">Ứng dụng an toàn: %s</string>
+    <string name="system_app_exclude">(loại trừ ứng dụng hệ thống)</string>
+    <string name="high_risk_app">Ứng dụng rủi ro cao: %s</string>
+    <string name="suspicious_apps">Ứng dụng đáng ngờ: %s</string>
+    <string name="all_safe_found">Tất cả ứng dụng đều an toàn</string>
+
+    <string name="this_high_risk">Phát hiện ứng dụng rủi ro cao</string>
+    <string name="this_suspicious">Phát hiện ứng dụng đáng ngờ</string>
+    <string name="dectect_apk_install_1">Đã phát hiện %s đã cài đặt</string>
+    <string name="dectect_apk_uninstall_1">Đã phát hiện 1 APK bị gỡ</string>
+
+    <string name="subs_5">Bảo vệ thời gian thực</string>
+    <string name="pro_desc_dialog_1">Bật bảo vệ thời gian thực để tự động quét virus.</string>
+    <string name="title_persional_1">Tôi</string>
+
+    <string name="scan_all_apps">Quét tất cả ứng dụng</string>
+    <string name="full_device_clean">Dọn dẹp toàn bộ thiết bị</string>
+    <string name="watch_ad_title">Nghỉ ngơi trong lúc xem quảng cáo.</string>
+
+    <string name="real_time_scan">Quét thời gian thực trên đám mây</string>
+    <string name="real_time_scan_desc">Bật quét đám mây để bảo vệ thiết bị 24/7 theo thời gian thực.</string>
+
+    <string name="last_scan_virus_notify">Đã %s ngày kể từ lần quét virus gần nhất!</string>
+    <string name="last_scan_virus_notify_title">Thiết bị của bạn đã được bảo vệ?</string>
+    <string name="last_scan_virus_notify_btn">Quét ngay</string>
+
+    <string name="junk_notify_title">Phát hiện %s rác</string>
+    <string name="junk_notify_desc">Dọn ngay để giải phóng dung lượng</string>
+
+    <string name="go_premium">Nâng cấp Premium</string>
+    <string name="use_free_with_ads">Dùng miễn phí kèm quảng cáo</string>
+
+    <string name="notifon_tie_vus_uate">Cơ sở dữ liệu virus đã cập nhật!</string>
+    <string name="notifon_de_scn_thats">Chạm để quét và loại bỏ mối đe dọa.</string>
+    <string name="notifion_butn_full_scan">Quét toàn bộ</string>
+
+    <string name="notiation_buon_mae_now">Quản lý ngay</string>
+
+    <string name="notion_title_mge_aoying_notions">Tạm biệt thông báo phiền toái!</string>
+    <string name="notion_dc_clan_nocation_bar">Thanh thông báo lộn xộn? Quản lý một chạm để điện thoại gọn gàng hơn.</string>
+
+    <string name="notifion_tile_apck_prcy_upgrade">Nâng cấp bảo vệ quyền riêng tư!</string>
+    <string name="notification_desc_applock_secure_apps">Bật AppLock để bảo vệ ứng dụng và dữ liệu riêng tư khỏi người khác.</string>
+    <string name="notification_button_applock_set_now">Thiết lập ngay</string>
+
+    <string name="notificatitle_wifiecurity_alert">Cảnh báo rủi ro bảo mật Wi-Fi!</string>
+    <string name="notificc_check_wifi_privacy">Mạng của bạn có an toàn? Chạm để quét và bảo vệ quyền riêng tư.</string>
+    <string name="notifictton_check_now">Kiểm tra ngay</string>
+
+    <string name="notiion_tie_dp_cln_lagging">Điện thoại chậm? Dọn dẹp sâu sẽ giúp!</string>
+    <string name="notifion_dc_dp_cln_storage">Xóa triệt để tệp dư &amp; bộ nhớ đệm, giải phóng thêm dung lượng, giúp máy như mới.</string>
+    <string name="notifon_bon_dp_clean_now">Dọn dẹp sâu ngay</string>
+
+    <string name="notion_tie_ar_pos_low_space">Sắp hết dung lượng? Dọn ảnh trùng lặp!</string>
+    <string name="notifion_dsc_slar_phos_free_space">Nhận diện &amp; xóa ảnh trùng/lặp thông minh, giải phóng nhiều dung lượng.</string>
+    <string name="notition_bton_cln_now">Dọn ngay</string>
+
+    <string name="notifon_tle_ap_mant_easy_manage">Tối ưu ứng dụng &amp; dung lượng!</string>
+    <string name="notificat_sc_app_manant_unstall_clear">Xem ứng dụng ít dùng hoặc chiếm nhiều dung lượng và quản lý dễ dàng.</string>
+
+    <string name="detect_privacy_risk">Phát hiện rủi ro quyền riêng tư</string>
+    <string name="virus_threat">Mối đe dọa virus</string>
+    <string name="vulnerability_threat">Mối đe dọa lỗ hổng</string>
+    <string name="privacy_threat">Mối đe dọa quyền riêng tư</string>
+    <string name="scanning_virus">Đang quét virus…</string>
+    <string name="scanning_vulnerability">Đang quét lỗ hổng…</string>
+    <string name="scanning_privacy">Đang quét rủi ro quyền riêng tư…</string>
+
+</resources>

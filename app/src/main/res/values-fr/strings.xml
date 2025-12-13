@@ -1,0 +1,305 @@
+<resources>
+
+    <string name="home_title">Accueil</string>
+    <string name="tools_title">Outils</string>
+    <string name="me_title">Personnel</string>
+    <string name="junk_files">Fichiers indésirables</string>
+    <string name="antivirus_title">Antivirus</string>
+    <string name="data_mnger_title">Gestionnaire de données</string>
+    <string name="applock_title">Verrouillage d’apps</string>
+    <string name="security_msg">Sécurité des messages</string>
+    <string name="smart_clean">Nettoyage intelligent</string>
+    <string name="deep_clean">Nettoyage approfondi</string>
+    <string name="uninstall_app">Gestionnaire d’applications</string>
+
+    <string name="main_pro_mem">Mémoire</string>
+    <string name="main_pro_sto">Stockage</string>
+    <string name="main_pro_cpu">CPU</string>
+    <string name="main_cat_clean">Nettoyer les déchets</string>
+    <string name="fav_tools_title">Outils favoris</string>
+    <string name="appmanager_title">Gestionnaire d’apps</string>
+    <string name="appmanager_desc">Gérez vos applications</string>
+
+    <string name="notifi_manager">Gestionnaire de notifications</string>
+
+    <string name="share">Partager</string>
+    <string name="scaning">Analyse en cours…</string>
+    <string name="apps">Applications</string>
+    <string name="sm_edge_device_optimized">Excellent ! Problème d’alimentation résolu.</string>
+    <string name="clean">Nettoyer</string>
+    <string name="try_it">Essayer</string>
+
+    <string name="done">Terminé</string>
+    <string name="protect_now">Protéger maintenant</string>
+    <string name="find_and_grant">Trouver %s et accorder %s</string>
+    <string name="grant_now">Accorder maintenant</string>
+    <string name="grant_app_permission">Accordez l’autorisation d’utilisation des applications pour une analyse complète</string>
+    <string name="permission_needed">Autorisation requise</string>
+    <string name="file_move">Déplacement de fichiers</string>
+    <string name="app_lock_des_lock">Protégez votre vie privée</string>
+    <string name="app_lock_des">Protégez les données privées et les biens</string>
+    <string name="message_security_des">Les messages privés seront protégés et stockés ici</string>
+    <string name="deep_clean_des">Nettoyez plus en profondeur pour libérer davantage d’espace</string>
+    <string name="app_uninstall_des">Désinstallez rapidement les applications inutiles</string>
+    <string name="notification_manager_des">Les messages privés seront protégés et stockés ici</string>
+    <string name="junk_files_des">Supprimez les données inutiles, fichiers, doublons et publicités</string>
+    <string name="antivirus_des">Analyse et protège votre téléphone en temps réel</string>
+    <string name="memory_used">Mémoire utilisée</string>
+    <string name="storage_used">Stockage utilisé</string>
+    <string name="percent">%</string>
+    <string name="security_and_privacy"><![CDATA[Sécurité et confidentialité]]></string>
+    <string name="protect_days_title">%s a protégé votre téléphone pendant %s jour(s)</string>
+    <string name="settings">Paramètres</string>
+    <string name="feedback">Commentaires</string>
+
+    <!-- Tools page: system info card -->
+    <string name="tools_system_info">Informations système</string>
+    <string name="tools_battery_info">Informations sur la batterie</string>
+    <string name="tools_storage_info">Utilisation du stockage</string>
+
+    <!-- Result page: more tools title -->
+    <string name="more_tools">Plus d’outils</string>
+
+    <!--App lock-->
+    <string name="lockrn_cell_added">Cellule ajoutée</string>
+    <string name="lock_pattern_start">Dessinez le schéma de déverrouillage</string>
+    <string name="locktern_detected">Le schéma a été enregistré</string>
+    <string name="locks_pattern_cleared">Le schéma a été supprimé</string>
+    <string name="lock_tro_header">Définir le schéma de déverrouillage de l’application</string>
+    <string name="lock_to_record">Comment dessiner un schéma de déverrouillage</string>
+    <string name="lock_too_short">Vous devez connecter au moins 4 points.</string>
+
+    <string name="lock_tered_header">Enregistrer le schéma</string>
+    <string name="lock_needconfirm">Dessinez à nouveau le schéma pour confirmer</string>
+    <string name="lock_nlck_wrong">Les schémas ne correspondent pas. Veuillez réessayer.</string>
+
+    <string name="passw_estrue_tips">Dessinez le schéma pour déverrouiller</string>
+    <string name="passw_rror_count">Le schéma ne correspond pas. Veuillez réessayer.</string>
+    <string name="lock_ttern_nfird_header">Schéma confirmé</string>
+
+    <string name="pass_quion_01">Quel est votre souvenir le plus marquant ?</string>
+    <string name="pass_quion_02">Quel est le nom de votre animal préféré ?</string>
+    <string name="pass_qtion_03">Qui est votre petite amie ?</string>
+    <string name="pass_quion_04">Quel était votre rêve d’enfant ?</string>
+    <string name="pass_quion_05">Si vous aviez eu un béguin pour quelqu’un du même sexe, qui était-ce ?</string>
+    <string name="pass_quion_06">Quel est le nom de votre professeur préféré au lycée ?</string>
+    <string name="pass_qtion_07">Où aimeriez-vous aller quand vous étiez enfant ?</string>
+    <string name="pass_qtion_08">Si vous pouviez voyager dans le temps, quand iriez-vous ?</string>
+    <string name="pass_qtion_09">Qui est votre petit ami ?</string>
+
+    <string name="security_settings">Paramètres de sécurité</string>
+    <string name="sercurity_question">Question de sécurité :</string>
+    <string name="answer">Réponse :</string>
+    <string name="input_your_answer">Saisissez votre réponse</string>
+    <string name="answer_blank">La réponse ne peut pas être vide</string>
+    <string name="password_answer_set_toast">La question et la réponse de sécurité ont été définies.</string>
+    <string name="forgot_gesture">Schéma oublié</string>
+    <string name="answer_question_error">Réponse incorrecte à la question de sécurité</string>
+    <string name="not_setup_answer_question">Vous n’avez pas configuré de question de sécurité</string>
+
+    <string-array name="lock_time_array">
+        <item>15 secondes</item>
+        <item>30 secondes</item>
+        <item>1 minute</item>
+        <item>3 minutes</item>
+        <item>5 minutes</item>
+        <item>10 minutes</item>
+        <item>30 minutes</item>
+        <item>Immédiatement</item>
+    </string-array>
+
+    <string name="wele_to_te__lock">Bienvenue dans le verrouillage d’applications</string>
+    <string name="reset">Réinitialiser</string>
+    <string name="search_application">Rechercher des applications</string>
+    <string name="lock_settings">Paramètres de verrouillage</string>
+    <string name="lock_immediately_after_locking_the_screen">Verrouiller immédiatement après l’extinction de l’écran</string>
+    <string name="change_the_password">Changer le schéma</string>
+    <string name="hide_pattern">Masquer le schéma</string>
+    <string name="search_applications">Rechercher des applications…</string>
+    <string name="search_for">Rechercher…</string>
+    <string name="_1_minute">1 minute</string>
+
+    <string name="intruder_selfie">Selfie de l’intrus</string>
+    <string name="vibrate">Vibration</string>
+    <string name="app_ruround_protected">Votre appareil est protégé</string>
+    <string name="app_background_task">Tâche en arrière-plan de l’application</string>
+    <string name="create_password">Créer un mot de passe</string>
+    <string name="create_pattern_lock">Créer un schéma de verrouillage</string>
+    <string name="on_off">ACTIVÉ / DÉSACTIVÉ</string>
+    <string name="skip_app_title">Les applications sélectionnées ne seront pas nettoyées</string>
+    <string name="app_protect">Application protégée</string>
+    <string name="list_app_skip">Liste ignorée</string>
+    <string name="ram">RAM</string>
+    <string name="ready_boost">Accélération prête</string>
+    <string name="create_shortcut">Créer un raccourci</string>
+    <string name="notification_created_shortcut">Raccourci %s créé</string>
+    <string name="list_game">Liste des jeux</string>
+    <string name="select_game_to_boost">Sélectionnez un jeu à accélérer</string>
+    <string name="app_not_exist">Application inexistante</string>
+    <string name="game_add">Jeux ajoutés : %s</string>
+    <string name="not_distub">Ne pas déranger</string>
+    <string name="hide_notification_all">Masquer les notifications pendant le jeu</string>
+
+    <string name="floatint_windown_per">Autorisation de fenêtre flottante</string>
+    <string name="accessibility_permission">Autorisation d’accessibilité</string>
+    <string name="listener_notification_per">Autorisation d’écoute des notifications</string>
+    <string name="write_setting_per">Autorisation de modification des paramètres</string>
+    <string name="usage_access_permission">Autorisation d’accès à l’utilisation</string>
+    <string name="external_storage_permission">Accorder l’accès au stockage externe de l’appareil</string>
+    <string name="write_setting_permission">Accorder l’autorisation de modifier les paramètres de l’appareil</string>
+    <string name="listen_notification_permission">Accorder l’autorisation d’écouter les notifications de l’appareil</string>
+    <string name="overlay_permission">Accorder l’autorisation d’afficher au-dessus d’autres applications</string>
+    <string name="accessibility_setting_permission">Accorder l’autorisation d’utiliser le service d’accessibilité</string>
+
+    <string name="clean_result">Terminé ! Nettoyage effectué</string>
+    <string name="antivirus_result">SÉCURISÉ ! Tous les risques ont été résolus</string>
+    <string name="deep_clean_result">Terminé !</string>
+    <string name="notification_ager_result">Terminé !</string>
+    <string name="dect_apk_install">1 APK installé détecté</string>
+    <string name="conduct_scan_virus">Effectuer une analyse antivirus</string>
+    <string name="dectect_apk_uninstall">1 APK installé détecté</string>
+    <string name="cnct_clnup">Effectuer un nettoyage</string>
+
+    <string name="coirm_to_exit">Confirmer la sortie ?</string>
+    <string name="exit">Quitter</string>
+
+    <string name="acbility_serve_deption" translatable="false">Tap on top right use to Accessiblility service. Clean master will not use these for any orther purpose than listed here.</string>
+
+    <string name="duplicate_photos">Photos similaires</string>
+    <string name="duicate_phos_desc">Détecter et gérer les photos similaires</string>
+    <string name="duplicate_videos">Vidéos similaires</string>
+    <string name="duate_veos_desc">Détecter et gérer les vidéos similaires</string>
+
+    <string name="wifi_security">Sécurité Wi-Fi</string>
+    <string name="wifi_security_desc">Protège les appareils et les connexions sans fil</string>
+    <string name="wifi_encry_dect">Détection du chiffrement</string>
+    <string name="public_wifi_dect">Détection de Wi-Fi public</string>
+    <string name="dns_hijack">Vérification de sécurité DNS</string>
+    <string name="https_check">Vérification du certificat HTTPS</string>
+    <string name="grant_loacation_fine_permission">L’autorisation de localisation est requise pour obtenir des informations Wi-Fi. Nous ne collectons ni n’enregistrons vos données de localisation.</string>
+
+    <string name="grant_notification_permission">Pour mieux protéger votre téléphone, veuillez accorder l’autorisation de notification et activer la notification permanente du service en premier plan.</string>
+    <string name="deny">Refuser</string>
+    <string name="change_wifi">Changer de Wi-Fi</string>
+    <string name="unknown_wifi">Wi-Fi inconnu</string>
+
+    <string name="wifi_security_excellent">Sécurité Wi-Fi : Excellente</string>
+    <string name="wifi_security_good">Sécurité Wi-Fi : Sûre</string>
+    <string name="wifi_security_poor">Sécurité Wi-Fi : Faible</string>
+    <string name="wifi_security_fail">Sécurité Wi-Fi : Échec</string>
+
+    <string name="per_query_pkg">Peut obtenir la liste des applications installées</string>
+    <string name="per_query_pkg_des">Cette application peut obtenir et collecter la liste de toutes les applications installées, ce qui présente un risque pour votre vie privée.</string>
+    <string name="per_read_contact">Peut lire les contacts</string>
+    <string name="per_read_contact_des">Cette application peut lire et collecter tous les contacts, ce qui présente un risque pour votre vie privée.</string>
+
+    <string name="per_access_storage">Peut accéder à tous les fichiers</string>
+    <string name="per_access_storage_des">Cette application peut accéder à tous les fichiers (images, vidéos, documents, etc.) sur votre téléphone, ce qui présente un risque pour votre vie privée.</string>
+    <string name="pro_version_title">Optimisez votre protection</string>
+    <string name="pro_version_desc">Débloquez toutes les fonctionnalités premium pour une protection maximale de la confidentialité et de la sécurité.</string>
+
+    <string name="device_protection">Protection de l’appareil</string>
+    <string name="automatic_junk">Analyse automatique des fichiers indésirables</string>
+
+    <string name="root_devices">Votre appareil est rooté ; cela peut présenter des risques pour la sécurité des données.</string>
+    <string name="vpn_running">Une connexion VPN a été détectée ; certaines fonctionnalités peuvent être affectées.</string>
+    <string name="proxy_running">Proxy réseau détecté. Désactivez-le pour garantir une connexion sécurisée.</string>
+    <string name="emulator_detected">Environnement d’émulateur détecté ; certaines opérations peuvent ne pas être prises en charge.</string>
+    <string name="injection_detected">Des outils d’injection tiers ont été détectés ; veuillez les fermer et réessayer.</string>
+    <string name="device_bootloader">Le bootloader de l’appareil est déverrouillé ; l’intégrité du système peut être compromise.</string>
+    <string name="debuggable_check">Il s’agit d’une version de débogage ; veuillez installer la version officielle pour une expérience sécurisée.</string>
+    <string name="no_lock_pass">Aucun mot de passe ou schéma de verrouillage n’est défini. Allez dans les paramètres pour protéger vos données.</string>
+
+    <string name="developer_options_enabled">Les options développeur sont activées sur votre appareil, ce qui peut autoriser des modifications non autorisées. Veuillez les désactiver dans Paramètres > Options pour les développeurs.</string>
+    <string name="usb_debugging_enabled">Le débogage USB est activé, ce qui peut exposer vos données à des risques de sécurité. Désactivez-le dans Paramètres > Options pour les développeurs.</string>
+
+    <string name="app_sign_suspicious">Applications avec signatures non vérifiées détectées</string>
+    <string name="suspicious_app_found">Applications suspectes</string>
+    <string name="app_debugable_suspicious">Cette application est débogable et n’est pas sûre.</string>
+    <string name="suspicious_signature">Signature suspecte</string>
+
+    <string name="device_security_detect">Risque de sécurité</string>
+    <string name="phone_security_detect">Risque de sécurité</string>
+
+    <!-- Home new UI -->
+    <string name="home_risk_title">Risque</string>
+    <string name="home_safe_title">Sûr</string>
+    <string name="home_risk_not_scanned">Non analysé</string>
+    <string name="home_risk_days_no_scan">%1$d jours sans analyse</string>
+    <string name="home_risk_junk_found">Fichiers indésirables détectés</string>
+    <string name="home_clean_now">Nettoyer maintenant</string>
+    <string name="home_risk_subtitle">Non analysé</string>
+    <string name="home_one_key_check">Contrôle en un clic</string>
+
+    <string name="file_vault">Coffre photo</string>
+    <string name="file_vault_desc">Gardez vos photos et vidéos en sécurité</string>
+
+    <string name="safe_apps">Applications sûres : %s</string>
+    <string name="system_app_exclude">(applications système exclues)</string>
+    <string name="high_risk_app">Applications à haut risque : %s</string>
+    <string name="suspicious_apps">Applications suspectes : %s</string>
+    <string name="all_safe_found">Toutes les applications sont sûres</string>
+
+    <string name="this_high_risk">Application à haut risque détectée</string>
+    <string name="this_suspicious">Application suspecte détectée</string>
+    <string name="dectect_apk_install_1">%s application(s) installée(s) détectée(s)</string>
+    <string name="dectect_apk_uninstall_1">1 APK désinstallé détecté</string>
+
+    <string name="subs_5">Protection en temps réel</string>
+    <string name="pro_desc_dialog_1">Activez la protection en temps réel pour analyser automatiquement les virus.</string>
+    <string name="title_persional_1">Moi</string>
+
+    <string name="scan_all_apps">Analyser toutes les applications</string>
+    <string name="full_device_clean">Nettoyage complet de l’appareil</string>
+    <string name="watch_ad_title">Faites une pause en regardant une publicité.</string>
+
+    <string name="real_time_scan">Analyse cloud en temps réel</string>
+    <string name="real_time_scan_desc">Activez l’analyse cloud pour protéger votre appareil 24h/24 et 7j/7.</string>
+
+    <string name="last_scan_virus_notify">Cela fait %s jours depuis votre dernière analyse antivirus !</string>
+    <string name="last_scan_virus_notify_title">Votre appareil est-il protégé ?</string>
+    <string name="last_scan_virus_notify_btn">Analyser maintenant</string>
+
+    <string name="junk_notify_title">%s de fichiers indésirables trouvés</string>
+    <string name="junk_notify_desc">Nettoyez maintenant pour libérer de l’espace</string>
+
+    <string name="go_premium">Passer à Premium</string>
+    <string name="use_free_with_ads">Utiliser gratuitement avec publicités</string>
+
+    <string name="notifon_tie_vus_uate">Base de données antivirus mise à jour !</string>
+    <string name="notifon_de_scn_thats">Appuyez pour analyser et supprimer les menaces.</string>
+    <string name="notifion_butn_full_scan">Analyse complète</string>
+
+    <string name="notiation_buon_mae_now">Gérer maintenant</string>
+
+    <string name="notion_title_mge_aoying_notions">Dites adieu aux notifications gênantes !</string>
+    <string name="notion_dc_clan_nocation_bar">Votre barre de notifications est encombrée ? Gérez-la en un clic pour un téléphone plus propre.</string>
+
+    <string name="notifion_tile_apck_prcy_upgrade">Mise à niveau de la protection de la confidentialité !</string>
+    <string name="notification_desc_applock_secure_apps">Activez AppLock pour sécuriser vos applications et données privées.</string>
+    <string name="notification_button_applock_set_now">Configurer maintenant</string>
+
+    <string name="notificatitle_wifiecurity_alert">Alerte de risque Wi-Fi !</string>
+    <string name="notificc_check_wifi_privacy">Votre réseau est-il sûr ? Appuyez pour analyser et protéger votre confidentialité.</string>
+    <string name="notifictton_check_now">Vérifier maintenant</string>
+
+    <string name="notiion_tie_dp_cln_lagging">Téléphone lent ? Le nettoyage profond aide !</string>
+    <string name="notifion_dc_dp_cln_storage">Supprimez les fichiers résiduels et le cache pour libérer plus d’espace.</string>
+    <string name="notifon_bon_dp_clean_now">Nettoyage profond</string>
+
+    <string name="notion_tie_ar_pos_low_space">Espace insuffisant ? Nettoyez les photos similaires !</string>
+    <string name="notifion_dsc_slar_phos_free_space">Identifiez et supprimez intelligemment les photos similaires pour libérer du stockage.</string>
+    <string name="notition_bton_cln_now">Nettoyer maintenant</string>
+
+    <string name="notifon_tle_ap_mant_easy_manage">Optimisez vos applications et votre espace !</string>
+    <string name="notificat_sc_app_manant_unstall_clear">Affichez les applications inutilisées et gérez-les facilement.</string>
+
+    <string name="detect_privacy_risk">Détecter les risques de confidentialité</string>
+    <string name="virus_threat">Menace virale</string>
+    <string name="vulnerability_threat">Menace de vulnérabilité</string>
+    <string name="privacy_threat">Menace pour la confidentialité</string>
+    <string name="scanning_virus">Analyse des virus…</string>
+    <string name="scanning_vulnerability">Analyse des vulnérabilités…</string>
+    <string name="scanning_privacy">Analyse des risques de confidentialité…</string>
+
+</resources>

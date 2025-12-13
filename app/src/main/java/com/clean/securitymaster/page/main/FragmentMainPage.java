@@ -443,7 +443,7 @@ public class FragmentMainPage extends BaseFragment {
         long lastClean = PreferenceUtils.getLastCleanTime();
         long cleanDays = TimeUnit.MILLISECONDS.toDays(System.currentTimeMillis() - lastClean);
         if (lastClean <= 0 || cleanDays >= 1) {
-            tvHomeRiskTitle.setText(getString(R.string.home_risk_junk_found));
+            tvHomeRiskTitle.setText(getString(R.string.home_risk_junk_found_1));
             tvHomeRiskDesc.setText("");
             setOneKeyAction(Config.FUNCTION.JUNK_FILES, getString(R.string.home_clean_now));
             return;

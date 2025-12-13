@@ -36,6 +36,7 @@ import androidx.work.WorkManager;
 import com.clean.securitymaster.SecurityMasterApp;
 import com.clean.securitymaster.R;
 import com.clean.securitymaster.page.UninstallAppActivity;
+import com.clean.securitymaster.page.WifiCheckActivity;
 import com.clean.securitymaster.page.notification.NotiCleanActivity;
 import com.clean.securitymaster.securitylock.uiact.lock.GestureUnlockLockViewManager;
 import com.clean.securitymaster.securitylock.uiact.main.FirstLockPageActivity;
@@ -533,12 +534,12 @@ public class AppService extends MyIntentService {
         RemoteViews notificationLayout =
                 new RemoteViews(mContext.getPackageName(), R.layout.layout_noti_mnger);
         setupViewNotifi(notificationLayout);
-        notificationLayout.setOnClickPendingIntent(R.id.ll_home,
-                com.clean.securitymaster.service.NotificationUtil.getInstance().onButtonNotificationClick(mContext, R.id.ll_home));
+//        notificationLayout.setOnClickPendingIntent(R.id.ll_home,
+//                com.clean.securitymaster.service.NotificationUtil.getInstance().onButtonNotificationClick(mContext, R.id.ll_home));
         notificationLayout.setOnClickPendingIntent(R.id.ll_cleanup,
                 com.clean.securitymaster.service.NotificationUtil.getInstance().onButtonNotificationClick(mContext, R.id.ll_cleanup));
-        notificationLayout.setOnClickPendingIntent(R.id.ll_applock,
-                com.clean.securitymaster.service.NotificationUtil.getInstance().onButtonNotificationClick(mContext, R.id.ll_applock));
+        notificationLayout.setOnClickPendingIntent(R.id.ll_wifi,
+                com.clean.securitymaster.service.NotificationUtil.getInstance().onButtonNotificationClick(mContext, R.id.ll_wifi));
         notificationLayout.setOnClickPendingIntent(R.id.ll_appmanager,
                 com.clean.securitymaster.service.NotificationUtil.getInstance().onButtonNotificationClick(mContext, R.id.ll_appmanager));
         notificationLayout.setOnClickPendingIntent(R.id.ll_notification,
@@ -584,22 +585,22 @@ public class AppService extends MyIntentService {
             Config.FUNCTION mFunction = null;
             boolean nothingAction = false;
             switch (id) {
-                case R.id.ll_home:
-                    if (SecurityMasterApp.getInstance().getTopActivity() instanceof MainActivity) {
-                        nothingAction = true;
-                    }
-                    break;
+//                case R.id.ll_home:
+//                    if (SecurityMasterApp.getInstance().getTopActivity() instanceof MainActivity) {
+//                        nothingAction = true;
+//                    }
+//                    break;
                 case R.id.ll_cleanup:
                     if (SecurityMasterApp.getInstance().getTopActivity() instanceof JunkCleanActivity) {
                         nothingAction = true;
                     }
                     mFunction = Config.FUNCTION.JUNK_FILES;
                     break;
-                case R.id.ll_applock:
-                    if (SecurityMasterApp.getInstance().getTopActivity() instanceof FirstLockPageActivity) {
+                case R.id.ll_wifi:
+                    if (SecurityMasterApp.getInstance().getTopActivity() instanceof WifiCheckActivity) {
                         nothingAction = true;
                     }
-                    mFunction = Config.FUNCTION.APP_LOCK;
+                    mFunction = Config.FUNCTION.WIFI_SAFE;
                     break;
                 case R.id.ll_appmanager:
                     if (SecurityMasterApp.getInstance().getTopActivity() instanceof UninstallAppActivity) {

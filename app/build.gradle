@@ -57,15 +57,15 @@ android {
     buildTypes {
         release {
             multiDexEnabled true
-            minifyEnabled false
-            shrinkResources false
+            minifyEnabled true
+            shrinkResources true
             signingConfig signingConfigs.releaseConfig
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }
 
         debug {
-            multiDexEnabled true
-            minifyEnabled false
+            minifyEnabled true
+            shrinkResources true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }
     }
@@ -141,18 +141,18 @@ dependencies {
     implementation 'androidx.multidex:multidex:2.0.1'
 
 //    implementation 'com.google.android.play:core:1.10.3'
-    implementation("com.google.android.play:review:2.0.1")
+    implementation("com.google.android.play:review:2.0.2")
     implementation "org.jetbrains.kotlin:kotlin-stdlib-jdk7:$kotlin_version"
 
-    implementation 'com.applovin:applovin-sdk:13.4.0'
-    implementation 'com.applovin.mediation:inmobi-adapter:10.8.7.0'
+    implementation 'com.applovin:applovin-sdk:13.5.1'
+    implementation 'com.applovin.mediation:inmobi-adapter:11.1.0.0'
     implementation 'com.squareup.picasso:picasso:2.71828'
-    implementation 'com.android.support:recyclerview-v7:28.+'
-    implementation 'com.android.support:customtabs:28.+'
+    implementation 'com.android.support:recyclerview-v7:28.0.0'
+    implementation 'com.android.support:customtabs:28.0.0'
 //    implementation 'com.applovin.mediation:mintegral-adapter:16.9.91.0'
 //    implementation 'com.applovin.mediation:facebook-adapter:6.20.0.0'
 //    implementation 'com.applovin.mediation:unityads-adapter:4.16.1.0'
-    implementation 'com.applovin.mediation:google-adapter:24.5.0.0'
+    implementation 'com.applovin.mediation:google-adapter:24.9.0.0'
 //    implementation 'com.applovin.mediation:vungle-adapter:7.5.1.0'
 //    implementation 'com.applovin.mediation:bigoads-adapter:5.5.1.2'
 //    implementation 'com.applovin.mediation:ironsource-adapter:8.11.0.0.0'
@@ -166,10 +166,10 @@ dependencies {
     // When using the BoM, you don't specify versions in Firebase library dependencies
     implementation("com.google.firebase:firebase-analytics")
 
-    implementation 'com.android.billingclient:billing:7.1.1'
-    implementation 'com.google.android.ump:user-messaging-platform:3.1.0'
+    implementation 'com.android.billingclient:billing:8.1.0'
+    implementation 'com.google.android.ump:user-messaging-platform:3.2.0'
 
-    implementation 'fr.bmartel:jspeedtest:1.32.1'
+//    implementation 'fr.bmartel:jspeedtest:1.32.1'
 
     implementation files('libs/achartengine-1.2.0.jar')
 

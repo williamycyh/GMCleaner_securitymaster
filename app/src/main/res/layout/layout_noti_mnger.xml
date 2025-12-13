@@ -8,29 +8,29 @@
     android:paddingTop="@dimen/_10sdp"
     android:paddingBottom="@dimen/_10sdp">
 
-    <LinearLayout
-        android:id="@+id/ll_home"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:layout_weight="1"
-        android:gravity="center"
-        android:orientation="vertical">
+<!--    <LinearLayout-->
+<!--        android:id="@+id/ll_home"-->
+<!--        android:layout_width="0dp"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_weight="1"-->
+<!--        android:gravity="center"-->
+<!--        android:orientation="vertical">-->
 
-        <ImageView
-            android:layout_width="@dimen/_30sdp"
-            android:layout_height="@dimen/_30sdp"
-            android:padding="@dimen/_6sdp"
-            android:src="@drawable/logo_small" />
+<!--        <ImageView-->
+<!--            android:layout_width="@dimen/_30sdp"-->
+<!--            android:layout_height="@dimen/_30sdp"-->
+<!--            android:padding="@dimen/_6sdp"-->
+<!--            android:src="@drawable/logo_small" />-->
 
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_margin="@dimen/_3sdp"
-            android:gravity="center"
-            android:text="@string/home_title"
-            android:textColor="@color/color_222222"
-            android:textSize="@dimen/_8sdp" />
-    </LinearLayout>
+<!--        <TextView-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_margin="@dimen/_3sdp"-->
+<!--            android:gravity="center"-->
+<!--            android:text="@string/home_title"-->
+<!--            android:textColor="@color/color_222222"-->
+<!--            android:textSize="@dimen/_8sdp" />-->
+<!--    </LinearLayout>-->
 
     <LinearLayout
         android:layout_width="1dp"
@@ -50,7 +50,7 @@
             android:layout_width="@dimen/_30sdp"
             android:layout_height="@dimen/_30sdp"
             android:padding="@dimen/_6sdp"
-            android:src="@drawable/m_anti_virus_2"
+            android:src="@drawable/m_antivirus"
             android:tint="@color/colorPrimaryDark" />
 
         <TextView
@@ -75,7 +75,7 @@
             android:layout_width="@dimen/_30sdp"
             android:layout_height="@dimen/_30sdp"
             android:padding="@dimen/_6sdp"
-            android:src="@drawable/main_icon_clean"
+            android:src="@drawable/m_junk"
             android:tint="@color/colorPrimaryDark" />
 
         <TextView
@@ -89,7 +89,7 @@
     </LinearLayout>
 
     <LinearLayout
-        android:id="@+id/ll_applock"
+        android:id="@+id/ll_wifi"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_weight="1"
@@ -100,7 +100,7 @@
             android:layout_width="@dimen/_30sdp"
             android:layout_height="@dimen/_30sdp"
             android:padding="@dimen/_6sdp"
-            android:src="@drawable/ic_app_lock"
+            android:src="@drawable/m_protect_wifi"
             android:tint="@color/colorPrimaryDark" />
 
         <TextView
@@ -108,7 +108,7 @@
             android:layout_height="wrap_content"
             android:layout_margin="@dimen/_3sdp"
             android:gravity="center"
-            android:text="@string/applock_title"
+            android:text="@string/wifi_security"
             android:textColor="@color/color_222222"
             android:textSize="@dimen/_8sdp" />
     </LinearLayout>
@@ -125,7 +125,7 @@
             android:layout_width="@dimen/_30sdp"
             android:layout_height="@dimen/_30sdp"
             android:padding="@dimen/_5sdp"
-            android:src="@drawable/m_android_apps"
+            android:src="@drawable/m_appmanager"
             android:tint="@color/colorPrimaryDark" />
 
         <TextView
@@ -150,7 +150,7 @@
             android:layout_width="@dimen/_30sdp"
             android:layout_height="@dimen/_30sdp"
             android:padding="@dimen/_6sdp"
-            android:src="@drawable/ic_notification_manager"
+            android:src="@drawable/m_notification"
             android:tint="@color/colorPrimaryDark" />
 
         <TextView
