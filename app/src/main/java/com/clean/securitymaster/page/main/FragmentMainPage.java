@@ -343,10 +343,10 @@ public class FragmentMainPage extends BaseFragment {
         openScreenFunction(Config.FUNCTION.WIFI_SAFE);
     }
 
-//    @OnClick({R.id.card_notification_manager, R.id.card_notification})
-//    void cardNotification() {
-//        openScreenFunction(Config.FUNCTION.NOTIFICATION_MANAGER);
-//    }
+    @OnClick({R.id.card_notification})
+    void cardNotification() {
+        openScreenFunction(Config.FUNCTION.NOTIFICATION_MANAGER);
+    }
 
 //    @OnClick({ R.id.card_app_manager})
 //    void softwareManage() {
