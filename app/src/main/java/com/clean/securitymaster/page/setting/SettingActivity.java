@@ -54,8 +54,8 @@ public class SettingActivity extends BaseActivity {
     SwitchCompat swNotificationToggle;
     @BindView(R.id.tv_time_junk_remind)
     TextView tvTimeRemind;
-    @BindView(R.id.tv_time_dnd)
-    TextView tvTimeDnd;
+//    @BindView(R.id.tv_time_dnd)
+//    TextView tvTimeDnd;
 
     public static void startMe(Activity activity){
         Intent intent = new Intent();
@@ -119,12 +119,12 @@ public class SettingActivity extends BaseActivity {
     @Override
     public void onResume() {
         super.onResume();
-        tvTimeDnd.setText(Toolbox.intTimeOff(PreferenceUtils.getDNDStart()) + " - " + Toolbox.intTimeOn(PreferenceUtils.getDNDEnd()));
+//        tvTimeDnd.setText(Toolbox.intTimeOff(PreferenceUtils.getDNDStart()) + " - " + Toolbox.intTimeOn(PreferenceUtils.getDNDEnd()));
     }
 
-    @OnClick({R.id.ll_ignore_list, R.id.ll_junk_reminder, R.id.ll_dissturb
+    @OnClick({R.id.ll_ignore_list, R.id.ll_junk_reminder
             , R.id.sw_protection_real_time, R.id.sw_notificaiton_toggle
-            , R.id.ll_manage_privacy, R.id.privacy_url
+            , R.id.ll_manage_privacy
             })
     void click(View mView) {
         switch (mView.getId()) {
@@ -251,9 +251,9 @@ public class SettingActivity extends BaseActivity {
             case R.id.ll_junk_reminder:
                 selectTimeJunkFile();
                 break;
-            case R.id.ll_dissturb:
-                startActivity(new Intent(this, NoDisrbActivity.class));
-                break;
+//            case R.id.ll_dissturb:
+//                startActivity(new Intent(this, NoDisrbActivity.class));
+//                break;
 //            case R.id.premium_version:
 //                ProActivity.startMe(this);
 //                break;
@@ -266,11 +266,11 @@ public class SettingActivity extends BaseActivity {
                     }
                 });
                 break;
-            case R.id.privacy_url:
-                String url = "https://sites.google.com/view/privasrucirymasterapp/home";
-                Intent urlIntent = new Intent(Intent.ACTION_VIEW, Uri.parse(url));
-                startActivity(urlIntent);
-                break;
+//            case R.id.privacy_url:
+//                String url = "https://sites.google.com/view/privasrucirymasterapp/home";
+//                Intent urlIntent = new Intent(Intent.ACTION_VIEW, Uri.parse(url));
+//                startActivity(urlIntent);
+//                break;
         }
     }
 

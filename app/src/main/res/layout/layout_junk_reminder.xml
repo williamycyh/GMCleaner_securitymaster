@@ -1,20 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
-    android:layout_height="match_parent"
+    android:layout_height="wrap_content"
     android:background="@color/white"
     android:orientation="vertical">
-
-    <TextView
-        android:id="@+id/tv_content"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="@dimen/_10sdp"
-        android:gravity="center_vertical"
-        android:padding="@dimen/_10sdp"
-        android:text="@string/notification_setting"
-        android:textColor="@color/colorPrimaryDark"
-        android:textSize="@dimen/_12sdp" />
 
     <LinearLayout
         android:id="@+id/ll_junk_reminder"
@@ -221,29 +210,29 @@
     </LinearLayout>
 
 
-    <LinearLayout
-        android:id="@+id/ll_dissturb"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:background="?attr/selectableItemBackground"
-        android:gravity="center"
-        android:orientation="horizontal"
-        android:padding="@dimen/_10sdp">
+<!--    <LinearLayout-->
+<!--        android:id="@+id/ll_dissturb"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:background="?attr/selectableItemBackground"-->
+<!--        android:gravity="center"-->
+<!--        android:orientation="horizontal"-->
+<!--        android:padding="@dimen/_10sdp">-->
 
-        <TextView
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_marginEnd="@dimen/_10sdp"
-            android:layout_weight="1"
-            android:text="@string/do_not_distub"
-            android:textColor="@color/color_222222"
-            android:textSize="@dimen/_13sdp" />
+<!--        <TextView-->
+<!--            android:layout_width="0dp"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginEnd="@dimen/_10sdp"-->
+<!--            android:layout_weight="1"-->
+<!--            android:text="@string/do_not_distub"-->
+<!--            android:textColor="@color/color_222222"-->
+<!--            android:textSize="@dimen/_13sdp" />-->
 
-        <TextView
-            android:id="@+id/tv_time_dnd"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:textColor="@color/color_a8a8a8"
-            android:textSize="@dimen/_10sdp" />
-    </LinearLayout>
+<!--        <TextView-->
+<!--            android:id="@+id/tv_time_dnd"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:textColor="@color/color_a8a8a8"-->
+<!--            android:textSize="@dimen/_10sdp" />-->
+<!--    </LinearLayout>-->
 </LinearLayout>

@@ -22,9 +22,9 @@
             android:orientation="vertical"
             android:paddingBottom="@dimen/_10sdp">
 
-            <include layout="@layout/layout_setting_phone_boost" />
+            <include layout="@layout/layout_setting_notify" />
 
-            <include layout="@layout/layout_setting_rmnder" />
+            <include layout="@layout/layout_junk_reminder" />
 
             <include layout="@layout/layout_setting_noti" />
 

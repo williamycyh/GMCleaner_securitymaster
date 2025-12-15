@@ -84,12 +84,12 @@ public class SplashActivity extends BaseActivity {
                     finish();
                 }
             });
-            findViewById(R.id.exit_btn).setOnClickListener(new View.OnClickListener() {
-                @Override
-                public void onClick(View view) {
-                    finish();
-                }
-            });
+//            findViewById(R.id.exit_btn).setOnClickListener(new View.OnClickListener() {
+//                @Override
+//                public void onClick(View view) {
+//                    finish();
+//                }
+//            });
         }
 
     }
