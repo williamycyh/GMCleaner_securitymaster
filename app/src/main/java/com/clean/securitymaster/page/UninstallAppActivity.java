@@ -19,17 +19,19 @@ import android.widget.ImageView;
 import android.widget.TextView;
 
 import androidx.annotation.Nullable;
+import androidx.fragment.app.Fragment;
+import androidx.fragment.app.FragmentPagerAdapter;
+import androidx.viewpager.widget.ViewPager;
 
-import com.clean.securitymaster.myadapter.AppManagerAdapter;
+import com.clean.securitymaster.myadapter.CustomFragmentPagerAdapter;
 import com.clean.securitymaster.databean.ManagerConnect;
 import com.clean.securitymaster.bean.AppInfoWithSize;
-import com.clean.securitymaster.bean.GroupItemAppManager;
 import com.clean.securitymaster.ads.InterstitialAdPool;
 import com.clean.securitymaster.ads.InterstitialHelper;
 import com.clean.securitymaster.page.main.MainActivity;
 import com.clean.securitymaster.utils.Toolbox;
-import com.clean.securitymaster.dialog.widget.AnimatedExpandableListView;
 import com.clean.securitymaster.R;
+import com.google.android.material.tabs.TabLayout;
 import com.jpardogo.android.googleprogressbar.library.ChromeFloatingCirclesDrawable;
 import com.jpardogo.android.googleprogressbar.library.GoogleProgressBar;
 
@@ -48,8 +50,10 @@ public class UninstallAppActivity extends BaseActivity {
 
     private static final int UNINSTALL_REQUEST_CODE = 1;
 
-    @BindView(R.id.recyclerView)
-    AnimatedExpandableListView mRecyclerView;
+    @BindView(R.id.tab_layout)
+    TabLayout mTabLayout;
+    @BindView(R.id.view_pager)
+    ViewPager mViewPager;
     @BindView(R.id.im_back_toolbar)
     ImageView imBackToolbar;
     @BindView(R.id.tv_toolbar)
@@ -58,11 +62,11 @@ public class UninstallAppActivity extends BaseActivity {
     GoogleProgressBar mGoogleProgressBar;
 
     private Handler mHandlerLocal = new Handler(Looper.getMainLooper());
-    private List<GroupItemAppManager> mGroupItems = new ArrayList<>();
-    private int mGroupPosition;
-    private int mChildPosition;
-    Runnable runnableLocal;
-    private AppManagerAdapter mAdapter;
+    private UserAppFragment mUserAppFragment;
+    private SystemAppFragment mSystemAppFragment;
+    private CustomFragmentPagerAdapter mPagerAdapter;
+    private int mUninstallPosition;
+    private String mUninstallPackageName;
 
     @Override
     protected void onCreate(@Nullable Bundle savedInstanceState) {
@@ -90,22 +94,25 @@ public class UninstallAppActivity extends BaseActivity {
     private void initView() {
         imBackToolbar.setVisibility(View.VISIBLE);
         tvToolbar.setText(getString(R.string.uninstall_app));
-        /**/
+        
         Drawable drawable = new ChromeFloatingCirclesDrawable.Builder(this)
                 .colors(Toolbox.getProgressDrawableColors(this))
                 .build();
         Rect bounds = mGoogleProgressBar.getIndeterminateDrawable().getBounds();
         mGoogleProgressBar.setIndeterminateDrawable(drawable);
         mGoogleProgressBar.getIndeterminateDrawable().setBounds(bounds);
-    }
-
-    private void initData() {
-        mAdapter = new AppManagerAdapter(this, mGroupItems, new AppManagerAdapter.OnClickItemListener() {
+        
+        // 初始化 Fragment
+        mUserAppFragment = UserAppFragment.newInstance();
+        mSystemAppFragment = SystemAppFragment.newInstance();
+        
+        // 设置监听器
+        mUserAppFragment.setOnAppActionListener(new UserAppFragment.OnAppActionListener() {
             @Override
-            public void onUninstallApp(int groupPosition, int childPosition) {
-                mGroupPosition = groupPosition;
-                mChildPosition = childPosition;
-                ApplicationInfo app = mGroupItems.get(groupPosition).getItems().get(childPosition).getAppInfo();
+            public void onUninstallApp(int position) {
+                ApplicationInfo app = mUserAppFragment.mAppList.get(position).getAppInfo();
+                mUninstallPosition = position;
+                mUninstallPackageName = app.packageName;
                 Intent intent = new Intent(Intent.ACTION_UNINSTALL_PACKAGE);
                 intent.setData(Uri.parse("package:" + app.packageName));
                 intent.putExtra(Intent.EXTRA_RETURN_RESULT, true);
@@ -113,19 +120,39 @@ public class UninstallAppActivity extends BaseActivity {
             }
 
             @Override
-            public void onClickItem(int groupPosition, int childPosition) {
-                if (mGroupItems.get(groupPosition).getItems().get(childPosition).getAppInfo().packageName != null) {
+            public void onClickItem(int position) {
+                ApplicationInfo app = mUserAppFragment.mAppList.get(position).getAppInfo();
+                if (app.packageName != null) {
                     Intent intent = new Intent();
                     intent.setFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP);
                     intent.setAction(android.provider.Settings.ACTION_APPLICATION_DETAILS_SETTINGS);
-                    intent.setData(Uri.parse("package:"
-                            + mGroupItems.get(groupPosition).getItems().get(childPosition).getAppInfo().packageName));
-
+                    intent.setData(Uri.parse("package:" + app.packageName));
                     startActivity(intent);
                 }
             }
         });
-        mRecyclerView.setAdapter(mAdapter);
+        
+        mSystemAppFragment.setOnAppActionListener(position -> {
+            ApplicationInfo app = mSystemAppFragment.mAppList.get(position).getAppInfo();
+            if (app.packageName != null) {
+                Intent intent = new Intent();
+                intent.setFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP);
+                intent.setAction(android.provider.Settings.ACTION_APPLICATION_DETAILS_SETTINGS);
+                intent.setData(Uri.parse("package:" + app.packageName));
+                startActivity(intent);
+            }
+        });
+        
+        // 设置 ViewPager
+        mPagerAdapter = new CustomFragmentPagerAdapter(getSupportFragmentManager());
+        mPagerAdapter.addFragment(mUserAppFragment, getString(R.string.user_app));
+        mPagerAdapter.addFragment(mSystemAppFragment, getString(R.string.system_app));
+        mViewPager.setAdapter(mPagerAdapter);
+        mTabLayout.setupWithViewPager(mViewPager);
+    }
+
+    private void initData() {
+        // 数据加载在 loadData() 中完成
     }
 
     private void loadData() {
@@ -148,43 +175,31 @@ public class UninstallAppActivity extends BaseActivity {
                 // 切回主线程更新 UI
                 mHandlerLocal.post(() -> {
                     if (!appInfoWithSizeList.isEmpty()) {
-                        mGroupItems.clear();
-
-                        // 用户应用
-                        GroupItemAppManager groupItemAppManagerUser = new GroupItemAppManager();
-                        groupItemAppManagerUser.setTitle(getString(R.string.user_app));
-                        groupItemAppManagerUser.setType(GroupItemAppManager.TYPE_USER_APPS);
+                        // 分离用户应用和系统应用
                         List<AppInfoWithSize> userApps = new ArrayList<>();
+                        List<AppInfoWithSize> systemApps = new ArrayList<>();
+                        
                         for (AppInfoWithSize appInfoWithSize : appInfoWithSizeList) {
                             if (!appInfoWithSize.getAppInfo().packageName.equals(getPackageName()) &&
                                     Toolbox.isUserApp(appInfoWithSize.getAppInfo())) {
                                 userApps.add(appInfoWithSize);
-                            }
-                        }
-                        groupItemAppManagerUser.setItems(userApps);
-                        groupItemAppManagerUser.setTotal(userApps.size());
-                        mGroupItems.add(groupItemAppManagerUser);
-
-                        // 系统应用
-                        GroupItemAppManager groupItemAppManagerSystem = new GroupItemAppManager();
-                        groupItemAppManagerSystem.setTitle(getString(R.string.system_app));
-                        groupItemAppManagerSystem.setType(GroupItemAppManager.TYPE_SYSTEM_APPS);
-                        List<AppInfoWithSize> systemApps = new ArrayList<>();
-                        for (AppInfoWithSize appInfoWithSize : appInfoWithSizeList) {
-                            if (!Toolbox.isUserApp(appInfoWithSize.getAppInfo())) {
+                            } else if (!Toolbox.isUserApp(appInfoWithSize.getAppInfo())) {
                                 systemApps.add(appInfoWithSize);
                             }
                         }
-                        groupItemAppManagerSystem.setItems(systemApps);
-                        groupItemAppManagerSystem.setTotal(systemApps.size());
-                        mGroupItems.add(groupItemAppManagerSystem);
 
-                        // 更新 UI
-                        mAdapter.notifyDataSetChanged();
-                        if (mRecyclerView.isGroupExpanded(0)) {
-                            mRecyclerView.collapseGroupWithAnimation(0);
-                        } else {
-                            mRecyclerView.expandGroupWithAnimation(0);
+                        // 更新 Fragment 数据
+                        if (mUserAppFragment != null) {
+                            mUserAppFragment.setAppList(userApps);
+                        }
+                        if (mSystemAppFragment != null) {
+                            mSystemAppFragment.setAppList(systemApps);
+                        }
+                        
+                        // 更新 Tab 标题，显示应用数量
+                        if (mTabLayout != null && mTabLayout.getTabCount() >= 2) {
+                            mTabLayout.getTabAt(0).setText(getString(R.string.user_app) + " (" + userApps.size() + ")");
+                            mTabLayout.getTabAt(1).setText(getString(R.string.system_app) + " (" + systemApps.size() + ")");
                         }
                     }
                     mGoogleProgressBar.setVisibility(View.GONE);
@@ -228,8 +243,9 @@ public class UninstallAppActivity extends BaseActivity {
     @Override
     public void onDestroy() {
         super.onDestroy();
-        if (mHandlerLocal != null)
-            mHandlerLocal.removeCallbacks(runnableLocal);
+        if (mHandlerLocal != null) {
+            mHandlerLocal.removeCallbacksAndMessages(null);
+        }
     }
 
     @Override
@@ -237,8 +253,15 @@ public class UninstallAppActivity extends BaseActivity {
         super.onActivityResult(requestCode, resultCode, data);
         if (requestCode == UNINSTALL_REQUEST_CODE) {
             if (resultCode == RESULT_OK) {
-                mGroupItems.get(mGroupPosition).getItems().remove(mChildPosition);
-                mAdapter.notifyDataSetChanged();
+                // 从用户应用列表中移除
+                if (mUserAppFragment != null && mUninstallPosition >= 0) {
+                    mUserAppFragment.notifyItemRemoved(mUninstallPosition);
+                    // 更新 Tab 标题
+                    if (mTabLayout != null && mTabLayout.getTabCount() >= 1) {
+                        int userAppCount = mUserAppFragment.mAppList.size();
+                        mTabLayout.getTabAt(0).setText(getString(R.string.user_app) + " (" + userAppCount + ")");
+                    }
+                }
 
                 InterstitialAdPool.showBackFullscreen(new InterstitialHelper.AdCallback() {
                     @Override

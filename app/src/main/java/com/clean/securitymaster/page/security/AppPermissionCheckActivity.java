@@ -1,6 +1,8 @@
 package com.clean.securitymaster.page.security;
 
 import android.content.Intent;
+import android.graphics.Rect;
+import android.graphics.drawable.Drawable;
 import android.net.Uri;
 import android.os.AsyncTask;
 import android.os.Bundle;
@@ -16,9 +18,12 @@ import com.clean.securitymaster.R;
 import com.clean.securitymaster.bean.TaskInfo;
 import com.clean.securitymaster.databean.TaskScanPermission;
 import com.clean.securitymaster.dialog.dialog.DialogAppInfor;
-import com.clean.securitymaster.myadapter.AppSelectAdapter;
+import com.clean.securitymaster.myadapter.AppPermissionAdapter;
 import com.clean.securitymaster.page.BaseActivity;
 import com.clean.securitymaster.utils.Config;
+import com.clean.securitymaster.utils.Toolbox;
+import com.jpardogo.android.googleprogressbar.library.ChromeFloatingCirclesDrawable;
+import com.jpardogo.android.googleprogressbar.library.GoogleProgressBar;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -41,8 +46,10 @@ public class AppPermissionCheckActivity extends BaseActivity {
     TextView tvTitle;
     @BindView(R.id.tv_total_issues)
     TextView tvTotalIssues;
+    @BindView(R.id.google_progress)
+    GoogleProgressBar mGoogleProgressBar;
 
-    private AppSelectAdapter mAppSelectAdapter;
+    private AppPermissionAdapter mAppPermissionAdapter;
     private List<TaskInfo> lstApp = new ArrayList<>();
     private int positionSelect = -1;
 
@@ -64,11 +71,19 @@ public class AppPermissionCheckActivity extends BaseActivity {
         imBackToolbar.setVisibility(View.VISIBLE);
         tvToolbar.setText(getString(R.string.app_permission_check));
         tvToolbar.setVisibility(View.VISIBLE);
+        
+        // 初始化加载圈
+        Drawable drawable = new ChromeFloatingCirclesDrawable.Builder(this)
+                .colors(Toolbox.getProgressDrawableColors(this))
+                .build();
+        Rect bounds = mGoogleProgressBar.getIndeterminateDrawable().getBounds();
+        mGoogleProgressBar.setIndeterminateDrawable(drawable);
+        mGoogleProgressBar.getIndeterminateDrawable().setBounds(bounds);
     }
 
     private void initData() {
-        mAppSelectAdapter = new AppSelectAdapter(this, AppSelectAdapter.TYPE_SELECT.ONLY_VIEW, lstApp);
-        mAppSelectAdapter.setmItemClickListener(position -> {
+        mAppPermissionAdapter = new AppPermissionAdapter(this, lstApp);
+        mAppPermissionAdapter.setOnItemClickListener(position -> {
             positionSelect = position;
             DialogAppInfor.getInstance(lstApp.get(position), mTaskInfo -> {
                 Intent intent = new Intent(Intent.ACTION_UNINSTALL_PACKAGE);
@@ -78,20 +93,22 @@ public class AppPermissionCheckActivity extends BaseActivity {
             }).show(getSupportFragmentManager(), "");
         });
         rcvApp.setLayoutManager(new LinearLayoutManager(this));
-        rcvApp.setAdapter(mAppSelectAdapter);
+        rcvApp.setAdapter(mAppPermissionAdapter);
 
         // 开始扫描权限
         startPermissionScan();
     }
 
     private void startPermissionScan() {
+        showLoading();
         new TaskScanPermission(this, 10, new TaskScanPermission.OnTaskListListener() {
             @Override
             public void OnResult(List<TaskInfo> lstDangerous) {
                 lstApp.clear();
                 lstApp.addAll(lstDangerous);
-                mAppSelectAdapter.notifyDataSetChanged();
+                mAppPermissionAdapter.notifyDataSetChanged();
                 updateUI();
+                hideLoading();
             }
 
             @Override
@@ -99,6 +116,18 @@ public class AppPermissionCheckActivity extends BaseActivity {
                 // 可以在这里更新进度，如果需要的话
             }
         }).executeOnExecutor(AsyncTask.THREAD_POOL_EXECUTOR);
+    }
+
+    private void showLoading() {
+        if (mGoogleProgressBar != null) {
+            mGoogleProgressBar.setVisibility(View.VISIBLE);
+        }
+    }
+
+    private void hideLoading() {
+        if (mGoogleProgressBar != null) {
+            mGoogleProgressBar.setVisibility(View.GONE);
+        }
     }
 
     private void updateUI() {
@@ -120,8 +149,7 @@ public class AppPermissionCheckActivity extends BaseActivity {
         super.onActivityResult(requestCode, resultCode, data);
         if (requestCode == Config.UNINSTALL_REQUEST_CODE) {
             if (resultCode == RESULT_OK) {
-                lstApp.remove(positionSelect);
-                mAppSelectAdapter.notifyItemRemoved(positionSelect);
+                mAppPermissionAdapter.removeItem(positionSelect);
                 updateUI();
             }
         }

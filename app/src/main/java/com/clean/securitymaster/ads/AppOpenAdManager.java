@@ -47,21 +47,8 @@ public class AppOpenAdManager implements LifecycleObserver, Application.Activity
 //                    "com.clean.securitymaster.screen.splash.SplashActivity",
                     "com.clean.securitymaster.screen.main.MainActivity",
 //                    "com.clean.securitymaster.screen.junkfile.JunkFileActivity",
-                    "com.clean.securitymaster.screen.appManager.AppManagerActivity",
+                    "com.clean.securitymaster.screen.appManager.UninstallAppActivity"
 //                    "com.clean.securitymaster.screen.antivirus.AntivirusActivity",
-                    "com.clean.securitymaster.screen.wifi.WifiSafeActivity",
-                    "com.clean.securitymaster.pro.ProActivity",
-                    "com.clean.securitymaster.screen.setting.MySettingActivity",
-                    "com.clean.securitymaster.screen.setting.SettingActivity",
-                    "com.clean.securitymaster.screen.setting.LicenseActivity",
-                    "com.clean.securitymaster.screen.listAppSelect.AppSelectActivity",
-                    "com.clean.securitymaster.screen.cleanNotification.NotificationCleanSettingActivity",
-                    "com.clean.securitymaster.lock.activities.main.SplashLockActivity",
-                    "com.clean.securitymaster.lock.activities.pwd.CreatePwdLockActivity",
-                    "com.clean.securitymaster.lock.activities.main.MainLockActivity",
-                    "com.clean.securitymaster.speed.SpeedMainActivity",
-                    "com.lib.duplicatefileremover.DuplicateActivity",
-                    "com.lib.duplicatefileremover.DuMainActivity"
             )
     );
 
