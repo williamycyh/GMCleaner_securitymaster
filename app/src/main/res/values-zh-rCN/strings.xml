@@ -60,6 +60,40 @@
     <!-- 工具页：系统信息卡片 -->
     <string name="tools_system_info">系统信息</string>
     <string name="tools_battery_info">电池信息</string>
+    <string name="battery_info">电池信息</string>
+    <string name="battery_info_des">查看详细的电池信息和充电状态</string>
+    <string name="estimated_charge_completion">预计充电完成</string>
+    <string name="fully_charged">已充满</string>
+    <string name="current_battery_level">当前电量</string>
+    <string name="calculating">计算中...</string>
+    <string name="charging_rate">充电速率</string>
+    <string name="power_source">电源</string>
+    <string name="charging_type">充电类型</string>
+    <string name="fast_charging">快速</string>
+    <string name="normal_charging">普通</string>
+    <string name="not_connected">未连接</string>
+    <string name="wireless">无线</string>
+    <string name="battery_health">电池健康</string>
+    <string name="battery_technology">电池类型</string>
+    <string name="battery_capacity">电池容量</string>
+    <string name="voltage">电压</string>
+    <string name="current">电流</string>
+    <string name="realtime_current">实时电流</string>
+    <string name="average_current">平均电流</string>
+    <string name="battery_temperature">电池温度</string>
+    <string name="realtime_temperature">实时温度</string>
+    <string name="average_temperature">平均温度</string>
+    <string name="battery_health_good">良好</string>
+    <string name="battery_health_overheat">过热</string>
+    <string name="battery_health_dead">损坏</string>
+    <string name="battery_health_over_voltage">过压</string>
+    <string name="battery_health_failure">故障</string>
+    <string name="battery_health_cold">过冷</string>
+    <string name="battery_health_unknown">未知</string>
+    <string name="battery_technology_unknown">未知</string>
+    <string name="dash">-</string>
+    <string name="app_permission_check">应用权限检查</string>
+    <string name="app_permission_check_des">检查哪些应用正在使用敏感权限</string>
     <string name="tools_storage_info">存储空间</string>
 
     <!-- 结果页：更多工具标题 -->

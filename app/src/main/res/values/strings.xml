@@ -57,8 +57,38 @@
     <!-- Tools page: system info card -->
     <string name="tools_system_info">System info</string>
     <string name="tools_battery_info">Battery info</string>
-    <string name="battery_info">电池信息</string>
+    <string name="battery_info">Battery Information</string>
     <string name="battery_info_des">View detailed battery information and charging status</string>
+    <string name="estimated_charge_completion">Estimated charging completion</string>
+    <string name="fully_charged">Fully charged</string>
+    <string name="current_battery_level">Current battery level</string>
+    <string name="calculating">Calculating...</string>
+    <string name="charging_rate">Charging rate</string>
+    <string name="power_source">Power source</string>
+    <string name="charging_type">Charging type</string>
+    <string name="fast_charging">Fast</string>
+    <string name="normal_charging">Normal</string>
+    <string name="not_connected">Not connected</string>
+    <string name="wireless">Wireless</string>
+    <string name="battery_health">Battery health</string>
+    <string name="battery_technology">Battery technology</string>
+    <string name="battery_capacity">Battery capacity</string>
+    <string name="voltage">Voltage</string>
+    <string name="current">Current</string>
+    <string name="realtime_current">Real-time current</string>
+    <string name="average_current">Average current</string>
+    <string name="battery_temperature">Battery temperature</string>
+    <string name="realtime_temperature">Real-time temperature</string>
+    <string name="average_temperature">Average temperature</string>
+    <string name="battery_health_good">Good</string>
+    <string name="battery_health_overheat">Overheating</string>
+    <string name="battery_health_dead">Dead</string>
+    <string name="battery_health_over_voltage">Over voltage</string>
+    <string name="battery_health_failure">Failure</string>
+    <string name="battery_health_cold">Cold</string>
+    <string name="battery_health_unknown">Unknown</string>
+    <string name="battery_technology_unknown">Unknown</string>
+    <string name="dash">-</string>
     <string name="tools_storage_info">Storage usage</string>
 
     <!-- Result page: more tools title -->

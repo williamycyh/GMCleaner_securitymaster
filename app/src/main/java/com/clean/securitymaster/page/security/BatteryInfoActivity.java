@@ -99,6 +99,12 @@ public class BatteryInfoActivity extends BaseActivity {
         imBackToolbar.setVisibility(View.VISIBLE);
         tvToolbar.setText(getString(R.string.battery_info));
         tvToolbar.setVisibility(View.VISIBLE);
+        
+        // 设置toolbar背景为蓝色
+        View toolbarLayout = findViewById(R.id.layout_padding);
+        if (toolbarLayout != null) {
+            toolbarLayout.setBackgroundColor(getResources().getColor(R.color.colorPrimary));
+        }
     }
 
     private void registerBatteryReceiver() {
@@ -192,7 +198,7 @@ public class BatteryInfoActivity extends BaseActivity {
         
         if (isCharging && !isFull) {
             // 正在充电
-            tvChargeTimeLabel.setText("预计充电完成");
+            tvChargeTimeLabel.setText(getString(R.string.estimated_charge_completion));
             tvChargeTimeLabel.setVisibility(View.VISIBLE);
             
             // 充电速率（W = V * A / 1000）
@@ -215,19 +221,19 @@ public class BatteryInfoActivity extends BaseActivity {
                 long minutes = (estimatedTime % 3600) / 60;
                 tvChargeTime.setText(hours + "h " + String.format("%02d", minutes) + "M");
             } else {
-                tvChargeTime.setText("计算中...");
+                tvChargeTime.setText(getString(R.string.calculating));
             }
         } else if (isFull) {
             // 已充满
-            tvChargeTimeLabel.setText("已充满");
+            tvChargeTimeLabel.setText(getString(R.string.fully_charged));
             tvChargeTimeLabel.setVisibility(View.VISIBLE);
             tvChargeTime.setText("100%");
             tvChargingRate.setText("0W");
             tvPowerSource.setText(getPowerSource(plugged));
-            tvChargingType.setText("普通");
+            tvChargingType.setText(getString(R.string.normal_charging));
         } else {
             // 未充电
-            tvChargeTimeLabel.setText("当前电量");
+            tvChargeTimeLabel.setText(getString(R.string.current_battery_level));
             tvChargeTimeLabel.setVisibility(View.VISIBLE);
             tvChargeTime.setText(batteryPercent + "%");
             
@@ -236,8 +242,8 @@ public class BatteryInfoActivity extends BaseActivity {
             double powerW = (voltage * Math.abs(currentNow)) / 1000000.0;
             tvChargingRate.setText("-" + df.format(powerW) + "W");
             
-            tvPowerSource.setText("未连接");
-            tvChargingType.setText("-");
+            tvPowerSource.setText(getString(R.string.not_connected));
+            tvChargingType.setText(getString(R.string.dash));
         }
     }
 
@@ -246,7 +252,7 @@ public class BatteryInfoActivity extends BaseActivity {
         tvBatteryHealth.setText(getBatteryHealthText(health));
         
         // 电池类型
-        tvBatteryTechnology.setText(technology != null ? technology : "未知");
+        tvBatteryTechnology.setText(technology != null ? technology : getString(R.string.battery_technology_unknown));
         
         // 电池容量（需要从系统获取，这里使用估算值）
         // 实际容量需要从系统文件读取，这里显示电压和百分比
@@ -417,18 +423,10 @@ public class BatteryInfoActivity extends BaseActivity {
             case BatteryManager.BATTERY_PLUGGED_AC:
                 return "AC";
             case BatteryManager.BATTERY_PLUGGED_WIRELESS:
-                return "无线";
+                return getString(R.string.wireless);
             default:
-                return "未连接";
+                return getString(R.string.not_connected);
         }
-    }
-
-    private String getChargingType(int plugged, int currentNow) {
-        // 快速充电通常电流大于1500mA
-        if (currentNow > 1500000) { // 1500mA = 1500000微安
-            return "快速";
-        }
-        return "普通";
     }
 
     private String getChargingTypeByPower(double powerW) {
@@ -437,30 +435,30 @@ public class BatteryInfoActivity extends BaseActivity {
         // 普通充电：5-10W
         // 慢速充电：<5W
         if (powerW >= 10) {
-            return "快速";
+            return getString(R.string.fast_charging);
         } else if (powerW >= 5) {
-            return "普通";
+            return getString(R.string.normal_charging);
         } else {
-            return "普通";
+            return getString(R.string.normal_charging);
         }
     }
 
     private String getBatteryHealthText(int health) {
         switch (health) {
             case BatteryManager.BATTERY_HEALTH_GOOD:
-                return "良好";
+                return getString(R.string.battery_health_good);
             case BatteryManager.BATTERY_HEALTH_OVERHEAT:
-                return "过热";
+                return getString(R.string.battery_health_overheat);
             case BatteryManager.BATTERY_HEALTH_DEAD:
-                return "损坏";
+                return getString(R.string.battery_health_dead);
             case BatteryManager.BATTERY_HEALTH_OVER_VOLTAGE:
-                return "过压";
+                return getString(R.string.battery_health_over_voltage);
             case BatteryManager.BATTERY_HEALTH_UNSPECIFIED_FAILURE:
-                return "故障";
+                return getString(R.string.battery_health_failure);
             case BatteryManager.BATTERY_HEALTH_COLD:
-                return "过冷";
+                return getString(R.string.battery_health_cold);
             default:
-                return "未知";
+                return getString(R.string.battery_health_unknown);
         }
     }
 
