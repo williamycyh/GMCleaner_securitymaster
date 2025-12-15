@@ -42,7 +42,7 @@ android {
         versionCode 60001238
         versionName "6.0.1"
         vectorDrawables.useSupportLibrary = true
-        setProperty("archivesBaseName", "OneCleaner-$versionName")
+        setProperty("archivesBaseName", "SecurityMaster-$versionName")
     }
 
     signingConfigs {
