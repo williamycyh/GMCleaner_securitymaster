@@ -3,13 +3,9 @@
     <string name="tools_title">Tools</string>
     <string name="me_title">Persönlich</string>
     <string name="junk_files">Junk-Dateien</string>
-    <string name="cpu_cooler">CPU-Kühler</string>
-    <string name="phone_booster">Telefon-Boost</string>
     <string name="antivirus_title">Antivirus</string>
-    <string name="power_saving">Energiesparen</string>
     <string name="data_mnger_title">Datenmanager</string>
     <string name="applock_title">App-Sperre</string>
-    <string name="smart_charge">Smart Charge</string>
     <string name="security_msg">Nachrichtensicherheit</string>
     <string name="smart_clean">Smart Cleanup</string>
     <string name="deep_clean">Tiefenreinigung</string>
@@ -19,8 +15,6 @@
     <string name="main_pro_sto">Speicher</string>
     <string name="main_pro_cpu">CPU</string>
     <string name="main_cat_clean">Müll löschen</string>
-    <string name="main_category_speedup">Apps beenden</string>
-    <string name="main_category_batterysaver">Akkusparmodus</string>
     <string name="fav_tools_title">Lieblingstools</string>
     <string name="appmanager_title">APP-Manager</string>
     <string name="appmanager_desc">Apps verwalten</string>
@@ -43,7 +37,6 @@
     <string name="protect_days_title">%s hat Ihr Telefon %s Tag(e) geschützt</string>
     <string name="settings">Einstellungen</string>
     <string name="feedback">Feedback</string>
-    <string name="upgrade">Upgrade</string>
     <string name="share">Teilen</string>
     <string name="scaning">Scannen……</string>
     <string name="apps">Apps</string>
@@ -124,7 +117,6 @@
 
     <string name="intruder_selfie">Eindringlings-Selfie</string>
     <string name="vibrate">Vibration</string>
-    <string name="app_runing_background">App läuft im Hintergrund</string>
     <string name="app_background_task">Hintergrundaufgabe dieser App</string>
     <string name="create_password">Passwort erstellen</string>
     <string name="create_pattern_lock">Mustersperre erstellen</string>
@@ -234,7 +226,6 @@
     <string name="ignore_list">Ignorierliste</string>
     <string name="do_not_distub">Bitte nicht stören</string>
     <string name="general_settings">Allgemeine Einstellungen</string>
-    <string name="create_home_shortcut">Startbildschirm erstellen Verknüpfung</string>
     <string name="remove_app_unstall"> entfernt, redundante Dateien gefunden, gelöscht, um mehr Speicherplatz freizugeben.</string>
     <string name="deleting">Löschen, bitte warten ....</string>
     <string name="scan_virus">Virus scannen .....</string>
@@ -247,7 +238,6 @@
     <string name="use_phone_boost">Verwenden Sie Phone Boost, um Speicherplatz freizugeben</string>
 
     <string name="note">Hinweis</string>
-    <string name="note_turn_off_notifi">Bei manchen Geräten. %s wird NICHT stabil sein, wenn die Benachrichtigungsfunktion ausgeschaltet ist.</string>
     <string name="turn_off">Ausschalten</string>
     <string name="junk_reminder_frequency">Frequenz der Junk-Erinnerung</string>
     <string name="every_day">Täglich</string>
@@ -272,8 +262,6 @@
     <string name="listen_notification_permission">Berechtigung zum Abhören von Gerätebenachrichtigungen gewähren</string>
     <string name="overlay_permission">Berechtigung zum Anzeigen in anderen Anwendungen gewähren</string>
     <string name="accessibility_setting_permission">Berechtigung zum Verwenden des Zugriffsdienstes gewähren</string>
-    <string name="splash_content">Leicht, schnell und intelligent</string>
-    <string name="click_back">Bitte klicken Sie erneut auf ZURÜCK, um beenden</string>
 
     <string name="clean_result">Fertig! Gereinigt</string>
     <string name="antivirus_result">SICHER! Alle Risiken sind behoben</string>

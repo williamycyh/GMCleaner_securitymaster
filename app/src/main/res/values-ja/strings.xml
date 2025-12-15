@@ -5,13 +5,9 @@
     <string name="tools_title">ツール</string>
     <string name="me_title">個人的</string>
     <string name="junk_files">ジャンクファイル</string>
-    <string name="cpu_cooler">CPUクーラー</string>
-    <string name="phone_booster">電話ブースト</string>
     <string name="antivirus_title">ウイルス対策</string>
-    <string name="power_saving">省電力</string>
     <string name="data_mnger_title">データマネージャー</string>
     <string name="applock_title">アプリロック</string>
-    <string name="smart_charge">スマートチャージ</string>
     <string name="security_msg">メッセージのセキュリティ</string>
     <string name="smart_clean">スマートクリーンアップ</string>
     <string name="deep_clean">ディープクリーン</string>
@@ -21,8 +17,6 @@
     <string name="main_pro_sto">ストレージ</string>
     <string name="main_pro_cpu">CPU</string>
     <string name="main_cat_clean">クリーンジャンク</string>
-    <string name="main_category_speedup">アプリを強制終了する</string>
-    <string name="main_category_batterysaver">バッテリーセーバー</string>
     <string name="fav_tools_title">お気に入りのツール</string>
     <string name="appmanager_title">アプリマネージャー</string>
     <string name="appmanager_desc">アプリを管理する</string>
@@ -242,7 +236,6 @@
     <string name="use_phone_boost">Phone Boost を使用してスペースを解放します</string>
 
     <string name="note">注意</string>
-    <string name="note_turn_off_notifi">一部のデバイスでは。通知トグルがオフになっている場合、%s は安定しません。</string>
     <string name="turn_off">オフにする</string>
     <string name="junk_reminder_frequency">ジャンク リマインダーの頻度</string>
     <string name="every_day">毎日</string>

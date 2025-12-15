@@ -4,13 +4,9 @@
     <string name="tools_title">टूल</string>
     <string name="me_title">पर्सनल</string>
     <string name="junk_files">जंक फ़ाइलें</string>
-    <string name="cpu_cooler">CPU कूलर</string>
-    <string name="phone_booster">फ़ोन बूस्ट</string>
     <string name="antivirus_title">एंटीवायरस</string>
-    <string name="power_saving">पावर सेविंग</string>
     <string name="data_mnger_title">डेटा मैनेजर</string>
     <string name="applock_title">ऐप लॉक</string>
-    <string name="smart_charge">स्मार्ट चार्ज</string>
     <string name="security_msg">संदेश सुरक्षा</string>
     <string name="smart_clean">स्मार्ट क्लीनअप</string>
     <string name="deep_clean">डीप क्लीन</string>
@@ -20,8 +16,6 @@
     <string name="main_pro_sto">स्टोरेज</string>
     <string name="main_pro_cpu">Cpu</string>
     <string name="main_cat_clean">जंक साफ़ करें</string>
-    <string name="main_category_speedup">ऐप्स को खत्म करें</string>
-    <string name="main_category_batterysaver">बैटरी सेवर</string>
     <string name="fav_tools_title">पसंदीदा उपकरण</string>
     <string name="appmanager_title">ऐप मैनेजर</string>
     <string name="appmanager_desc">अपने ऐप्स को मैनेज करें</string>
@@ -46,14 +40,12 @@
     <string name="protect_days_title">%s ने आपके फ़ोन को %s दिन(दिनों) तक सुरक्षित रखा है</string>
     <string name="settings">सेटिंग्स</string>
     <string name="feedback">फीडबैक</string>
-    <string name="upgrade">अपग्रेड</string>
     <string name="share">शेयर करें</string>
     <string name="scaning">स्कैनिंग……</string>
     <string name="apps">ऐप्स</string>
 
     <string name="sm_edge_device_optimized">बढ़िया! बिजली की समस्या हल हो गई।</string>
     <string name="clean">साफ़ करें</string>
-    <string name="cooling">कूलिंग</string>
     <string name="try_it">कोशिश करें</string>
     <string name="done">संपन्न</string>
     <string name="protect_now">अभी सुरक्षा करें</string>
@@ -122,7 +114,6 @@
     <string name="_1_minute">1 मिनट</string>
     <string name="intruder_selfie">घुसपैठिए की सेल्फी</string>
     <string name="vibrate">कंपन</string>
-    <string name="app_runing_background">ऐप है बैकग्राउंड में चल रहा है</string>
     <string name="app_background_task">यह ऐप बैकग्राउंड टास्क</string>
     <string name="create_password">पासवर्ड बनाएँ</string>
     <string name="create_pattern_lock">पैटर्न लॉक बनाएँ</string>
@@ -233,7 +224,6 @@
     <string name="ignore_list">इग्नोर लिस्ट</string>
     <string name="do_not_distub">परेशान न करें</string>
     <string name="general_settings">सामान्य सेटिंग्स</string>
-    <string name="create_home_shortcut">होम स्क्रीन शॉर्टकट बनाएँ</string>
     <string name="remove_app_unstall"> हटाई गई, अनावश्यक पाई गई, अधिक स्थान खाली करने के लिए फ़ाइलें हटा दी गईं।</string>
     <string name="deleting">हटा रहा हूँ, कृपया प्रतीक्षा करें ....</string>
     <string name="scan_virus">वायरस स्कैन करें .....</string>

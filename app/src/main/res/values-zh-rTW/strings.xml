@@ -3,12 +3,9 @@
     <string name="tools_title">工具</string>
     <string name="me_title">個人</string>
     <string name="junk_files">垃圾檔案</string>
-    <string name="cpu_cooler">CPU 散熱器</string>
-    <string name="phone_booster">電話增強</string>
     <string name="antivirus_title">防毒</string>
     <string name="data_mnger_title">資料管理器</string>
     <string name="applock_title">應用程式鎖定</string>
-    <string name="smart_charge">智慧充電</string>
     <string name="security_msg">訊息安全性</string>
     <string name="smart_clean">智慧清理</string>
     <string name="deep_clean">深度清潔</string>
@@ -19,8 +16,6 @@
     <string name="main_pro_sto">儲存</string>
     <string name="main_pro_cpu">CPU</string>
     <string name="main_cat_clean">清理垃圾</string>
-    <string name="main_category_speedup">殺死應用程式</string>
-    <string name="main_category_batterysaver">省電模式</string>
     <string name="fav_tools_title">最喜歡的工具</string>
     <string name="appmanager_title">應用程式管理器</string>
     <string name="appmanager_desc">管理您的應用程式</string>
@@ -46,7 +41,6 @@
     <string name="protect_days_title">%s 已保護您的手機 %s 天</string>
     <string name="settings">設定</string>
     <string name="feedback">回饋</string>
-    <string name="upgrade">升級</string>
     <string name="share">分享</string>
     <string name="scaning">掃描…</string>
     <string name="apps">應用</string>
@@ -111,7 +105,6 @@
 
     <string name="intruder_selfie">入侵者自拍</string>
     <string name="vibrate">振動</string>
-    <string name="app_runing_background">​​應用程式正在背景執行</string>
     <string name="app_background_task">此應用程式後台任務</string>
     <string name="create_password">建立密碼</string>
     <string name="create_pattern_lock">建立圖案鎖定</string>

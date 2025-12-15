@@ -5,13 +5,10 @@
     <string name="tools_title">Herramientas</string>
     <string name="me_title">Personal</string>
     <string name="junk_files">Archivos basura</string>
-    <string name="cpu_cooler">Refrigerador de CPU</string>
-    <string name="phone_booster">Aumento de potencia del teléfono</string>
+
     <string name="antivirus_title">Antivirus</string>
-    <string name="power_saving">Ahorro de energía</string>
     <string name="data_mnger_title">Administrador de datos</string>
     <string name="applock_title">Bloqueo de aplicaciones</string>
-    <string name="smart_charge">Carga inteligente</string>
     <string name="security_msg">Seguridad de mensajes</string>
     <string name="smart_clean">Limpieza inteligente</string>
     <string name="deep_clean">Limpieza profunda</string>
@@ -21,8 +18,7 @@
     <string name="main_pro_sto">Almacenamiento</string>
     <string name="main_pro_cpu">CPU</string>
     <string name="main_cat_clean">Limpiar basura</string>
-    <string name="main_category_speedup">Cerrar aplicaciones</string>
-    <string name="main_category_batterysaver">Ahorrador de batería</string>
+
     <string name="fav_tools_title">Herramientas favoritas</string>
     <string name="appmanager_title">Administrador de aplicaciones</string>
     <string name="appmanager_desc">Administra tus aplicaciones</string>
@@ -33,10 +29,8 @@
     <string name="app_lock_des_lock">Protege tu privacidad</string>
     <string name="app_lock_des">Protege la privacidad de los datos y la propiedad</string>
     <string name="message_security_des">Los mensajes privados se protegerán y almacenarán aquí</string>
-    <string name="smart_cleanup_des">Limpia automáticamente tu teléfono para que siempre funcione de la mejor manera</string>
     <string name="deep_clean_des">Limpia los archivos más profundamente para liberar más espacio</string>
     <string name="app_uninstall_des">Desinstala rápidamente Aplicaciones inútiles</string>
-    <string name="game_booster_des">Te ofrece una experiencia de juego más rápida y mejor</string>
     <string name="notification_manager_des">Haz que la barra de notificaciones desordenada vuelva a estar fresca</string>
     <string name="junk_files_des">Elimina datos innecesarios, archivos de caché, redundancia, anuncios</string>
 
@@ -48,14 +42,12 @@
     <string name="protect_days_title">%s ha protegido tu teléfono %s día(s)</string>
     <string name="settings">Configuración</string>
     <string name="feedback">Comentarios</string>
-    <string name="upgrade">Actualizar</string>
     <string name="share">Compartir</string>
     <string name="scaning">Escaneando……</string>
     <string name="apps">Aplicaciones</string>
 
     <string name="sm_edge_device_optimized">¡Genial! Se solucionó el problema de energía.</string>
     <string name="clean">Limpiar</string>
-    <string name="cooling">Enfriar</string>
     <string name="try_it">Probar</string>
 
     <string name="done">Hecho</string>
@@ -128,7 +120,6 @@
 
     <string name="intruder_selfie">Selfie de intruso</string>
     <string name="vibrate">Vibración</string>
-    <string name="app_runing_background">La aplicación se está ejecutando en segundo plano</string>
     <string name="app_ruround_protected">Su dispositivo está protegido</string>
     <string name="app_background_task">Esta tarea en segundo plano de la aplicación</string>
     <string name="create_password">Crear contraseña</string>
@@ -238,7 +229,6 @@
     <string name="ignore_list">Lista de ignorados</string>
     <string name="do_not_distub">No molestar</string>
     <string name="general_settings">Configuración general</string>
-    <string name="create_home_shortcut">Crear acceso directo a la pantalla de inicio</string>
     <string name="remove_app_unstall">Eliminado, encontrado redundante, archivos eliminados para liberar más espacio.</string>
     <string name="deleting">Eliminando, espere...</string>
     <string name="scan_virus">Escanear virus...</string>
@@ -250,7 +240,6 @@
     <string name="use_phone_boost">Usa Phone Boost para liberar espacio</string>
 
     <string name="note">Nota</string>
-    <string name="note_turn_off_notifi">En algunos dispositivos. %s NO será estable si la opción de notificación está desactivada.</string>
     <string name="turn_off">Desactivar</string>
     <string name="junk_reminder_frequency">Frecuencia de recordatorio de correo basura</string>
     <string name="every_day">Todos los días</string>
@@ -275,8 +264,6 @@
     <string name="listen_notification_permission">Otorgar permiso para escuchar las notificaciones del dispositivo</string>
     <string name="overlay_permission">Otorgar permiso para mostrar en otras aplicaciones</string>
     <string name="accessibility_setting_permission">Otorgar permiso para usar el servicio de accesibilidad</string>
-    <string name="splash_content">Ligero, rápido e inteligente</string>
-    <string name="click_back">Haga clic en ATRÁS nuevamente para salir</string>
 
     <string name="clean_result">¡Terminado! Limpiado</string>
     <string name="antivirus_result">¡SEGURO! Todos los riesgos se han resuelto</string>

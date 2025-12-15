@@ -4,13 +4,9 @@
     <string name="tools_title">도구</string>
     <string name="me_title">개인</string>
     <string name="junk_files">정크 파일</string>
-    <string name="cpu_cooler">CPU 쿨러</string>
-    <string name="phone_booster">휴대폰 부스트</string>
     <string name="antivirus_title">바이러스 백신</string>
-    <string name="power_saving">절전</string>
     <string name="data_mnger_title">데이터 관리자</string>
     <string name="applock_title">앱 잠금</string>
-    <string name="smart_charge">스마트 충전</string>
     <string name="security_msg">메시지 보안</string>
     <string name="smart_clean">스마트 정리</string>
     <string name="deep_clean">심층 정리</string>
@@ -20,8 +16,6 @@
     <string name="main_pro_sto">저장 공간</string>
     <string name="main_pro_cpu">CPU</string>
     <string name="main_cat_clean">불필요한 프로그램 정리</string>
-    <string name="main_category_speedup">앱 종료</string>
-    <string name="main_category_batterysaver">배터리 절약</string>
     <string name="fav_tools_title">즐겨찾는 도구</string>
     <string name="appmanager_title">앱 관리자</string>
     <string name="appmanager_desc">앱 관리</string>
@@ -44,7 +38,6 @@
     <string name="protect_days_title">%s님이 %s일 동안 휴대전화를 보호했습니다.</string>
     <string name="settings">설정</string>
     <string name="feedback">피드백</string>
-    <string name="upgrade">업그레이드</string>
     <string name="share">공유</string>
     <string name="scaning">스캔 중……</string>
     <string name="apps">앱</string>
@@ -119,7 +112,6 @@
 
     <string name="intruder_selfie">Intruder 셀카</string>
     <string name="vibrate">진동</string>
-    <string name="app_runing_background">앱이 백그라운드에서 실행 중입니다.</string>
     <string name="app_ruround_protected">기기가 보호되었습니다.</string>
     <string name="app_background_task">이 앱의 백그라운드 작업</string>
     <string name="create_password">비밀번호 생성</string>
@@ -230,7 +222,6 @@
     <string name="ignore_list">무시 목록</string>
     <string name="do_not_distub">방해 금지</string>
     <string name="general_settings">일반 설정</string>
-    <string name="create_home_shortcut">홈 화면 바로가기 만들기</string>
     <string name="remove_app_unstall"> 파일을 제거했습니다. 중복 파일이 발견되어 더 많은 공간을 확보하기 위해 삭제했습니다.</string>
     <string name="deleting">삭제 중입니다. 잠시만 기다려 주세요....</string>
     <string name="scan_virus">바이러스 검사 .....</string>
@@ -266,8 +257,6 @@
     <string name="listen_notification_permission">기기 알림 수신 권한 부여</string>
     <string name="overlay_permission">다른 애플리케이션에 표시할 권한 부여</string>
     <string name="accessibility_setting_permission">접근성 서비스 사용 권한 부여</string>
-    <string name="splash_content">가볍고 빠르며 스마트함</string>
-
 
     <string name="antivirus_result">안전! 모든 위험이 해결되었습니다.</string>
     <string name="deep_clean_result">완료!</string>

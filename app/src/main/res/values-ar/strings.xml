@@ -5,13 +5,10 @@
     <string name="tools_title">أدوات</string>
     <string name="me_title">شخصي</string>
     <string name="junk_files">ملفات غير مرغوب فيها</string>
-    <string name="cpu_cooler">مبرد وحدة المعالجة المركزية</string>
-    <string name="phone_booster">تعزيز الهاتف</string>
+
     <string name="antivirus_title">مكافحة الفيروسات</string>
-    <string name="power_saving">توفير الطاقة</string>
     <string name="data_mnger_title">مدير البيانات</string>
     <string name="applock_title">قفل التطبيق</string>
-    <string name="smart_charge">الشحن الذكي</string>
     <string name="security_msg">أمان الرسائل</string>
     <string name="smart_clean">التنظيف الذكي</string>
     <string name="deep_clean">تنظيف عميق</string>
@@ -21,8 +18,7 @@
     <string name="main_pro_sto">التخزين</string>
     <string name="main_pro_cpu">وحدة المعالجة المركزية</string>
     <string name="main_cat_clean">تنظيف الملفات غير المرغوب فيها</string>
-    <string name="main_category_speedup">إيقاف التطبيقات</string>
-    <string name="main_category_batterysaver">موفر البطارية</string>
+
     <string name="fav_tools_title">الأدوات المفضلة</string>
     <string name="appmanager_title">مدير التطبيقات</string>
     <string name="appmanager_desc">إدارة التطبيقات</string>
@@ -49,7 +45,6 @@
     <string name="protect_days_title">%s has protected your phone %s day(s)</string>
     <string name="settings">الإعدادات</string>
     <string name="feedback">الملاحظات</string>
-    <string name="upgrade">الترقية</string>
     <string name="share">مشاركة</string>
     <string name="scaning">جارٍ المسح……</string>
     <string name="apps">التطبيقات</string>
@@ -237,7 +232,6 @@
     <string name="ignore_list">قائمة التجاهل</string>
     <string name="do_not_distub">عدم الإزعاج</string>
     <string name="general_settings">الإعدادات العامة</string>
-    <string name="create_home_shortcut">إنشاء اختصار للشاشة الرئيسية</string>
     <string name="remove_app_unstall">تم الإزالة، وتم العثور على ملفات زائدة عن الحاجة، وتم حذفها لتحرير مساحة أكبر.</string>
     <string name="deleting">جارٍ الحذف، يرجى الانتظار ....</string>
     <string name="scan_virus">فحص الفيروسات .....</string>
@@ -273,11 +267,7 @@
     <string name="listen_notification_permission">منح الإذن للاستماع إلى إشعارات الجهاز</string>
     <string name="overlay_permission">منح الإذن للعرض على تطبيقات أخرى</string>
     <string name="accessibility_setting_permission">منح الإذن لاستخدام خدمة إمكانية الوصول</string>
-    <string name="splash_content">خفيف وسريع وذكي</string>
-    <string name="click_back">يرجى النقر فوق "رجوع" مرة أخرى للخروج</string>
 
-    <string name="result_cooler">ممتاز! تم التبريد بنجاح.</string>
-    <string name="boost_result">تم! تم التعزيز</string>
     <string name="clean_result">تم الانتهاء! تم التنظيف</string>
     <string name="antivirus_result">آمن! تم حل جميع المخاطر</string>
     <string name="deep_clean_result">تم الانتهاء!</string>

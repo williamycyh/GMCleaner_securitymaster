@@ -5,13 +5,11 @@
     <string name="tools_title">เครื่องมือ</string>
     <string name="me_title">ส่วนตัว</string>
     <string name="junk_files">ไฟล์ขยะ</string>
-    <string name="cpu_cooler">เครื่องลดความร้อน CPU</string>
-    <string name="phone_booster">เพิ่มความเร็วโทรศัพท์</string>
+
     <string name="antivirus_title">แอนตี้ไวรัส</string>
-    <string name="power_saving">ประหยัดพลังงาน</string>
+
     <string name="data_mnger_title">จัดการข้อมูล</string>
     <string name="applock_title">ล็อกแอป</string>
-    <string name="smart_charge">ชาร์จอัจฉริยะ</string>
     <string name="security_msg">ความปลอดภัยข้อความ</string>
     <string name="smart_clean">ทำความสะอาดอัจฉริยะ</string>
     <string name="deep_clean">ทำความสะอาดลึก</string>
@@ -20,8 +18,7 @@
     <string name="main_pro_sto">พื้นที่เก็บข้อมูล</string>
     <string name="main_pro_cpu">ซีพียู</string>
     <string name="main_cat_clean">ล้างไฟล์ขยะ</string>
-    <string name="main_category_speedup">ปิดแอป</string>
-    <string name="main_category_batterysaver">ประหยัดแบตเตอรี่</string>
+
     <string name="fav_tools_title">เครื่องมือที่ชื่นชอบ</string>
     <string name="appmanager_title">จัดการแอป</string>
     <string name="appmanager_desc">จัดการแอปของคุณ</string>
@@ -121,7 +118,6 @@
 
     <string name="intruder_selfie">ถ่ายภาพแอบถ่ายผู้บุกรุก</string>
     <string name="vibrate">สั่น</string>
-    <string name="app_runing_background">แอปทำงานเบื้องหลัง</string>
     <string name="app_ruround_protected">อุปกรณ์ของคุณได้รับการปกป้อง</string>
     <string name="app_background_task">งานเบื้องหลังของแอปนี้</string>
     <string name="create_password">สร้างรหัสผ่าน</string>
@@ -233,7 +229,6 @@
     <string name="ignore_list">รายการที่เพิกเฉย</string>
     <string name="do_not_distub">อย่าไปรบกวน</string>
     <string name="general_settings">การตั้งค่าทั่วไป</string>
-    <string name="create_home_shortcut">สร้างทางลัดบนหน้าจอหลัก</string>
     <string name="remove_app_unstall">ลบ แอป โซนไฟล์ซ้ำ เพื่อเพิ่มพื้นที่ว่าง</string>
     <string name="deleting">กำลังลบ กรุณารอสักครู่ ....</string>
     <string name="scan_virus">สแกนไวรัส .....</string>

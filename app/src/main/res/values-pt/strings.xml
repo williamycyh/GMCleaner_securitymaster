@@ -4,13 +4,10 @@
     <string name="tools_title">Ferramentas</string>
     <string name="me_title">Pessoal</string>
     <string name="junk_files">Ficheiros indesejados</string>
-    <string name="cpu_cooler">Refrigerador de CPU</string>
-    <string name="phone_booster">Aumento do telefone</string>
+
     <string name="antivirus_title">Antivírus</string>
-    <string name="power_saving">Economia de energia</string>
     <string name="data_mnger_title">Gestor de dados</string>
     <string name="applock_title">Bloqueio de aplicações</string>
-    <string name="smart_charge">Carga inteligente</string>
     <string name="security_msg">Segurança das mensagens</string>
     <string name="smart_clean">Limpeza inteligente</string>
     <string name="deep_clean">Limpeza profunda</string>
@@ -21,8 +18,7 @@
     <string name="main_pro_sto">Armazenamento</string>
     <string name="main_pro_cpu">CPU</string>
     <string name="main_cat_clean">Limpar lixo</string>
-    <string name="main_category_speedup">Eliminar aplicações</string>
-    <string name="main_category_batterysaver">Economia de bateria</string>
+
     <string name="fav_tools_title">Ferramentas favoritas</string>
     <string name="appmanager_title">Gestor de APP</string>
     <string name="appmanager_desc">Gerencie as suas aplicações</string>
@@ -47,7 +43,6 @@
     <string name="protect_days_title">%s protegeu o seu telemóvel %s dia(s)</string>
     <string name="settings">Definições</string>
     <string name="feedback">Comentários</string>
-    <string name="upgrade">Actualizar</string>
     <string name="share">Partilhar</string>
     <string name="scaning">Digitalizando……</string>
     <string name="apps">Aplicações</string>
@@ -227,7 +222,6 @@
     <string name="ignore_list">Lista de Ignorados</string>
     <string name="do_not_distub">Não incomodar</string>
     <string name="general_settings">Definições Gerais</string>
-    <string name="create_home_shortcut">Criar atalho no ecrã inicial</string>
     <string name="remove_app_unstall"> removeu, encontrou ficheiros redundantes e apagou para libertar mais espaço.</string>
     <string name="deleting">Apagando, aguarde ....</string>
     <string name="scan_virus">Verificar vírus .....</string>
@@ -238,7 +232,6 @@
     <string name="ram_going_full">A memória RAM estará cheia</string>
     <string name="use_phone_boost">Utilize o Phone Boost para libertar espaço</string>
     <string name="note">Nota</string>
-    <string name="note_turn_off_notifi">Em algum dispositivo. %s NÃO ficará estável se o botão de notificação estiver desativado.</string>
     <string name="turn_off">Desligar</string>
     <string name="junk_reminder_frequency">Frequência de lembretes de lixo eletrónico</string>
     <string name="every_day">Todos os dias</string>
@@ -264,7 +257,6 @@
     <string name="overlay_permission">Conceder permissão para apresentação noutras aplicações</string>
     <string name="accessibility_setting_permission">Conceder permissão para utilizar o serviço de acessibilidade</string>
     <string name="clean_result">Concluído! Limpo</string>
-    <string name="fast_charger_boosted_result">Carregamento rápido melhorado</string>
     <string name="antivirus_result">SEGURO! Todos os riscos foram resolvidos</string>
     <string name="deep_clean_result">Concluído!</string>
     <string name="notification_ager_result">Concluído!</string>

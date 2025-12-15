@@ -3,13 +3,9 @@
     <string name="tools_title">工具</string>
     <string name="me_title">个人</string>
     <string name="junk_files">垃圾文件</string>
-    <string name="cpu_cooler">CPU 冷却器</string>
-    <string name="phone_booster">手机加速</string>
     <string name="antivirus_title">防病毒</string>
-    <string name="power_saving">省电</string>
     <string name="data_mnger_title">数据管理器</string>
     <string name="applock_title">应用锁</string>
-    <string name="smart_charge">智能充电</string>
     <string name="security_msg">消息安全</string>
     <string name="smart_clean">智能清理</string>
     <string name="deep_clean">深度清理</string>
@@ -19,8 +15,6 @@
     <string name="main_pro_sto">存储</string>
     <string name="main_pro_cpu">CPU</string>
     <string name="main_cat_clean">清理垃圾</string>
-    <string name="main_category_speedup">关闭应用程序</string>
-    <string name="main_category_batterysaver">省电</string>
     <string name="fav_tools_title">收藏工具</string>
     <string name="appmanager_title">应用程序管理器</string>
     <string name="appmanager_desc">管理您的应用程序</string>
@@ -160,7 +154,6 @@
 
     <string name="intruder_selfie">入侵者自拍</string>
     <string name="vibrate">振动</string>
-    <string name="app_runing_background">​​应用正在运行background</string>
     <string name="app_background_task">此应用后台任务</string>
     <string name="create_password">创建密码</string>
     <string name="create_pattern_lock">创建图案锁</string>

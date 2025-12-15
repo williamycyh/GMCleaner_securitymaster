@@ -5,13 +5,10 @@
     <string name="tools_title">Инструменты</string>
     <string name="me_title">Личное</string>
     <string name="junk_files">Ненужные файлы</string>
-    <string name="cpu_cooler">Охладитель ЦП</string>
-    <string name="phone_booster">Ускорение телефона</string>
+
     <string name="antivirus_title">Антивирус</string>
-    <string name="power_saving">Экономия энергии</string>
     <string name="data_mnger_title">Диспетчер данных</string>
     <string name="applock_title">Блокировка приложения</string>
-    <string name="smart_charge">Умная зарядка</string>
     <string name="security_msg">Безопасность сообщений</string>
     <string name="smart_clean">Умная очистка</string>
     <string name="deep_clean">Глубокая очистка</string>
@@ -21,8 +18,7 @@
     <string name="main_pro_sto">Хранилище</string>
     <string name="main_pro_cpu">ЦП</string>
     <string name="main_cat_clean">Очистка мусора</string>
-    <string name="main_category_speedup">Завершение приложений</string>
-    <string name="main_category_batterysaver">Экономия заряда батареи</string>
+
     <string name="fav_tools_title">Избранные инструменты</string>
     <string name="appmanager_title">ПРИЛОЖЕНИЕ Менеджер</string>
     <string name="appmanager_desc">Управляйте приложениями</string>
@@ -48,7 +44,6 @@
     <string name="protect_days_title">%s защитил ваш телефон %s дн.(дн.)</string>
     <string name="settings">Настройки</string>
     <string name="feedback">Отзыв</string>
-    <string name="upgrade">Обновить</string>
     <string name="share">Поделиться</string>
     <string name="scaning">Сканирование……</string>
     <string name="apps">Приложения</string>
@@ -126,7 +121,6 @@
 
     <string name="intruder_selfie">Селфи злоумышленника</string>
     <string name="vibrate">Вибрация</string>
-    <string name="app_runing_background">Приложение работает в фоновом режиме</string>
     <string name="app_ruround_protected">Ваше устройство защищено</string>
     <string name="app_background_task">Эта фоновая задача приложения</string>
     <string name="create_password">Создать пароль</string>
@@ -237,7 +231,6 @@
     <string name="ignore_list">Список игнорирования</string>
     <string name="do_not_distub">Не беспокоить</string>
     <string name="general_settings">Общие настройки</string>
-    <string name="create_home_shortcut">Создать ярлык на главном экране</string>
     <string name="remove_app_unstall"> удалено, найдено избыточное, удалены файлы для освобождения места.</string>
     <string name="deleting">Удаление, пожалуйста, подождите ....</string>
     <string name="scan_virus">Сканирование вирусов .....</string>

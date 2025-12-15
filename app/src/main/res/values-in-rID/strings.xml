@@ -4,13 +4,9 @@
     <string name="tools_title">Peralatan</string>
     <string name="me_title">Pribadi</string>
     <string name="junk_files">File sampah</string>
-    <string name="cpu_cooler">Pendingin CPU</string>
-    <string name="phone_booster">Peningkatan telepon</string>
     <string name="antivirus_title">Anti Virus</string>
-    <string name="power_saving">Hemat Daya</string>
     <string name="data_mnger_title">Manajer data</string>
     <string name="applock_title">Kunci Aplikasi</string>
-    <string name="smart_charge">Biaya cerdas</string>
     <string name="security_msg">Keamanan pesan</string>
     <string name="smart_clean">Pembersihan cerdas</string>
     <string name="deep_clean">Sangat bersih</string>
@@ -21,8 +17,6 @@
     <string name="main_pro_sto">Penyimpanan</string>
     <string name="main_pro_cpu">CPU</string>
     <string name="main_cat_clean">Bersihkan Sampah</string>
-    <string name="main_category_speedup">Bunuh Aplikasi</string>
-    <string name="main_category_batterysaver">Penghemat Baterai</string>
     <string name="fav_tools_title">Alat Favorit</string>
     <string name="appmanager_title">Manajer APLIKASI</string>
     <string name="appmanager_desc">Kelola aplikasi Anda</string>
@@ -47,7 +41,6 @@
     <string name="protect_days_title">%s telah melindungi ponsel Anda %s hari</string>
     <string name="settings">Pengaturan</string>
     <string name="feedback">Masukan</string>
-    <string name="upgrade">Meningkatkan</string>
     <string name="share">Membagikan</string>
     <string name="scaning">Memindai……</string>
     <string name="apps">Aplikasi</string>
@@ -120,7 +113,6 @@
 
     <string name="intruder_selfie">Selfie Penyusup</string>
     <string name="vibrate">Getaran</string>
-    <string name="app_runing_background">Aplikasi berjalan di latar belakang</string>
     <string name="app_background_task">Tugas latar belakang aplikasi ini</string>
     <string name="create_password">Buat Kata Sandi</string>
     <string name="create_pattern_lock">Buat kunci pola</string>
@@ -232,7 +224,6 @@
     <string name="ignore_list">Daftar Abaikan</string>
     <string name="do_not_distub">Jangan ganggu</string>
     <string name="general_settings">Pengaturan Umum</string>
-    <string name="create_home_shortcut">Buat pintasan layar beranda</string>
     <string name="remove_app_unstall"> menghapus, menemukan file yang berlebihan, menghapus file untuk mengosongkan lebih banyak ruang.</string>
     <string name="deleting">Menghapus, harap tunggu ....</string>
     <string name="scan_virus">Memindai virus .....</string>
@@ -244,7 +235,6 @@
     <string name="use_phone_boost">Gunakan Phone Boost untuk mengosongkan ruang</string>
 
     <string name="note">Catatan</string>
-    <string name="note_turn_off_notifi">Di beberapa perangkat. %s TIDAK akan stabil jika tombol notifikasi dimatikan.</string>
     <string name="turn_off">Matikan</string>
     <string name="junk_reminder_frequency">Frekuensi Pengingat Sampah</string>
     <string name="every_day">Setiap hari</string>
@@ -269,8 +259,6 @@
     <string name="listen_notification_permission">Berikan izin untuk mendengarkan pemberitahuan perangkat</string>
     <string name="overlay_permission">Berikan izin untuk ditampilkan di aplikasi lain</string>
     <string name="accessibility_setting_permission">Berikan izin untuk menggunakan layanan aksesibilitas</string>
-    <string name="splash_content">Ringan, Cepat, dan Cerdas</string>
-    <string name="click_back">Silakan klik KEMBALI lagi untuk keluar</string>
 
     <string name="clean_result">Selesai! Dibersihkan</string>
     <string name="antivirus_result">AMAN! Semua risiko teratasi</string>
