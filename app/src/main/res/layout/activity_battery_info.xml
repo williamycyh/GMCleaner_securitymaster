@@ -1,0 +1,435 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/color_f9f8fd"
+    android:orientation="vertical">
+
+    <include
+        android:id="@+id/layout_padding"
+        layout="@layout/layout_toolbar" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="6dp">
+
+            <!-- 第一个卡片：充电状态和预计完成时间 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/m_bg_main_card"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <!-- 顶部：当前电量和电池图标 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <!-- 大字体显示预计充电完成时间或当前电量 -->
+                    <TextView
+                        android:id="@+id/tv_charge_time"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="26h 04M"
+                        android:textColor="@color/colorPrimaryDark"
+                        android:textSize="32sp"
+                        android:textStyle="bold" />
+
+                    <!-- 电池图标和百分比 -->
+                    <FrameLayout
+                        android:layout_width="60dp"
+                        android:layout_height="32dp"
+                        android:layout_marginStart="8dp"
+                        android:background="@drawable/battery_level_view">
+
+                        <!-- 电池电量进度 -->
+                        <ProgressBar
+                            android:id="@+id/progress_battery"
+                            style="?android:attr/progressBarStyleHorizontal"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_margin="2dp"
+                            android:max="100"
+                            android:progress="33"
+                            android:progressDrawable="@drawable/battery_progress_drawable" />
+
+                        <!-- 电池百分比文字 -->
+                        <TextView
+                            android:layout_gravity="center"
+                            android:id="@+id/tv_battery_percent"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="33%"
+                            android:textColor="@color/white"
+                            android:textSize="11sp"
+                            android:textStyle="bold" />
+                    </FrameLayout>
+                </LinearLayout>
+
+                <!-- 预计充电完成提示 -->
+                <TextView
+                    android:id="@+id/tv_charge_time_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="预计充电完成"
+                    android:textColor="@color/color_a8a8a8"
+                    android:textSize="12sp" />
+
+                <!-- 充电信息行 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:orientation="vertical">
+
+                    <!-- 充电速率 -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="8dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="充电速率"
+                            android:textColor="@color/color_222222"
+                            android:textSize="13sp" />
+
+                        <TextView
+                            android:id="@+id/tv_charging_rate"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="-0.93W"
+                            android:textColor="@color/color_222222"
+                            android:textSize="13sp" />
+                    </LinearLayout>
+
+                    <!-- 电源类型 -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="8dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="电源"
+                            android:textColor="@color/color_222222"
+                            android:textSize="13sp" />
+
+                        <TextView
+                            android:id="@+id/tv_power_source"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="USB"
+                            android:textColor="@color/color_222222"
+                            android:textSize="13sp" />
+                    </LinearLayout>
+
+                    <!-- 充电类型 -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="充电类型"
+                            android:textColor="@color/color_222222"
+                            android:textSize="13sp" />
+
+                        <TextView
+                            android:id="@+id/tv_charging_type"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="普通"
+                            android:textColor="@color/color_222222"
+                            android:textSize="13sp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- 第二个卡片：电池详细信息 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/m_bg_main_card"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <!-- 标题 -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    android:text="电池信息"
+                    android:textColor="@color/color_222222"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <!-- 电池健康 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="电池健康"
+                        android:textColor="@color/color_222222"
+                        android:textSize="13sp" />
+
+                    <TextView
+                        android:id="@+id/tv_battery_health"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="良好"
+                        android:textColor="@color/color_222222"
+                        android:textSize="13sp" />
+                </LinearLayout>
+
+                <!-- 电池类型 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="电池类型"
+                        android:textColor="@color/color_222222"
+                        android:textSize="13sp" />
+
+                    <TextView
+                        android:id="@+id/tv_battery_technology"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Li-ion"
+                        android:textColor="@color/color_222222"
+                        android:textSize="13sp" />
+                </LinearLayout>
+
+                <!-- 电池容量 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="电池容量"
+                        android:textColor="@color/color_222222"
+                        android:textSize="13sp" />
+
+                    <TextView
+                        android:id="@+id/tv_battery_capacity"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="1442/4370 mAh"
+                        android:textColor="@color/color_222222"
+                        android:textSize="13sp" />
+                </LinearLayout>
+
+                <!-- 电压 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="电压"
+                        android:textColor="@color/color_222222"
+                        android:textSize="13sp" />
+
+                    <TextView
+                        android:id="@+id/tv_battery_voltage"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="3890 mV"
+                        android:textColor="@color/color_222222"
+                        android:textSize="13sp" />
+                </LinearLayout>
+
+                <!-- 分隔线 -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1px"
+                    android:layout_marginBottom="16dp"
+                    android:background="@color/colorPrimary" />
+
+                <!-- 电流部分 -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    android:text="电流"
+                    android:textColor="@color/color_222222"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <!-- 实时电流 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="实时电流"
+                        android:textColor="@color/color_222222"
+                        android:textSize="13sp" />
+
+                    <TextView
+                        android:id="@+id/tv_current_realtime"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="-239.00 mA"
+                        android:textColor="@color/color_222222"
+                        android:textSize="13sp" />
+                </LinearLayout>
+
+                <!-- 平均电流 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="平均电流"
+                        android:textColor="@color/color_222222"
+                        android:textSize="13sp" />
+
+                    <TextView
+                        android:id="@+id/tv_current_average"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="694.00 mA"
+                        android:textColor="@color/color_222222"
+                        android:textSize="13sp" />
+                </LinearLayout>
+
+                <!-- 分隔线 -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1px"
+                    android:layout_marginBottom="16dp"
+                    android:background="@color/colorPrimary" />
+
+                <!-- 电池温度部分 -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    android:text="电池温度"
+                    android:textColor="@color/color_222222"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <!-- 实时温度 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="实时温度"
+                        android:textColor="@color/color_222222"
+                        android:textSize="13sp" />
+
+                    <TextView
+                        android:id="@+id/tv_temperature_realtime"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="24.2 °C"
+                        android:textColor="@color/color_222222"
+                        android:textSize="13sp" />
+                </LinearLayout>
+
+                <!-- 平均温度 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="平均温度"
+                        android:textColor="@color/color_222222"
+                        android:textSize="13sp" />
+
+                    <TextView
+                        android:id="@+id/tv_temperature_average"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="24.0 °C"
+                        android:textColor="@color/color_222222"
+                        android:textSize="13sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- 底部间距 -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="12dp" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>
+

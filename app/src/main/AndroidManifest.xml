@@ -129,6 +129,8 @@
         <activity android:name="com.clean.securitymaster.page.notification.NotiCleanActivity" />
         <activity android:name="com.clean.securitymaster.page.notification.NotiCleanGuideActivity" />
         <activity android:name="com.clean.securitymaster.page.security.AntivirusSecurityActivity" />
+        <activity android:name="com.clean.securitymaster.page.security.AppPermissionCheckActivity" />
+        <activity android:name="com.clean.securitymaster.page.security.BatteryInfoActivity" />
         <activity android:name="com.clean.securitymaster.page.ExitActivity" />
         <activity android:name="com.clean.securitymaster.page.security.ScanInstallListActivity" />
 <!--        <activity android:name="com.clean.securitymaster.page.security.ScanAppInstallActivityWithAd" />-->

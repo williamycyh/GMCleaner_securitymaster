@@ -3,12 +3,12 @@
     xmlns:app="http://schemas.android.com/apk/res-auto">
     <item
         android:id="@+id/navigation_home"
-        android:icon="@drawable/ic_nav_home"
+        android:icon="@drawable/home_icon"
         android:title="@string/home_title"
         app:showAsAction="ifRoom" />
     <item
         android:id="@+id/navigation_tools"
-        android:icon="@drawable/tools_nav"
+        android:icon="@drawable/nav_app_s"
         android:title="@string/tools_title"
         app:showAsAction="ifRoom" />
 </menu>

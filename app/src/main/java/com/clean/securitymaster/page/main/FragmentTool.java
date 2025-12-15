@@ -1,9 +1,15 @@
 package com.clean.securitymaster.page.main;
 
+import android.content.Context;
+import android.content.Intent;
+import android.content.IntentFilter;
+import android.os.BatteryManager;
 import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.ProgressBar;
+import android.widget.TextView;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -14,7 +20,10 @@ import com.clean.securitymaster.rate.AdmobHelp;
 import com.clean.securitymaster.R;
 import com.clean.securitymaster.myadapter.FunctionAdapter;
 import com.clean.securitymaster.page.BaseFragment;
+import com.clean.securitymaster.utils.AppUtil;
 import com.clean.securitymaster.utils.Config;
+import com.clean.securitymaster.utils.SDCardInfo;
+import com.clean.securitymaster.utils.StorageUtil;
 
 import butterknife.BindView;
 import butterknife.ButterKnife;
@@ -28,6 +37,19 @@ public class FragmentTool extends BaseFragment implements FunctionAdapter.ClickI
 
     @BindView(R.id.rcv_tools)
     RecyclerView rcv_tools;
+
+    @BindView(R.id.tv_tools_battery)
+    TextView tvToolsBattery;
+    @BindView(R.id.prg_tools_battery)
+    ProgressBar prgToolsBattery;
+    @BindView(R.id.tv_tools_storage)
+    TextView tvToolsStorage;
+    @BindView(R.id.prg_tools_storage)
+    ProgressBar prgToolsStorage;
+    @BindView(R.id.tv_tools_ram)
+    TextView tvToolsRam;
+    @BindView(R.id.prg_tools_ram)
+    ProgressBar prgToolsRam;
 
 //    @BindView(R.id.pro_layout_tools)
 //    View pro_layout_tools;
@@ -55,6 +77,7 @@ public class FragmentTool extends BaseFragment implements FunctionAdapter.ClickI
         initView();
         initData();
         initControl();
+        updateSystemInfo();
         return mView;
     }
 
@@ -67,6 +90,7 @@ public class FragmentTool extends BaseFragment implements FunctionAdapter.ClickI
 //    MyCommon myCommon = new MyCommon();
     public void onPageVisible(){
         loadNative();
+        updateSystemInfo();
     }
 
     private void loadNative(){
@@ -93,6 +117,7 @@ public class FragmentTool extends BaseFragment implements FunctionAdapter.ClickI
     public void onResume() {
         super.onResume();
         loadNative();
+        updateSystemInfo();
     }
 
     private void initView() {
@@ -139,6 +164,122 @@ public class FragmentTool extends BaseFragment implements FunctionAdapter.ClickI
     @Override
     public void itemSelected(Config.FUNCTION mFunction) {
         openScreenFunction(mFunction);
+    }
+
+    /**
+     * 更新系统信息：电池、存储、RAM
+     */
+    private void updateSystemInfo() {
+        if (getContext() == null) {
+            return;
+        }
+
+        // 更新电池信息
+        updateBatteryInfo();
+
+        // 更新存储信息
+        updateStorageInfo();
+
+        // 更新RAM信息
+        updateRamInfo();
+    }
+
+    /**
+     * 更新电池信息
+     */
+    private void updateBatteryInfo() {
+        if (tvToolsBattery == null || prgToolsBattery == null) {
+            return;
+        }
+
+        try {
+            int batteryLevel = getBatteryLevel(getContext());
+            tvToolsBattery.setText(batteryLevel + "%");
+            prgToolsBattery.setProgress(batteryLevel);
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+    }
+
+    /**
+     * 获取电池电量百分比
+     */
+    private int getBatteryLevel(Context context) {
+        try {
+            Intent intent = context.registerReceiver(null, new IntentFilter(Intent.ACTION_BATTERY_CHANGED));
+            if (intent != null) {
+                int level = intent.getIntExtra(BatteryManager.EXTRA_LEVEL, -1);
+                int scale = intent.getIntExtra(BatteryManager.EXTRA_SCALE, -1);
+                if (level >= 0 && scale > 0) {
+                    return (int) (((float) level / (float) scale) * 100.0f);
+                }
+            }
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+        return 100;
+    }
+
+    /**
+     * 更新存储信息
+     */
+    private void updateStorageInfo() {
+        if (tvToolsStorage == null || prgToolsStorage == null) {
+            return;
+        }
+
+        try {
+            SDCardInfo mSDCardInfo = StorageUtil.getSDCardInfo();
+            SDCardInfo mSystemInfo = StorageUtil.getSystemSpaceInfo(getContext());
+
+            long nAvailaBlock;
+            long TotalBlocks;
+            if (mSDCardInfo != null) {
+                nAvailaBlock = mSDCardInfo.free + mSystemInfo.free;
+                TotalBlocks = mSDCardInfo.total + mSystemInfo.total;
+            } else {
+                nAvailaBlock = mSystemInfo.free;
+                TotalBlocks = mSystemInfo.total;
+            }
+
+            long usedBlocks = TotalBlocks - nAvailaBlock;
+            final double percentStore = (((double) usedBlocks / (double) TotalBlocks) * 100);
+
+            // 格式化显示：已用 / 总计  百分比
+            String usedStr = StorageUtil.convertStorage(usedBlocks);
+            String totalStr = StorageUtil.convertStorage(TotalBlocks);
+            tvToolsStorage.setText(usedStr + " / " + totalStr + "  " + String.format("%.0f%%", percentStore));
+
+            prgToolsStorage.setProgress((int) percentStore);
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+    }
+
+    /**
+     * 更新RAM信息
+     */
+    private void updateRamInfo() {
+        if (tvToolsRam == null || prgToolsRam == null) {
+            return;
+        }
+
+        try {
+            long availMemory = AppUtil.getAvailMemory(getContext());
+            long totalMemory = AppUtil.getTotalMemory(getContext());
+            long usedMemory = totalMemory - availMemory;
+
+            final float percentRam = (((float) usedMemory / (float) totalMemory) * 100);
+
+            // 格式化显示：已用 / 总计  百分比
+            String usedStr = StorageUtil.convertStorage(usedMemory);
+            String totalStr = StorageUtil.convertStorage(totalMemory);
+            tvToolsRam.setText(usedStr + " / " + totalStr + "  " + String.format("%.0f%%", percentRam));
+
+            prgToolsRam.setProgress((int) percentRam);
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
     }
 
 }

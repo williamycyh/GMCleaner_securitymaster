@@ -50,7 +50,9 @@ public class Config {
 
         DEEP_CLEAN_PHOTO(13, R.drawable.m_similar, R.string.duplicate_photos, R.string.duicate_phos_desc, R.drawable.m_bg_func_deep_clean, R.color.color_ff7674, R.string.try_it, "heart.json",R.string.deep_clean_result),
         DEEP_CLEAN_VIDEO(14, R.drawable.bxs_videos, R.string.duplicate_videos, R.string.duate_veos_desc, R.drawable.m_bg_func_deep_clean, R.color.color_ff7674, R.string.try_it, "heart.json",R.string.deep_clean_result),
-        WIFI_SAFE(15, R.drawable.m_protect_wifi, R.string.wifi_security, R.string.wifi_security_desc, R.drawable.m_bg_func_deep_clean, R.color.color_ff7674, R.string.try_it, "heart.json",R.string.wifi_security_good);
+        WIFI_SAFE(15, R.drawable.m_protect_wifi, R.string.wifi_security, R.string.wifi_security_desc, R.drawable.m_bg_func_deep_clean, R.color.color_ff7674, R.string.try_it, "heart.json",R.string.wifi_security_good),
+        APP_PERMISSION_CHECK(16, R.drawable.security_permission, R.string.app_permission_check, R.string.app_permission_check_des, R.drawable.m_bg_func_antivirus, R.color.color_ff79a2, R.string.try_it, "restult_like.json",R.string.sm_edge_device_optimized),
+        BATTERY_INFO(17, R.drawable.main_icon_battery, R.string.battery_info, R.string.battery_info_des, R.drawable.m_bg_func_antivirus, R.color.color_ff79a2, R.string.try_it, "restult_like.json",R.string.sm_edge_device_optimized);
 //        SPEED_TEST(16, R.drawable.setting_speed_test, R.string.speed_test, R.string.speed_test_desc, R.drawable.bg_func_deep_clean, R.color.color_ff7674, R.string.try_it, "heart.json",R.string.deep_clean_result);
 
         public int id;
@@ -95,7 +97,7 @@ public class Config {
     };
 
     public static final FUNCTION[] LST_TOOL_TOOLS = new FUNCTION[]{
-            FUNCTION.NOTIFICATION_MANAGER
+            FUNCTION.NOTIFICATION_MANAGER, FUNCTION.APP_PERMISSION_CHECK, FUNCTION.BATTERY_INFO
     };
 
     public static final String[] LIST_APP_NETWORK = {

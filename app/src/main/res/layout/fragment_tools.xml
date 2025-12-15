@@ -36,11 +36,122 @@
                     android:textSize="@dimen/_14sdp"
                     android:textStyle="bold" />
 
-                <!-- 电池信息 -->
+                <!-- 存储空间 -->
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="@dimen/_26sdp"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@drawable/storage_icon_1" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical">
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="@string/tools_storage_info"
+                                android:textColor="@color/color_222222"
+                                android:textSize="@dimen/_13sdp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:id="@+id/tv_tools_storage"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="22.5 GB / 50 GB  45%"
+                                android:textColor="@color/color_222222"
+                                android:textSize="@dimen/_11sdp" />
+                        </LinearLayout>
+
+                        <ProgressBar
+                            android:id="@+id/prg_tools_storage"
+                            style="?android:attr/progressBarStyleHorizontal"
+                            android:layout_width="match_parent"
+                            android:layout_height="6dp"
+                            android:layout_marginTop="@dimen/_8sdp"
+                            android:max="100"
+                            android:progress="45" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- RAM 使用 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_20sdp"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@drawable/memory_icon" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical">
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="@string/memory_used"
+                                android:textColor="@color/color_222222"
+                                android:textSize="@dimen/_13sdp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:id="@+id/tv_tools_ram"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="21.3 MB / 1.2 GB  30%"
+                                android:textColor="@color/color_222222"
+                                android:textSize="@dimen/_11sdp" />
+                        </LinearLayout>
+
+                        <ProgressBar
+                            android:id="@+id/prg_tools_ram"
+                            style="?android:attr/progressBarStyleHorizontal"
+                            android:layout_width="match_parent"
+                            android:layout_height="6dp"
+                            android:layout_marginTop="@dimen/_8sdp"
+                            android:max="100"
+                            android:progress="30" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- 电池信息 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_20sdp"
+                    android:layout_marginBottom="@dimen/_20sdp"
                     android:orientation="horizontal"
                     android:gravity="center_vertical">
 
@@ -88,115 +199,6 @@
                             android:layout_marginTop="@dimen/_8sdp"
                             android:max="100"
                             android:progress="100" />
-                    </LinearLayout>
-                </LinearLayout>
-
-                <!-- 存储空间 -->
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="@dimen/_20sdp"
-                    android:orientation="horizontal"
-                    android:gravity="center_vertical">
-
-                    <ImageView
-                        android:layout_width="24dp"
-                        android:layout_height="24dp"
-                        android:src="@drawable/round_storage" />
-
-                    <LinearLayout
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"
-                        android:layout_marginStart="8dp"
-                        android:layout_weight="1"
-                        android:orientation="vertical">
-
-                        <LinearLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:orientation="horizontal"
-                            android:gravity="center_vertical">
-
-                            <TextView
-                                android:layout_width="0dp"
-                                android:layout_height="wrap_content"
-                                android:layout_weight="1"
-                                android:text="@string/tools_storage_info"
-                                android:textColor="@color/color_222222"
-                                android:textSize="@dimen/_13sdp"
-                                android:textStyle="bold" />
-
-                            <TextView
-                                android:id="@+id/tv_tools_storage"
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:textColor="@color/color_222222"
-                                android:textSize="@dimen/_11sdp" />
-                        </LinearLayout>
-
-                        <ProgressBar
-                            android:id="@+id/prg_tools_storage"
-                            style="?android:attr/progressBarStyleHorizontal"
-                            android:layout_width="match_parent"
-                            android:layout_height="6dp"
-                            android:layout_marginTop="@dimen/_8sdp"
-                            android:max="100"
-                            android:progress="45" />
-                    </LinearLayout>
-                </LinearLayout>
-
-                <!-- RAM 使用 -->
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="@dimen/_20sdp"
-                    android:layout_marginBottom="@dimen/_20sdp"
-                    android:orientation="horizontal"
-                    android:gravity="center_vertical">
-
-                    <ImageView
-                        android:layout_width="24dp"
-                        android:layout_height="24dp"
-                        android:src="@drawable/round_memory" />
-
-                    <LinearLayout
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"
-                        android:layout_marginStart="8dp"
-                        android:layout_weight="1"
-                        android:orientation="vertical">
-
-                        <LinearLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:orientation="horizontal"
-                            android:gravity="center_vertical">
-
-                            <TextView
-                                android:layout_width="0dp"
-                                android:layout_height="wrap_content"
-                                android:layout_weight="1"
-                                android:text="@string/memory_used"
-                                android:textColor="@color/color_222222"
-                                android:textSize="@dimen/_13sdp"
-                                android:textStyle="bold" />
-
-                            <TextView
-                                android:id="@+id/tv_tools_ram"
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:textColor="@color/color_222222"
-                                android:textSize="@dimen/_11sdp" />
-                        </LinearLayout>
-
-                        <ProgressBar
-                            android:id="@+id/prg_tools_ram"
-                            style="?android:attr/progressBarStyleHorizontal"
-                            android:layout_width="match_parent"
-                            android:layout_height="6dp"
-                            android:layout_marginTop="@dimen/_8sdp"
-                            android:max="100"
-                            android:progress="30" />
                     </LinearLayout>
                 </LinearLayout>
 

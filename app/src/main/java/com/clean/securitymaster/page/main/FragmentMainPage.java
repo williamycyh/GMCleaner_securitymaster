@@ -15,10 +15,14 @@ import com.clean.securitymaster.ads.MyCommon;
 import com.clean.securitymaster.ads.NativeCacheHelper;
 import com.clean.securitymaster.page.BaseFragment;
 import com.clean.securitymaster.R;
+import com.clean.securitymaster.utils.AppUtil;
 import com.clean.securitymaster.utils.Config;
 import com.clean.securitymaster.utils.PreferenceUtils;
+import com.clean.securitymaster.utils.SDCardInfo;
+import com.clean.securitymaster.utils.StorageUtil;
 
 import java.util.Timer;
+import java.util.TimerTask;
 import java.util.concurrent.TimeUnit;
 
 import butterknife.BindView;
@@ -269,8 +273,8 @@ public class FragmentMainPage extends BaseFragment {
 //                });
 //            }
 //        }, 30, 20);
-//
-//
+
+
 ////        cpuViewholder.percent_num.setText("1");
 ////        cpuCircle.setPercent(1);
 ////        cpuViewholder.type_name.setText(getResources().getString(R.string.main_circle_cpu));
@@ -355,7 +359,7 @@ public class FragmentMainPage extends BaseFragment {
 
     @OnClick({R.id.card_deep_clean_two})
     void deepClean(){
-        openScreenFunction(Config.FUNCTION.DEEP_CLEAN);
+        openScreenFunction(Config.FUNCTION.APP_UNINSTALL);
     }
 
 //    @OnClick({R.id.card_duplicate_photo})

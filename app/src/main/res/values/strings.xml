@@ -57,6 +57,8 @@
     <!-- Tools page: system info card -->
     <string name="tools_system_info">System info</string>
     <string name="tools_battery_info">Battery info</string>
+    <string name="battery_info">电池信息</string>
+    <string name="battery_info_des">View detailed battery information and charging status</string>
     <string name="tools_storage_info">Storage usage</string>
 
     <!-- Result page: more tools title -->
@@ -206,6 +208,8 @@
     <string name="skip_all">Skip all</string>
     <string name="some_app_use_permission">Some applications use sensitive permissions</string>
     <string name="app_dangerous">%s Apps Need Your Check</string>
+    <string name="app_permission_check">App Permission Check</string>
+    <string name="app_permission_check_des">Check which apps are using sensitive permissions</string>
     <string name="version">Version</string>
     <string name="date">Date : %s</string>
     <string name="size">Size : %s</string>

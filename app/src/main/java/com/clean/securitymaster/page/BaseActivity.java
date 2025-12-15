@@ -30,6 +30,8 @@ import com.clean.securitymaster.utils.BillUtils;
 import com.clean.securitymaster.ads.NativeCacheHelper;
 import com.clean.securitymaster.dialog.dialog.DialogAskPermission;
 import com.clean.securitymaster.page.security.AntivirusSecurityActivity;
+import com.clean.securitymaster.page.security.AppPermissionCheckActivity;
+import com.clean.securitymaster.page.security.BatteryInfoActivity;
 import com.clean.securitymaster.page.notification.NotiCleanActivity;
 import com.clean.securitymaster.page.notification.NotiCleanGuideActivity;
 import com.clean.securitymaster.page.notification.NotiCleanSettingActivity;
@@ -254,6 +256,22 @@ public class BaseActivity extends AppCompatActivity {
                     } catch (Exception e) {
                         e.printStackTrace();
                     }
+                }
+                break;
+            case APP_PERMISSION_CHECK:
+                try {
+                    AppPermissionCheckActivity.startActivity(this);
+                    PreferenceUtils.setFunNotifyShowTime(System.currentTimeMillis(), "apppermissioncheck");
+                } catch (Exception e) {
+                    e.printStackTrace();
+                }
+                break;
+            case BATTERY_INFO:
+                try {
+                    BatteryInfoActivity.startActivity(this);
+                    PreferenceUtils.setFunNotifyShowTime(System.currentTimeMillis(), "batteryinfo");
+                } catch (Exception e) {
+                    e.printStackTrace();
                 }
                 break;
 //            case HARASSMENT_FILLTER:
