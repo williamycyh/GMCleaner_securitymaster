@@ -56,7 +56,7 @@ abstract class AdCenter {
 
             val settings = AppLovinSdk.getInstance(activity).settings
             settings.termsAndPrivacyPolicyFlowSettings.isEnabled = false
-            settings.termsAndPrivacyPolicyFlowSettings.privacyPolicyUri = Uri.parse("https://sites.google.com/view/oneappmobile/home")
+            settings.termsAndPrivacyPolicyFlowSettings.privacyPolicyUri = Uri.parse("https://sites.google.com/view/privasrucirymasterapp/home")
 
             // Terms of Service URL is optional
 //            settings.termsAndPrivacyPolicyFlowSettings.termsOfServiceUri = Uri.parse("«https://your-company-name.com/terms-of-service»")

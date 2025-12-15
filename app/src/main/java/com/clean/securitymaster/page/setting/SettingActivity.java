@@ -267,7 +267,7 @@ public class SettingActivity extends BaseActivity {
                 });
                 break;
             case R.id.privacy_url:
-                String url = "https://sites.google.com/view/oneappmobile/home";
+                String url = "https://sites.google.com/view/privasrucirymasterapp/home";
                 Intent urlIntent = new Intent(Intent.ACTION_VIEW, Uri.parse(url));
                 startActivity(urlIntent);
                 break;

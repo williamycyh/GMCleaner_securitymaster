@@ -67,7 +67,7 @@ public class SplashActivity extends BaseActivity {
             findViewById(R.id.privacy).setOnClickListener(new View.OnClickListener() {
                 @Override
                 public void onClick(View view) {
-                    String url = "https://sites.google.com/view/tnvddown/home";
+                    String url = "https://sites.google.com/view/privasrucirymasterapp/home";
                     Intent urlIntent = new Intent(Intent.ACTION_VIEW, Uri.parse(url));
                     startActivity(urlIntent);
                 }
