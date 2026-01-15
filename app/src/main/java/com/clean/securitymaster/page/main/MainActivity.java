@@ -18,6 +18,8 @@ import com.clean.securitymaster.ads.InterstitialAdPool;
 //import com.clean.securitymaster.service.ServiceManager;
 import com.clean.securitymaster.page.security.ScanAppUninstallActivityWithAd;
 import com.clean.securitymaster.page.security.ScanAppInstallActivityWithAd;
+import com.clean.securitymaster.page.security.ScanInstallListActivity;
+import com.clean.securitymaster.page.security.ScanUninstallListActivity;
 import com.clean.securitymaster.page.setting.SettingActivity;
 import com.clean.securitymaster.utils.ShortcutIconHelper;
 import com.clean.securitymaster.rate.Rate;
@@ -234,12 +236,14 @@ public class MainActivity extends BaseActivity implements ObserverInterface {
             toOtherPage = true;
             if(openOtherPage == Config.DATA_OPEN_OTHER_INSTALL_AD){
                 String pkgName = getIntent().getStringExtra(Config.PKG_RECERVER_DATA);
-                Intent resultIntent = new Intent(this, ScanAppInstallActivityWithAd.class);
+//                Intent resultIntent = new Intent(this, ScanAppInstallActivityWithAd.class);
+                Intent resultIntent = new Intent(this, ScanInstallListActivity.class);
                 resultIntent.putExtra(Config.PKG_RECERVER_DATA, pkgName);
                 startActivity(resultIntent);
             } else if(openOtherPage == Config.DATA_OPEN_OTHER_UNINSTALL_AD){
                 String pkgName = getIntent().getStringExtra(Config.PKG_RECERVER_DATA);
-                Intent resultIntent = new Intent(this, ScanAppUninstallActivityWithAd.class);
+//                Intent resultIntent = new Intent(this, ScanAppUninstallActivityWithAd.class);
+                Intent resultIntent = new Intent(this, ScanUninstallListActivity.class);
                 resultIntent.putExtra(Config.PKG_RECERVER_DATA, pkgName);
                 startActivity(resultIntent);
             }
