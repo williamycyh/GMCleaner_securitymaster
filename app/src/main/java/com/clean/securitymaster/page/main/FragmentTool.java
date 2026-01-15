@@ -50,6 +50,14 @@ public class FragmentTool extends BaseFragment implements FunctionAdapter.ClickI
     @BindView(R.id.prg_tools_ram)
     ProgressBar prgToolsRam;
 
+
+    @BindView(R.id.battery_info_layout)
+    View battery_info_layout;
+    @BindView(R.id.storage_info_layout)
+    View storage_info_layout;
+    @BindView(R.id.memory_info_layout)
+    View memory_info_layout;
+
 //    @BindView(R.id.pro_layout_tools)
 //    View pro_layout_tools;
 
@@ -157,6 +165,32 @@ public class FragmentTool extends BaseFragment implements FunctionAdapter.ClickI
         mFunctionCleanBoost.setmClickItemListener(this);
         mFunctionSecurity.setmClickItemListener(this);
         mFunctionToolsAdapter.setmClickItemListener(this);
+
+        if (battery_info_layout != null) {
+            battery_info_layout.setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View v) {
+                    openScreenFunction(Config.FUNCTION.BATTERY_INFO);
+                }
+            });
+        }
+
+        if (storage_info_layout != null) {
+            storage_info_layout.setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View v) {
+                    openScreenFunction(Config.FUNCTION.JUNK_FILES);
+                }
+            });
+        }
+        if (memory_info_layout != null) {
+            memory_info_layout.setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View v) {
+                    openScreenFunction(Config.FUNCTION.JUNK_FILES);
+                }
+            });
+        }
     }
 
     @Override

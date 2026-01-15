@@ -50,6 +50,7 @@
                         android:src="@drawable/storage_icon_1" />
 
                     <LinearLayout
+                        android:id="@+id/storage_info_layout"
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_marginStart="8dp"
@@ -112,6 +113,7 @@
                         android:orientation="vertical">
 
                         <LinearLayout
+                            android:id="@+id/memory_info_layout"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal"
@@ -168,6 +170,7 @@
                         android:orientation="vertical">
 
                         <LinearLayout
+                            android:id="@+id/battery_info_layout"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal"
