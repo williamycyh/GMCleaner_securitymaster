@@ -135,11 +135,11 @@ public class MyCommon {
     AdNativeAdCenter minNativeCenter = new AdNativeAdCenter();
 
     public void loadBigNative(Activity activity, FrameLayout containner, FrameLayout containerParent, String adID){
-        if(activity== null || activity.isFinishing() || containner == null || containerParent == null){
-            return;
-        }
-        loadNativeInternal(activity, containner, containerParent, adID);
-        minNativeCenter.loadNativeAds(activity, containner, adID,0L,false, true);
+//        if(activity== null || activity.isFinishing() || containner == null || containerParent == null){
+//            return;
+//        }
+//        loadNativeInternal(activity, containner, containerParent, adID);
+//        minNativeCenter.loadNativeAds(activity, containner, adID,0L,false, true);
     }
 
 //    public void loadBigNativeManual2(Activity activity, FrameLayout containner, FrameLayout containerParent, String adID){
@@ -155,35 +155,35 @@ public class MyCommon {
 //    }
 
     private void loadNativeInternal(Activity activity, FrameLayout containner, FrameLayout containerParent, String adID){
-        if(BillUtils.isProVersion()){
-            containner.setVisibility(View.GONE);
-            containerParent.setVisibility(View.GONE);
-            return;
-        }
-
-        minNativeCenter.setNativeLoadResult(new AdNativeAdCenter.NativeLoadResult() {
-            @Override
-            public void onResult(boolean success) {
-                if(!success){
-//                    loadBigBanner(activity, containner);
-                    activity.runOnUiThread(new Runnable() {
-                        @Override
-                        public void run() {
-                            containner.setVisibility(View.GONE);
-                            containerParent.setVisibility(View.GONE);
-                        }
-                    });
-                } else {
-                    activity.runOnUiThread(new Runnable() {
-                        @Override
-                        public void run() {
-                            containner.setVisibility(View.VISIBLE);
-                            containerParent.setVisibility(View.VISIBLE);
-                        }
-                    });
-                }
-            }
-        });
+//        if(BillUtils.isProVersion()){
+//            containner.setVisibility(View.GONE);
+//            containerParent.setVisibility(View.GONE);
+//            return;
+//        }
+//
+//        minNativeCenter.setNativeLoadResult(new AdNativeAdCenter.NativeLoadResult() {
+//            @Override
+//            public void onResult(boolean success) {
+//                if(!success){
+////                    loadBigBanner(activity, containner);
+//                    activity.runOnUiThread(new Runnable() {
+//                        @Override
+//                        public void run() {
+//                            containner.setVisibility(View.GONE);
+//                            containerParent.setVisibility(View.GONE);
+//                        }
+//                    });
+//                } else {
+//                    activity.runOnUiThread(new Runnable() {
+//                        @Override
+//                        public void run() {
+//                            containner.setVisibility(View.VISIBLE);
+//                            containerParent.setVisibility(View.VISIBLE);
+//                        }
+//                    });
+//                }
+//            }
+//        });
     }
 
 //    public void loadMinNative(Activity activity, FrameLayout containner){

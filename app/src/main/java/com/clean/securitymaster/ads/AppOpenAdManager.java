@@ -85,33 +85,33 @@ public class AppOpenAdManager implements LifecycleObserver, Application.Activity
     }
 
     private void showAdIfReady(Activity activity) {
-        log("showAdIfReady called");
-        if (activity == null ) return;//|| isShowingAd
-        if (isFirstLaunch()) {
-            log("markFirstLaunch false");
-            markFirstLaunchHandled();
-            return;
-        }
-        if (!shouldShowAdForActivity(activity)) {
-            log("shouldShowAdForActivity false");
-            return;
-        }
-        if(!MyCommon.canShowFullAd(application)){
-            log("canShowFullAd false");
-            return;
-        }
-
-        long now = SystemClock.elapsedRealtime();
-        if ((now - lastShownTime) < COOL_DOWN_MS) return;
-
-        if(InterstitialAdPool.isReady(AdUnit.ADUNIT_FULLSCREEN_BACK)){
-            log("Ad isReady and show:");
-            lastShownTime = SystemClock.elapsedRealtime();
-            InterstitialAdPool.show(AdUnit.ADUNIT_FULLSCREEN_BACK, shown -> {
-            }, currentActivity, false);
-        } else {
-            SecurityMasterApp.getInstance().getSplashOpenAdManager().showOpenAd();
-        }
+//        log("showAdIfReady called");
+//        if (activity == null ) return;//|| isShowingAd
+//        if (isFirstLaunch()) {
+//            log("markFirstLaunch false");
+//            markFirstLaunchHandled();
+//            return;
+//        }
+//        if (!shouldShowAdForActivity(activity)) {
+//            log("shouldShowAdForActivity false");
+//            return;
+//        }
+//        if(!MyCommon.canShowFullAd(application)){
+//            log("canShowFullAd false");
+//            return;
+//        }
+//
+//        long now = SystemClock.elapsedRealtime();
+//        if ((now - lastShownTime) < COOL_DOWN_MS) return;
+//
+//        if(InterstitialAdPool.isReady(AdUnit.ADUNIT_FULLSCREEN_BACK)){
+//            log("Ad isReady and show:");
+//            lastShownTime = SystemClock.elapsedRealtime();
+//            InterstitialAdPool.show(AdUnit.ADUNIT_FULLSCREEN_BACK, shown -> {
+//            }, currentActivity, false);
+//        } else {
+//            SecurityMasterApp.getInstance().getSplashOpenAdManager().showOpenAd();
+//        }
 
 //        else {
 //            final long requestTime = SystemClock.elapsedRealtime();

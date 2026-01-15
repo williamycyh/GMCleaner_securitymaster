@@ -13,7 +13,6 @@ import com.clean.securitymaster.securitylock.utils.SpUtil;
 import com.clean.securitymaster.ads.InterstitialAdPool;
 import com.clean.securitymaster.ads.MyCommon;
 import com.clean.securitymaster.ads.NativeCacheHelper;
-import com.clean.securitymaster.rate.AdmobHelp;
 import com.clean.securitymaster.R;
 import com.clean.securitymaster.page.main.MainActivity;
 
@@ -28,7 +27,6 @@ public class SplashActivity extends BaseActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_splash_page);
         MyCommon.fetchConfig();
-        AdmobHelp.getInstance().init(this);
         ButterKnife.bind(this);
         initView();
         MyCommon.versionCheck(this);

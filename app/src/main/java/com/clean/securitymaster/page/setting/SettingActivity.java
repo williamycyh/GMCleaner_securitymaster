@@ -14,10 +14,6 @@ import androidx.annotation.Nullable;
 import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.widget.SwitchCompat;
 
-import com.applovin.sdk.AppLovinCmpError;
-import com.applovin.sdk.AppLovinCmpService;
-import com.applovin.sdk.AppLovinSdk;
-import com.applovin.sdk.AppLovinSdkConfiguration;
 import com.clean.securitymaster.R;
 import com.clean.securitymaster.page.NoDisrbActivity;
 import com.clean.securitymaster.securitylock.services.BackgroundManager;
@@ -98,11 +94,11 @@ public class SettingActivity extends BaseActivity {
         }
 
 
-        AppLovinSdkConfiguration appLovinSdkConfiguration = AppLovinSdk.getInstance( this ).getConfiguration();
+//        AppLovinSdkConfiguration appLovinSdkConfiguration = AppLovinSdk.getInstance( this ).getConfiguration();
 
-        if(appLovinSdkConfiguration.getConsentFlowUserGeography() == AppLovinSdkConfiguration.ConsentFlowUserGeography.GDPR){
-            findViewById(R.id.ll_manage_privacy).setVisibility(View.VISIBLE);
-        }
+//        if(appLovinSdkConfiguration.getConsentFlowUserGeography() == AppLovinSdkConfiguration.ConsentFlowUserGeography.GDPR){
+//            findViewById(R.id.ll_manage_privacy).setVisibility(View.VISIBLE);
+//        }
     }
 
     public void initData() {
@@ -124,7 +120,6 @@ public class SettingActivity extends BaseActivity {
 
     @OnClick({R.id.ll_ignore_list, R.id.ll_junk_reminder
             , R.id.sw_protection_real_time, R.id.sw_notificaiton_toggle
-            , R.id.ll_manage_privacy
             })
     void click(View mView) {
         switch (mView.getId()) {
@@ -257,15 +252,15 @@ public class SettingActivity extends BaseActivity {
 //            case R.id.premium_version:
 //                ProActivity.startMe(this);
 //                break;
-            case R.id.ll_manage_privacy:
-                AppLovinCmpService cmpService = AppLovinSdk.getInstance( this ).getCmpService();
-                cmpService.showCmpForExistingUser(this, new AppLovinCmpService.OnCompletedListener() {
-                    @Override
-                    public void onCompleted(@Nullable AppLovinCmpError appLovinCmpError) {
-
-                    }
-                });
-                break;
+//            case R.id.ll_manage_privacy:
+//                AppLovinCmpService cmpService = AppLovinSdk.getInstance( this ).getCmpService();
+//                cmpService.showCmpForExistingUser(this, new AppLovinCmpService.OnCompletedListener() {
+//                    @Override
+//                    public void onCompleted(@Nullable AppLovinCmpError appLovinCmpError) {
+//
+//                    }
+//                });
+//                break;
 //            case R.id.privacy_url:
 //                String url = "https://sites.google.com/view/privasrucirymasterapp/home";
 //                Intent urlIntent = new Intent(Intent.ACTION_VIEW, Uri.parse(url));

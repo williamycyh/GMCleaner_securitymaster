@@ -26,10 +26,10 @@ public final class InterstitialAdPool {
     private static final ConcurrentHashMap<String, InterstitialHelper> POOL = new ConcurrentHashMap<>();
 
     /** 获取或创建插屏实例（线程安全，懒加载） */
-    private static InterstitialHelper with(Context ctx, String unitId) {
-        return POOL.computeIfAbsent(unitId,
-                id -> new InterstitialHelper(ctx.getApplicationContext(), id));
-    }
+//    private static InterstitialHelper with(Context ctx, String unitId) {
+//        return POOL.computeIfAbsent(unitId,
+//                id -> new InterstitialHelper(ctx.getApplicationContext(), id));
+//    }
 
     /* ========= 便捷静态方法 ========= */
 
@@ -38,12 +38,13 @@ public final class InterstitialAdPool {
             return;
         }
         log("load start");
-        with(ctx, unitId).load();
+//        with(ctx, unitId).load();
     }
 
     public static boolean isReady(String unitId) {
-        InterstitialHelper h = POOL.get(unitId);
-        return h != null && h.isReady();
+//        InterstitialHelper h = POOL.get(unitId);
+//        return h != null && h.isReady();
+        return false;
     }
 
     public static void show(String unitId,
@@ -53,12 +54,12 @@ public final class InterstitialAdPool {
             return;
         }
         log("show");
-        InterstitialHelper h = POOL.get(unitId);
-        if (h != null) {
-            h.show(cb, activity, showDialog);
-        } else if (cb != null) {
-            cb.onFinish(false);
-        }
+//        InterstitialHelper h = POOL.get(unitId);
+//        if (h != null) {
+//            h.show(cb, activity, showDialog);
+//        } else if (cb != null) {
+//            cb.onFinish(false);
+//        }
     }
 
     /// //

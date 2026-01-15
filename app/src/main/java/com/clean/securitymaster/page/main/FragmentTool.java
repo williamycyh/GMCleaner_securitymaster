@@ -16,7 +16,6 @@ import androidx.annotation.Nullable;
 import androidx.recyclerview.widget.GridLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
-import com.clean.securitymaster.rate.AdmobHelp;
 import com.clean.securitymaster.R;
 import com.clean.securitymaster.myadapter.FunctionAdapter;
 import com.clean.securitymaster.page.BaseFragment;
@@ -67,7 +66,6 @@ public class FragmentTool extends BaseFragment implements FunctionAdapter.ClickI
     @Override
     public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
         super.onViewCreated(view, savedInstanceState);
-        AdmobHelp.getInstance().loadBannerFragment(getActivity(), view);
     }
     @Nullable
     @Override

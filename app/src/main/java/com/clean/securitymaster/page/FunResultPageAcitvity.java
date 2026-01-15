@@ -14,7 +14,6 @@ import androidx.recyclerview.widget.RecyclerView;
 
 import com.clean.securitymaster.ads.InterstitialAdPool;
 import com.clean.securitymaster.ads.NativeCacheHelper;
-import com.clean.securitymaster.rate.AdmobHelp;
 import com.airbnb.lottie.LottieAnimationView;
 import com.clean.securitymaster.SecurityMasterApp;
 import com.clean.securitymaster.R;
@@ -76,7 +75,6 @@ public class FunResultPageAcitvity extends BaseActivity {
         ButterKnife.bind(this);
         initView();
         initData();
-        AdmobHelp.getInstance().loadNative(this);
         loadNative();
 
         InterstitialAdPool.showScanFullscreen(shown -> {},
