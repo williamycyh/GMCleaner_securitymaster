@@ -4,7 +4,7 @@
     android:id="@+id/unlock_layout"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/color_f9f8fd"
+    android:background="@color/lock_page_bg"
     android:clipToPadding="false"
     android:orientation="vertical">
 
@@ -12,7 +12,7 @@
         android:id="@+id/layout_padding"
         android:layout_width="match_parent"
         android:layout_height="226dp"
-        android:background="@color/colorPrimaryDark">
+        android:background="@drawable/bg_lock_create_header">
 
         <ImageView
             android:id="@+id/btn_back"
@@ -30,7 +30,7 @@
             android:layout_marginTop="@dimen/_10sdp"
             android:layout_toRightOf="@+id/btn_back"
             android:gravity="center"
-            android:text="@string/app_name"
+            android:text="@string/applock_title"
             android:textColor="@color/white"
             android:textSize="@dimen/_13sdp" />
 
@@ -48,7 +48,7 @@
             android:layout_below="@+id/lock_icon"
             android:layout_marginTop="10dp"
             android:gravity="center"
-            android:text="@string/wele_to_te__lock"
+            android:text="@string/passw_estrue_tips"
             android:textColor="@color/white"
             android:textSize="@dimen/_12sdp" />
 

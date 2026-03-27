@@ -4,14 +4,14 @@
     xmlns:tool="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/color_f9f8fd"
+    android:background="@color/lock_page_bg"
     android:orientation="vertical">
 
     <RelativeLayout
         android:id="@+id/layout_padding"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:background="@color/color_2DAC7C"
+        android:background="@drawable/bg_lock_create_header"
         android:paddingBottom="@dimen/_10sdp">
 
         <ImageView
@@ -39,7 +39,7 @@
         android:id="@+id/line"
         android:layout_width="match_parent"
         android:layout_height="0.5dp"
-        android:background="#CACACA" />
+        android:background="@color/lock_divider" />
 
     <RelativeLayout
         android:layout_width="match_parent"
@@ -53,7 +53,7 @@
             android:layout_centerVertical="true"
             android:gravity="center_vertical"
             android:text="@string/on_off"
-            android:textColor="#2c2c2c"
+            android:textColor="@color/lock_text_primary"
             android:textSize="14sp" />
 
         <androidx.appcompat.widget.SwitchCompat
@@ -68,7 +68,7 @@
             android:layout_width="match_parent"
             android:layout_height="1dp"
             android:layout_alignParentBottom="true"
-            android:background="#DEDEDE" />
+            android:background="@color/lock_divider" />
     </RelativeLayout>
 
     <RelativeLayout
@@ -83,7 +83,7 @@
             android:layout_height="match_parent"
             android:gravity="center_vertical"
             android:text="@string/lock_immediately_after_locking_the_screen"
-            android:textColor="#2c2c2c"
+            android:textColor="@color/lock_text_primary"
             android:textSize="14sp" />
 
         <androidx.appcompat.widget.SwitchCompat
@@ -98,7 +98,7 @@
             android:layout_width="match_parent"
             android:layout_height="1dp"
             android:layout_alignParentBottom="true"
-            android:background="#DEDEDE" />
+            android:background="@color/lock_divider" />
     </RelativeLayout>
 
 
@@ -115,7 +115,7 @@
             android:layout_height="match_parent"
             android:gravity="center_vertical"
             android:text="@string/intruder_selfie"
-            android:textColor="#2c2c2c"
+            android:textColor="@color/lock_text_primary"
             android:textSize="14sp" />
 
         <androidx.appcompat.widget.SwitchCompat
@@ -130,7 +130,7 @@
             android:layout_width="match_parent"
             android:layout_height="1dp"
             android:layout_alignParentBottom="true"
-            android:background="#DEDEDE" />
+            android:background="@color/lock_divider" />
     </RelativeLayout>
 
 
@@ -146,7 +146,7 @@
             android:layout_height="match_parent"
             android:gravity="center_vertical"
             android:text="@string/hide_pattern"
-            android:textColor="#2c2c2c"
+            android:textColor="@color/lock_text_primary"
             android:textSize="14sp" />
 
         <androidx.appcompat.widget.SwitchCompat
@@ -161,7 +161,7 @@
             android:layout_width="match_parent"
             android:layout_height="1dp"
             android:layout_alignParentBottom="true"
-            android:background="#DEDEDE" />
+            android:background="@color/lock_divider" />
     </RelativeLayout>
 
 
@@ -177,7 +177,7 @@
             android:layout_height="match_parent"
             android:gravity="center_vertical"
             android:text="@string/vibrate"
-            android:textColor="#2c2c2c"
+            android:textColor="@color/lock_text_primary"
             android:textSize="14sp" />
 
         <androidx.appcompat.widget.SwitchCompat
@@ -192,7 +192,7 @@
             android:layout_width="match_parent"
             android:layout_height="1dp"
             android:layout_alignParentBottom="true"
-            android:background="#DEDEDE" />
+            android:background="@color/lock_divider" />
     </RelativeLayout>
 
 
@@ -210,7 +210,7 @@
             android:layout_height="match_parent"
             android:gravity="center_vertical"
             android:text="@string/lock_settings"
-            android:textColor="#2c2c2c"
+            android:textColor="@color/lock_text_primary"
             android:textSize="14sp" />
 
         <TextView
@@ -227,8 +227,8 @@
             android:layout_width="match_parent"
             android:layout_height="1dp"
             android:layout_alignParentBottom="true"
-            android:background="#DEDEDE"
-            android:textColor="#2c2c2c" />
+            android:background="@color/lock_divider"
+            android:textColor="@color/lock_text_primary" />
     </RelativeLayout>
 
 
@@ -242,7 +242,7 @@
         android:paddingLeft="20dp"
         android:paddingRight="20dp"
         android:text="@string/change_the_password"
-        android:textColor="#2c2c2c"
+        android:textColor="@color/lock_text_primary"
         android:textSize="14sp" />
 
     <View
@@ -251,7 +251,7 @@
         android:layout_alignParentBottom="true"
         android:layout_marginLeft="@dimen/_15sdp"
         android:layout_marginRight="@dimen/_15sdp"
-        android:background="#DEDEDE" />
+        android:background="@color/lock_divider" />
 
     <TextView
         android:id="@+id/security_settings"
@@ -263,7 +263,7 @@
         android:paddingLeft="20dp"
         android:paddingRight="20dp"
         android:text="@string/security_settings"
-        android:textColor="#2c2c2c"
+        android:textColor="@color/lock_text_primary"
         android:textSize="14sp" />
 
 
@@ -271,5 +271,5 @@
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
-        android:background="@color/color_eaeaea" />
+        android:background="@color/lock_divider" />
 </LinearLayout>

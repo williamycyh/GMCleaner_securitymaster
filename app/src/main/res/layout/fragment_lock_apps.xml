@@ -3,7 +3,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="@color/color_f9f8fd">
+    android:background="@color/lock_page_bg">
 
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/recycler_view"

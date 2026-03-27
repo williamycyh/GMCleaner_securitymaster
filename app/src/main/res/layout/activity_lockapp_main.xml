@@ -4,7 +4,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     xmlns:gpb="http://schemas.android.com/tools"
-    android:background="@color/color_f9f8fd">
+    android:background="@color/lock_page_bg">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -15,7 +15,7 @@
             android:id="@+id/layout_padding"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:background="@color/colorPrimaryDark"
+            android:background="@drawable/bg_lock_create_header"
             android:paddingBottom="@dimen/_10sdp">
 
             <ImageView
@@ -33,7 +33,7 @@
                 android:layout_marginLeft="@dimen/_5sdp"
                 android:layout_toRightOf="@+id/btn_back"
                 android:gravity="center"
-                android:text="@string/app_name"
+                android:text="@string/applock_title"
                 android:textColor="@color/white"
                 android:textSize="@dimen/_13sdp" />
 
@@ -60,7 +60,7 @@
                 android:hint="@string/search_application"
                 android:paddingLeft="10dp"
                 android:paddingRight="10dp"
-                android:textColorHint="#9F9F9F"
+                android:textColorHint="@color/lock_text_secondary"
                 android:textSize="14sp" />
         </RelativeLayout>
 
@@ -68,7 +68,9 @@
             android:id="@+id/tab_layout"
             android:layout_width="match_parent"
             android:layout_height="48dp"
-            app:tabIndicatorColor="#EFEFF0"
+            app:tabIndicatorColor="@color/lock_primary"
+            app:tabSelectedTextColor="@color/lock_primary"
+            app:tabTextColor="@color/lock_text_secondary"
             app:tabMode="fixed" />
 
         <androidx.viewpager.widget.ViewPager

@@ -4,14 +4,14 @@
     xmlns:tool="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/color_f9f8fd"
+    android:background="@color/lock_page_bg"
     android:orientation="vertical">
 
     <RelativeLayout
         android:id="@+id/layout_padding"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:background="@color/color_2DAC7C"
+        android:background="@drawable/bg_lock_create_header"
         android:paddingBottom="@dimen/_10sdp">
 
         <ImageView
@@ -48,14 +48,14 @@
         android:layout_height="wrap_content"
         android:layout_margin="@dimen/_10sdp"
         android:text="@string/sercurity_question"
-        android:textColor="@color/black_alpha_70" />
+        android:textColor="@color/lock_text_secondary" />
 
     <RelativeLayout
         android:id="@+id/ll_question"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_margin="@dimen/_10sdp"
-        android:background="@drawable/bg_white_clicked_radius"
+        android:background="@drawable/bg_lock_pattern_card"
         android:padding="@dimen/_10sdp">
 
         <TextView
@@ -63,7 +63,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="@string/pass_quion_01"
-            android:textColor="@color/black_alpha_70"
+            android:textColor="@color/lock_text_primary"
             android:textSize="@dimen/_12sdp" />
     </RelativeLayout>
 
@@ -72,7 +72,7 @@
         android:layout_height="wrap_content"
         android:layout_margin="@dimen/_10sdp"
         android:text="@string/answer"
-        android:textColor="@color/black_alpha_70" />
+        android:textColor="@color/lock_text_secondary" />
 
     <EditText
         android:id="@+id/edt_answer"
@@ -83,7 +83,7 @@
         android:imeOptions="actionDone"
         android:paddingLeft="@dimen/_5sdp"
         android:paddingRight="@dimen/_5sdp"
-        android:textColor="@color/black_alpha_70"
+        android:textColor="@color/lock_text_primary"
         android:textSize="@dimen/_12sdp" />
 
 </LinearLayout>
