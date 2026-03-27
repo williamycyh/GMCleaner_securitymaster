@@ -4,6 +4,8 @@ import java.io.BufferedReader;
 import java.io.File;
 import java.io.InputStreamReader;
 
+import com.clean.securitymaster.utils.AppLog;
+
 public class AdvancedSecurityCheckUtil {
 
     // 检测是否存在 Xposed 框架
@@ -37,7 +39,7 @@ public class AdvancedSecurityCheckUtil {
                 reader.close();
             }
         } catch (Exception e) {
-            e.printStackTrace();
+            AppLog.e("Failed to inspect process maps for Frida", e);
         }
         return false;
     }

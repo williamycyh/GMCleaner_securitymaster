@@ -15,6 +15,7 @@ import com.clean.securitymaster.securitylock.CommLockInfoManager;
 import com.clean.securitymaster.securitylock.model.CommLockInfo;
 import com.clean.securitymaster.securitylock.model.FaviterInfo;
 import com.clean.securitymaster.securitylock.utils.SpUtil;
+import com.clean.securitymaster.utils.AppLog;
 
 import org.litepal.Operator;
 //import org.litepal.crud.DataSupport;
@@ -89,7 +90,7 @@ public class CMSecurityLockWorkder extends Worker {
                     if (!reslist.isEmpty())
                         mLockInfoManager.instanceCommLockInfoTable(reslist);
                 } catch (PackageManager.NameNotFoundException e) {
-                    e.printStackTrace();
+                    AppLog.e("Failed to sync added app list into lock db", e);
                 }
             } else if (appList.size() < dbList.size()) {
                 List<CommLockInfo> commlist = new ArrayList<>();
@@ -112,7 +113,7 @@ public class CMSecurityLockWorkder extends Worker {
             try {
                 mLockInfoManager.instanceCommLockInfoTable(resolveInfos);
             } catch (PackageManager.NameNotFoundException e) {
-                e.printStackTrace();
+                AppLog.e("Failed to initialize lock db", e);
             }
         }
 

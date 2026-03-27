@@ -29,6 +29,7 @@ import com.clean.securitymaster.bean.AppInfoWithSize;
 import com.clean.securitymaster.ads.InterstitialAdPool;
 import com.clean.securitymaster.ads.InterstitialHelper;
 import com.clean.securitymaster.page.main.MainActivity;
+import com.clean.securitymaster.utils.AppLog;
 import com.clean.securitymaster.utils.Toolbox;
 import com.clean.securitymaster.R;
 import com.google.android.material.tabs.TabLayout;
@@ -77,7 +78,7 @@ public class UninstallAppActivity extends BaseActivity {
                     "getPackageSizeInfo", String.class, IPackageStatsObserver.class);
 
         } catch (NoSuchMethodException e) {
-            e.printStackTrace();
+            AppLog.e("Failed to reflect getPackageSizeInfo method", e);
         }
         ButterKnife.bind(this);
         initView();
@@ -285,7 +286,7 @@ public class UninstallAppActivity extends BaseActivity {
 
                     return size;
                 } catch (Exception e) {
-                    e.printStackTrace();
+                    AppLog.e("Failed to query app storage stats", e);
                     File file = new File(item.publicSourceDir);
                     return file.length();
                 }
@@ -305,7 +306,7 @@ public class UninstallAppActivity extends BaseActivity {
                     );
                     return sizeByPackage;
                 } catch (IllegalAccessException | InvocationTargetException e) {
-                    e.printStackTrace();
+                    AppLog.e("Failed to invoke package size info", e);
                     File file = new File(item.publicSourceDir);
                     return file.length();
                 }

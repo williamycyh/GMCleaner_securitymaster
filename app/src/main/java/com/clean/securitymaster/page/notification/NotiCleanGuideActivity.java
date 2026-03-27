@@ -18,6 +18,7 @@ import com.clean.securitymaster.R;
 import com.clean.securitymaster.page.BaseActivity;
 import com.clean.securitymaster.page.main.MainActivity;
 import com.clean.securitymaster.utils.BaseApp;
+import com.clean.securitymaster.utils.AppLog;
 import com.clean.securitymaster.utils.Toolbox;
 
 import java.util.ArrayList;
@@ -284,7 +285,7 @@ public class NotiCleanGuideActivity extends BaseActivity {
                 return null;
             });
         } catch (Exception e) {
-            e.printStackTrace();
+            AppLog.e("Failed to request notification setting from guide", e);
         }
     }
 

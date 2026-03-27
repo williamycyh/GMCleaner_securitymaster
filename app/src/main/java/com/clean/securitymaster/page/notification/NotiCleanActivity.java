@@ -24,6 +24,7 @@ import com.clean.securitymaster.page.BaseActivity;
 import com.clean.securitymaster.page.main.MainActivity;
 import com.clean.securitymaster.service.NotificationListener;
 import com.clean.securitymaster.service.NotificationUtil;
+import com.clean.securitymaster.utils.AppLog;
 import com.clean.securitymaster.utils.Config;
 import com.clean.securitymaster.utils.SystemUtil;
 
@@ -81,7 +82,7 @@ public class NotiCleanActivity extends BaseActivity implements ObserverInterface
                         mPendingIntent.send(this, 0, intent);
                     }
                 } catch (Exception e) {
-                    e.printStackTrace();
+                    AppLog.e("Failed to trigger notification pending intent", e);
                 }
             }
         });

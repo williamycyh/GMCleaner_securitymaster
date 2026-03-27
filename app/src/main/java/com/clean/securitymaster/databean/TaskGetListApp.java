@@ -1,22 +1,20 @@
 package com.clean.securitymaster.databean;
 
 import android.content.Context;
-import android.content.Intent;
-import android.content.pm.ApplicationInfo;
-import android.content.pm.PackageManager;
-import android.content.pm.ResolveInfo;
 import android.os.AsyncTask;
 
 import com.clean.securitymaster.bean.TaskInfo;
+import com.clean.securitymaster.data.apps.AppListDataSource;
+import com.clean.securitymaster.data.apps.PackageManagerAppListDataSource;
+import com.clean.securitymaster.domain.usecase.GetLaunchableUserAppsUseCase;
 
-import java.util.ArrayList;
-import java.util.Collections;
 import java.util.List;
 
 public class TaskGetListApp extends AsyncTask<Void, Void, List<TaskInfo>> {
 
     private Context mContext;
     private OnResult mOnResult;
+    private GetLaunchableUserAppsUseCase getLaunchableUserAppsUseCase;
 
     public interface OnResult {
         void getListAp(List<TaskInfo> lstApp);
@@ -25,27 +23,19 @@ public class TaskGetListApp extends AsyncTask<Void, Void, List<TaskInfo>> {
     public TaskGetListApp(Context mContext, OnResult mOnResult) {
         this.mContext = mContext;
         this.mOnResult = mOnResult;
+        this.getLaunchableUserAppsUseCase = new GetLaunchableUserAppsUseCase(new PackageManagerAppListDataSource());
+    }
+
+    public TaskGetListApp(Context mContext, OnResult mOnResult, AppListDataSource appListDataSource) {
+        this.mContext = mContext;
+        this.mOnResult = mOnResult;
+        AppListDataSource dataSource = appListDataSource == null ? new PackageManagerAppListDataSource() : appListDataSource;
+        this.getLaunchableUserAppsUseCase = new GetLaunchableUserAppsUseCase(dataSource);
     }
 
     @Override
     protected List<TaskInfo> doInBackground(Void... voids) {
-        Intent mainIntent = new Intent(Intent.ACTION_MAIN, null);
-        mainIntent.addCategory(Intent.CATEGORY_LAUNCHER);
-        List<ResolveInfo> pkgAppsList = mContext.getPackageManager().queryIntentActivities(mainIntent, 0);
-
-        List<TaskInfo> lstApp = new ArrayList<>();
-        for (ResolveInfo mResolveInfo : pkgAppsList) {
-            try {
-                ApplicationInfo appInfo = mContext.getPackageManager().getApplicationInfo(mResolveInfo.activityInfo.packageName, 0);
-                if ((appInfo.flags & ApplicationInfo.FLAG_SYSTEM) == 0) {
-                    lstApp.add(new TaskInfo(mContext, appInfo));
-                }
-            } catch (PackageManager.NameNotFoundException e) {
-                e.printStackTrace();
-            }
-        }
-        Collections.sort(lstApp, (o1, o2) -> o1.getTitle().compareToIgnoreCase(o2.getTitle()));
-        return lstApp;
+        return getLaunchableUserAppsUseCase.execute(mContext);
     }
 
     @Override

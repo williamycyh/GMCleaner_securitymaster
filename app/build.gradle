@@ -39,8 +39,8 @@ android {
         applicationId "com.cleanmaster.security.master"
         minSdkVersion 24
         targetSdkVersion 36
-        versionCode 60002238
-        versionName "6.0.2"
+        versionCode 60003238
+        versionName "6.0.3"
         vectorDrawables.useSupportLibrary = true
         setProperty("archivesBaseName", "SecurityMaster-$versionName")
     }
@@ -175,4 +175,6 @@ dependencies {
     implementation files('libs/achartengine-1.2.0.jar')
 
     implementation 'com.google.android.gms:play-services-oss-licenses:17.1.0'
+
+    testImplementation 'junit:junit:4.13.2'
 }

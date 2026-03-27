@@ -40,6 +40,7 @@ import com.clean.securitymaster.page.clean.JunkCleanActivity;
 import com.clean.securitymaster.service.NotificationListener;
 import com.clean.securitymaster.utils.Config;
 import com.clean.securitymaster.utils.PreferenceUtils;
+import com.clean.securitymaster.utils.AppLog;
 import com.clean.securitymaster.utils.SystemUtil;
 import com.clean.securitymaster.utils.Toolbox;
 import com.clean.securitymaster.securitylock.uiact.main.FirstLockPageActivity;
@@ -254,7 +255,7 @@ public class BaseActivity extends AppCompatActivity {
                             return null;
                         });
                     } catch (Exception e) {
-                        e.printStackTrace();
+                        AppLog.e("Failed to open notification manager", e);
                     }
                 }
                 break;
@@ -263,7 +264,7 @@ public class BaseActivity extends AppCompatActivity {
                     AppPermissionCheckActivity.startActivity(this);
                     PreferenceUtils.setFunNotifyShowTime(System.currentTimeMillis(), "apppermissioncheck");
                 } catch (Exception e) {
-                    e.printStackTrace();
+                    AppLog.e("Failed to open app permission check", e);
                 }
                 break;
             case BATTERY_INFO:
@@ -271,7 +272,7 @@ public class BaseActivity extends AppCompatActivity {
                     BatteryInfoActivity.startActivity(this);
                     PreferenceUtils.setFunNotifyShowTime(System.currentTimeMillis(), "batteryinfo");
                 } catch (Exception e) {
-                    e.printStackTrace();
+                    AppLog.e("Failed to open battery info", e);
                 }
                 break;
 //            case HARASSMENT_FILLTER:
@@ -518,7 +519,7 @@ public class BaseActivity extends AppCompatActivity {
             try {
                 callable.call();
             } catch (Exception e) {
-                e.printStackTrace();
+                AppLog.e("Permission callback execution failed", e);
             }
         }
     }
@@ -533,7 +534,7 @@ public class BaseActivity extends AppCompatActivity {
                         try {
                             callable.call();
                         } catch (Exception e) {
-                            e.printStackTrace();
+                            AppLog.e("Permission request callback failed", e);
                         }
                     }
                     callables.clear();

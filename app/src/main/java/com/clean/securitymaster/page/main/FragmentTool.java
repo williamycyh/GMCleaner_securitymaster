@@ -20,6 +20,7 @@ import com.clean.securitymaster.R;
 import com.clean.securitymaster.myadapter.FunctionAdapter;
 import com.clean.securitymaster.page.BaseFragment;
 import com.clean.securitymaster.utils.AppUtil;
+import com.clean.securitymaster.utils.AppLog;
 import com.clean.securitymaster.utils.Config;
 import com.clean.securitymaster.utils.SDCardInfo;
 import com.clean.securitymaster.utils.StorageUtil;
@@ -229,7 +230,7 @@ public class FragmentTool extends BaseFragment implements FunctionAdapter.ClickI
             tvToolsBattery.setText(batteryLevel + "%");
             prgToolsBattery.setProgress(batteryLevel);
         } catch (Exception e) {
-            e.printStackTrace();
+            AppLog.e("Failed to update battery info", e);
         }
     }
 
@@ -247,7 +248,7 @@ public class FragmentTool extends BaseFragment implements FunctionAdapter.ClickI
                 }
             }
         } catch (Exception e) {
-            e.printStackTrace();
+            AppLog.e("Failed to read battery level", e);
         }
         return 100;
     }
@@ -284,7 +285,7 @@ public class FragmentTool extends BaseFragment implements FunctionAdapter.ClickI
 
             prgToolsStorage.setProgress((int) percentStore);
         } catch (Exception e) {
-            e.printStackTrace();
+            AppLog.e("Failed to update storage info", e);
         }
     }
 
@@ -310,7 +311,7 @@ public class FragmentTool extends BaseFragment implements FunctionAdapter.ClickI
 
             prgToolsRam.setProgress((int) percentRam);
         } catch (Exception e) {
-            e.printStackTrace();
+            AppLog.e("Failed to update RAM info", e);
         }
     }
 

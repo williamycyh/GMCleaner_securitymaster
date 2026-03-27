@@ -34,6 +34,7 @@ import com.clean.securitymaster.securitylock.utils.SpUtil;
 import com.clean.securitymaster.securitylock.ui.LockPatternView;
 import com.clean.securitymaster.securitylock.ui.LockPatternViewPattern;
 import com.clean.securitymaster.securitylock.ui.UnLockMenuPopWindow;
+import com.clean.securitymaster.utils.AppLog;
 
 import java.util.List;
 
@@ -187,7 +188,7 @@ public class GestureUnlockLockViewManager  implements View.OnClickListener {
                         });
             }
         } catch (PackageManager.NameNotFoundException e) {
-            e.printStackTrace();
+            AppLog.e("Failed to load lock view app info", e);
         }
     }
 

@@ -20,6 +20,7 @@ import com.clean.securitymaster.bean.TaskInfo;
 import com.clean.securitymaster.page.BaseActivity;
 import com.clean.securitymaster.page.ExitActivity;
 import com.clean.securitymaster.service.NotificationUtil;
+import com.clean.securitymaster.utils.AppLog;
 import com.clean.securitymaster.utils.Config;
 import com.daimajia.androidanimations.library.Techniques;
 import com.daimajia.androidanimations.library.YoYo;
@@ -66,7 +67,7 @@ public class ScanInstallListActivity extends BaseActivity {
         try {
             initData();
         } catch (PackageManager.NameNotFoundException e) {
-            e.printStackTrace();
+            AppLog.e("Failed to initialize install scan page", e);
         }
     }
 

@@ -20,6 +20,7 @@ import androidx.core.view.ViewCompat;
 import androidx.drawerlayout.widget.DrawerLayout;
 
 import com.clean.securitymaster.R;
+import com.clean.securitymaster.utils.AppLog;
 
 import java.lang.reflect.Field;
 import java.lang.reflect.Method;
@@ -357,7 +358,7 @@ public class SystemBarHelper {
       Method extraFlagField = clazz.getMethod("setExtraFlags", int.class, int.class);
       extraFlagField.invoke(window, darkmode ? darkModeFlag : 0, darkModeFlag);
     } catch (Exception e) {
-      e.printStackTrace();
+      AppLog.e("Failed to set MIUI status bar dark mode", e);
     }
   }
 

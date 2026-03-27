@@ -52,6 +52,7 @@ import com.clean.securitymaster.page.main.MainActivity;
 import com.clean.securitymaster.utils.Config;
 import com.clean.securitymaster.utils.PreferenceUtils;
 import com.clean.securitymaster.utils.Toolbox;
+import com.clean.securitymaster.utils.AppLog;
 //import com.clean.securitymaster.lock.receiver.LockRestarterBroadcastReceiver;
 import java.util.ArrayList;
 import java.util.List;
@@ -638,7 +639,7 @@ public class AppService extends MyIntentService {
                 Intent it = new Intent(Intent.ACTION_CLOSE_SYSTEM_DIALOGS);
                 context.sendBroadcast(it);
             }catch (Exception e){
-                e.printStackTrace();
+                AppLog.e("Failed to close system dialogs from notification action", e);
             }
 
         }

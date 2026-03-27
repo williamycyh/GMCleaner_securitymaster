@@ -6,6 +6,7 @@ import android.net.wifi.WifiManager;
 import android.os.AsyncTask;
 import android.provider.Settings;
 
+import com.clean.securitymaster.utils.AppLog;
 import com.clean.securitymaster.utils.PreferenceUtils;
 
 public class TaskChargeDetail extends AsyncTask<Void, Integer, Void> {
@@ -29,7 +30,7 @@ public class TaskChargeDetail extends AsyncTask<Void, Integer, Void> {
                     Thread.sleep(30);
                 }
             } catch (InterruptedException e) {
-                e.printStackTrace();
+                AppLog.e("Charge detail task interrupted", e);
             }
         }
 

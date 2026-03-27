@@ -19,6 +19,7 @@ import com.clean.securitymaster.R;
 import com.clean.securitymaster.page.BaseActivity;
 import com.clean.securitymaster.page.ExitActivity;
 import com.clean.securitymaster.service.NotificationUtil;
+import com.clean.securitymaster.utils.AppLog;
 import com.clean.securitymaster.utils.Config;
 
 import java.lang.reflect.InvocationTargetException;
@@ -92,7 +93,7 @@ public class ScanUninstallListActivity extends BaseActivity {
             long desiredFreeStorage = 8 * 1024 * 1024 * 1024; // Request for 8GB of free space
             mGetfreeStorage.invoke(mPackageManager, pkgName, desiredFreeStorage, null);
         } catch (NoSuchMethodException | IllegalAccessException | InvocationTargetException e) {
-            e.printStackTrace();
+            AppLog.e("Failed to invoke freeStorage for uninstall cleanup", e);
         }
     }
 }

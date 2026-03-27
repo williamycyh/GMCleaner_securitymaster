@@ -15,6 +15,8 @@ import android.provider.Settings;
 
 import androidx.annotation.RequiresApi;
 
+import com.clean.securitymaster.utils.AppLog;
+
 import java.io.ByteArrayInputStream;
 import java.io.File;
 import java.security.cert.CertificateFactory;
@@ -78,7 +80,7 @@ public class SecurityCheckUtil {
                 }
             }
         } catch (Exception e) {
-            e.printStackTrace();
+            AppLog.e("Failed to detect VPN connection state", e);
         }
         return false;
     }

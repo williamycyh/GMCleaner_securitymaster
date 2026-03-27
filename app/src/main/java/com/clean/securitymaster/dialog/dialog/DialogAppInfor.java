@@ -23,6 +23,7 @@ import androidx.recyclerview.widget.RecyclerView;
 import com.clean.securitymaster.R;
 import com.clean.securitymaster.myadapter.PermissionAppAdapter;
 import com.clean.securitymaster.bean.TaskInfo;
+import com.clean.securitymaster.utils.AppLog;
 import com.clean.securitymaster.utils.Toolbox;
 import com.makeramen.roundedimageview.RoundedImageView;
 
@@ -97,7 +98,7 @@ public class DialogAppInfor extends DialogFragment {
         try {
             initData();
         } catch (PackageManager.NameNotFoundException e) {
-            e.printStackTrace();
+            AppLog.e("Failed to init app info dialog data", e);
         }
         return dialogBuilder.create();
     }

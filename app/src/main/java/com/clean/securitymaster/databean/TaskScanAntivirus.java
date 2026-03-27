@@ -16,6 +16,7 @@ import com.clean.securitymaster.db.FSEnvi;
 import com.clean.securitymaster.bean.TaskInfo;
 import com.clean.securitymaster.page.mysafe.SecurityCheckUtil;
 import com.clean.securitymaster.page.mysafe.SecurityStatus;
+import com.clean.securitymaster.utils.AppLog;
 import com.clean.securitymaster.utils.Config;
 import com.clean.securitymaster.utils.PreferenceUtils;
 
@@ -103,7 +104,7 @@ public class TaskScanAntivirus extends AsyncTask<Void, String, List<TaskInfo>> {
                 }
                 Thread.sleep(timeSleep);
             } catch (Exception e) {
-                e.printStackTrace();
+                AppLog.e("Failed to scan single package antivirus", e);
             }
         } else {
             for (int i = 0; i < pkgAppsList.size(); i++) {
@@ -135,7 +136,7 @@ public class TaskScanAntivirus extends AsyncTask<Void, String, List<TaskInfo>> {
                             mTaskInfo == null ? "" : String.valueOf(mTaskInfo.getLstPermissonDangerous().size())
                             , i == pkgAppsList.size() - 1 ? String.valueOf(100) : String.valueOf((int) (progress * 100)));
                 } catch (Exception e) {
-                    e.printStackTrace();
+                    AppLog.e("Failed to scan package antivirus in list mode", e);
                 }
             }
         }

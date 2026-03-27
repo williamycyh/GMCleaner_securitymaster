@@ -6,6 +6,8 @@ import android.content.pm.ApplicationInfo;
 import android.content.pm.PackageManager;
 import android.content.pm.ResolveInfo;
 
+import com.clean.securitymaster.utils.AppLog;
+
 import java.util.ArrayList;
 import java.util.HashSet;
 import java.util.List;
@@ -64,7 +66,7 @@ public class ManagerConnect {
                     applist.add(info);
                 }
             } catch (Exception e) {
-                e.printStackTrace();
+                AppLog.e("Failed to resolve launch intent for package", e);
             }
         }
 

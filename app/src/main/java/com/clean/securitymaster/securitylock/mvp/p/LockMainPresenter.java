@@ -10,6 +10,7 @@ import com.clean.securitymaster.securitylock.CommLockInfoManager;
 import com.clean.securitymaster.securitylock.model.CommLockInfo;
 import com.clean.securitymaster.securitylock.mvp.contract.LockMainContract;
 import com.clean.securitymaster.securitylock.utils.SpUtil;
+import com.clean.securitymaster.utils.AppLog;
 
 import java.util.Iterator;
 import java.util.List;
@@ -96,7 +97,7 @@ public class LockMainPresenter implements LockMainContract.Presenter {
                         favoriteNum++;
                     }
                 } catch (PackageManager.NameNotFoundException e) {
-                    e.printStackTrace();
+                    AppLog.e("Failed to load lock app info", e);
                     infoIterator.remove();
                 }
             }
@@ -142,7 +143,7 @@ public class LockMainPresenter implements LockMainContract.Presenter {
                     }
 
                 } catch (PackageManager.NameNotFoundException e) {
-                    e.printStackTrace();
+                    AppLog.e("Failed to search lock app info", e);
                     infoIterator.remove();
                 }
             }

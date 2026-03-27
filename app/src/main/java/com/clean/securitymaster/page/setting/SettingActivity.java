@@ -21,6 +21,7 @@ import com.clean.securitymaster.securitylock.services.AppService;
 import com.clean.securitymaster.page.BaseActivity;
 //import com.clean.securitymaster.service.ServiceManager;
 import com.clean.securitymaster.utils.AlarmUtils;
+import com.clean.securitymaster.utils.AppLog;
 import com.clean.securitymaster.utils.PreferenceUtils;
 import com.clean.securitymaster.utils.Toolbox;
 
@@ -150,7 +151,7 @@ public class SettingActivity extends BaseActivity {
                             return null;
                         });
                     } catch (Exception e) {
-                        e.printStackTrace();
+                        AppLog.e("Failed to request storage permission for uninstall scan", e);
                     }
                 }
                 break;

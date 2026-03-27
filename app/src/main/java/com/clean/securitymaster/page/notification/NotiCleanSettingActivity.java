@@ -15,6 +15,7 @@ import androidx.recyclerview.widget.RecyclerView;
 import com.clean.securitymaster.SecurityMasterApp;
 import com.clean.securitymaster.R;
 import com.clean.securitymaster.myadapter.AppSelectAdapter;
+import com.clean.securitymaster.data.apps.PackageManagerAppListDataSource;
 import com.clean.securitymaster.databean.TaskGetListApp;
 import com.clean.securitymaster.bean.TaskInfo;
 import com.clean.securitymaster.page.BaseActivity;
@@ -117,13 +118,13 @@ public class NotiCleanSettingActivity extends BaseActivity {
                     llNetworkApp.setVisibility(View.VISIBLE);
                 if (!lstThirdParty.isEmpty())
                     llThirdApp.setVisibility(View.VISIBLE);
-                fillterAppSelect();
+                filterAppSelection();
                 setStateListApp(PreferenceUtils.isTurnOnCleanNotification());
                 mAppSelectAdapterNetwork.notifyDataSetChanged();
                 mAppSelectAdapterThirdParty.notifyDataSetChanged();
             }
             mGoogleProgressBar.setVisibility(View.GONE);
-        }).executeOnExecutor(AsyncTask.THREAD_POOL_EXECUTOR);
+        }, new PackageManagerAppListDataSource()).executeOnExecutor(AsyncTask.THREAD_POOL_EXECUTOR);
         swCleanNotification.setChecked(PreferenceUtils.isTurnOnCleanNotification());
     }
 
@@ -166,7 +167,7 @@ public class NotiCleanSettingActivity extends BaseActivity {
         }
     }
 
-    private void fillterAppSelect() {
+    private void filterAppSelection() {
         int coutNetWork = 0;
         int coutThirdApp = 0;
         for (String pkgNameSave : lstAppSave) {

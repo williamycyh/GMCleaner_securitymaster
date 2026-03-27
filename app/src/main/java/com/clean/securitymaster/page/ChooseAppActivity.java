@@ -15,6 +15,7 @@ import androidx.annotation.Nullable;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.clean.securitymaster.R;
+import com.clean.securitymaster.data.apps.PackageManagerAppListDataSource;
 import com.clean.securitymaster.myadapter.AppSelectAdapter;
 import com.clean.securitymaster.databean.TaskGetListApp;
 import com.clean.securitymaster.bean.TaskInfo;
@@ -104,6 +105,9 @@ public class ChooseAppActivity extends BaseActivity {
             lstAppSave = PreferenceUtils.getListAppWhileVirus();
             tvContent.setText(getString(R.string.skip_app_virus));
         }
+        if (lstAppSave == null) {
+            lstAppSave = new ArrayList<>();
+        }
         mAppSelectAdapter = new AppSelectAdapter(this, AppSelectAdapter.TYPE_SELECT.CHECK_BOX, lstApp);
         mAppSelectAdapter.setmItemClickListener(position -> {
 
@@ -118,15 +122,15 @@ public class ChooseAppActivity extends BaseActivity {
                 lstApp.clear();
                 lstApp.addAll(lstData);
                 if (!lstAppSave.isEmpty())
-                    fillterLst();
+                    filterSelectedApps();
                 mAppSelectAdapter.notifyDataSetChanged();
             }
             rcvApp.setVisibility(View.VISIBLE);
             mGoogleProgressBar.setVisibility(View.GONE);
-        }).executeOnExecutor(AsyncTask.THREAD_POOL_EXECUTOR);
+        }, new PackageManagerAppListDataSource()).executeOnExecutor(AsyncTask.THREAD_POOL_EXECUTOR);
     }
 
-    private void fillterLst() {
+    private void filterSelectedApps() {
         for (TaskInfo mTaskInfo : lstApp) {
             for (String pkgNameSave : lstAppSave) {
                 if (mTaskInfo.getPackageName().equals(pkgNameSave)) {

@@ -12,6 +12,7 @@ import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.clean.securitymaster.R;
+import com.clean.securitymaster.utils.AppLog;
 
 import java.util.List;
 
@@ -70,7 +71,7 @@ public class AppIconAdapter extends RecyclerView.Adapter<AppIconAdapter.ViewHold
                     Drawable icon = mContext.getPackageManager().getApplicationIcon(pkgName);
                     imIconApp.setImageDrawable(icon);
                 } catch (PackageManager.NameNotFoundException e) {
-                    e.printStackTrace();
+                    AppLog.e("Failed to load app icon", e);
                 }
             } else {
                 imIconApp.setImageResource(R.drawable.ic_add_round);

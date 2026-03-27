@@ -5,6 +5,7 @@ import android.content.Context;
 import android.os.AsyncTask;
 
 import com.clean.securitymaster.SecurityMasterApp;
+import com.clean.securitymaster.utils.AppLog;
 import com.clean.securitymaster.utils.Toolbox;
 
 public class TotalRamTask extends AsyncTask<Void, Integer, Boolean> {
@@ -37,7 +38,7 @@ public class TotalRamTask extends AsyncTask<Void, Integer, Boolean> {
             try {
                 Thread.sleep(2);
             } catch (InterruptedException e) {
-                e.printStackTrace();
+                AppLog.e("TotalRamTask interrupted while publishing progress", e);
             }
         }
         return null;

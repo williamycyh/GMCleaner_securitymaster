@@ -25,6 +25,7 @@ import android.view.View;
 import androidx.annotation.NonNull;
 
 import com.clean.securitymaster.securitylock.base.BaseLockActivity;
+import com.clean.securitymaster.utils.AppLog;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -49,7 +50,7 @@ public class LockUtil {
                 appOpsManager.checkOpNoThrow(AppOpsManager.OPSTR_GET_USAGE_STATS, info.uid, info.packageName);
                 return appOpsManager.checkOpNoThrow(AppOpsManager.OPSTR_GET_USAGE_STATS, info.uid, info.packageName) == AppOpsManager.MODE_ALLOWED;
             } catch (Exception e) {
-                e.printStackTrace();
+                AppLog.e("Failed to check usage stats permission", e);
                 return false;
             }
         } else {
