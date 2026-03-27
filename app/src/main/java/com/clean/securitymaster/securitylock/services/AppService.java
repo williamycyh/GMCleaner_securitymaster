@@ -132,6 +132,14 @@ public class AppService extends MyIntentService {
     private boolean isForegroundRunning = false;
     @Override
     public int onStartCommand(Intent intent, int flags, int startId) {
+        // Hard fallback for API 26+: enter foreground immediately to avoid timeout.
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O && !isForegroundRunning) {
+            try {
+                NotificationUtil.createNotification(this);
+            } catch (Exception ignore) {
+            }
+        }
+
         // 1. 确保在调用父类之前设置前台状态，这是最关键的一步
         if (!isForegroundRunning) {
             notificationShow();

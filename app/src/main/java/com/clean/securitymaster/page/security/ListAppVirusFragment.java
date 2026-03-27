@@ -118,7 +118,13 @@ public class ListAppVirusFragment extends BaseFragment {
     }
 
     public void updateData() {
-        ((AntivirusSecurityActivity) getActivity()).getLstAppVirus().remove(positionSelect);
+        if (getActivity() == null || positionSelect < 0 || positionSelect >= lstApp.size()) {
+            return;
+        }
+        List<TaskInfo> hostList = ((AntivirusSecurityActivity) getActivity()).getLstAppVirus();
+        if (positionSelect < hostList.size()) {
+            hostList.remove(positionSelect);
+        }
         lstApp.remove(positionSelect);
         ((AntivirusSecurityActivity) getActivity()).updateData();
         mVirusAdapter.notifyItemRemoved(positionSelect);

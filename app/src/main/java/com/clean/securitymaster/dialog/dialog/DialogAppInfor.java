@@ -103,6 +103,10 @@ public class DialogAppInfor extends DialogFragment {
     }
 
     private void initData() throws PackageManager.NameNotFoundException {
+        if (mTaskInfo == null || mTaskInfo.getAppinfo() == null) {
+            dismissAllowingStateLoss();
+            return;
+        }
         tvVersion.setSelected(true);
         PackageManager packageManager = getContext().getPackageManager();
         imIconApp.setImageDrawable(mTaskInfo.getAppinfo().loadIcon(packageManager));

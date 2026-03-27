@@ -1,7 +1,6 @@
 package com.clean.securitymaster.securitylock.uiact.main;
 
 import android.os.Bundle;
-import android.os.Parcelable;
 import android.view.View;
 
 import androidx.annotation.NonNull;
@@ -28,13 +27,11 @@ public class SysAppFragment extends BaseFragment {
     private List<CommLockInfo> data, list;
     @Nullable
     private MainAdapter mMainAdapter;
+    private boolean isViewCreated = false;
 
     @NonNull
-    public static SysAppFragment newInstance(List<CommLockInfo> list) {
+    public static SysAppFragment newInstance() {
         SysAppFragment sysAppFragment = new SysAppFragment();
-        Bundle bundle = new Bundle();
-        bundle.putParcelableArrayList("data", (ArrayList<? extends Parcelable>) list);
-        sysAppFragment.setArguments(bundle);
         return sysAppFragment;
     }
 
@@ -47,15 +44,35 @@ public class SysAppFragment extends BaseFragment {
     protected void init(View rootView) {
         mRecyclerView = (RecyclerView) findViewById(R.id.recycler_view);
         mRecyclerView.setLayoutManager(new LinearLayoutManager(getActivity()));
-        data = getArguments().getParcelableArrayList("data");
         mMainAdapter = new MainAdapter(getContext());
         mRecyclerView.setAdapter(mMainAdapter);
+        isViewCreated = true;
+        if (data != null) {
+            applyDataToAdapter();
+        }
+    }
+
+    public void updateData(@Nullable List<CommLockInfo> source) {
+        if (source == null) {
+            data = new ArrayList<>();
+        } else {
+            data = new ArrayList<>(source);
+        }
+
+        if (isViewCreated) {
+            applyDataToAdapter();
+        }
+    }
+
+    private void applyDataToAdapter() {
         list = new ArrayList<>();
         for (CommLockInfo info : data) {
             if (info.isSysApp()) {
                 list.add(info);
             }
         }
-        mMainAdapter.setLockInfos(list);
+        if (mMainAdapter != null) {
+            mMainAdapter.setLockInfos(list);
+        }
     }
 }

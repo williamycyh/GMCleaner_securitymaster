@@ -147,6 +147,13 @@ public class CleanAdapter extends AnimatedExpandableListView.AnimatedExpandableL
             holder = (GroupHolder) convertView.getTag();
         }
 
+        if (item == null) {
+            holder.tvName.setText("");
+            holder.tvHeaderSize.setText(Utils.formatSize(0));
+            holder.ckHeader.setChecked(false);
+            return convertView;
+        }
+
         holder.tvName.setText(item.getTitle());
         holder.tvHeaderSize.setText(Utils.formatSize(item.getTotal()));
         holder.ckHeader.setChecked(item.isCheck());

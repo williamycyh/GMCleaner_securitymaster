@@ -57,6 +57,8 @@ public class MainLockActivity extends BaseLockActivity implements LockMainContra
     private DialogSearch mDialogSearch;
     private List<String> titles;
     private List<Fragment> fragmentList;
+    private SysAppFragment mSysAppFragment;
+    private UserAppFragment mUserAppFragment;
 
     @Override
     public int getLayoutId() {
@@ -146,15 +148,23 @@ public class MainLockActivity extends BaseLockActivity implements LockMainContra
         titles.add("System Apps" + " (" + sysNum + ")");
         titles.add("User Apps" + " (" + userNum + ")");
 
-        SysAppFragment sysAppFragment = SysAppFragment.newInstance(list);
-        UserAppFragment userAppFragment = UserAppFragment.newInstance(list);
+        if (mSysAppFragment == null) {
+            mSysAppFragment = SysAppFragment.newInstance();
+        }
+        if (mUserAppFragment == null) {
+            mUserAppFragment = UserAppFragment.newInstance();
+        }
 
         fragmentList = new ArrayList<>();
-        fragmentList.add(sysAppFragment);
-        fragmentList.add(userAppFragment);
+        fragmentList.add(mSysAppFragment);
+        fragmentList.add(mUserAppFragment);
         mPagerAdapter = new CommentPagerAdapter(getSupportFragmentManager(), fragmentList, titles);
         mViewPager.setAdapter(mPagerAdapter);
         mTabLayout.setupWithViewPager(mViewPager);
+
+        // Avoid pushing large Parcelable list into Fragment arguments/state.
+        mSysAppFragment.updateData(list);
+        mUserAppFragment.updateData(list);
     }
 
     @Override

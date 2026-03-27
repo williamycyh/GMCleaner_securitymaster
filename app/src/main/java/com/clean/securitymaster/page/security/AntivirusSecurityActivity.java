@@ -181,7 +181,7 @@ public class AntivirusSecurityActivity extends BaseActivity {
                 }
             }
 
-        }).executeOnExecutor(AsyncTask.THREAD_POOL_EXECUTOR);
+        }).execute();
     }
 
     public List<TaskInfo> lstAppSuspiciousError = new ArrayList<>();

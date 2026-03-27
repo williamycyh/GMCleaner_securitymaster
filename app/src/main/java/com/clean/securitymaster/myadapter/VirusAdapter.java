@@ -89,13 +89,17 @@ public class VirusAdapter extends RecyclerView.Adapter<VirusAdapter.ViewHolder> 
 
         @OnClick({R.id.tv_ignore, R.id.tv_uninstall})
         void click(View mView) {
+            int position = getAdapterPosition();
+            if (position == RecyclerView.NO_POSITION) {
+                return;
+            }
             if (mClickButtonListener != null)
                 switch (mView.getId()) {
                     case R.id.tv_uninstall:
-                        mClickButtonListener.onClickUninstall(getAdapterPosition());
+                        mClickButtonListener.onClickUninstall(position);
                         break;
                     case R.id.tv_ignore:
-                        mClickButtonListener.onClickIgnore(getAdapterPosition());
+                        mClickButtonListener.onClickIgnore(position);
                         break;
                 }
         }

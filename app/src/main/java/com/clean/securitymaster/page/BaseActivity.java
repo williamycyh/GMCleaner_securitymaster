@@ -350,9 +350,17 @@ public class BaseActivity extends AppCompatActivity {
                 callable.call();
             } else {
                 DialogAskPermission.getInstance(Manifest.permission.READ_EXTERNAL_STORAGE, () -> {
-                    Intent intent = new Intent(Settings.ACTION_MANAGE_APP_ALL_FILES_ACCESS_PERMISSION);
-                    intent.setData(Uri.parse("package:" + getPackageName()));
-                    startActivityForResult(intent, Config.MY_PERMISSIONS_REQUEST_STORAGE);
+                    try {
+                        Intent intent = new Intent(Settings.ACTION_MANAGE_APP_ALL_FILES_ACCESS_PERMISSION);
+                        intent.setData(Uri.parse("package:" + getPackageName()));
+                        startActivityForResult(intent, Config.MY_PERMISSIONS_REQUEST_STORAGE);
+                    } catch (Exception e) {
+                        try {
+                            Intent intent = new Intent(Settings.ACTION_MANAGE_ALL_FILES_ACCESS_PERMISSION);
+                            startActivityForResult(intent, Config.MY_PERMISSIONS_REQUEST_STORAGE);
+                        } catch (Exception ignore) {
+                        }
+                    }
                     GuildPerTranActivity.openActivityGuildPermission(this, Settings.ACTION_MANAGE_APP_ALL_FILES_ACCESS_PERMISSION);
                 }).show(getSupportFragmentManager(), DialogAskPermission.class.getName());
 

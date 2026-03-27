@@ -94,6 +94,9 @@ public class NotiCleanSettingActivity extends BaseActivity {
 
     private void initData() {
         lstAppSave = PreferenceUtils.getListAppCleanNotifi();
+        if (lstAppSave == null) {
+            lstAppSave = new ArrayList<>();
+        }
         mAppSelectAdapterNetwork = new AppSelectAdapter(this, AppSelectAdapter.TYPE_SELECT.SWITCH, lstNetWork);
         rcvNetwork.setAdapter(mAppSelectAdapterNetwork);
 

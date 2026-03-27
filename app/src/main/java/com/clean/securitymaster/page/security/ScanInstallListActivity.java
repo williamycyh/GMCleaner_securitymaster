@@ -121,7 +121,7 @@ public class ScanInstallListActivity extends BaseActivity {
 
             }
 
-        }).executeOnExecutor(AsyncTask.THREAD_POOL_EXECUTOR);
+        }).execute();
     }
 
     public String checkVirus(List<TaskInfo> mList) {
@@ -163,7 +163,9 @@ public class ScanInstallListActivity extends BaseActivity {
             case R.id.use_now:
                 if (virusName == null) {
                     Intent launchIntent = getPackageManager().getLaunchIntentForPackage(pkgName);
-                    startActivity(launchIntent);
+                    if (launchIntent != null) {
+                        startActivity(launchIntent);
+                    }
                 } else {
                     Intent intent = new Intent(Intent.ACTION_UNINSTALL_PACKAGE);
                     intent.setData(Uri.parse("package:" + pkgName));

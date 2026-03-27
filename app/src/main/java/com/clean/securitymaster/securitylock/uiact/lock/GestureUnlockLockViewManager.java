@@ -80,7 +80,12 @@ public class GestureUnlockLockViewManager  implements View.OnClickListener {
     }
 
     public void onDestroy() {
-        mContext.unregisterReceiver(mGestureUnlockReceiver);
+        try {
+            if (mContext != null && mGestureUnlockReceiver != null) {
+                mContext.unregisterReceiver(mGestureUnlockReceiver);
+            }
+        } catch (Exception ignore) {
+        }
     }
     public void onCreate(String pkg, String from, Context context) {
         mContext = context;
@@ -138,7 +143,10 @@ public class GestureUnlockLockViewManager  implements View.OnClickListener {
             }
 
         } else {
-            mContext.registerReceiver(mGestureUnlockReceiver, filter);
+            try {
+                mContext.registerReceiver(mGestureUnlockReceiver, filter);
+            } catch (IllegalStateException e) {
+            }
         }
 
     }
