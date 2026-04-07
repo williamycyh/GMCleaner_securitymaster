@@ -5,8 +5,8 @@ import androidx.multidex.MultiDexApplication;
 import com.clean.securitymaster.utils.BillUtils;
 import com.clean.securitymaster.ads.AdCenter;
 import com.clean.securitymaster.ads.AdUnit;
-import com.clean.securitymaster.ads.AppOpenAdManager;
-import com.clean.securitymaster.ads.SplashOpenAdManager;
+//import com.clean.securitymaster.ads.AppOpenAdManager;
+//import com.clean.securitymaster.ads.SplashOpenAdManager;
 import com.clean.securitymaster.page.BaseActivity;
 import com.clean.securitymaster.page.main.MainActivity;
 import com.clean.securitymaster.utils.PreferenceUtils;
@@ -34,11 +34,11 @@ public class SecurityMasterApp extends MultiDexApplication {
         SecurityMasterApp.instance = instance;
     }
 
-    private AppOpenAdManager openAdManager;
-    private SplashOpenAdManager splashOpenAdManager;
-    public SplashOpenAdManager getSplashOpenAdManager() {
-        return splashOpenAdManager;
-    }
+//    private AppOpenAdManager openAdManager;
+//    private SplashOpenAdManager splashOpenAdManager;
+//    public SplashOpenAdManager getSplashOpenAdManager() {
+//        return splashOpenAdManager;
+//    }
 
     @Override
     public void onCreate() {
@@ -60,8 +60,8 @@ public class SecurityMasterApp extends MultiDexApplication {
         BillUtils.getInstance().initBill(this);
 
         analytics = FirebaseAnalytics.getInstance(this);
-        openAdManager = new AppOpenAdManager(this);
-        splashOpenAdManager = new SplashOpenAdManager(this, AdUnit.OPEN_APP_AD);
+//        openAdManager = new AppOpenAdManager(this);
+//        splashOpenAdManager = new SplashOpenAdManager(this, AdUnit.OPEN_APP_AD);
         AdCenter.Companion.initMaxSDKGDPR(this);
 
 //        registerActivityLifecycleCallbacks(oneActivityCallback);

@@ -1,253 +1,45 @@
 package com.clean.securitymaster.ads
 
-import android.app.Activity
-import android.os.Handler
-import android.text.TextUtils
 import android.util.Log
-import android.view.View
-import android.view.ViewGroup
-//import com.applovin.mediation.MaxAd
-//import com.applovin.mediation.MaxError
-//import com.applovin.mediation.nativeAds.MaxNativeAdListener
-//import com.applovin.mediation.nativeAds.MaxNativeAdLoader
-//import com.applovin.mediation.nativeAds.MaxNativeAdView
-//import com.applovin.mediation.nativeAds.MaxNativeAdViewBinder
-import com.clean.securitymaster.BuildConfig
-import com.clean.securitymaster.R
+import android.content.Context
+import com.ironsource.mediationsdk.adunit.adapter.utility.AdInfo
+import com.ironsource.mediationsdk.ads.nativead.LevelPlayNativeAd
+import com.ironsource.mediationsdk.ads.nativead.LevelPlayNativeAdListener
+import com.ironsource.mediationsdk.logger.IronSourceError
 
 
 class AdNativeAdCenter: AdCenter() {
-    //    val TAG = "NativeAdCenter"
-//
-//    var ADMOB_AD_UNIT_ID = ""//ca-app-pub-4642862715300910/1070445143
-//    var FB_PLACEMENT_ID = ""
-//    var MOPUB_ID = ""
-//    var INMOBI = 0L
-//    var container:ViewGroup? = null
-//    var context: Activity? = null
-//
-//    init {
-//    }
-//
-//    override
-//    fun initQueue(){
-//        if(BuildConfig.DEBUG){
-//            return
-//        }
-//        //优先级
-////        if(isShowAdmob(AdmobManager.ADMOB_TYPE_NATIVE)){
-////            queue.offer(Ad_Type_Admob)
-////        }
-////        if(FbManager.isShowFb(FbManager.FB_TYPE_NATIVE)){
-////            queue.offer(Ad_Type_Facebook)
-////        }
-//        queue.offer(Ad_Type_Mopub)
-//    }
-//
-////    var natvieAdInterface: NatvieAdInterface? = null
-////
-////    interface NatvieAdInterface{
-////        fun onNativeAdLoaded(adType: Int, mopubAd:com.mopub.nativeads.NativeAd?)
-////        fun onNativeLoadFail(adType: Int, errorCode: Int)
-////    }
-//
-//    fun setNativeLoadResult(result: NativeLoadResult){
-//        mNativeLoadResult = result
-//    }
-//    var mNativeLoadResult: NativeLoadResult? = null
-//    interface NativeLoadResult{
-//       fun onResult(success: Boolean)
-//    }
-//
-//    var mIsSmall = false;
-//    var manual = true;
-//    fun loadNativeAds(context: Activity, container: ViewGroup,
-//                      mopubId: String, inmobi:Long, isSmall: Boolean, manual: Boolean){
-//        if(!isAdShow()){
-//            Log.d(TAG, "loadNativeAds no show")
-//            return
-//        }
-//        initQueue()
-//        this.container = container
-//        this.container?.isClickable = true
-//        this.mIsSmall = isSmall;
-//
-//        MOPUB_ID = mopubId
-//        this.INMOBI = inmobi
-//        this.context = context
-//        this.manual = manual;
-//
-//        try{
-//            loadByOrder(context)
-//        }catch (e: IllegalArgumentException){
-//        }
-//
-//    }
-//
-//    fun loadByOrder(context:Activity){
-//        var type = queue.poll()
-//
-//        if(type == null){
-//            mNativeLoadResult?.onResult(false)
-//            return
-//        }
-////        if(type == Ad_Type_Admob && !isShowAdmob(AdmobManager.ADMOB_TYPE_NATIVE)){
-////            loadByOrder(context)
-////            return
-////        }
-//
-////        if (type == Ad_Type_Admob){
-////            Log.d(TAG, "loadByOrder Ad_Type_Admob")
-////            if(TextUtils.isEmpty(ADMOB_AD_UNIT_ID)){
-////                loadByOrder(context)
-////            } else {
-////                loadAdmob(context)
-////            }
-////        } else if(type == Ad_Type_Facebook){
-////            Log.d(TAG, "loadByOrder Ad_Type_Facebook")
-////            if(TextUtils.isEmpty(FB_PLACEMENT_ID)){
-////                loadByOrder(context)
-////            } else {
-////                loadFB(context)
-////            }
-////        } else
-//            if(type == Ad_Type_Mopub){
-//            Log.d(TAG, "loadByOrder Ad_Type_Mopub")
-//            if(TextUtils.isEmpty(MOPUB_ID)){
-//                loadByOrder(context)
-//            } else {
-//                loadMopubDelay(context)
-//            }
-//        }
-//    }
-//
-//    fun loadMopubDelay(context: Activity){
-//        if(MoPubInited){
-//            loadMopub(context)
-//        } else {
-//            Handler().postDelayed({
-//                loadMopubDelay(context)
-//            },100)
-//        }
-//    }
-//
-//
-//    fun disableAdmobClick(view: View?, clickable: Boolean){
-//        setClickable(view, clickable)
-//    }
-//
-//    fun disableFbClick(view: View?, clickable: Boolean){
-//        setClickable(view, clickable)
-//    }
-//
-//    fun setClickable(view: View?, clickable: Boolean) {
-//        if (view != null) {
-//            view.isClickable = clickable
-//            if (view is ViewGroup) {
-//                for (i in 0 until view.getChildCount()) {
-//                    setClickable(view.getChildAt(i), clickable)
-//                }
-//            }
-//        }
-//    }
-//
-//    private lateinit var nativeAdLoader: MaxNativeAdLoader
-//    private var nativeAd: MaxAd? = null
-//    fun loadMopub(context: Activity) {
-//
-//        val nativeAdListener = object : MaxNativeAdListener() {
-//            override fun onNativeAdLoaded(view: MaxNativeAdView?, ad: MaxAd) {
-//                Log.d(TAG, "onNativeAdLoaded:" + ad)
-//                // Cleanup any pre-existing native ad to prevent memory leaks.
-//                if (nativeAd != null) {
-//                    nativeAdLoader.destroy(nativeAd)
-//                }
-//
-//                // Save ad for cleanup.
-//                if (ad != null) {
-//                    nativeAd = ad
-//
-//                    // Add ad view to view.
-//                    if (view?.parent != null) {
-//                        (view?.parent as ViewGroup).removeView(view) // <- fix
-//                    }
-//
-//                    container?.removeAllViews()
-//                    container?.addView(view)
-//
-//                    mNativeLoadResult?.onResult(true)
-//                }
-//            }
-//
-//            override fun onNativeAdLoadFailed(adUnitId: String, maxError: MaxError) {
-//                mNativeLoadResult?.onResult(false)
-//                Log.d(TAG, "onNativeAdLoadFailed:" + maxError)
-//            }
-//
-//            override fun onNativeAdClicked(ad: MaxAd) {
-//                Log.d(TAG, "onNativeAdClicked:")
-//            }
-//        }
-//
-//        nativeAdLoader = MaxNativeAdLoader(MOPUB_ID, context)
-//        nativeAdLoader.setNativeAdListener(nativeAdListener)
-//
-//        if(manual){
-//            if (mIsSmall) {
-//                nativeAdLoader.loadAd(createNativeAdViewForMin())
-//            } else {
-//                nativeAdLoader.loadAd(createNativeAdViewForBig())
-//            }
-//        } else {
-//           nativeAdLoader.loadAd()
-//        }
-//    }
-//
-//    fun onDestroy()
-//    {
-//        if (nativeAd != null)
-//        {
-//            nativeAdLoader.destroy(nativeAd)
-//        }
-//
-//        nativeAdLoader.destroy()
-//    }
-//
-//    private fun createNativeAdViewForMin(): MaxNativeAdView
-//    {
-//        var builderExtend = ApproveNativeBuilder(R.layout.musddown_native_big)
-//        builderExtend.setTitleTextViewId(R.id.musviddown__title_text_view)
-//        builderExtend.setAdvertiserTextViewId(R.id.musviddown_advertiser_text_view)
-//        builderExtend.setBodyTextViewId(R.id.musviddown_body_text_view)
-//        builderExtend.setIconImageViewId(R.id.musviddown_icon_image_view)
-//        builderExtend.setIconContentView(R.id.musviddown_icon_view)
-//        builderExtend.setOptionsContentViewGroupId(R.id.options_view)
-//        builderExtend.setOptionsContentFrameLayout(R.id.options_view)
-////        builderExtend.setMediaContentViewGroupId(R.id.musviddown_media_content_view)
-////        builderExtend.setMediaContentFrameLayout(R.id.musviddown_media_content_view)
-//        builderExtend.setCallToActionButtonId(R.id.musviddown_cta_button)
-//        val binder: MaxNativeAdViewBinder = builderExtend.build()
-//
-//        return MaxNativeAdView(binder, context)
-//    }
-//
-//    private fun createNativeAdViewForBig(): MaxNativeAdView{
-//
-//        var builderExtend = ApproveNativeBuilder(R.layout.musddown_native_big)
-//        builderExtend.setTitleTextViewId(R.id.musviddown__title_text_view)
-//        builderExtend.setAdvertiserTextViewId(R.id.musviddown_advertiser_text_view)
-//        builderExtend.setBodyTextViewId(R.id.musviddown_body_text_view)
-//        builderExtend.setIconImageViewId(R.id.musviddown_icon_image_view)
-//        builderExtend.setIconContentView(R.id.musviddown_icon_view)
-//        builderExtend.setOptionsContentViewGroupId(R.id.options_view)
-//        builderExtend.setOptionsContentFrameLayout(R.id.options_view)
-//        builderExtend.setMediaContentViewGroupId(R.id.musviddown_media_content_view)
-//        builderExtend.setMediaContentFrameLayout(R.id.musviddown_media_content_view)
-//        builderExtend.setCallToActionButtonId(R.id.musviddown_cta_button)
-//        val binder: MaxNativeAdViewBinder = builderExtend.build()
-//
-//        return MaxNativeAdView(binder, context)
-//    }
+    private var cachedNativeAd: LevelPlayNativeAd? = null
+
+    fun preloadNative(context: Context, placementId: String) {
+        if (!isAdShow() || !LevelPlayInited || placementId.isEmpty()) return
+        if (cachedNativeAd != null) return
+
+        try {
+            val listener = object : LevelPlayNativeAdListener {
+                override fun onAdLoadFailed(nativeAd: LevelPlayNativeAd?, error: IronSourceError?) {
+                    Log.e("NativeAdCenter", "LevelPlay native preload failed: ${error?.errorMessage}")
+                }
+
+                override fun onAdLoaded(nativeAd: LevelPlayNativeAd?, adInfo: AdInfo?) {
+                    cachedNativeAd = nativeAd
+                    Log.d("NativeAdCenter", "LevelPlay native preload success")
+                }
+
+                override fun onAdClicked(nativeAd: LevelPlayNativeAd?, adInfo: AdInfo?) {}
+                override fun onAdImpression(nativeAd: LevelPlayNativeAd?, adInfo: AdInfo?) {}
+            }
+
+            val ad = LevelPlayNativeAd.Builder()
+                .withPlacementName(placementId)
+                .withListener(listener)
+                .build()
+            ad.loadAd()
+        } catch (e: Exception) {
+            Log.e("NativeAdCenter", "LevelPlay native preload error", e)
+        }
+    }
+
     override fun initQueue() {
 
     }

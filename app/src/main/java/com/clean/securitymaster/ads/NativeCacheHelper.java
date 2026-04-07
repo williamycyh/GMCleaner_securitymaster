@@ -20,6 +20,7 @@ import java.util.Set;
 
 /** 单广告位缓存 + 自动挂起渲染 + 有效期控制(30min) */
 public class NativeCacheHelper {
+    private static final AdNativeAdCenter LEVELPLAY_NATIVE_CENTER = new AdNativeAdCenter();
 
 //    public static final int TYPE_SMALL = 1;
 //    public static final int TYPE_BIG = 2;
@@ -33,7 +34,7 @@ public class NativeCacheHelper {
     }
 
     public static void preloadMainNative(Context activity){
-//        NativeCacheHelper.preload(activity, AdUnit.ADUNIT_NATIVE, TYPE_BIG);
+        LEVELPLAY_NATIVE_CENTER.preloadNative(activity, MyCommon.getNativeUnit());
     }
     public static void bindMainNativePage(Activity activity, ViewGroup container, NativeAdCallback callback){
 //        NativeCacheHelper.bind(activity, container, AdUnit.ADUNIT_NATIVE, NativeCacheHelper.TYPE_BIG, callback);

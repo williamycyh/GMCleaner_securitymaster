@@ -327,7 +327,6 @@ public class MainActivity extends BaseActivity implements ObserverInterface {
 //        if(!showpro){
 //            showOpenAd();
 //        }
-        showOpenAd();
     }
 
     @Override
@@ -362,14 +361,14 @@ public class MainActivity extends BaseActivity implements ObserverInterface {
         });
     }
 
-    public void showOpenAd(){
-        if(SecurityMasterApp.getInstance().getSplashOpenAdManager().canShowOpenAdOnMain){
-            if(InterstitialAdPool.isReady(AdUnit.ADUNIT_FULLSCREEN_BACK)){
-                InterstitialAdPool.show(AdUnit.ADUNIT_FULLSCREEN_BACK, shown -> {
-                }, this, false);
-            } else {
-                SecurityMasterApp.getInstance().getSplashOpenAdManager().showOpenAd();
-            }
-        }
-    }
+//    public void showOpenAd(){
+//        if(SecurityMasterApp.getInstance().getSplashOpenAdManager().canShowOpenAdOnMain){
+//            if(InterstitialAdPool.isReady(AdUnit.ADUNIT_FULLSCREEN_BACK)){
+//                InterstitialAdPool.show(AdUnit.ADUNIT_FULLSCREEN_BACK, shown -> {
+//                }, this, false);
+//            } else {
+//                SecurityMasterApp.getInstance().getSplashOpenAdManager().showOpenAd();
+//            }
+//        }
+//    }
 }

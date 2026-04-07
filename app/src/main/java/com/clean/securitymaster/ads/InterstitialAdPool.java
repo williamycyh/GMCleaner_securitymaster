@@ -24,6 +24,7 @@ public final class InterstitialAdPool {
         }
     }
     private static final ConcurrentHashMap<String, InterstitialHelper> POOL = new ConcurrentHashMap<>();
+    private static final AdFullScreenAd LEVELPLAY_INTERSTITIAL = new AdFullScreenAd();
 
     /** 获取或创建插屏实例（线程安全，懒加载） */
 //    private static InterstitialHelper with(Context ctx, String unitId) {
@@ -38,13 +39,11 @@ public final class InterstitialAdPool {
             return;
         }
         log("load start");
-//        with(ctx, unitId).load();
+        LEVELPLAY_INTERSTITIAL.loadFullScreen(ctx, unitId);
     }
 
     public static boolean isReady(String unitId) {
-//        InterstitialHelper h = POOL.get(unitId);
-//        return h != null && h.isReady();
-        return false;
+        return LEVELPLAY_INTERSTITIAL.isReady();
     }
 
     public static void show(String unitId,
@@ -54,12 +53,10 @@ public final class InterstitialAdPool {
             return;
         }
         log("show");
-//        InterstitialHelper h = POOL.get(unitId);
-//        if (h != null) {
-//            h.show(cb, activity, showDialog);
-//        } else if (cb != null) {
-//            cb.onFinish(false);
-//        }
+        boolean shown = LEVELPLAY_INTERSTITIAL.showAd(activity);
+        if (cb != null) {
+            cb.onFinish(shown);
+        }
     }
 
     /// //
@@ -94,10 +91,18 @@ public final class InterstitialAdPool {
 
     //TODO：注意被覆盖
     public static void setLoadCallback(String unitId, Runnable callback){
-        InterstitialHelper interstitialHelper = POOL.get(unitId);
-        if(interstitialHelper != null){
-            interstitialHelper.setOnAdLoadedCallback(callback);
-        }
+        LEVELPLAY_INTERSTITIAL.setFullScreenLoadResult(new AdFullScreenAd.FullScreenLoadResult() {
+            @Override
+            public void onAdLoaded() {
+                if (callback != null) callback.run();
+            }
+
+            @Override public void onAdDisplayed() {}
+            @Override public void onAdHidden() {}
+            @Override public void onAdClicked() {}
+            @Override public void onAdLoadFailed() {}
+            @Override public void onAdDisplayFailed() {}
+        });
     }
 }
 

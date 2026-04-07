@@ -1,156 +1,99 @@
 package com.clean.securitymaster.ads
 
-import android.text.TextUtils
+import android.app.Activity
+import android.content.Context
 import android.util.Log
-//import com.applovin.mediation.MaxAd
-//import com.applovin.mediation.MaxAdListener
-//import com.applovin.mediation.MaxError
-//import com.applovin.mediation.ads.MaxInterstitialAd
-import com.clean.securitymaster.BuildConfig
-import com.clean.securitymaster.ads.MyCommon.appCon
+import com.unity3d.mediation.LevelPlayAdError
+import com.unity3d.mediation.LevelPlayAdInfo
+import com.unity3d.mediation.interstitial.LevelPlayInterstitialAd
+import com.unity3d.mediation.interstitial.LevelPlayInterstitialAdListener
 
 class AdFullScreenAd: AdCenter() {
-    //    val TAG = "FullScreenAd"
-////    var activity:Activity? = null
-//
-//    public fun setFullScreenLoadResult(result: FullScreenLoadResult){
-//        mFullScreenLoadResult = result
-//    }
-//    var mFullScreenLoadResult: FullScreenLoadResult? = null
-//    interface FullScreenLoadResult{
-//        fun onAdLoaded()
-//        fun onAdDisplayed()
-//        fun onAdHidden()
-//        fun onAdClicked()
-//        fun onAdLoadFailed()
-//        fun onAdDisplayFailed()
-//    }
-//
-//    override fun initQueue() {
-//        if(BuildConfig.DEBUG){
-//            return
-//        }
-//
-//        queue.offer(Ad_Type_Mopub)
-////        queue.offer(Ad_Type_IRONSOURCE)
-//    }
-//    var admobclicked = false
-//
-//    var mopubId = ""
-//    var admobId = ""
-//    var fbId = ""
-//    fun loadFullScreen(mopubId: String){
-//        if(!isAdShow()){
-//            return
-//        }
-//        initQueue()
-//        this.mopubId = mopubId
-////        this.activity = activity
-////        this.admobId = admobId
-////        this.fbId = fbId
-//        loadByOrder()
-//    }
-//
-//    fun loadByOrder(){
-//        var type = queue.poll()
-//
-//        if(type == Ad_Type_Mopub && !TextUtils.isEmpty(mopubId)){
-//            Log.d(TAG, "loadByOrder Ad_Type_Mopub")
-//            loadMopubDelay()
-//        } else if(type == Ad_Type_IRONSOURCE){
-//            Log.d(TAG, "loadByOrder Ad_Type_IRONSOURCE")
-////            loadIronAd()
-//        }
-//    }
-//
-//    fun showAd(): Boolean{
-//        if(appCon.v_version == BuildConfig.VERSION_CODE){
-//            return false
-//        }
-//        if(mInterstitial?.isReady == true){
-//            mInterstitial?.showAd()
-//            mInterstitial = null
-//            loadByOrder()
-//            return true
-//        }
-//        return false
-//    }
-//
-//    fun isReady(): Boolean{
-//        if(mInterstitial?.isReady == true
-////                || IronSource.isInterstitialReady()
-////                || mAdmobInterstitialAd?.isLoaded == true
-////                || isFbReady()
-//        ){
-//            return true
-//        }
-//        return false
-//    }
-//
-//    ///////////////////////mopub///////////////////
-//    fun loadMopubDelay(){
-//        if(MoPubInited){
-//            loadMopub()
-//        } else {
-//            android.os.Handler().postDelayed({
-//                loadMopubDelay()
-//            }, 100)
-//        }
-//    }
-//
-//    var failCount = 0;
-//    var maxLinstener = object : MaxAdListener {
-//        override fun onAdLoaded(ad: MaxAd) {
-//            Log.d(TAG, "onAdLoaded:")
-//            mFullScreenLoadResult?.onAdLoaded()
-//        }
-//
-//        override fun onAdDisplayed(ad: MaxAd) {
-//            mFullScreenLoadResult?.onAdDisplayed()
-//        }
-//
-//        override fun onAdHidden(ad: MaxAd) {
-//            mFullScreenLoadResult?.onAdHidden()
-//            Log.d(TAG, "onAdHidden:")
-//        }
-//
-//        override fun onAdClicked(ad: MaxAd) {
-//            Log.d(TAG, "onAdClicked:")
-//            mFullScreenLoadResult?.onAdClicked()
-//        }
-//
-//        override fun onAdLoadFailed(adUnitId: String, error: MaxError) {
-//            if(queue.size <= 0 && failCount < 3){
-//                queue.offer(Ad_Type_Mopub)
-//                failCount = failCount + 1;
-//            }
-//            loadByOrder()
-//            Log.d(TAG, "onAdLoadFailed:")
-//            mFullScreenLoadResult?.onAdLoadFailed()
-//        }
-//
-//        override fun onAdDisplayFailed(ad: MaxAd, error: MaxError) {
-//            Log.d(TAG, "onAdDisplayFailed:")
-//            mFullScreenLoadResult?.onAdDisplayFailed()
-//        }
-//
-//    }
-//    var mInterstitial:MaxInterstitialAd? = null
-//    fun loadMopub(){
-//        mInterstitial = MaxInterstitialAd(mopubId)
-//        mInterstitial?.setListener(maxLinstener)
-//
-//        // Load the first ad
-//        mInterstitial?.loadAd()
-//    }
-//
-//    fun isMopubReady(){
-//        mInterstitial?.isReady
-//    }
-//
-//    fun showMopub(){
-//        mInterstitial?.showAd()
-//    }
+    private var interstitialAd: LevelPlayInterstitialAd? = null
+    private var adUnitId: String = ""
+    private var failCount: Int = 0
+
+    interface FullScreenLoadResult {
+        fun onAdLoaded()
+        fun onAdDisplayed()
+        fun onAdHidden()
+        fun onAdClicked()
+        fun onAdLoadFailed()
+        fun onAdDisplayFailed()
+    }
+
+    private var loadResult: FullScreenLoadResult? = null
+
+    fun setFullScreenLoadResult(result: FullScreenLoadResult?) {
+        loadResult = result
+    }
+
+    fun loadFullScreen(context: Context, adUnitId: String) {
+        if (!isAdShow() || adUnitId.isEmpty()) return
+        this.adUnitId = adUnitId
+        if (!LevelPlayInited) return
+        loadInternal()
+    }
+
+    fun isReady(): Boolean = interstitialAd?.isAdReady() == true
+
+    fun showAd(activity: Activity): Boolean {
+        val ad = interstitialAd
+        if (ad != null && ad.isAdReady()) {
+            ad.showAd(activity)
+            return true
+        }
+        return false
+    }
+
+    private fun loadInternal() {
+        try {
+            interstitialAd = LevelPlayInterstitialAd(adUnitId)
+            interstitialAd?.setListener(object : LevelPlayInterstitialAdListener {
+                override fun onAdLoaded(levelPlayAdInfo: LevelPlayAdInfo) {
+                    failCount = 0
+                    loadResult?.onAdLoaded()
+                }
+
+                override fun onAdLoadFailed(levelPlayAdError: LevelPlayAdError) {
+                    failCount++
+                    loadResult?.onAdLoadFailed()
+                    if (failCount < 3) {
+                        interstitialAd?.loadAd()
+                    }
+                }
+
+                override fun onAdDisplayed(levelPlayAdInfo: LevelPlayAdInfo) {
+                    loadResult?.onAdDisplayed()
+                }
+
+                override fun onAdDisplayFailed(
+                    levelPlayAdError: LevelPlayAdError,
+                    levelPlayAdInfo: LevelPlayAdInfo
+                ) {
+                    loadResult?.onAdDisplayFailed()
+                }
+
+                override fun onAdClicked(levelPlayAdInfo: LevelPlayAdInfo) {
+                    loadResult?.onAdClicked()
+                }
+
+                override fun onAdClosed(levelPlayAdInfo: LevelPlayAdInfo) {
+                    loadResult?.onAdHidden()
+                    interstitialAd?.loadAd()
+                }
+
+                override fun onAdInfoChanged(levelPlayAdInfo: LevelPlayAdInfo) {
+                    Log.d("AdFullScreenAd", "onAdInfoChanged")
+                }
+            })
+            interstitialAd?.loadAd()
+        } catch (e: Exception) {
+            Log.e("AdFullScreenAd", "LevelPlay interstitial load error", e)
+            loadResult?.onAdLoadFailed()
+        }
+    }
+
     override fun initQueue() {
 
     }
