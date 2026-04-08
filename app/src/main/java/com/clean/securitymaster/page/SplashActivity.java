@@ -34,7 +34,7 @@ public class SplashActivity extends BaseActivity {
         //preload
         NativeCacheHelper.preloadMainNative(this);
 
-        SecurityMasterApp.getInstance().getSplashOpenAdManager().loadAd();
+//        SecurityMasterApp.getInstance().getSplashOpenAdManager().loadAd();
 
         InterstitialAdPool.loadScanFullscreen(this);
     }
@@ -52,7 +52,7 @@ public class SplashActivity extends BaseActivity {
             // 直接 1s 后跳转首页
             new Handler().postDelayed(() -> {
                 Intent mIntent = new Intent(SplashActivity.this, MainActivity.class);
-                SecurityMasterApp.getInstance().getSplashOpenAdManager().canShowOpenAdOnMain = true;
+//                SecurityMasterApp.getInstance().getSplashOpenAdManager().canShowOpenAdOnMain = true;
                 mIntent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_NEW_TASK);
                 startActivity(mIntent);
                 finish();

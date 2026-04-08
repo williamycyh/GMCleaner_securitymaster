@@ -6,8 +6,6 @@ import android.util.Log;
 
 import androidx.annotation.Nullable;
 
-import com.clean.securitymaster.BuildConfig;
-
 import java.util.concurrent.ConcurrentHashMap;
 
 import static com.clean.securitymaster.ads.MyCommon.enableLog;
@@ -24,38 +22,39 @@ public final class InterstitialAdPool {
         }
     }
     private static final ConcurrentHashMap<String, InterstitialHelper> POOL = new ConcurrentHashMap<>();
-    private static final AdFullScreenAd LEVELPLAY_INTERSTITIAL = new AdFullScreenAd();
 
-    /** 获取或创建插屏实例（线程安全，懒加载） */
-//    private static InterstitialHelper with(Context ctx, String unitId) {
-//        return POOL.computeIfAbsent(unitId,
-//                id -> new InterstitialHelper(ctx.getApplicationContext(), id));
-//    }
+    private static InterstitialHelper with(Context ctx, String unitId) {
+        return POOL.computeIfAbsent(unitId,
+                id -> new InterstitialHelper(ctx.getApplicationContext(), id));
+    }
 
     /* ========= 便捷静态方法 ========= */
 
     public static void load(Context ctx, String unitId) {
-        if(BuildConfig.DEBUG){
+        if(!AdCenter.Companion.isAdShow()){
             return;
         }
         log("load start");
-        LEVELPLAY_INTERSTITIAL.loadFullScreen(ctx, unitId);
+        with(ctx, unitId).load();
     }
 
     public static boolean isReady(String unitId) {
-        return LEVELPLAY_INTERSTITIAL.isReady();
+        InterstitialHelper h = POOL.get(unitId);
+        return h != null && h.isReady();
     }
 
     public static void show(String unitId,
                             @Nullable InterstitialHelper.AdCallback cb,
                             Activity activity, boolean showDialog) {
-        if(BuildConfig.DEBUG){
+        if(!AdCenter.Companion.isAdShow()){
             return;
         }
         log("show");
-        boolean shown = LEVELPLAY_INTERSTITIAL.showAd(activity);
-        if (cb != null) {
-            cb.onFinish(shown);
+        InterstitialHelper h = POOL.get(unitId);
+        if (h != null) {
+            h.show(cb, activity, showDialog);
+        } else if (cb != null) {
+            cb.onFinish(false);
         }
     }
 
@@ -91,18 +90,10 @@ public final class InterstitialAdPool {
 
     //TODO：注意被覆盖
     public static void setLoadCallback(String unitId, Runnable callback){
-        LEVELPLAY_INTERSTITIAL.setFullScreenLoadResult(new AdFullScreenAd.FullScreenLoadResult() {
-            @Override
-            public void onAdLoaded() {
-                if (callback != null) callback.run();
-            }
-
-            @Override public void onAdDisplayed() {}
-            @Override public void onAdHidden() {}
-            @Override public void onAdClicked() {}
-            @Override public void onAdLoadFailed() {}
-            @Override public void onAdDisplayFailed() {}
-        });
+        InterstitialHelper interstitialHelper = POOL.get(unitId);
+        if(interstitialHelper != null){
+            interstitialHelper.setOnAdLoadedCallback(callback);
+        }
     }
 }
 

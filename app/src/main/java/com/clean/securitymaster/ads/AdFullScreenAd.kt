@@ -23,9 +23,14 @@ class AdFullScreenAd: AdCenter() {
     }
 
     private var loadResult: FullScreenLoadResult? = null
+    private var onAdLoadedCallback: Runnable? = null
 
     fun setFullScreenLoadResult(result: FullScreenLoadResult?) {
         loadResult = result
+    }
+
+    fun setOnAdLoadedCallback(callback: Runnable?) {
+        onAdLoadedCallback = callback
     }
 
     fun loadFullScreen(context: Context, adUnitId: String) {
@@ -53,6 +58,8 @@ class AdFullScreenAd: AdCenter() {
                 override fun onAdLoaded(levelPlayAdInfo: LevelPlayAdInfo) {
                     failCount = 0
                     loadResult?.onAdLoaded()
+                    onAdLoadedCallback?.run()
+                    onAdLoadedCallback = null
                 }
 
                 override fun onAdLoadFailed(levelPlayAdError: LevelPlayAdError) {
