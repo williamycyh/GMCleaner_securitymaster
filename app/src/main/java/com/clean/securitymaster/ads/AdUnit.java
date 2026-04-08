@@ -8,7 +8,7 @@ public class AdUnit {
     public static  String ADUNIT_NATIVE = "fxmywvqknvu0vnt4";
 
     /** 小样式 native；空则 NativeCacheHelper 回退为 {@link #ADUNIT_NATIVE} / 远程配置 */
-    public static String ADUNIT_NATIVE_MIN = "";
+    public static String ADUNIT_NATIVE_MIN = "fxmywvqknvu0vnt4";
 
     public static String OPEN_APP_AD = "";
 

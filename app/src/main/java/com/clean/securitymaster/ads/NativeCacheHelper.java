@@ -2,6 +2,8 @@ package com.clean.securitymaster.ads;
 
 import android.app.Activity;
 import android.content.Context;
+import android.os.Handler;
+import android.os.Looper;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -30,6 +32,11 @@ public class NativeCacheHelper {
 
     private static final Map<String, CachedAd> cacheMap = new HashMap<>();
     private static final long CACHE_DURATION_MS = 30 * 60 * 1000;
+
+    private static final Handler MAIN_HANDLER = new Handler(Looper.getMainLooper());
+    private static final long LEVELPLAY_BIND_RETRY_MS = 200L;
+    /** 最长约 30s，等待 LevelPlay 初始化后再 bind（避免首页 onResume 早于 init 成功） */
+    private static final int LEVELPLAY_BIND_MAX_TRIES = 150;
 
     public interface NativeAdCallback {
         void onBindSuccess();
@@ -110,12 +117,47 @@ public class NativeCacheHelper {
             callback.onBindFail();
             return;
         }
-        if (activity == null || activity.isFinishing() || activity.isDestroyed() || !AdCenter.Companion.getLevelPlayInited()) {
-            MyCommon.log("NativeCacheHelper", "bind native failed: activity is not valid");
+        if (activity == null || activity.isFinishing() || activity.isDestroyed()) {
+            MyCommon.log("NativeCacheHelper", "bind native failed: activity invalid");
             callback.onBindFail();
             return;
         }
+        if (!AdCenter.Companion.getLevelPlayInited()) {
+            MyCommon.log("NativeCacheHelper", "bind native: LevelPlay not ready, will retry");
+            scheduleBindWhenLevelPlayReady(activity, container, adUnitId, type, callback, 0);
+            return;
+        }
 
+        bindInternal(activity, container, adUnitId, type, callback);
+    }
+
+    private static void scheduleBindWhenLevelPlayReady(
+            Activity activity, ViewGroup container, String adUnitId, int type,
+            NativeAdCallback callback, int attempt) {
+        if (attempt >= LEVELPLAY_BIND_MAX_TRIES) {
+            MyCommon.log("NativeCacheHelper", "bind native failed: LevelPlay init timeout");
+            callback.onBindFail();
+            return;
+        }
+        MAIN_HANDLER.postDelayed(() -> {
+            if (!MyCommon.isAdShow()) {
+                callback.onBindFail();
+                return;
+            }
+            if (activity.isFinishing() || activity.isDestroyed()) {
+                MyCommon.log("NativeCacheHelper", "bind native failed: activity gone while waiting LevelPlay");
+                callback.onBindFail();
+                return;
+            }
+            if (!AdCenter.Companion.getLevelPlayInited()) {
+                scheduleBindWhenLevelPlayReady(activity, container, adUnitId, type, callback, attempt + 1);
+                return;
+            }
+            bindInternal(activity, container, adUnitId, type, callback);
+        }, LEVELPLAY_BIND_RETRY_MS);
+    }
+
+    private static void bindInternal(Activity activity, ViewGroup container, String adUnitId, int type, NativeAdCallback callback) {
         MyCommon.log("NativeCacheHelper", "bind native");
         CachedAd cached = cacheMap.get(adUnitId);
         if (cached != null && !isExpired(cached)) {
