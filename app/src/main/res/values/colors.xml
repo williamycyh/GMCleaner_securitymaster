@@ -40,6 +40,11 @@
     <color name="color_7d7d7d">#7d7d7d</color>
     <color name="color_6c5ce7">#6c5ce7</color>
     <color name="color_ffc400">#ffc400</color>
+    <!-- Pro entry icon: vivid gold for toolbar visibility -->
+    <color name="pro_icon_gold">#FFB300</color>
+    <color name="pro_compare_title_line">#E8E3F2</color>
+    <color name="pro_table_divider">#EEEFF5</color>
+    <color name="pro_compare_title_diamond">#D4C4F0</color>
     <color name="color_00e3ad">#00e3ad</color>
     <color name="color_ff79a2">#ff79a2</color>
     <color name="color_b365ff">#b365ff</color>

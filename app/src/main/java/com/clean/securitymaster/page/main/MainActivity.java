@@ -20,6 +20,7 @@ import com.clean.securitymaster.page.security.ScanAppUninstallActivityWithAd;
 import com.clean.securitymaster.page.security.ScanAppInstallActivityWithAd;
 import com.clean.securitymaster.page.security.ScanInstallListActivity;
 import com.clean.securitymaster.page.security.ScanUninstallListActivity;
+import com.clean.securitymaster.pro.ProActivity;
 import com.clean.securitymaster.page.setting.SettingActivity;
 import com.clean.securitymaster.utils.ShortcutIconHelper;
 import com.clean.securitymaster.rate.Rate;
@@ -106,6 +107,16 @@ public class MainActivity extends BaseActivity implements ObserverInterface {
                 @Override
                 public void onClick(View v) {
                     SettingActivity.startMe(MainActivity.this);
+                }
+            });
+        }
+        View proView = findViewById(R.id.id_go_pro);
+        if (proView != null) {
+            proView.setVisibility(View.VISIBLE);
+            proView.setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View v) {
+                    ProActivity.startMe(MainActivity.this);
                 }
             });
         }

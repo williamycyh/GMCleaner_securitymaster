@@ -54,4 +54,16 @@
         app:srcCompat="@drawable/m_baseline_settings_24"
         app:tint="@color/white" />
 
+    <ImageView
+        android:id="@+id/id_go_pro"
+        android:layout_width="@dimen/_30sdp"
+        android:layout_height="@dimen/_30sdp"
+        android:layout_marginEnd="@dimen/_5sdp"
+        android:background="?android:attr/selectableItemBackground"
+        android:contentDescription="@string/go_premium"
+        android:padding="@dimen/_5sdp"
+        android:visibility="gone"
+        app:srcCompat="@drawable/pro_version_icon"
+        app:tint="@null" />
+
 </LinearLayout>

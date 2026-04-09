@@ -139,6 +139,7 @@
         <activity android:name="com.clean.securitymaster.page.NoDisrbActivity" />
 
         <activity android:name="com.clean.securitymaster.page.WifiCheckActivity" />
+        <activity android:name="com.clean.securitymaster.pro.ProActivity" />
 
 
 <!--        <service
