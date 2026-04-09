@@ -362,6 +362,21 @@ public class FragmentMainPage extends BaseFragment {
         openScreenFunction(Config.FUNCTION.APP_UNINSTALL);
     }
 
+    @OnClick(R.id.item_more_deep_clean)
+    void openMoreDeepClean() {
+        openScreenFunction(Config.FUNCTION.DEEP_CLEAN);
+    }
+
+    @OnClick(R.id.item_more_permission_check)
+    void openMorePermissionCheck() {
+        openScreenFunction(Config.FUNCTION.APP_PERMISSION_CHECK);
+    }
+
+    @OnClick(R.id.item_more_battery_info)
+    void openMoreBatteryInfo() {
+        openScreenFunction(Config.FUNCTION.BATTERY_INFO);
+    }
+
 //    @OnClick({R.id.card_duplicate_photo})
 //    void simlarPhotoClean(){
 //        openScreenFunction(Config.FUNCTION.DEEP_CLEAN_PHOTO);

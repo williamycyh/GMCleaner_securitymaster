@@ -1,6 +1,7 @@
 package com.clean.securitymaster.pro;
 
 import android.app.Activity;
+import android.app.AlertDialog;
 import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
@@ -234,13 +235,13 @@ public class PurchaseActivity extends AppCompatActivity implements View.OnClickL
     }
 
     private void nullAlert() {
-//        AlertDialog.Builder builder = new AlertDialog.Builder(this);
-//        builder.setIcon(R.drawable.pro_version_icon);
-//        builder.setTitle(getString(R.string.premium_version));
-//        builder.setMessage("The data is empty, try again later.");
-//        builder.setCancelable(false);
-//        builder.setPositiveButton(getString(R.string.exit), (dialog, which) -> finish());
-//        builder.show();
+        AlertDialog.Builder builder = new AlertDialog.Builder(this);
+        builder.setIcon(R.drawable.pro_version_icon);
+        builder.setTitle(getString(R.string.premium_version));
+        builder.setMessage("No Data Found. Please check back later.");
+        builder.setCancelable(false);
+        builder.setPositiveButton(getString(R.string.exit), (dialog, which) -> finish());
+        builder.show();
     }
 
     private void setProDetail() {
