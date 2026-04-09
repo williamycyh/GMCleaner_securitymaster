@@ -86,9 +86,6 @@
         android:theme="@style/Theme.AppCompat.Translucent"
         tools:replace="android:theme">
 
-        <meta-data android:name="applovin.sdk.key"
-            android:value="4H_0TsIcexuKDttqHWKNaZq2FUgDWF9wRulnqw5T42I8N6m3Hc_1ngS2i_aGfsZb_OgCq3PvA8sQBTqlNCJ7ET"/>
-
 <!--        <meta-data android:name="com.facebook.sdk.ApplicationId" android:value="@string/facebook_app_id"/>-->
 
         <uses-library
@@ -133,9 +130,9 @@
         <activity android:name="com.clean.securitymaster.page.security.BatteryInfoActivity" />
         <activity android:name="com.clean.securitymaster.page.ExitActivity" />
         <activity android:name="com.clean.securitymaster.page.security.ScanInstallListActivity" />
-<!--        <activity android:name="com.clean.securitymaster.page.security.ScanAppInstallActivityWithAd" />-->
+<!--        <activity android:name="com.clean.securitymaster.page.security.NotiyScanInstallAct" />-->
         <activity android:name="com.clean.securitymaster.page.security.ScanUninstallListActivity" />
-<!--        <activity android:name="com.clean.securitymaster.page.security.ScanAppUninstallActivityWithAd" />-->
+<!--        <activity android:name="com.clean.securitymaster.page.security.NotiyScanUninstallAct" />-->
         <activity android:name="com.clean.securitymaster.page.NoDisrbActivity" />
 
         <activity android:name="com.clean.securitymaster.page.WifiCheckActivity" />

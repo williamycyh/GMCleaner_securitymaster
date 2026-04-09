@@ -56,12 +56,12 @@
 
     <ImageView
         android:id="@+id/id_go_pro"
-        android:layout_width="@dimen/_30sdp"
-        android:layout_height="@dimen/_30sdp"
-        android:layout_marginEnd="@dimen/_5sdp"
+        android:layout_width="@dimen/_38sdp"
+        android:layout_height="@dimen/_38sdp"
+        android:layout_marginEnd="@dimen/_6sdp"
         android:background="?android:attr/selectableItemBackground"
         android:contentDescription="@string/go_premium"
-        android:padding="@dimen/_5sdp"
+        android:padding="@dimen/_4sdp"
         android:visibility="gone"
         app:srcCompat="@drawable/pro_version_icon"
         app:tint="@null" />

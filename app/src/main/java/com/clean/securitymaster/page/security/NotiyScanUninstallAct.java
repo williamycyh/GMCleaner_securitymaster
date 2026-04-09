@@ -34,7 +34,7 @@ import butterknife.BindView;
 import butterknife.ButterKnife;
 import butterknife.OnClick;
 
-public class ScanAppUninstallActivityWithAd extends BaseActivity {
+public class NotiyScanUninstallAct extends BaseActivity {
 
     @BindView(R.id.ll_deleting)
     View llDeleting;
@@ -61,7 +61,7 @@ public class ScanAppUninstallActivityWithAd extends BaseActivity {
     @Override
     protected void onCreate(@Nullable Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activiti_scan_uninstall_withad);
+        setContentView(R.layout.noti_activiti_scan_uninstall);
         ButterKnife.bind(this);
         loadNative();
         NotificationUtil.getInstance().cancelNotificationClean(NotificationUtil.ID_NOTIFICATTION_UNINSTALL);
