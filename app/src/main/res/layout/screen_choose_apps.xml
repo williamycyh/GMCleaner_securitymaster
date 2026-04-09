@@ -8,7 +8,7 @@
     android:background="@color/white"
     android:orientation="vertical">
 
-    <include layout="@layout/layout_toolbar" />
+    <include layout="@layout/section_toolbar" />
 
     <TextView
         android:id="@+id/tv_content"
@@ -40,7 +40,7 @@
             android:orientation="vertical"
             android:visibility="gone"
             app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
-            tools:listitem="@layout/item_appchoose"
+            tools:listitem="@layout/cell_appchoose"
             tools:visibility="visible" />
     </RelativeLayout>
 

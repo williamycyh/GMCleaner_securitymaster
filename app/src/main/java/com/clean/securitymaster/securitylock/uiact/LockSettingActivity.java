@@ -51,7 +51,7 @@ public class LockSettingActivity extends BaseLockActivity implements View.OnClic
 
     @Override
     public int getLayoutId() {
-        return R.layout.activity_lockapp_settings;
+        return R.layout.screen_lockapp_settings;
     }
 
     @Override

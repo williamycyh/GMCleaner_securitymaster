@@ -249,9 +249,9 @@ public class NativeCacheHelper {
     private static NativeAdLayout createNativeAdView(Context context, int type) {
         LayoutInflater inflater = LayoutInflater.from(context);
         if (type == TYPE_SMALL) {
-            return (NativeAdLayout) inflater.inflate(R.layout.musviddown_native_small_layout, null);
+            return (NativeAdLayout) inflater.inflate(R.layout.adslot_native_small_layout, null);
         } else {
-            return (NativeAdLayout) inflater.inflate(R.layout.musviddown_native_big_layout, null);
+            return (NativeAdLayout) inflater.inflate(R.layout.adslot_native_big_layout, null);
         }
     }
 

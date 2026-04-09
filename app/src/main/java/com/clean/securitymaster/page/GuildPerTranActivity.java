@@ -26,7 +26,7 @@ public class GuildPerTranActivity extends BaseActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_permission_guide);
+        setContentView(R.layout.screen_permission_guide);
         ButterKnife.bind(this);
         findViewById(R.id.ic_close).setOnClickListener(view -> finish());
         findViewById(R.id.layout_padding).setOnClickListener(view -> finish());

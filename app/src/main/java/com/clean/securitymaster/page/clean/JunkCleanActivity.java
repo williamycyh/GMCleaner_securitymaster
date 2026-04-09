@@ -104,7 +104,7 @@ public class JunkCleanActivity extends BaseActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_page_junk);
+        setContentView(R.layout.screen_page_junk);
         ButterKnife.bind(this);
         InterstitialAdPool.loadScanFullscreen(this);
         NativeCacheHelper.preloadMainNative(this);

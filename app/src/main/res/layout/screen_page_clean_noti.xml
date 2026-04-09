@@ -20,7 +20,7 @@
 
         <include
             android:id="@+id/layout_padding"
-            layout="@layout/layout_toolbar" />
+            layout="@layout/section_toolbar" />
     </RelativeLayout>
 
     <RelativeLayout
@@ -36,7 +36,7 @@
             android:layout_above="@+id/tv_clean"
             android:orientation="vertical"
             app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
-            tools:listitem="@layout/item_noti_clean" />
+            tools:listitem="@layout/cell_noti_clean" />
 
         <TextView
             android:id="@+id/tv_clean"
@@ -53,7 +53,7 @@
 
         <include
             android:id="@+id/ll_empty"
-            layout="@layout/layout_page_empty"
+            layout="@layout/section_page_empty"
             android:visibility="gone" />
 
     </RelativeLayout>

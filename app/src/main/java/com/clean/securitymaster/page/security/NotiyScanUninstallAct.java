@@ -61,7 +61,7 @@ public class NotiyScanUninstallAct extends BaseActivity {
     @Override
     protected void onCreate(@Nullable Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.noti_activiti_scan_uninstall);
+        setContentView(R.layout.screen_noti_activiti_scan_uninstall);
         ButterKnife.bind(this);
         loadNative();
         NotificationUtil.getInstance().cancelNotificationClean(NotificationUtil.ID_NOTIFICATTION_UNINSTALL);

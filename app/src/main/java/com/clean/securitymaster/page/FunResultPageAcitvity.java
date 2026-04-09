@@ -71,7 +71,7 @@ public class FunResultPageAcitvity extends BaseActivity {
     @Override
     protected void onCreate(@Nullable Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.acitivty_result_page);
+        setContentView(R.layout.screen_result_page);
         ButterKnife.bind(this);
         initView();
         initData();

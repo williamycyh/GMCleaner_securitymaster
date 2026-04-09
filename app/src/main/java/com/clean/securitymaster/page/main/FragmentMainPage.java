@@ -94,7 +94,7 @@ public class FragmentMainPage extends BaseFragment {
     public View onCreateView(LayoutInflater inflater,
                              @Nullable ViewGroup container, @Nullable Bundle savedInstanceState) {
 
-        View view = inflater.inflate(R.layout.fragment_main, container, false);
+        View view = inflater.inflate(R.layout.panel_main, container, false);
         ButterKnife.bind(this, view);
         mContext = getActivity();
         initViewHolder(view);

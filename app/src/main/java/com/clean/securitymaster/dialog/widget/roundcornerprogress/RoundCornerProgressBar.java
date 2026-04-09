@@ -44,7 +44,7 @@ public class RoundCornerProgressBar extends BaseRoundCornerProgressBar {
 
     @Override
     public int initLayout() {
-        return R.layout.layout_corner_prgrss_bar;
+        return R.layout.section_corner_prgrss_bar;
     }
 
     @Override

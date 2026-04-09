@@ -61,7 +61,7 @@ public class PurchaseActivity extends AppCompatActivity implements View.OnClickL
     @Override
     protected void onCreate(@Nullable Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_pro_page);
+        setContentView(R.layout.screen_pro_page);
         initView();
     }
 

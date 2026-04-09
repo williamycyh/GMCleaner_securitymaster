@@ -74,7 +74,7 @@ public class NotiCleanGuideActivity extends BaseActivity {
     @Override
     protected void onCreate(@Nullable Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_page_clean_noti_guide);
+        setContentView(R.layout.screen_page_clean_noti_guide);
         ButterKnife.bind(this);
         imBackToolbar.setVisibility(View.VISIBLE);
         tvToolbar.setText(getString(R.string.notifi_manager));

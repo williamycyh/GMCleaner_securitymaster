@@ -51,7 +51,7 @@ public class AppManagerAdapter extends AnimatedExpandableListView.AnimatedExpand
         ApplicationInfo item = sizeItem.getAppInfo();
         if (convertView == null) {
             holder = new ChildHolder();
-            convertView = inflater.inflate(R.layout.item_appmanager, parent, false);
+            convertView = inflater.inflate(R.layout.cell_appmanager, parent, false);
             holder.tvName = convertView.findViewById(R.id.tvName);
             holder.tvName.setSelected(true);
             holder.tvSize = convertView.findViewById(R.id.tvSize);
@@ -112,7 +112,7 @@ public class AppManagerAdapter extends AnimatedExpandableListView.AnimatedExpand
         GroupItemAppManager item = getGroup(groupPosition);
         if (convertView == null) {
             holder = new GroupHolder();
-            convertView = inflater.inflate(R.layout.item_head_appmanager, parent, false);
+            convertView = inflater.inflate(R.layout.cell_head_appmanager, parent, false);
             holder.tvNameHeaderAppManager = convertView.findViewById(R.id.tvNameHeaderAppManager);
             holder.tvHeaderSizeAppManager = convertView.findViewById(R.id.tvHeaderSizeAppManager);
             convertView.setTag(holder);

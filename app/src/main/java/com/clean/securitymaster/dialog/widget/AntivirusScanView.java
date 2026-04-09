@@ -59,7 +59,7 @@ public class AntivirusScanView extends LinearLayout {
     }
 
     private void initView() {
-        View mView = LayoutInflater.from(getContext()).inflate(R.layout.layout_anim_antivirus, this);
+        View mView = LayoutInflater.from(getContext()).inflate(R.layout.section_anim_antivirus, this);
         ButterKnife.bind(this, mView);
         
         // 初始化进度条

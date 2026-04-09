@@ -541,7 +541,7 @@ public class AppService extends MyIntentService {
 
     public Notification showNotification(Context mContext) {
         RemoteViews notificationLayout =
-                new RemoteViews(mContext.getPackageName(), R.layout.layout_noti_mnger);
+                new RemoteViews(mContext.getPackageName(), R.layout.section_noti_mnger);
         setupViewNotifi(notificationLayout);
 //        notificationLayout.setOnClickPendingIntent(R.id.ll_home,
 //                com.clean.securitymaster.service.NotificationUtil.getInstance().onButtonNotificationClick(mContext, R.id.ll_home));

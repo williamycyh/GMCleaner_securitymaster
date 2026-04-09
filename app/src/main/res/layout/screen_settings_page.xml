@@ -5,7 +5,7 @@
     android:background="@color/white"
     android:orientation="vertical">
 
-    <include layout="@layout/layout_toolbar" />
+    <include layout="@layout/section_toolbar" />
 
     <View
         android:layout_width="match_parent"
@@ -22,11 +22,11 @@
             android:orientation="vertical"
             android:paddingBottom="@dimen/_10sdp">
 
-            <include layout="@layout/layout_setting_notify" />
+            <include layout="@layout/section_setting_notify" />
 
-            <include layout="@layout/layout_junk_reminder" />
+            <include layout="@layout/section_junk_reminder" />
 
-            <include layout="@layout/layout_setting_noti" />
+            <include layout="@layout/section_setting_noti" />
 
         </LinearLayout>
     </androidx.core.widget.NestedScrollView>

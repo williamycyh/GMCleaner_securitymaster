@@ -50,7 +50,7 @@ public class SystemAppFragment extends BaseFragment {
     @Nullable
     @Override
     public View onCreateView(@NonNull LayoutInflater inflater, @Nullable ViewGroup container, @Nullable Bundle savedInstanceState) {
-        View view = inflater.inflate(R.layout.fragment_app_list, container, false);
+        View view = inflater.inflate(R.layout.panel_app_list, container, false);
         mRecyclerView = view.findViewById(R.id.recycler_view);
         mRecyclerView.setLayoutManager(new LinearLayoutManager(getContext()));
         mAdapter = new SystemAppAdapter();
@@ -63,7 +63,7 @@ public class SystemAppFragment extends BaseFragment {
         @NonNull
         @Override
         public ViewHolder onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {
-            View view = LayoutInflater.from(parent.getContext()).inflate(R.layout.item_appmanager, parent, false);
+            View view = LayoutInflater.from(parent.getContext()).inflate(R.layout.cell_appmanager, parent, false);
             return new ViewHolder(view);
         }
 

@@ -67,7 +67,7 @@ public class MainActivity extends BaseActivity implements ObserverInterface {
     protected void onCreate(@Nullable Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         firstCreate = true;
-        setContentView(R.layout.activity_main_page);
+        setContentView(R.layout.screen_main_page);
         ButterKnife.bind(this);
         ObserverUtils.getInstance().registerObserver(this);
 

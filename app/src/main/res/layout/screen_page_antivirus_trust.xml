@@ -95,7 +95,7 @@
                     android:gravity="center"
                     android:orientation="vertical"
                     android:paddingTop="@dimen/_5sdp">
-                    <include layout="@layout/trustlook_icon"/>
+                    <include layout="@layout/section_trustlook_icon"/>
 
                     <androidx.recyclerview.widget.RecyclerView
                         android:id="@+id/rcv_app"
@@ -103,7 +103,7 @@
                         android:layout_height="wrap_content"
                         android:orientation="vertical"
                         app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
-                        tools:listitem="@layout/item_appchoose" />
+                        tools:listitem="@layout/cell_appchoose" />
 
                     <FrameLayout
                         android:background="@drawable/m_bg_main_card"
@@ -377,7 +377,7 @@
 
     <include
         android:id="@+id/layout_padding"
-        layout="@layout/layout_toolbar" />
+        layout="@layout/section_toolbar" />
 
     <FrameLayout
         android:id="@+id/layout_fragment"

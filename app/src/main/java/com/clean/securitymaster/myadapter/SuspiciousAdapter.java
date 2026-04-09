@@ -40,7 +40,7 @@ public class SuspiciousAdapter extends RecyclerView.Adapter<SuspiciousAdapter.Vi
     @NonNull
     @Override
     public SuspiciousAdapter.ViewHolder onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {
-        View mView = LayoutInflater.from(parent.getContext()).inflate(R.layout.item_suscious, parent, false);
+        View mView = LayoutInflater.from(parent.getContext()).inflate(R.layout.cell_suscious, parent, false);
         this.packageManager = parent.getContext().getPackageManager();
         return new ViewHolder(mView);
     }

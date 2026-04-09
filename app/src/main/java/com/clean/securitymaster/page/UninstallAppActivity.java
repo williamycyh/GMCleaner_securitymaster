@@ -72,7 +72,7 @@ public class UninstallAppActivity extends BaseActivity {
     @Override
     protected void onCreate(@Nullable Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.acitivity_appmanager);
+        setContentView(R.layout.screen_appmanager);
         try {
             mGetPackageSizeInfoMethod = getPackageManager().getClass().getMethod(
                     "getPackageSizeInfo", String.class, IPackageStatsObserver.class);

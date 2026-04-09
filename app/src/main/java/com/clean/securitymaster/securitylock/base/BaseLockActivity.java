@@ -59,7 +59,7 @@ public abstract class BaseLockActivity extends BaseActivity {
 
     public void resetToolbar() {
         if (mCustomTitleTextView == null) {
-            mCustomTitleTextView = (TextView) getLayoutInflater().inflate(R.layout.layout_lockapp_tool_title, null);
+            mCustomTitleTextView = (TextView) getLayoutInflater().inflate(R.layout.section_lockapp_tool_title, null);
         }
         getSupportActionBar().setCustomView(mCustomTitleTextView, new ActionBar.LayoutParams(Gravity.CENTER));
         if (getTitle() != null) {

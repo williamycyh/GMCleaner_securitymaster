@@ -46,7 +46,7 @@ public class NoDisrbActivity extends BaseActivity {
     @Override
     protected void onCreate(@Nullable Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_notdissturb);
+        setContentView(R.layout.screen_notdissturb);
         ButterKnife.bind(this);
         initView();
         initData();

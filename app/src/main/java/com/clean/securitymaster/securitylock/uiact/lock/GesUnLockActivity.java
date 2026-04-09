@@ -46,7 +46,7 @@ public class GesUnLockActivity extends BaseLockActivity {
 
     @Override
     public int getLayoutId() {
-        return R.layout.activity_lockgesture_selfunlock;
+        return R.layout.screen_lockgesture_selfunlock;
     }
 
     @Override

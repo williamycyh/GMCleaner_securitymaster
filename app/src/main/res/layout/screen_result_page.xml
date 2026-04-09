@@ -18,7 +18,7 @@
 
     <include
         android:id="@+id/layout_padding"
-        layout="@layout/layout_toolbar" />
+        layout="@layout/section_toolbar" />
 
     <RelativeLayout
         android:layout_width="match_parent"
@@ -152,7 +152,7 @@
                     android:nestedScrollingEnabled="false"
                     android:orientation="vertical"
                     app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
-                    tools:listitem="@layout/item_fun_sug" />
+                    tools:listitem="@layout/cell_fun_sug" />
             </LinearLayout>
         </androidx.core.widget.NestedScrollView>
     </RelativeLayout>

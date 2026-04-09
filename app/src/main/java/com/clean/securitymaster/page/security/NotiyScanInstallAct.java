@@ -74,7 +74,7 @@ public class NotiyScanInstallAct extends BaseActivity {
     @Override
     protected void onCreate(@Nullable Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activiti_service_install);
+        setContentView(R.layout.screen_service_install);
         ButterKnife.bind(this);
         NotificationUtil.getInstance().cancelNotificationClean(NotificationUtil.ID_NOTIFICATTION_INSTALL);
         initView();

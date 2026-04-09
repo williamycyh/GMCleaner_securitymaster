@@ -54,7 +54,7 @@ public class NotiCleanActivity extends BaseActivity implements ObserverInterface
     @Override
     protected void onCreate(@Nullable Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_page_clean_noti);
+        setContentView(R.layout.screen_page_clean_noti);
         ButterKnife.bind(this);
         ObserverUtils.getInstance().registerObserver(this);
         initView();

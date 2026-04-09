@@ -57,7 +57,7 @@ public class DialogAskPermission extends DialogFragment {
     public Dialog onCreateDialog(@Nullable Bundle savedInstanceState) {
         AlertDialog.Builder dialogBuilder = new AlertDialog.Builder(getActivity());
         LayoutInflater inflater = getActivity().getLayoutInflater();
-        View mView = inflater.inflate(R.layout.dialog_permission_guide, null);
+        View mView = inflater.inflate(R.layout.modal_permission_guide, null);
         ButterKnife.bind(this, mView);
         dialogBuilder.setView(mView);
         initData();

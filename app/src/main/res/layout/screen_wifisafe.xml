@@ -8,7 +8,7 @@
 
     <include
         android:id="@+id/layout_padding"
-        layout="@layout/layout_toolbar" />
+        layout="@layout/section_toolbar" />
 
     <androidx.core.widget.NestedScrollView
         android:background="@color/white"

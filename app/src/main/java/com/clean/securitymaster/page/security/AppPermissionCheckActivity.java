@@ -61,7 +61,7 @@ public class AppPermissionCheckActivity extends BaseActivity {
     @Override
     protected void onCreate(@Nullable Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_app_permission_check);
+        setContentView(R.layout.screen_app_permission_check);
         ButterKnife.bind(this);
         initView();
         initData();

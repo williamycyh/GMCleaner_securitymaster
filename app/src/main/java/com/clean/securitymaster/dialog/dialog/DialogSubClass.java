@@ -24,7 +24,7 @@ public class DialogSubClass extends Dialog {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        View view = LayoutInflater.from(getContext()).inflate(R.layout.dialog_load_ad, null);
+        View view = LayoutInflater.from(getContext()).inflate(R.layout.modal_load_ad, null);
         setContentView(view);
     }
 

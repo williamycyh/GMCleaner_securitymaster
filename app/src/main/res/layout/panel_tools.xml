@@ -237,7 +237,7 @@
                     android:layout_marginBottom="@dimen/_26sdp"
                     android:orientation="vertical"
                     app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
-                    tools:listitem="@layout/item_fun_v" />
+                    tools:listitem="@layout/cell_fun_v" />
             </LinearLayout>
             <View
                 android:layout_width="match_parent"
@@ -267,7 +267,7 @@
                     android:layout_marginBottom="@dimen/_26sdp"
                     android:orientation="vertical"
                     app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
-                    tools:listitem="@layout/item_fun_v" />
+                    tools:listitem="@layout/cell_fun_v" />
             </LinearLayout>
             <View
                 android:layout_width="match_parent"
@@ -297,7 +297,7 @@
                     android:layout_marginBottom="@dimen/_26sdp"
                     android:orientation="vertical"
                     app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
-                    tools:listitem="@layout/item_fun_v" />
+                    tools:listitem="@layout/cell_fun_v" />
             </LinearLayout>
             <View
                 android:layout_width="match_parent"

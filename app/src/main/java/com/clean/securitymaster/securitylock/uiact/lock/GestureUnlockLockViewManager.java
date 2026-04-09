@@ -102,7 +102,7 @@ public class GestureUnlockLockViewManager  implements View.OnClickListener {
     }
 
     public int getLayoutId() {
-        return R.layout.activity_lockgst_unlock;
+        return R.layout.screen_lockgst_unlock;
     }
 
 

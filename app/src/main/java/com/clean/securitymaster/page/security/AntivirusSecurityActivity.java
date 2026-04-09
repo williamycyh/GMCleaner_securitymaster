@@ -99,7 +99,7 @@ public class AntivirusSecurityActivity extends BaseActivity {
     @Override
     protected void onCreate(@Nullable Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_page_antivirus);
+        setContentView(R.layout.screen_page_antivirus);
         ButterKnife.bind(this);
         InterstitialAdPool.loadScanFullscreen(this);
         NativeCacheHelper.preloadMainNative(this);

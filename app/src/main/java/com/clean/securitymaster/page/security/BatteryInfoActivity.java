@@ -88,7 +88,7 @@ public class BatteryInfoActivity extends BaseActivity {
     @Override
     protected void onCreate(@Nullable Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_battery_info);
+        setContentView(R.layout.screen_battery_info);
         ButterKnife.bind(this);
         initView();
         registerBatteryReceiver();

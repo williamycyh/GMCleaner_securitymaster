@@ -4,14 +4,14 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/color_fc9552"
+    android:background="@color/color_f62c2a"
     android:clickable="true"
     android:gravity="center_horizontal"
     android:orientation="vertical">
 
     <include
         android:id="@+id/layout_padding"
-        layout="@layout/layout_toolbar" />
+        layout="@layout/section_toolbar" />
 
     <TextView
         android:id="@+id/tv_title"
@@ -28,7 +28,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_margin="@dimen/_5sdp"
-        android:text="@string/some_app_use_permission"
+        android:text="@string/security_threats"
         android:textColor="@color/white_80"
         android:textSize="@dimen/_12sdp" />
 
@@ -46,19 +46,7 @@
             android:layout_weight="1"
             android:orientation="vertical"
             app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
-            tools:listitem="@layout/item_appchoose" />
+            tools:listitem="@layout/cell_appchoose" />
 
-        <TextView
-            android:id="@+id/tv_skip_all"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_margin="@dimen/_10sdp"
-            android:background="@drawable/btn_primary_round"
-            android:gravity="center"
-            android:padding="@dimen/_10sdp"
-            android:text="@string/skip_all"
-            android:textAllCaps="true"
-            android:textColor="@color/white"
-            android:textSize="@dimen/_13sdp" />
     </LinearLayout>
 </LinearLayout>

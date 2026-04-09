@@ -27,7 +27,7 @@ public class PermissionAppAdapter extends RecyclerView.Adapter<PermissionAppAdap
     @NonNull
     @Override
     public PermissionAppAdapter.ViewHolder onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {
-        View mView = LayoutInflater.from(parent.getContext()).inflate(R.layout.item_perm_app, parent, false);
+        View mView = LayoutInflater.from(parent.getContext()).inflate(R.layout.cell_perm_app, parent, false);
         return new ViewHolder(mView);
     }
 

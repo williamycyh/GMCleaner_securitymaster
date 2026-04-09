@@ -44,7 +44,7 @@ public class CreateGestActivity extends BaseLockActivity implements View.OnClick
 
     @Override
     public int getLayoutId() {
-        return R.layout.activity_lock_gesture_page;
+        return R.layout.screen_lock_gesture_page;
     }
 
     @Override

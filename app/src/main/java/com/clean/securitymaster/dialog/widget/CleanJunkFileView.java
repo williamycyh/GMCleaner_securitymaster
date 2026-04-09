@@ -41,7 +41,7 @@ public class CleanJunkFileView extends RelativeLayout {
     }
 
     private void initView() {
-        View mView = LayoutInflater.from(getContext()).inflate(R.layout.layout_anim_junkclean, this);
+        View mView = LayoutInflater.from(getContext()).inflate(R.layout.section_anim_junkclean, this);
         ButterKnife.bind(this, mView);
     }
 

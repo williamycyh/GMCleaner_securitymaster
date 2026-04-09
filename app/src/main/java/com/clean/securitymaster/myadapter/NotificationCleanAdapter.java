@@ -43,7 +43,7 @@ public class NotificationCleanAdapter extends RecyclerView.Adapter<NotificationC
     @Override
     public NotificationCleanAdapter.ViewHolder onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {
         this.mContext = parent.getContext();
-        View mView = LayoutInflater.from(mContext).inflate(R.layout.item_noti_clean, parent, false);
+        View mView = LayoutInflater.from(mContext).inflate(R.layout.cell_noti_clean, parent, false);
         return new ViewHolder(mView);
     }
 

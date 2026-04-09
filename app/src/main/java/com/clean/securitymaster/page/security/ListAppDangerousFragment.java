@@ -58,7 +58,7 @@ public class ListAppDangerousFragment extends BaseFragment {
     @Nullable
     @Override
     public View onCreateView(@NonNull LayoutInflater inflater, @Nullable ViewGroup container, @Nullable Bundle savedInstanceState) {
-        View mView = inflater.inflate(R.layout.fragment_apps_danger, container, false);
+        View mView = inflater.inflate(R.layout.panel_apps_danger, container, false);
         ButterKnife.bind(this, mView);
         return mView;
     }
