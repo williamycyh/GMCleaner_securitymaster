@@ -336,4 +336,24 @@
     <string name="app_permission_check">Vérification des permissions des applications</string>
     <string name="app_permission_check_des">Vérifier quelles applications utilisent des permissions sensibles</string>
 
+    <string name="pro_monthly_plan">Forfait mensuel</string>
+    <string name="pro_yearly_plan">Forfait annuel</string>
+    <string name="pro_year_save_with_monthly">Économisez %1$d%% (%2$s/mois)</string>
+    <string name="pro_year_monthly_equiv">(%1$s/mois)</string>
+    <string name="pro_pay_detail_monthly">%1$s / mois</string>
+    <string name="pro_pay_detail_yearly">%1$s / an (≈ %2$s%3$s / mois)</string>
+    <string name="pro_subscribed_title">La protection Pro est active</string>
+    <string name="pro_subscribed_subtitle">La défense en temps réel est activée pour protéger votre appareil en continu.</string>
+    <string name="pro_subscribed_status_title">État de la protection</string>
+    <string name="pro_subscribed_active">ACTIF</string>
+    <string name="pro_subscribed_item_virus_title">Protection antivirus en temps réel</string>
+    <string name="pro_subscribed_item_privacy_title">Surveillance de la confidentialité</string>
+    <string name="pro_subscribed_item_adfree_title">Expérience sans publicité</string>
+    <string name="pro_subscribed_item_running">En cours</string>
+    <string name="pro_subscribed_item_enabled">Activé</string>
+    <string name="pro_subscribed_item_working">Fonctionne</string>
+    <string name="pro_subscribed_item_active">Actif</string>
+    <string name="pro_subscribed_cycle_label">Cycle abonnement :</string>
+    <string name="pro_subscribed_expire_label">Abonnement valable jusqu a :</string>
+    <string name="pro_subscribed_expire_unknown">--</string>
 </resources>

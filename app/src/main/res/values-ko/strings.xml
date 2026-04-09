@@ -369,4 +369,24 @@
     <string name="dash">-</string>
     <string name="app_permission_check">앱 권한 확인</string>
     <string name="app_permission_check_des">민감한 권한을 사용하는 앱 확인</string>
+    <string name="pro_monthly_plan">월간 플랜</string>
+    <string name="pro_yearly_plan">연간 플랜</string>
+    <string name="pro_year_save_with_monthly">%1$d%% 절약 (%2$s/월)</string>
+    <string name="pro_year_monthly_equiv">(%1$s/월)</string>
+    <string name="pro_pay_detail_monthly">%1$s / 월</string>
+    <string name="pro_pay_detail_yearly">%1$s / 년 (약 %2$s%3$s / 월)</string>
+    <string name="pro_subscribed_title">Pro 보호가 활성화되었습니다</string>
+    <string name="pro_subscribed_subtitle">실시간 보호가 켜져 기기를 24시간 안전하게 보호합니다.</string>
+    <string name="pro_subscribed_status_title">보호 상태</string>
+    <string name="pro_subscribed_active">활성</string>
+    <string name="pro_subscribed_item_virus_title">실시간 바이러스 보호</string>
+    <string name="pro_subscribed_item_privacy_title">개인정보 모니터링</string>
+    <string name="pro_subscribed_item_adfree_title">광고 없는 사용 환경</string>
+    <string name="pro_subscribed_item_running">실행 중</string>
+    <string name="pro_subscribed_item_enabled">사용 중</string>
+    <string name="pro_subscribed_item_working">동작 중</string>
+    <string name="pro_subscribed_item_active">적용됨</string>
+    <string name="pro_subscribed_cycle_label">구독 주기:</string>
+    <string name="pro_subscribed_expire_label">구독 유효기간:</string>
+    <string name="pro_subscribed_expire_unknown">--</string>
 </resources>

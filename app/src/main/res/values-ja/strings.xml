@@ -370,4 +370,24 @@
     <string name="dash">-</string>
     <string name="app_permission_check">アプリ権限チェック</string>
     <string name="app_permission_check_des">機密権限を使用しているアプリを確認</string>
+    <string name="pro_monthly_plan">月額プラン</string>
+    <string name="pro_yearly_plan">年額プラン</string>
+    <string name="pro_year_save_with_monthly">%1$d%%お得（%2$s/月）</string>
+    <string name="pro_year_monthly_equiv">（%1$s/月）</string>
+    <string name="pro_pay_detail_monthly">%1$s / 月</string>
+    <string name="pro_pay_detail_yearly">%1$s / 年（約 %2$s%3$s / 月）</string>
+    <string name="pro_subscribed_title">Pro保護が有効です</string>
+    <string name="pro_subscribed_subtitle">リアルタイム防御が有効になり、端末を常時保護しています。</string>
+    <string name="pro_subscribed_status_title">保護ステータス</string>
+    <string name="pro_subscribed_active">有効</string>
+    <string name="pro_subscribed_item_virus_title">リアルタイムウイルス保護</string>
+    <string name="pro_subscribed_item_privacy_title">プライバシー監視</string>
+    <string name="pro_subscribed_item_adfree_title">広告なし体験</string>
+    <string name="pro_subscribed_item_running">稼働中</string>
+    <string name="pro_subscribed_item_enabled">有効</string>
+    <string name="pro_subscribed_item_working">動作中</string>
+    <string name="pro_subscribed_item_active">適用中</string>
+    <string name="pro_subscribed_cycle_label">請求周期：</string>
+    <string name="pro_subscribed_expire_label">有効期限：</string>
+    <string name="pro_subscribed_expire_unknown">--</string>
 </resources>

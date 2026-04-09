@@ -356,4 +356,24 @@
     <string name="dash">-</string>
     <string name="app_permission_check">App-Berechtigungsprüfung</string>
     <string name="app_permission_check_des">Prüfen, welche Apps sensible Berechtigungen verwenden</string>
+    <string name="pro_monthly_plan">Monatsplan</string>
+    <string name="pro_yearly_plan">Jahresplan</string>
+    <string name="pro_year_save_with_monthly">Spare %1$d%% (%2$s/Monat)</string>
+    <string name="pro_year_monthly_equiv">(%1$s/Monat)</string>
+    <string name="pro_pay_detail_monthly">%1$s / Monat</string>
+    <string name="pro_pay_detail_yearly">%1$s / Jahr (≈ %2$s%3$s / Monat)</string>
+    <string name="pro_subscribed_title">Pro-Schutz ist aktiv</string>
+    <string name="pro_subscribed_subtitle">Der Echtzeitschutz ist aktiv und schützt Ihr Gerät rund um die Uhr.</string>
+    <string name="pro_subscribed_status_title">Schutzstatus</string>
+    <string name="pro_subscribed_active">AKTIV</string>
+    <string name="pro_subscribed_item_virus_title">Echtzeit-Virenschutz</string>
+    <string name="pro_subscribed_item_privacy_title">Datenschutzüberwachung</string>
+    <string name="pro_subscribed_item_adfree_title">Werbefreies Erlebnis</string>
+    <string name="pro_subscribed_item_running">Läuft</string>
+    <string name="pro_subscribed_item_enabled">Aktiviert</string>
+    <string name="pro_subscribed_item_working">In Betrieb</string>
+    <string name="pro_subscribed_item_active">Aktiv</string>
+    <string name="pro_subscribed_cycle_label">Abo-Zyklus:</string>
+    <string name="pro_subscribed_expire_label">Abo gültig bis:</string>
+    <string name="pro_subscribed_expire_unknown">--</string>
 </resources>

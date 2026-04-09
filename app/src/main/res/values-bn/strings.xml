@@ -284,4 +284,24 @@
     <string name="dash">-</string>
     <string name="app_permission_check">অ্যাপ অনুমতি পরীক্ষা</string>
     <string name="app_permission_check_des">যে অ্যাপগুলি সংবেদনশীল অনুমতি ব্যবহার করছে তা পরীক্ষা করুন</string>
+    <string name="pro_monthly_plan">মাসিক প্ল্যান</string>
+    <string name="pro_yearly_plan">বার্ষিক প্ল্যান</string>
+    <string name="pro_year_save_with_monthly">%1$d%% সাশ্রয় (%2$s/মাস)</string>
+    <string name="pro_year_monthly_equiv">(%1$s/মাস)</string>
+    <string name="pro_pay_detail_monthly">%1$s / মাস</string>
+    <string name="pro_pay_detail_yearly">%1$s / বছর (≈ %2$s%3$s / মাস)</string>
+    <string name="pro_subscribed_title">Pro সুরক্ষা সক্রিয়</string>
+    <string name="pro_subscribed_subtitle">রিয়েল-টাইম সুরক্ষা চালু আছে এবং আপনার ডিভাইসকে সবসময় নিরাপদ রাখে।</string>
+    <string name="pro_subscribed_status_title">সুরক্ষা অবস্থা</string>
+    <string name="pro_subscribed_active">সক্রিয়</string>
+    <string name="pro_subscribed_item_virus_title">রিয়েল-টাইম ভাইরাস সুরক্ষা</string>
+    <string name="pro_subscribed_item_privacy_title">গোপনীয়তা মনিটরিং</string>
+    <string name="pro_subscribed_item_adfree_title">বিজ্ঞাপনমুক্ত অভিজ্ঞতা</string>
+    <string name="pro_subscribed_item_running">চলমান</string>
+    <string name="pro_subscribed_item_enabled">সক্ষম</string>
+    <string name="pro_subscribed_item_working">কার্যকর</string>
+    <string name="pro_subscribed_item_active">প্রযোজ্য</string>
+    <string name="pro_subscribed_cycle_label">সাবস্ক্রিপশন চক্র:</string>
+    <string name="pro_subscribed_expire_label">সাবস্ক্রিপশন কার্যকর থাকবে:</string>
+    <string name="pro_subscribed_expire_unknown">--</string>
 </resources>

@@ -452,4 +452,24 @@
     <string name="dash">-</string>
     <string name="app_permission_check">Uygulama izin kontrolü</string>
     <string name="app_permission_check_des">Hangi uygulamaların hassas izinler kullandığını kontrol et</string>
+    <string name="pro_monthly_plan">Aylık plan</string>
+    <string name="pro_yearly_plan">Yıllık plan</string>
+    <string name="pro_year_save_with_monthly">%1$d%% tasarruf (%2$s/ay)</string>
+    <string name="pro_year_monthly_equiv">(%1$s/ay)</string>
+    <string name="pro_pay_detail_monthly">%1$s / ay</string>
+    <string name="pro_pay_detail_yearly">%1$s / yıl (≈ %2$s%3$s / ay)</string>
+    <string name="pro_subscribed_title">Pro koruma etkin</string>
+    <string name="pro_subscribed_subtitle">Gerçek zamanlı savunma etkin, cihazınızı gün boyu korur.</string>
+    <string name="pro_subscribed_status_title">Koruma durumu</string>
+    <string name="pro_subscribed_active">AKTİF</string>
+    <string name="pro_subscribed_item_virus_title">Gerçek zamanlı virüs koruması</string>
+    <string name="pro_subscribed_item_privacy_title">Gizlilik izleme</string>
+    <string name="pro_subscribed_item_adfree_title">Reklamsız deneyim</string>
+    <string name="pro_subscribed_item_running">Çalışıyor</string>
+    <string name="pro_subscribed_item_enabled">Etkin</string>
+    <string name="pro_subscribed_item_working">Çalışır durumda</string>
+    <string name="pro_subscribed_item_active">Aktif</string>
+    <string name="pro_subscribed_cycle_label">Abonelik döngüsü:</string>
+    <string name="pro_subscribed_expire_label">Abonelik geçerlilik tarihi:</string>
+    <string name="pro_subscribed_expire_unknown">--</string>
 </resources>

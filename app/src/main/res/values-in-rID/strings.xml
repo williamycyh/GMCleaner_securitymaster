@@ -413,4 +413,24 @@
     <string name="dash">-</string>
     <string name="app_permission_check">Pemeriksaan izin aplikasi</string>
     <string name="app_permission_check_des">Periksa aplikasi mana yang menggunakan izin sensitif</string>
+    <string name="pro_monthly_plan">Paket bulanan</string>
+    <string name="pro_yearly_plan">Paket tahunan</string>
+    <string name="pro_year_save_with_monthly">Hemat %1$d%% (%2$s/bln)</string>
+    <string name="pro_year_monthly_equiv">(%1$s/bln)</string>
+    <string name="pro_pay_detail_monthly">%1$s / bulan</string>
+    <string name="pro_pay_detail_yearly">%1$s / tahun (≈ %2$s%3$s / bln)</string>
+    <string name="pro_subscribed_title">Perlindungan Pro aktif</string>
+    <string name="pro_subscribed_subtitle">Perlindungan real-time aktif untuk menjaga perangkat Anda tetap aman setiap saat.</string>
+    <string name="pro_subscribed_status_title">Status perlindungan</string>
+    <string name="pro_subscribed_active">AKTIF</string>
+    <string name="pro_subscribed_item_virus_title">Perlindungan virus real-time</string>
+    <string name="pro_subscribed_item_privacy_title">Pemantauan privasi</string>
+    <string name="pro_subscribed_item_adfree_title">Pengalaman tanpa iklan</string>
+    <string name="pro_subscribed_item_running">Berjalan</string>
+    <string name="pro_subscribed_item_enabled">Diaktifkan</string>
+    <string name="pro_subscribed_item_working">Berfungsi</string>
+    <string name="pro_subscribed_item_active">Aktif</string>
+    <string name="pro_subscribed_cycle_label">Siklus langganan:</string>
+    <string name="pro_subscribed_expire_label">Langganan berlaku hingga:</string>
+    <string name="pro_subscribed_expire_unknown">--</string>
 </resources>

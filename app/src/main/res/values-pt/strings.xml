@@ -394,4 +394,24 @@
     <string name="dash">-</string>
     <string name="app_permission_check">Verificação de permissões de aplicativos</string>
     <string name="app_permission_check_des">Verificar quais aplicativos estão usando permissões sensíveis</string>
+    <string name="pro_monthly_plan">Plano mensal</string>
+    <string name="pro_yearly_plan">Plano anual</string>
+    <string name="pro_year_save_with_monthly">Economize %1$d%% (%2$s/mês)</string>
+    <string name="pro_year_monthly_equiv">(%1$s/mês)</string>
+    <string name="pro_pay_detail_monthly">%1$s / mês</string>
+    <string name="pro_pay_detail_yearly">%1$s / ano (≈ %2$s%3$s / mês)</string>
+    <string name="pro_subscribed_title">A proteção Pro está ativa</string>
+    <string name="pro_subscribed_subtitle">A defesa em tempo real está ativa para manter seu dispositivo protegido o tempo todo.</string>
+    <string name="pro_subscribed_status_title">Status da proteção</string>
+    <string name="pro_subscribed_active">ATIVO</string>
+    <string name="pro_subscribed_item_virus_title">Proteção contra vírus em tempo real</string>
+    <string name="pro_subscribed_item_privacy_title">Monitoramento de privacidade</string>
+    <string name="pro_subscribed_item_adfree_title">Experiência sem anúncios</string>
+    <string name="pro_subscribed_item_running">Em execução</string>
+    <string name="pro_subscribed_item_enabled">Ativado</string>
+    <string name="pro_subscribed_item_working">Funcionando</string>
+    <string name="pro_subscribed_item_active">Ativo</string>
+    <string name="pro_subscribed_cycle_label">Ciclo da assinatura:</string>
+    <string name="pro_subscribed_expire_label">Assinatura válida até:</string>
+    <string name="pro_subscribed_expire_unknown">--</string>
 </resources>

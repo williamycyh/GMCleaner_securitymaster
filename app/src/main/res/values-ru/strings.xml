@@ -370,4 +370,24 @@
     <string name="dash">-</string>
     <string name="app_permission_check">Проверка разрешений приложений</string>
     <string name="app_permission_check_des">Проверить, какие приложения используют чувствительные разрешения</string>
+    <string name="pro_monthly_plan">Месячный план</string>
+    <string name="pro_yearly_plan">Годовой план</string>
+    <string name="pro_year_save_with_monthly">Экономия %1$d%% (%2$s/мес.)</string>
+    <string name="pro_year_monthly_equiv">(%1$s/мес.)</string>
+    <string name="pro_pay_detail_monthly">%1$s / месяц</string>
+    <string name="pro_pay_detail_yearly">%1$s / год (≈ %2$s%3$s / мес.)</string>
+    <string name="pro_subscribed_title">Защита Pro активна</string>
+    <string name="pro_subscribed_subtitle">Защита в реальном времени включена и круглосуточно защищает устройство.</string>
+    <string name="pro_subscribed_status_title">Статус защиты</string>
+    <string name="pro_subscribed_active">АКТИВНО</string>
+    <string name="pro_subscribed_item_virus_title">Антивирус в реальном времени</string>
+    <string name="pro_subscribed_item_privacy_title">Мониторинг конфиденциальности</string>
+    <string name="pro_subscribed_item_adfree_title">Без рекламы</string>
+    <string name="pro_subscribed_item_running">Работает</string>
+    <string name="pro_subscribed_item_enabled">Включено</string>
+    <string name="pro_subscribed_item_working">Активно</string>
+    <string name="pro_subscribed_item_active">Действует</string>
+    <string name="pro_subscribed_cycle_label">Период подписки:</string>
+    <string name="pro_subscribed_expire_label">Подписка действует до:</string>
+    <string name="pro_subscribed_expire_unknown">--</string>
 </resources>

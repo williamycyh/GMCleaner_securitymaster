@@ -415,4 +415,24 @@
     <string name="dash">-</string>
     <string name="app_permission_check">فحص أذونات التطبيق</string>
     <string name="app_permission_check_des">تحقق من التطبيقات التي تستخدم أذونات حساسة</string>
+    <string name="pro_monthly_plan">الخطة الشهرية</string>
+    <string name="pro_yearly_plan">الخطة السنوية</string>
+    <string name="pro_year_save_with_monthly">وفّر %1$d%% (%2$s/شهرياً)</string>
+    <string name="pro_year_monthly_equiv">(%1$s/شهرياً)</string>
+    <string name="pro_pay_detail_monthly">%1$s / شهر</string>
+    <string name="pro_pay_detail_yearly">%1$s / سنة (≈ %2$s%3$s / شهر)</string>
+    <string name="pro_subscribed_title">حماية Pro مفعلة</string>
+    <string name="pro_subscribed_subtitle">تم تفعيل الحماية الفورية للحفاظ على أمان جهازك على مدار الساعة.</string>
+    <string name="pro_subscribed_status_title">حالة الحماية</string>
+    <string name="pro_subscribed_active">نشط</string>
+    <string name="pro_subscribed_item_virus_title">حماية فورية من الفيروسات</string>
+    <string name="pro_subscribed_item_privacy_title">مراقبة الخصوصية</string>
+    <string name="pro_subscribed_item_adfree_title">تجربة بدون إعلانات</string>
+    <string name="pro_subscribed_item_running">قيد التشغيل</string>
+    <string name="pro_subscribed_item_enabled">مفعّل</string>
+    <string name="pro_subscribed_item_working">يعمل</string>
+    <string name="pro_subscribed_item_active">ساري</string>
+    <string name="pro_subscribed_cycle_label">دورة الاشتراك:</string>
+    <string name="pro_subscribed_expire_label">الاشتراك صالح حتى:</string>
+    <string name="pro_subscribed_expire_unknown">--</string>
 </resources>

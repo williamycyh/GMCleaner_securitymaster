@@ -41,7 +41,7 @@ public class ProActivity extends AppCompatActivity implements View.OnClickListen
     private TextView monthMoneyTv;
     private TextView yearMoneyTv;
     private ViewGroup moneyLayout;
-    private ViewGroup purchasedLayout;
+//    private ViewGroup purchasedLayout;
     private ViewGroup subscribedLayout;
     private Button subBtn;
     private ViewGroup purchaseAllLayout;
@@ -82,7 +82,7 @@ public class ProActivity extends AppCompatActivity implements View.OnClickListen
         monthMoneyTv = findViewById(R.id.no_ad_money);
         yearMoneyTv = findViewById(R.id.inapp_pro_money);
         moneyLayout = findViewById(R.id.money_layout);
-        purchasedLayout = findViewById(R.id.purchased_layout);
+//        purchasedLayout = findViewById(R.id.purchased_layout);
         subscribedLayout = findViewById(R.id.subscribed_layout);
         payDetailTv = findViewById(R.id.pay_detail_tv);
         yearSaveBadge = findViewById(R.id.year_save_badge);
@@ -132,7 +132,7 @@ public class ProActivity extends AppCompatActivity implements View.OnClickListen
         purchaseAllLayout.setVisibility(View.GONE);
         subscribedLayout.setVisibility(View.VISIBLE);
         moneyLayout.setVisibility(View.GONE);
-        purchasedLayout.setVisibility(View.GONE);
+//        purchasedLayout.setVisibility(View.GONE);
     }
 
     private void showPurchaseLayout() {
@@ -141,7 +141,7 @@ public class ProActivity extends AppCompatActivity implements View.OnClickListen
         purchaseAllLayout.setVisibility(View.VISIBLE);
         subscribedLayout.setVisibility(View.GONE);
         moneyLayout.setVisibility(View.VISIBLE);
-        purchasedLayout.setVisibility(View.GONE);
+//        purchasedLayout.setVisibility(View.GONE);
     }
 
     private String calculateExpireDate(long purchaseTime, String sku) {

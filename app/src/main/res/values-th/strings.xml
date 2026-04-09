@@ -399,4 +399,24 @@
     <string name="dash">-</string>
     <string name="app_permission_check">ตรวจสอบสิทธิ์แอป</string>
     <string name="app_permission_check_des">ตรวจสอบแอปใดที่ใช้สิทธิ์ที่ละเอียดอ่อน</string>
+    <string name="pro_monthly_plan">แผนรายเดือน</string>
+    <string name="pro_yearly_plan">แผนรายปี</string>
+    <string name="pro_year_save_with_monthly">ประหยัด %1$d%% (%2$s/เดือน)</string>
+    <string name="pro_year_monthly_equiv">(%1$s/เดือน)</string>
+    <string name="pro_pay_detail_monthly">%1$s / เดือน</string>
+    <string name="pro_pay_detail_yearly">%1$s / ปี (≈ %2$s%3$s / เดือน)</string>
+    <string name="pro_subscribed_title">การปกป้อง Pro เปิดใช้งานแล้ว</string>
+    <string name="pro_subscribed_subtitle">ระบบป้องกันแบบเรียลไทม์ทำงานแล้ว เพื่อปกป้องอุปกรณ์ของคุณตลอดเวลา</string>
+    <string name="pro_subscribed_status_title">สถานะการป้องกัน</string>
+    <string name="pro_subscribed_active">ใช้งานอยู่</string>
+    <string name="pro_subscribed_item_virus_title">ป้องกันไวรัสแบบเรียลไทม์</string>
+    <string name="pro_subscribed_item_privacy_title">การตรวจสอบความเป็นส่วนตัว</string>
+    <string name="pro_subscribed_item_adfree_title">ใช้งานแบบไม่มีโฆษณา</string>
+    <string name="pro_subscribed_item_running">กำลังทำงาน</string>
+    <string name="pro_subscribed_item_enabled">เปิดใช้งาน</string>
+    <string name="pro_subscribed_item_working">ทำงานอยู่</string>
+    <string name="pro_subscribed_item_active">มีผลแล้ว</string>
+    <string name="pro_subscribed_cycle_label">รอบการสมัครสมาชิก:</string>
+    <string name="pro_subscribed_expire_label">สมัครสมาชิกใช้ได้ถึง:</string>
+    <string name="pro_subscribed_expire_unknown">--</string>
 </resources>

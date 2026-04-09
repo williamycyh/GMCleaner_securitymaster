@@ -340,4 +340,24 @@
     <string name="dash">-</string>
     <string name="app_permission_check">Kiểm tra quyền ứng dụng</string>
     <string name="app_permission_check_des">Kiểm tra ứng dụng nào đang sử dụng quyền nhạy cảm</string>
+    <string name="pro_monthly_plan">Gói tháng</string>
+    <string name="pro_yearly_plan">Gói năm</string>
+    <string name="pro_year_save_with_monthly">Tiết kiệm %1$d%% (%2$s/tháng)</string>
+    <string name="pro_year_monthly_equiv">(%1$s/tháng)</string>
+    <string name="pro_pay_detail_monthly">%1$s / tháng</string>
+    <string name="pro_pay_detail_yearly">%1$s / năm (≈ %2$s%3$s / tháng)</string>
+    <string name="pro_subscribed_title">Bảo vệ Pro đang hoạt động</string>
+    <string name="pro_subscribed_subtitle">Bảo vệ thời gian thực đã bật để giữ thiết bị của bạn an toàn mọi lúc.</string>
+    <string name="pro_subscribed_status_title">Trạng thái bảo vệ</string>
+    <string name="pro_subscribed_active">ĐANG HOẠT ĐỘNG</string>
+    <string name="pro_subscribed_item_virus_title">Bảo vệ virus thời gian thực</string>
+    <string name="pro_subscribed_item_privacy_title">Giám sát quyền riêng tư</string>
+    <string name="pro_subscribed_item_adfree_title">Trải nghiệm không quảng cáo</string>
+    <string name="pro_subscribed_item_running">Đang chạy</string>
+    <string name="pro_subscribed_item_enabled">Đã bật</string>
+    <string name="pro_subscribed_item_working">Đang hoạt động</string>
+    <string name="pro_subscribed_item_active">Đã kích hoạt</string>
+    <string name="pro_subscribed_cycle_label">Chu kỳ đăng ký:</string>
+    <string name="pro_subscribed_expire_label">Đăng ký có hiệu lực đến:</string>
+    <string name="pro_subscribed_expire_unknown">--</string>
 </resources>

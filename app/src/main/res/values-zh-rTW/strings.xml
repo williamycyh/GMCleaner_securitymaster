@@ -395,4 +395,24 @@
     <string name="dash">-</string>
     <string name="app_permission_check">應用程式權限檢查</string>
     <string name="app_permission_check_des">檢查哪些應用程式正在使用敏感權限</string>
+    <string name="pro_monthly_plan">月度方案</string>
+    <string name="pro_yearly_plan">年度方案</string>
+    <string name="pro_year_save_with_monthly">省下 %1$d%%（%2$s/月）</string>
+    <string name="pro_year_monthly_equiv">（%1$s/月）</string>
+    <string name="pro_pay_detail_monthly">%1$s / 月</string>
+    <string name="pro_pay_detail_yearly">%1$s / 年（約 %2$s%3$s / 月）</string>
+    <string name="pro_subscribed_title">您已啟用專業版保護</string>
+    <string name="pro_subscribed_subtitle">即時防護已生效，您的裝置正受到最高等級的安全保護</string>
+    <string name="pro_subscribed_status_title">防護狀態</string>
+    <string name="pro_subscribed_active">ACTIVE</string>
+    <string name="pro_subscribed_item_virus_title">即時病毒防護</string>
+    <string name="pro_subscribed_item_privacy_title">隱私監控</string>
+    <string name="pro_subscribed_item_adfree_title">無廣告體驗</string>
+    <string name="pro_subscribed_item_running">即時運行中</string>
+    <string name="pro_subscribed_item_enabled">已啟用</string>
+    <string name="pro_subscribed_item_working">運行中</string>
+    <string name="pro_subscribed_item_active">已生效</string>
+    <string name="pro_subscribed_cycle_label">訂閱週期：</string>
+    <string name="pro_subscribed_expire_label">訂閱有效期至：</string>
+    <string name="pro_subscribed_expire_unknown">--</string>
 </resources>
