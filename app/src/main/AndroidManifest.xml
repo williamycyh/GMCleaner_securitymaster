@@ -130,13 +130,13 @@
         <activity android:name="com.clean.securitymaster.page.security.BatteryInfoActivity" />
         <activity android:name="com.clean.securitymaster.page.ExitActivity" />
         <activity android:name="com.clean.securitymaster.page.security.ScanInstallListActivity" />
-<!--        <activity android:name="com.clean.securitymaster.page.security.NotiyScanInstallAct" />-->
+        <activity android:name="com.clean.securitymaster.page.security.NotiyScanInstallAct" />
         <activity android:name="com.clean.securitymaster.page.security.ScanUninstallListActivity" />
-<!--        <activity android:name="com.clean.securitymaster.page.security.NotiyScanUninstallAct" />-->
+        <activity android:name="com.clean.securitymaster.page.security.NotiyScanUninstallAct" />
         <activity android:name="com.clean.securitymaster.page.NoDisrbActivity" />
 
         <activity android:name="com.clean.securitymaster.page.WifiCheckActivity" />
-        <activity android:name="com.clean.securitymaster.pro.ProActivity" />
+        <activity android:name="com.clean.securitymaster.pro.PurchaseActivity" />
 
 
 <!--        <service

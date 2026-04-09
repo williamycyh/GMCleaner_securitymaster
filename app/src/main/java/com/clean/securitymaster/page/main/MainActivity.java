@@ -16,7 +16,7 @@ import com.clean.securitymaster.ads.InterstitialAdPool;
 //import com.clean.securitymaster.service.ServiceManager;
 import com.clean.securitymaster.page.security.NotiyScanUninstallAct;
 import com.clean.securitymaster.page.security.NotiyScanInstallAct;
-import com.clean.securitymaster.pro.ProActivity;
+import com.clean.securitymaster.pro.PurchaseActivity;
 import com.clean.securitymaster.page.setting.SettingActivity;
 import com.clean.securitymaster.utils.ShortcutIconHelper;
 import com.clean.securitymaster.rate.Rate;
@@ -112,7 +112,7 @@ public class MainActivity extends BaseActivity implements ObserverInterface {
             proView.setOnClickListener(new View.OnClickListener() {
                 @Override
                 public void onClick(View v) {
-                    ProActivity.startMe(MainActivity.this);
+                    PurchaseActivity.startMe(MainActivity.this);
                 }
             });
         }

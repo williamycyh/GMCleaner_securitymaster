@@ -12,15 +12,15 @@ import java.util.List;
  * Compatibility wrapper for old BillCommon API.
  * Internally delegates to the existing BillUtils implementation.
  */
-public final class BillCommon {
+public final class PurchaseUtils {
     public static final String ONE_MONTH_PRO = BillUtils.ONE_MONTH_PRO;
     public static final String ONE_YEAR_PRO = BillUtils.ONE_YEAR_PRO;
 
-    private static final BillCommon INSTANCE = new BillCommon();
+    private static final PurchaseUtils INSTANCE = new PurchaseUtils();
 
-    private BillCommon() {}
+    private PurchaseUtils() {}
 
-    public static BillCommon getInstance() {
+    public static PurchaseUtils getInstance() {
         return INSTANCE;
     }
 

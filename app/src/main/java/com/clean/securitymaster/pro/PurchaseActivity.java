@@ -1,7 +1,6 @@
 package com.clean.securitymaster.pro;
 
 import android.app.Activity;
-import android.app.AlertDialog;
 import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
@@ -27,10 +26,10 @@ import java.util.Date;
 import java.util.List;
 import java.util.Locale;
 
-public class ProActivity extends AppCompatActivity implements View.OnClickListener {
+public class PurchaseActivity extends AppCompatActivity implements View.OnClickListener {
 
     public static void startMe(Activity activity) {
-        Intent intent = new Intent(activity, ProActivity.class);
+        Intent intent = new Intent(activity, PurchaseActivity.class);
         activity.startActivity(intent);
     }
 
@@ -91,7 +90,7 @@ public class ProActivity extends AppCompatActivity implements View.OnClickListen
 
         handlePurchased();
 
-        BillCommon.getInstance().setPurchasesUpdatedIml(purchasesList -> {
+        PurchaseUtils.getInstance().setPurchasesUpdatedIml(purchasesList -> {
             if (purchasesList != null) {
                 handlePurchased();
             }
@@ -99,8 +98,8 @@ public class ProActivity extends AppCompatActivity implements View.OnClickListen
     }
 
     private void handlePurchased() {
-        Purchase purchasedItem = BillCommon.getInstance().getPurchasedItem();
-        Purchase pendingItem = BillCommon.getInstance().getPurchasePendingItem();
+        Purchase purchasedItem = PurchaseUtils.getInstance().getPurchasedItem();
+        Purchase pendingItem = PurchaseUtils.getInstance().getPurchasePendingItem();
         if (purchasedItem != null || pendingItem != null) {
             showSubscribedLayout();
             if (purchasedItem != null && !purchasedItem.getProducts().isEmpty()) {
@@ -150,9 +149,9 @@ public class ProActivity extends AppCompatActivity implements View.OnClickListen
         }
         Calendar calendar = Calendar.getInstance();
         calendar.setTimeInMillis(purchaseTime);
-        if (BillCommon.ONE_MONTH_PRO.equalsIgnoreCase(sku)) {
+        if (PurchaseUtils.ONE_MONTH_PRO.equalsIgnoreCase(sku)) {
             calendar.add(Calendar.MONTH, 1);
-        } else if (BillCommon.ONE_YEAR_PRO.equalsIgnoreCase(sku)) {
+        } else if (PurchaseUtils.ONE_YEAR_PRO.equalsIgnoreCase(sku)) {
             calendar.add(Calendar.YEAR, 1);
         } else {
             return null;
@@ -161,10 +160,10 @@ public class ProActivity extends AppCompatActivity implements View.OnClickListen
     }
 
     private String getSubscribedCycle(String sku) {
-        if (BillCommon.ONE_MONTH_PRO.equalsIgnoreCase(sku)) {
+        if (PurchaseUtils.ONE_MONTH_PRO.equalsIgnoreCase(sku)) {
             return getString(R.string.pro_monthly_plan);
         }
-        if (BillCommon.ONE_YEAR_PRO.equalsIgnoreCase(sku)) {
+        if (PurchaseUtils.ONE_YEAR_PRO.equalsIgnoreCase(sku)) {
             return getString(R.string.pro_yearly_plan);
         }
         return getString(R.string.pro_subscribed_expire_unknown);
@@ -246,7 +245,7 @@ public class ProActivity extends AppCompatActivity implements View.OnClickListen
 
     private void setProDetail() {
         try {
-            List<ProductDetails> detailsList = BillCommon.getInstance().getSkuList();
+            List<ProductDetails> detailsList = PurchaseUtils.getInstance().getSkuList();
             if (detailsList == null || detailsList.isEmpty()) {
                 return;
             }
@@ -280,13 +279,13 @@ public class ProActivity extends AppCompatActivity implements View.OnClickListen
                 if (oneYearDetail == null) {
                     return;
                 }
-                BillCommon.getInstance().buyPro(subsDetails, this, oneYearDetail.getOfferToken());
+                PurchaseUtils.getInstance().buyPro(subsDetails, this, oneYearDetail.getOfferToken());
                 MyCommon.firebaseEventPurchase(this, "sku_year_10", 18.99);
             } else {
                 if (oneMonthDetail == null) {
                     return;
                 }
-                BillCommon.getInstance().buyPro(subsDetails, this, oneMonthDetail.getOfferToken());
+                PurchaseUtils.getInstance().buyPro(subsDetails, this, oneMonthDetail.getOfferToken());
                 MyCommon.firebaseEventPurchase(this, "sku_month_10", 3.99);
             }
         } else if (id == R.id.year_plan_card) {
