@@ -308,6 +308,9 @@ public class MainActivity extends BaseActivity implements ObserverInterface {
 
     //首页onresume显示的一个ad标识
     public static boolean canMainFullShow = false;
+    // 记录上次展示首页返回插屏的时间
+    private static long lastAdShowTime = 0L;
+    private static final long AD_INTERVAL_MS = 30 * 1000L; // 30s
     public static void setCanMainFullShow(boolean show){
         canMainFullShow = show;
     }
@@ -317,8 +320,15 @@ public class MainActivity extends BaseActivity implements ObserverInterface {
 
         //show main ad
         if(canMainFullShow){
-            InterstitialAdPool.showBackFullscreen(shown -> {
-            }, this);
+            long currentTime = System.currentTimeMillis();
+            long timeSinceLastAd = currentTime - lastAdShowTime;
+            if (timeSinceLastAd >= AD_INTERVAL_MS) {
+                InterstitialAdPool.showBackFullscreen(shown -> {
+                    if (shown) {
+                        lastAdShowTime = System.currentTimeMillis();
+                    }
+                }, this);
+            }
             canMainFullShow = false;
         }
 //        if(!NativeAdPool.isReady(AdUnit.ADUNIT_NATIVE_2)){

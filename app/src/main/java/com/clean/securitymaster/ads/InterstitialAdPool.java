@@ -47,6 +47,9 @@ public final class InterstitialAdPool {
                             @Nullable InterstitialHelper.AdCallback cb,
                             Activity activity, boolean showDialog) {
         if(!AdCenter.Companion.isAdShow()){
+            if (cb != null) {
+                cb.onFinish(false);
+            }
             return;
         }
         log("show");
