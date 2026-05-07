@@ -97,6 +97,14 @@ public class AppService extends MyIntentService {
     @Override
     public void onCreate() {
         super.onCreate();
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O && !isForegroundRunning) {
+            try {
+                notificationShow();
+                isForegroundRunning = true;
+            } catch (Exception e) {
+                AppLog.e("AppService early foreground", e);
+            }
+        }
 //        notificationShow();
         mGestureUnlockLockViewManager = new GestureUnlockLockViewManager();
         mWindowManager = (WindowManager) getSystemService(Context.WINDOW_SERVICE);
