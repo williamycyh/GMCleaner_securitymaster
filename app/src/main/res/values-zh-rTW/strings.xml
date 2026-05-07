@@ -175,7 +175,7 @@
     <string name="per_outgoing_call_des">此應用程式可查看撥出電話期間撥打的號碼，並可選擇將通話重新導向至其他號碼或完全中止通話。這可能會增加數據計劃的費用，並且存在很高的隱私風險。</string>
     <string name="per_record_audio_des">此應用程式可以錄製音頻，並且會為您的隱私帶來風險。</string>
     <string name="per_camera_des">此應用程式可以存取相機設備，並且會對您的隱私造成風險。</string>
-    <string name="in_danger">需要您的支票</string>
+    <string name="in_danger">需要您的檢查</string>
     <string name="resolve_all">解決所有</string>
     <string name="virus_app">病毒應用</string>
     <string name="app_virus_content">此應用程式可能會導致多種問題，例如檔案和系統損壞或建立後門</string>
