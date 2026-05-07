@@ -7,12 +7,15 @@ import android.app.PendingIntent;
 import android.app.Service;
 import android.content.Context;
 import android.content.Intent;
+import android.content.pm.ServiceInfo;
 import android.os.Build;
 
 import androidx.annotation.RequiresApi;
+import androidx.core.app.ServiceCompat;
 
 import com.clean.securitymaster.R;
 import com.clean.securitymaster.page.main.MainActivity;
+import com.clean.securitymaster.utils.AppLog;
 
 @RequiresApi(api = Build.VERSION_CODES.O)
 public class NotificationUtil {
@@ -20,8 +23,26 @@ public class NotificationUtil {
     private static final String NOTIFICATION_CHANNEL_ID = "10101";
 
 
+    /**
+     * API 31+ may throw when promoting from background; we match by class name so minSdk &lt; 31 does not
+     * reference {@code android.app.ForegroundServiceStartNotAllowedException} in bytecode.
+     */
+    public static boolean isForegroundServiceStartNotAllowed(Throwable t) {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.S) {
+            return false;
+        }
+        while (t != null) {
+            if ("android.app.ForegroundServiceStartNotAllowedException".equals(t.getClass().getName())) {
+                return true;
+            }
+            t = t.getCause();
+        }
+        return false;
+    }
+
+    /** @return false if foreground promotion failed */
     @RequiresApi(api = Build.VERSION_CODES.O)
-    public static void createNotification(Service mContext) {
+    public static boolean createNotification(Service mContext) {
         Intent resultIntent = new Intent(mContext, MainActivity.class);
         resultIntent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
 
@@ -50,7 +71,20 @@ public class NotificationUtil {
                 .setSmallIcon(R.drawable.logo_small)
                 .setContentIntent(resultPendingIntent);
 
-        mContext.startForeground(145, mBuilder.build());
+        try {
+            ServiceCompat.startForeground(
+                    mContext, 145, mBuilder.build(), ServiceInfo.FOREGROUND_SERVICE_TYPE_SPECIAL_USE);
+            return true;
+        } catch (Exception e) {
+            if (isForegroundServiceStartNotAllowed(e)) {
+                AppLog.e("startForeground not allowed (background)", e);
+            } else {
+                AppLog.e("createNotification startForeground failed", e);
+            }
+            // Started via startForegroundService: must not linger without startForeground (timeout ANR/crash).
+            mContext.stopSelf();
+            return false;
+        }
 
 //        new Handler().postDelayed(() -> {
 //            /*if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {

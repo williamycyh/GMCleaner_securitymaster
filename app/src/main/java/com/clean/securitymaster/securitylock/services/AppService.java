@@ -14,6 +14,7 @@ import android.content.Intent;
 import android.content.IntentFilter;
 import android.content.pm.PackageManager;
 import android.content.pm.ResolveInfo;
+import android.content.pm.ServiceInfo;
 import android.graphics.PixelFormat;
 import android.os.Build;
 import android.os.Handler;
@@ -30,6 +31,7 @@ import android.widget.RemoteViews;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.core.app.NotificationCompat;
+import androidx.core.app.ServiceCompat;
 import androidx.work.OneTimeWorkRequest;
 import androidx.work.WorkManager;
 
@@ -99,8 +101,9 @@ public class AppService extends MyIntentService {
         super.onCreate();
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O && !isForegroundRunning) {
             try {
-                notificationShow();
-                isForegroundRunning = true;
+                if (notificationShow()) {
+                    isForegroundRunning = true;
+                }
             } catch (Exception e) {
                 AppLog.e("AppService early foreground", e);
             }
@@ -141,17 +144,11 @@ public class AppService extends MyIntentService {
     private boolean isForegroundRunning = false;
     @Override
     public int onStartCommand(Intent intent, int flags, int startId) {
-        // Hard fallback for API 26+: enter foreground immediately to avoid timeout.
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O && !isForegroundRunning) {
-            try {
-                NotificationUtil.createNotification(this);
-            } catch (Exception ignore) {
-            }
-        }
-
-        // 1. 确保在调用父类之前设置前台状态，这是最关键的一步
         if (!isForegroundRunning) {
-            notificationShow();
+            if (!notificationShow()) {
+                stopSelf(startId);
+                return START_STICKY;
+            }
             isForegroundRunning = true;
         }
 
@@ -187,16 +184,23 @@ public class AppService extends MyIntentService {
         return instance;
     }
 
-    private void notificationShow(){
-        if(!PreferenceUtils.isShowHideNotificationManager()){
+    /** @return false if {@link Service#startForeground} was not allowed (e.g. app in background on API 31+). */
+    private boolean notificationShow() {
+        boolean ok;
+        if (!PreferenceUtils.isShowHideNotificationManager()) {
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-                NotificationUtil.createNotification(this);
+                ok = NotificationUtil.createNotification(this);
+            } else {
+                ok = true;
             }
         } else {
             createNotificationChannel(this);
-            updateNotification();
+            ok = updateNotification();
         }
-        notificationClick(this);
+        if (ok) {
+            notificationClick(this);
+        }
+        return ok;
     }
 
     private void runForever() {
@@ -653,10 +657,26 @@ public class AppService extends MyIntentService {
         }
     };
 
-    public void updateNotification() {
-        startForeground(com.clean.securitymaster.service.NotificationUtil.ID_NOTIFI_MANAGER, showNotification(this));
-        if (!PreferenceUtils.isShowHideNotificationManager())
-            deleteViewNotifi();
+    public boolean updateNotification() {
+        try {
+            ServiceCompat.startForeground(
+                    this,
+                    com.clean.securitymaster.service.NotificationUtil.ID_NOTIFI_MANAGER,
+                    showNotification(this),
+                    ServiceInfo.FOREGROUND_SERVICE_TYPE_SPECIAL_USE);
+            if (!PreferenceUtils.isShowHideNotificationManager()) {
+                deleteViewNotifi();
+            }
+            return true;
+        } catch (Exception e) {
+            if (NotificationUtil.isForegroundServiceStartNotAllowed(e)) {
+                AppLog.e("AppService updateNotification FGS not allowed", e);
+            } else {
+                AppLog.e("AppService updateNotification failed", e);
+            }
+            stopSelf();
+            return false;
+        }
     }
 
     public void deleteViewNotifi() {
