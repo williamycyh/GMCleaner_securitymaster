@@ -77,7 +77,7 @@ public class MainActivity extends BaseActivity implements ObserverInterface {
         initView();
         initData();
         initControl();
-        ShortcutIconHelper.shortcutCreate(this);
+        ShortcutIconHelper.scheduleShortcutCreate(this);
         showDialog();
 
         startNotifyAlertShow();

@@ -9,6 +9,8 @@ import android.graphics.Canvas;
 import android.graphics.drawable.Drawable;
 import android.graphics.drawable.Icon;
 import android.os.Build;
+import android.os.Handler;
+import android.os.Looper;
 import android.util.TypedValue;
 
 import androidx.annotation.ColorRes;
@@ -63,6 +65,24 @@ public class ShortcutIconHelper {
         shortcutIntent.putExtra(Config.DATA_OPEN_FUNCTION, function.id);
         return shortcutIntent;
     }
+    /**
+     * Register shortcuts after {@link android.app.Activity#onCreate} returns so
+     * {@link ShortcutManager#setDynamicShortcuts} Binder IPC does not block startup / trigger ANR.
+     */
+    public static void scheduleShortcutCreate(Context context) {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.N_MR1) {
+            return;
+        }
+        final Context app = context.getApplicationContext();
+        new Handler(Looper.getMainLooper()).post(() -> {
+            try {
+                shortcutCreate(app);
+            } catch (Exception e) {
+                AppLog.e("scheduleShortcutCreate failed", e);
+            }
+        });
+    }
+
     public static void shortcutCreate(Context context){
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N_MR1) {
 
@@ -102,7 +122,11 @@ public class ShortcutIconHelper {
 //                            null, context, se.arctosoft.vault.MainActivity.class))
 //                    .build();
 
-            shortcutManager.setDynamicShortcuts(Arrays.asList(scanShortcut, cleanShortcut, wifiShortcut, appManagerShortcut));
+            try {
+                shortcutManager.setDynamicShortcuts(Arrays.asList(scanShortcut, cleanShortcut, wifiShortcut, appManagerShortcut));
+            } catch (Exception e) {
+                AppLog.e("setDynamicShortcuts failed", e);
+            }
         }
     }
 }
