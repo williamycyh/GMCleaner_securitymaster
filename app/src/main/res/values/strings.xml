@@ -157,7 +157,7 @@
 
     <string name="intruder_selfie">Intruder Selfie</string>
     <string name="vibrate">Vibration</string>
-    <string name="app_ruround_protected">Your device is protected</string>
+    <string name="app_ruround_protected">Keeping Your Device Secure</string>
     <string name="app_background_task">This app background task</string>
     <string name="create_password">Create Password</string>
     <string name="create_pattern_lock">Create a pattern lock</string>
