@@ -94,7 +94,6 @@ public class NotiCleanActivity extends BaseActivity implements ObserverInterface
 
             @Override
             public void onSwiped(RecyclerView.ViewHolder viewHolder, int swipeDir) {
-                // Remove item from backing list here
                 int position = viewHolder.getAdapterPosition();
                 lstNotifi.remove(position);
                 mNotificationCleanAdapter.notifyItemRemoved(position);
@@ -140,24 +139,26 @@ public class NotiCleanActivity extends BaseActivity implements ObserverInterface
 
     @Override
     public void notifyAction(Object action) {
-        if (action instanceof EvbAddListNoti) {
-            List<NotifiModel> notification = ((EvbAddListNoti) action).lst;
-//            if (notification.size() == 1) {
-//                lstNotifi.add(0, notification.get(0));
-//            } else {
-//                lstNotifi.clear();
-//                lstNotifi.addAll(notification);
-//            }
-            lstNotifi.clear();
-            lstNotifi.addAll(notification);
-            mNotificationCleanAdapter.notifyDataSetChanged();
+        if (!(action instanceof EvbAddListNoti)) {
+            return;
         }
+        final List<NotifiModel> snapshot = ((EvbAddListNoti) action).lst;
+        runOnUiThread(() -> {
+            if (isFinishing()) {
+                return;
+            }
+            lstNotifi.clear();
+            if (snapshot != null) {
+                lstNotifi.addAll(new ArrayList<>(snapshot));
+            }
+            mNotificationCleanAdapter.notifyDataSetChanged();
+        });
     }
 
     @Override
     protected void onDestroy() {
         super.onDestroy();
-        ObserverUtils.getInstance().removeObserver(this::notifyAction);
+        ObserverUtils.getInstance().removeObserver(this);
     }
 
     @Override
