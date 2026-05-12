@@ -3,21 +3,16 @@ package com.clean.securitymaster.databean;
 import android.content.Context;
 import android.content.Intent;
 import android.content.pm.ApplicationInfo;
-import android.content.pm.PackageInfo;
-import android.content.pm.PackageManager;
 import android.content.pm.ResolveInfo;
 import android.database.SQLException;
 import android.os.AsyncTask;
-import android.os.Build;
 import android.text.TextUtils;
 
 import com.clean.securitymaster.db.DataHelper;
 import com.clean.securitymaster.db.FSEnvi;
 import com.clean.securitymaster.bean.TaskInfo;
-import com.clean.securitymaster.page.mysafe.SecurityCheckUtil;
 import com.clean.securitymaster.page.mysafe.SecurityStatus;
 import com.clean.securitymaster.utils.AppLog;
-import com.clean.securitymaster.utils.Config;
 import com.clean.securitymaster.utils.PreferenceUtils;
 
 import java.io.IOException;
@@ -53,7 +48,7 @@ public class TaskScanAntivirus extends AsyncTask<Void, String, List<TaskInfo>> {
     }
 
     public interface OnTaskListListener {
-        void OnResult(List<TaskInfo> lstDangerous, List<TaskInfo> lstVirus, List<TaskInfo> lstSignError, List<TaskInfo> lstDebuggable);
+        void OnResult(List<TaskInfo> lstDangerous, List<TaskInfo> lstVirus, List<TaskInfo> lstSignError, List<TaskInfo> lstDebuggable, int scannedAppsTotal);
 
         void onProgress(String appName, String virusName, String dangerousSize, String progress);
     }
@@ -87,19 +82,19 @@ public class TaskScanAntivirus extends AsyncTask<Void, String, List<TaskInfo>> {
                 ApplicationInfo appInfo = mContext.getPackageManager().getApplicationInfo(pkgName, 0);
                 if ((appInfo.flags & ApplicationInfo.FLAG_SYSTEM) == 0) {
                     mTaskInfo = new TaskInfo(mContext, appInfo);
-                    mTaskInfo.setLstPermissonDangerous(getListPermissionDangerous(mContext, mTaskInfo.getPackageName()));
+                    mTaskInfo.setLstPermissonDangerous(new ArrayList<>());
                     rCode = FSEnvi.scanFile(appInfo.sourceDir);
                     if (rCode > 0) {
                         mTaskInfo.setVirusName(mDataHelper.getVname(rCode));
                     }
 //                    mTaskInfo.setDebuggableFlag(SecurityCheckUtil.isAppDebuggable(appInfo));
-                    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
-                        boolean signerror = SecurityCheckUtil.isSignatureRisky(mContext, pkgName);
-                        if(signerror){
-                            mTaskInfo.setSignFlagError(signerror);
-//                            mTaskInfo.setVirusName(mContext.getString(R.string.suspicious_signature));
-                        }
-                    }
+                    // 暂不启用本地签名校验（与产品策略一致）
+//                    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
+//                        boolean signerror = SecurityCheckUtil.isSignatureRisky(mContext, pkgName);
+//                        if (signerror) {
+//                            mTaskInfo.setSignFlagError(signerror);
+//                        }
+//                    }
                     lstApp.add(mTaskInfo);
                 }
                 Thread.sleep(timeSleep);
@@ -114,19 +109,19 @@ public class TaskScanAntivirus extends AsyncTask<Void, String, List<TaskInfo>> {
                     ApplicationInfo appInfo = mContext.getPackageManager().getApplicationInfo(mResolveInfo.activityInfo.packageName, 0);
                     if ((appInfo.flags & ApplicationInfo.FLAG_SYSTEM) == 0) {
                         mTaskInfo = new TaskInfo(mContext, appInfo);
-                        mTaskInfo.setLstPermissonDangerous(getListPermissionDangerous(mContext, mTaskInfo.getPackageName()));
+                        mTaskInfo.setLstPermissonDangerous(new ArrayList<>());
                         rCode = FSEnvi.scanFile(appInfo.sourceDir);
                         if (rCode > 0) {
                             mTaskInfo.setVirusName(mDataHelper.getVname(rCode));
                         }
 //                        mTaskInfo.setDebuggableFlag(SecurityCheckUtil.isAppDebuggable(appInfo));
-                        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
-                            boolean signerror = SecurityCheckUtil.isSignatureRisky(mContext, mResolveInfo.activityInfo.packageName);
-                            if(signerror){
-                                mTaskInfo.setSignFlagError(signerror);
-//                                mTaskInfo.setVirusName(mContext.getString(R.string.suspicious_signature));
-                            }
-                        }
+                        // 暂不启用本地签名校验（与产品策略一致）
+//                        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
+//                            boolean signerror = SecurityCheckUtil.isSignatureRisky(mContext, mResolveInfo.activityInfo.packageName);
+//                            if (signerror) {
+//                                mTaskInfo.setSignFlagError(signerror);
+//                            }
+//                        }
                         lstApp.add(mTaskInfo);
                     }
                     Thread.sleep(timeSleep);
@@ -170,48 +165,21 @@ public class TaskScanAntivirus extends AsyncTask<Void, String, List<TaskInfo>> {
                 } else if (!mTaskInfo.getLstPermissonDangerous().isEmpty()) {
                     lstDangerous.add(mTaskInfo);
                 }
-                if(mTaskInfo.isSignFlagError()){
-                    lstSignError.add(mTaskInfo);
-                }
+                // 签名校验已关闭，不再归入 lstSignError
+//                if (mTaskInfo.isSignFlagError()) {
+//                    lstSignError.add(mTaskInfo);
+//                }
                 if(mTaskInfo.isDebuggableFlag()){
                     lstDebuggable.add(mTaskInfo);
                 }
             }
-            mOnTaskListListener.OnResult(lstDangerous, lstVisrus, lstSignError, lstDebuggable);
+            mOnTaskListListener.OnResult(lstDangerous, lstVisrus, lstSignError, lstDebuggable, taskInfos.size());
         }
         try{
             mDataHelper.close();
         }catch (Exception e){
         }
 
-    }
-
-    public List<Config.PERMISSION_DANGEROUS> getListPermissionDangerous(Context mContext, String appPackage) {
-        List<String> lstPer = getGrantedPermissions(mContext, appPackage);
-        List<Config.PERMISSION_DANGEROUS> lstDangerous = new ArrayList<>();
-        for (String permission : lstPer) {
-            for (Config.PERMISSION_DANGEROUS permissionDangerous : Config.PERMISSION_DANGEROUS.values()) {
-                if (permission.equals(permissionDangerous.name)) {
-                    lstDangerous.add(permissionDangerous);
-                    break;
-                }
-            }
-        }
-        return lstDangerous;
-    }
-
-    public List<String> getGrantedPermissions(Context mContext, String appPackage) {
-        List<String> granted = new ArrayList<>();
-        try {
-            PackageInfo pi = mContext.getPackageManager().getPackageInfo(appPackage, PackageManager.GET_PERMISSIONS);
-            for (int i = 0; i < pi.requestedPermissions.length; i++) {
-                if ((pi.requestedPermissionsFlags[i] & PackageInfo.REQUESTED_PERMISSION_GRANTED) != 0) {
-                    granted.add(pi.requestedPermissions[i]);
-                }
-            }
-        } catch (Exception e) {
-        }
-        return granted;
     }
 
 }

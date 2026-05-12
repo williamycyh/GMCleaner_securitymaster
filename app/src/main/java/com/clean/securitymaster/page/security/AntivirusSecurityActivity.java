@@ -61,14 +61,18 @@ public class AntivirusSecurityActivity extends BaseActivity {
     TextView tvToolbar;
     @BindView(R.id.antivirusScanView)
     AntivirusScanView mAntivirusScanView;
-    @BindView(R.id.tv_number_virus)
-    TextView tvVirusNumber;
-    @BindView(R.id.tv_number_dangerous)
-    TextView tvDangerousNumber;
+    @BindView(R.id.tv_scan_result_scanned)
+    TextView tvScanResultScanned;
+    @BindView(R.id.tv_scan_result_safe)
+    TextView tvScanResultSafe;
+    @BindView(R.id.tv_scan_result_suspicious)
+    TextView tvScanResultSuspicious;
     @BindView(R.id.ll_background)
     View llBackground;
     @BindView(R.id.tv_total_issues)
     TextView tvTotalIssues;
+    @BindView(R.id.tv_antivirus_hero_title)
+    TextView tvAntivirusHeroTitle;
     @BindView(R.id.ll_virus)
     View llVirus;
     @BindView(R.id.ll_dangerous)
@@ -119,6 +123,16 @@ public class AntivirusSecurityActivity extends BaseActivity {
     private boolean isScanPrivacyComplete;
     private boolean isScanAppStarted;
 
+    private int mScannedAppCount;
+    private int mTrustPrivacyScannedCount;
+    private int mTrustCloudResultCount;
+
+    /** Trust 云结果摘要：score 小于 6 计安全，大于等于 6 计可疑（与列表阈值一致）。 */
+    private int mSummarySafeCount;
+    private int mSummarySuspiciousCount;
+
+    public List<TaskInfo> lstAppSuspiciousError = new ArrayList<>();
+
     @Override
     protected void onCreate(@Nullable Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -167,6 +181,11 @@ public class AntivirusSecurityActivity extends BaseActivity {
     }
 
     private void initData() {
+        mScannedAppCount = 0;
+        mTrustPrivacyScannedCount = 0;
+        mTrustCloudResultCount = 0;
+        mSummarySafeCount = 0;
+        mSummarySuspiciousCount = 0;
         mAntivirusScanView.setVisibility(View.VISIBLE);
         mAntivirusScanView.startAnimationScan();
         isScanningComplete = false;
@@ -179,12 +198,13 @@ public class AntivirusSecurityActivity extends BaseActivity {
         }
     }
 
-    /** 本地 {@link TaskScanAntivirus} 全量扫描（病毒 / 危险 / 签名校验等）。 */
+    /** 本地 {@link TaskScanAntivirus}：病毒库扫描（签名校验已关闭）。 */
     private void startAntivirusScanLocal() {
         new TaskScanAntivirus(this, 10, new TaskScanAntivirus.OnTaskListListener() {
             @Override
-            public void OnResult(List<TaskInfo> lstDangerous, List<TaskInfo> lstVirus, List<TaskInfo> lstSignError, List<TaskInfo> lstDebuggable) {
+            public void OnResult(List<TaskInfo> lstDangerous, List<TaskInfo> lstVirus, List<TaskInfo> lstSignError, List<TaskInfo> lstDebuggable, int scannedAppsTotal) {
                 YoYo.with(Techniques.FadeOut).duration(1000).playOn(mAntivirusScanView);
+                mScannedAppCount = scannedAppsTotal;
                 lstAppDangerous.clear();
                 lstAppDangerous.addAll(lstDangerous);
                 lstAppVirus.clear();
@@ -195,7 +215,9 @@ public class AntivirusSecurityActivity extends BaseActivity {
                 imMenuToolbar.setVisibility(View.VISIBLE);
                 PreferenceUtils.setLastAntivirusTime(System.currentTimeMillis());
 
-                updateSignError(lstSignError);
+                updateSignError(null);
+                mSummarySuspiciousCount = 0;
+                mSummarySafeCount = Math.max(0, mScannedAppCount - lstAppVirus.size());
                 updateDevicesCheck();
                 updateData();
 //                MyCommon.showFullScreen(AntivirusActivity.this);
@@ -217,7 +239,7 @@ public class AntivirusSecurityActivity extends BaseActivity {
         }).execute();
     }
 
-    /** Trustlook 云扫 + 并行 {@link TaskScanPrivacy}（危险应用与设备项）。 */
+    /** Trustlook 云扫 + 并行 {@link TaskScanPrivacy}（仅设备安全项；已不做敏感权限扫描）。 */
     private void startAntivirusScanTrustlook() {
         isScanAppComplete = false;
         isScanPrivacyComplete = false;
@@ -302,6 +324,9 @@ public class AntivirusSecurityActivity extends BaseActivity {
                     mAntivirusScanView.setContent(errorMessage);
                     // lab 此处不结束扫描会卡在等待云扫；仍结束以便并行 TaskScanPrivacy 结果能展示
                     isScanAppComplete = true;
+                    mTrustCloudResultCount = 0;
+                    mSummarySafeCount = 0;
+                    mSummarySuspiciousCount = 0;
                     onTrustlookScansFinished();
                 });
             }
@@ -319,6 +344,8 @@ public class AntivirusSecurityActivity extends BaseActivity {
             @Override
             public void onScanFinished(List<AppInfo> results) {
                 runOnUiThread(() -> {
+                    mTrustCloudResultCount = results != null ? results.size() : 0;
+                    applyTrustSummaryCountsFromCloud(results);
                     loadNative();
                     lstAppVirus.clear();
                     if (results != null && !results.isEmpty()) {
@@ -337,9 +364,10 @@ public class AntivirusSecurityActivity extends BaseActivity {
     private void startPrivacyScanForTrust() {
         new TaskScanPrivacy(this, 0L, new TaskScanPrivacy.OnTaskListListener() {
             @Override
-            public void OnResult(List<TaskInfo> lstDangerous, List<TaskInfo> lstVirus) {
+            public void OnResult(List<TaskInfo> lstDangerous, List<TaskInfo> lstVirus, int scannedAppsTotal) {
                 runOnUiThread(() -> {
                     isScanPrivacyComplete = true;
+                    mTrustPrivacyScannedCount = scannedAppsTotal;
                     lstAppDangerous.clear();
                     lstAppDangerous.addAll(lstDangerous);
                     onTrustlookScansFinished();
@@ -373,6 +401,8 @@ public class AntivirusSecurityActivity extends BaseActivity {
 
         lstAppSuspiciousError.clear();
         sign_error_layout.setVisibility(View.GONE);
+
+        mScannedAppCount = Math.max(mTrustPrivacyScannedCount, mTrustCloudResultCount);
 
         updateDevicesCheck();
         updateData();
@@ -411,6 +441,33 @@ public class AntivirusSecurityActivity extends BaseActivity {
         }
     }
 
+    private void applyTrustSummaryCountsFromCloud(List<AppInfo> results) {
+        mSummarySafeCount = 0;
+        mSummarySuspiciousCount = 0;
+        if (results == null) {
+            return;
+        }
+        for (AppInfo ai : results) {
+            if (TextUtils.isEmpty(ai.getPackageName())) {
+                continue;
+            }
+            try {
+                ApplicationInfo appInfo = getPackageManager().getApplicationInfo(ai.getPackageName(), 0);
+                if ((appInfo.flags & ApplicationInfo.FLAG_SYSTEM) != 0) {
+                    continue;
+                }
+            } catch (PackageManager.NameNotFoundException e) {
+                continue;
+            }
+            int sc = ai.getScore();
+            if (sc < 6) {
+                mSummarySafeCount++;
+            } else {
+                mSummarySuspiciousCount++;
+            }
+        }
+    }
+
     private TaskInfo buildTaskInfoFromTrust(AppInfo trustAppInfo) {
         try {
             ApplicationInfo appInfo = getPackageManager().getApplicationInfo(trustAppInfo.getPackageName(), 0);
@@ -429,7 +486,6 @@ public class AntivirusSecurityActivity extends BaseActivity {
         }
     }
 
-    public List<TaskInfo> lstAppSuspiciousError = new ArrayList<>();
 //    public List<TaskInfo> lstAppDebuggableError = new ArrayList<>();
     void updateSignError(List<TaskInfo> lstSignError){
         if(lstSignError != null && !lstSignError.isEmpty()){
@@ -441,6 +497,7 @@ public class AntivirusSecurityActivity extends BaseActivity {
             lstAppSuspiciousError.clear();
             sign_error_layout.setVisibility(View.GONE);
         }
+        bindScanResultSummary();
     }
 
     void updateDevicesCheck(){
@@ -451,10 +508,8 @@ public class AntivirusSecurityActivity extends BaseActivity {
         if(checks == null || checks.isEmpty()){
             devices_error_layout_1.setVisibility(View.GONE);
             devices_error_layout_2.setVisibility(View.GONE);
-            if (trustlookScanMode) {
-                tv_check_dangerous_devices.setOnClickListener(null);
-                tv_check_dangerous_devices_2.setOnClickListener(null);
-            }
+            tv_check_dangerous_devices.setOnClickListener(null);
+            tv_check_dangerous_devices_2.setOnClickListener(null);
         } else {
             if(checks.size() == 1){
                 devices_error_layout_1.setVisibility(View.VISIBLE);
@@ -463,10 +518,8 @@ public class AntivirusSecurityActivity extends BaseActivity {
                 tv_dangerous_content_devices.setText(checks.get(0).msg);
 
                 devices_error_layout_2.setVisibility(View.GONE);
-                if (trustlookScanMode) {
-                    tv_check_dangerous_devices.setOnClickListener(v -> onSecurityResolve(checks.get(0)));
-                    tv_check_dangerous_devices_2.setOnClickListener(null);
-                }
+                tv_check_dangerous_devices.setOnClickListener(v -> onSecurityResolve(checks.get(0)));
+                tv_check_dangerous_devices_2.setOnClickListener(null);
             } else {
                 devices_error_layout_1.setVisibility(View.VISIBLE);
                 // 设置标题
@@ -477,19 +530,25 @@ public class AntivirusSecurityActivity extends BaseActivity {
                 // 设置标题
                 tv_number_dangerous_debugable_2.setText(getString(R.string.phone_security_detect));
                 tv_dangerous_content_devices_2.setText(checks.get(1).msg);
-                if (trustlookScanMode) {
-                    tv_check_dangerous_devices.setOnClickListener(v -> onSecurityResolve(checks.get(0)));
-                    tv_check_dangerous_devices_2.setOnClickListener(v -> onSecurityResolve(checks.get(1)));
-                }
+                tv_check_dangerous_devices.setOnClickListener(v -> onSecurityResolve(checks.get(0)));
+                tv_check_dangerous_devices_2.setOnClickListener(v -> onSecurityResolve(checks.get(1)));
             }
         }
     }
 
-    /** 与 GMPhoneCleaner_lab {@code AntivirusActivityTrust#onSecurityResolve} 一致 */
+    /** 设备安全卡片「检查」：按 {@link SecurityStatus.SecurityBean#id} 打开对应系统页 */
     private void onSecurityResolve(SecurityStatus.SecurityBean bean) {
+        if (bean == null) {
+            startActivity(new Intent(Settings.ACTION_SETTINGS));
+            return;
+        }
         if (bean.id == 1) {
-            Intent intent = new Intent("android.settings.APPLICATION_DEVELOPMENT_SETTINGS");
-            startActivity(intent);
+            Intent intent = new Intent(Settings.ACTION_APPLICATION_DEVELOPMENT_SETTINGS);
+            try {
+                startActivity(intent);
+            } catch (Exception e) {
+                startActivity(new Intent(Settings.ACTION_SETTINGS));
+            }
         } else if (bean.id == 2) {
             Intent intent = new Intent(DevicePolicyManager.ACTION_SET_NEW_PASSWORD);
             if (intent.resolveActivity(getPackageManager()) != null) {
@@ -497,14 +556,24 @@ public class AntivirusSecurityActivity extends BaseActivity {
             } else {
                 startActivity(new Intent(Settings.ACTION_SECURITY_SETTINGS));
             }
+        } else if (bean.id == 3) {
+            startActivity(new Intent(Settings.ACTION_SECURITY_SETTINGS));
+        } else if (bean.id == 4) {
+            startActivity(new Intent(Settings.ACTION_WIFI_SETTINGS));
+        } else if (bean.id == 5) {
+            Intent intent = new Intent(Settings.ACTION_VPN_SETTINGS);
+            if (intent.resolveActivity(getPackageManager()) != null) {
+                startActivity(intent);
+            } else {
+                startActivity(new Intent(Settings.ACTION_WIRELESS_SETTINGS));
+            }
         } else {
-            startActivity(new Intent(Settings.ACTION_SETTINGS));
+            startActivity(new Intent(Settings.ACTION_SECURITY_SETTINGS));
         }
     }
 
     @OnClick({R.id.tv_check_virus, R.id.tv_check_dangerous, R.id.tv_skip_dangerous,
-            R.id.tv_resolve_all, R.id.id_menu_toolbar, R.id.tv_check_dangerous_sign,
-            R.id.tv_check_dangerous_devices, R.id.tv_check_dangerous_devices_2})
+            R.id.id_menu_toolbar, R.id.tv_check_dangerous_sign})
     void click(View mView) {
         switch (mView.getId()) {
             case R.id.id_menu_toolbar:
@@ -517,7 +586,7 @@ public class AntivirusSecurityActivity extends BaseActivity {
                 popupMenu.show();
                 break;
             case R.id.tv_check_virus:
-                addFragmentWithTag(ListAppVirusFragment.getInstance(), ListAppDangerousFragment.class.getName());
+                onScanResultCheckClick();
                 break;
             case R.id.tv_check_dangerous:
                 addFragmentWithTag(ListAppDangerousFragment.getInstance(() -> {
@@ -529,50 +598,73 @@ public class AntivirusSecurityActivity extends BaseActivity {
                 lstAppDangerous.clear();
                 updateData();
                 break;
-            case R.id.tv_resolve_all:
-                if (!lstAppVirus.isEmpty()) {
-                    startResolve = lstAppVirus.size() - 1;
-                    uninstall(startResolve);
-                } else {
-                    openScreenResult(Config.FUNCTION.ANTIVIRUS);
-                    finish();
-                }
-                break;
 //            case R.id.tv_check_dangerous_debugable:
 //                addFragmentWithTag(ListAppSuspiciousDebugFragment.getInstance(), "tv_check_dangerous_debugable");
 //                break;
             case R.id.tv_check_dangerous_sign:
                 addFragmentWithTag(ListAppSuspiciousSignFragment.getInstance(), "tv_check_dangerous_sign");
                 break;
-            case R.id.tv_check_dangerous_devices:
-            case R.id.tv_check_dangerous_devices_2:
-                if (trustlookScanMode) {
-                    break;
-                }
-                startActivity(new Intent(Settings.ACTION_SETTINGS));
-                break;
         }
     }
 
-    public void updateData() {
-//        llVirus.setVisibility(lstAppVirus.isEmpty() ? View.GONE : View.VISIBLE);
-        if(lstAppVirus.isEmpty()){
-            findViewById(R.id.tv_resolve_all).setVisibility(View.GONE);
+    private void onScanResultCheckClick() {
+        if (!lstAppVirus.isEmpty()) {
+            addFragmentWithTag(ListAppVirusFragment.getInstance(), ListAppDangerousFragment.class.getName());
+        } else {
+            Toast.makeText(this, R.string.antivirus_scan_result_nothing_to_check, Toast.LENGTH_SHORT).show();
         }
-        llDangerous.setVisibility(lstAppDangerous.isEmpty() ? View.GONE : View.VISIBLE);
-        
-        // 拼接数量和标题
-        tvVirusNumber.setText(lstAppVirus.size() + " " + getString(R.string.virus_app));
-        tvDangerousNumber.setText(lstAppDangerous.size() + " " + getString(R.string.dangerous_app));
-        
-        int total = lstAppVirus.size() + lstAppDangerous.size() + lstAppSuspiciousError.size();
-        if (lstAppVirus.isEmpty()) {
+    }
+
+    private void bindScanResultSummary() {
+        tvScanResultScanned.setText(getString(R.string.antivirus_stat_scanned_line, mScannedAppCount));
+        tvScanResultSafe.setText(getString(R.string.antivirus_stat_safe_line, mSummarySafeCount));
+        tvScanResultSuspicious.setText(getString(R.string.antivirus_stat_suspicious_line, mSummarySuspiciousCount));
+    }
+
+    /**
+     * 顶部「发现 N 个问题」的数字：优先可处理病毒数；否则云摘要可疑数；再叠加签名与设备项，
+     * 避免仅有设备/签名问题时仍显示 0。
+     */
+    private int computeHeadlineIssueCount() {
+        int n = !lstAppVirus.isEmpty() ? lstAppVirus.size() : mSummarySuspiciousCount;
+        if (sign_error_layout.getVisibility() == View.VISIBLE && lstAppSuspiciousError != null) {
+            n += lstAppSuspiciousError.size();
+        }
+        List<SecurityStatus.SecurityBean> checks = trustlookScanMode
+                ? TaskScanPrivacy.mSecurityCheck
+                : TaskScanAntivirus.mSecurityCheck;
+        if ((devices_error_layout_1.getVisibility() == View.VISIBLE
+                || devices_error_layout_2.getVisibility() == View.VISIBLE)
+                && checks != null && !checks.isEmpty()) {
+            n += checks.size();
+        }
+        return n;
+    }
+
+    public void updateData() {
+        llVirus.setVisibility(View.VISIBLE);
+        findViewById(R.id.tv_resolve_all).setVisibility(View.GONE);
+        llDangerous.setVisibility(View.GONE);
+
+        bindScanResultSummary();
+
+        int total = computeHeadlineIssueCount();
+        boolean hasDeviceWarning = devices_error_layout_1.getVisibility() == View.VISIBLE
+                || devices_error_layout_2.getVisibility() == View.VISIBLE;
+        boolean hasSignCard = sign_error_layout.getVisibility() == View.VISIBLE;
+        boolean allClear = lstAppVirus.isEmpty() && mSummarySuspiciousCount == 0 && !hasDeviceWarning && !hasSignCard;
+
+        if (allClear) {
             llBackground.setBackgroundColor(getResources().getColor(R.color.color_ffa800));
+            tvAntivirusHeroTitle.setText(R.string.antivirus_hero_clear);
+            tvTotalIssues.setText(R.string.antivirus_subtitle_all_clear);
         } else {
             llBackground.setBackgroundColor(getResources().getColor(R.color.color_f66051));
+            tvAntivirusHeroTitle.setText(R.string.in_danger);
+            tvTotalIssues.setText(getString(R.string.issues_found, String.valueOf(total)));
         }
-        tvTotalIssues.setText(getString(R.string.issues_found, String.valueOf(total)));
-        if (total == 0) {
+
+        if (allClear) {
             openScreenResult(Config.FUNCTION.ANTIVIRUS);
             finish();
         }

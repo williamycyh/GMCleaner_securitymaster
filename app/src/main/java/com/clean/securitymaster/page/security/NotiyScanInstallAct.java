@@ -133,7 +133,7 @@ public class NotiyScanInstallAct extends BaseActivity {
 
         new TaskScanAntivirus(this, pkgName, 0, new TaskScanAntivirus.OnTaskListListener() {
             @Override
-            public void OnResult(List<TaskInfo> lstDangerous, List<TaskInfo> lstVirus, List<TaskInfo> lstSignError, List<TaskInfo> lstDebuggable) {
+            public void OnResult(List<TaskInfo> lstDangerous, List<TaskInfo> lstVirus, List<TaskInfo> lstSignError, List<TaskInfo> lstDebuggable, int scannedAppsTotal) {
                 new Handler().postDelayed(new Runnable() {
                     @Override
                     public void run() {

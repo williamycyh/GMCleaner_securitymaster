@@ -71,6 +71,14 @@
     <color name="color_D2221">#BD2221</color>
     <color name="color_f2f2f2">#f2f2f2</color>
 
+    <!-- Antivirus result screen -->
+    <color name="antivirus_sheet_bg">#EFF1F6</color>
+    <color name="antivirus_card_stroke">#E4E8F1</color>
+    <color name="antivirus_icon_soft_bg">#E8EEFC</color>
+    <color name="antivirus_stat_muted">#5C6578</color>
+    <color name="antivirus_stat_safe">#1B7A3C</color>
+    <color name="antivirus_stat_risk">#C2410C</color>
+
     <color name="color_00b6c5">#00b6c5</color>
     <color name="color_3f7af8">#3f7af8</color>
 

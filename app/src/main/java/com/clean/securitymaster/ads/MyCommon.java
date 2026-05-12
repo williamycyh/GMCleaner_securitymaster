@@ -733,8 +733,7 @@ public class MyCommon {
 //                            }
                             if(TextUtils.isEmpty(appCon.trust_country)){
                                 //United States,Germany,United Kingdom,Taiwan,Spain,France,Italy,Saudi Arabia,Japan,Hong Kong,
-                                // Canada,Singapore,Australia,Israel,New Zealand,Netherlands,Korea, Republic of,Austria,
-                                // Brazil,Thailand
+                                // Canada,Singapore,Australia,Israel,New Zealand,Netherlands,Korea
                                 appCon.trust_country = "us,de,gb,tw,es,fr,it,sa,jp,hk,ca,sg,au,il,nz,nl,kr";
                             }
                             if(trustlookCloundCfg()){

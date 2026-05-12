@@ -227,9 +227,16 @@
     <string name="per_outgoing_call_des">This app can see the number being dialed during an outgoing call with the option to redirect the call to a different number or abort the call altogether. This can add charges to data plan and is a HIGH privacy risk.</string>
     <string name="per_record_audio_des">This application can record audio and is a risk for your privacy.</string>
     <string name="per_camera_des">This application can access the camera device and is a risk for your privacy.</string>
-    <string name="in_danger">Action Required</string>
+    <string name="in_danger">Items to Review</string>
     <string name="resolve_all">Resolve all</string>
     <string name="virus_app">Virus Detected</string>
+    <string name="antivirus_scan_result_title">Scan result</string>
+    <string name="antivirus_stat_scanned_line">Apps scanned: %d</string>
+    <string name="antivirus_stat_safe_line">Safe apps: %d</string>
+    <string name="antivirus_stat_suspicious_line">Suspicious apps: %d</string>
+    <string name="antivirus_scan_result_nothing_to_check">No apps need review</string>
+    <string name="antivirus_hero_clear">You\'re all set</string>
+    <string name="antivirus_subtitle_all_clear">Latest scan shows no outstanding issues.</string>
     <string name="app_virus_content">Malicious apps found that may harm your device or steal data</string>
     <string name="check">Check</string>
     <string name="dangerous_app">Sensitive Permissions</string>

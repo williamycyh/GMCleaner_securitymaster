@@ -3,15 +3,12 @@ package com.clean.securitymaster.databean;
 import android.content.Context;
 import android.content.Intent;
 import android.content.pm.ApplicationInfo;
-import android.content.pm.PackageInfo;
-import android.content.pm.PackageManager;
 import android.content.pm.ResolveInfo;
 import android.os.AsyncTask;
 import android.text.TextUtils;
 
 import com.clean.securitymaster.bean.TaskInfo;
 import com.clean.securitymaster.page.mysafe.SecurityStatus;
-import com.clean.securitymaster.utils.Config;
 import com.clean.securitymaster.utils.PreferenceUtils;
 
 import java.util.ArrayList;
@@ -48,7 +45,7 @@ public class TaskScanPrivacy extends AsyncTask<Void, String, List<TaskInfo>> {
 
 
     public interface OnTaskListListener {
-        void OnResult(List<TaskInfo> lstDangerous, List<TaskInfo> lstVirus);
+        void OnResult(List<TaskInfo> lstDangerous, List<TaskInfo> lstVirus, int scannedAppsTotal);
 
         void onProgress(String appName, String virusName, String dangerousSize, String progress);
     }
@@ -75,14 +72,13 @@ public class TaskScanPrivacy extends AsyncTask<Void, String, List<TaskInfo>> {
         mainIntent.addCategory(Intent.CATEGORY_LAUNCHER);
         List<ResolveInfo> pkgAppsList = mContext.getPackageManager().queryIntentActivities(mainIntent, 0);
         List<TaskInfo> lstApp = new ArrayList<>();
-        int rCode;
         if (!TextUtils.isEmpty(pkgName)) {
             TaskInfo mTaskInfo;
             try {
                 ApplicationInfo appInfo = mContext.getPackageManager().getApplicationInfo(pkgName, 0);
                 if ((appInfo.flags & ApplicationInfo.FLAG_SYSTEM) == 0) {
                     mTaskInfo = new TaskInfo(mContext, appInfo);
-                    mTaskInfo.setLstPermissonDangerous(getListPermissionDangerous(mContext, mTaskInfo.getPackageName()));
+                    mTaskInfo.setLstPermissonDangerous(new ArrayList<>());
                     lstApp.add(mTaskInfo);
                 }
                 if(timeSleep > 0){
@@ -102,7 +98,7 @@ public class TaskScanPrivacy extends AsyncTask<Void, String, List<TaskInfo>> {
                     ApplicationInfo appInfo = mContext.getPackageManager().getApplicationInfo(mResolveInfo.activityInfo.packageName, 0);
                     if ((appInfo.flags & ApplicationInfo.FLAG_SYSTEM) == 0) {
                         mTaskInfo = new TaskInfo(mContext, appInfo);
-                        mTaskInfo.setLstPermissonDangerous(getListPermissionDangerous(mContext, mTaskInfo.getPackageName()));
+                        mTaskInfo.setLstPermissonDangerous(new ArrayList<>());
 
                         lstApp.add(mTaskInfo);
                     }
@@ -148,41 +144,13 @@ public class TaskScanPrivacy extends AsyncTask<Void, String, List<TaskInfo>> {
                     lstDangerous.add(mTaskInfo);
                 }
             }
-            mOnTaskListListener.OnResult(lstDangerous, lstVisrus);
+            mOnTaskListListener.OnResult(lstDangerous, lstVisrus, taskInfos.size());
         }
 //        try{
 //            mDataHelper.close();
 //        }catch (Exception e){
 //        }
 
-    }
-
-    public List<Config.PERMISSION_DANGEROUS> getListPermissionDangerous(Context mContext, String appPackage) {
-        List<String> lstPer = getGrantedPermissions(mContext, appPackage);
-        List<Config.PERMISSION_DANGEROUS> lstDangerous = new ArrayList<>();
-        for (String permission : lstPer) {
-            for (Config.PERMISSION_DANGEROUS permissionDangerous : Config.PERMISSION_DANGEROUS.values()) {
-                if (permission.equals(permissionDangerous.name)) {
-                    lstDangerous.add(permissionDangerous);
-                    break;
-                }
-            }
-        }
-        return lstDangerous;
-    }
-
-    public List<String> getGrantedPermissions(Context mContext, String appPackage) {
-        List<String> granted = new ArrayList<>();
-        try {
-            PackageInfo pi = mContext.getPackageManager().getPackageInfo(appPackage, PackageManager.GET_PERMISSIONS);
-            for (int i = 0; i < pi.requestedPermissions.length; i++) {
-                if ((pi.requestedPermissionsFlags[i] & PackageInfo.REQUESTED_PERMISSION_GRANTED) != 0) {
-                    granted.add(pi.requestedPermissions[i]);
-                }
-            }
-        } catch (Exception e) {
-        }
-        return granted;
     }
 
 }

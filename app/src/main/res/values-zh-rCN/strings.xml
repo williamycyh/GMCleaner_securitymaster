@@ -226,6 +226,13 @@
     <string name="in_danger">需要检查</string>
     <string name="resolve_all">解决所有问题</string>
     <string name="virus_app">发现病毒</string>
+    <string name="antivirus_scan_result_title">扫描结果</string>
+    <string name="antivirus_stat_scanned_line">App已扫描：%d 款</string>
+    <string name="antivirus_stat_safe_line">安全App：%d 款</string>
+    <string name="antivirus_stat_suspicious_line">可疑app：%d 款</string>
+    <string name="antivirus_scan_result_nothing_to_check">暂无可查看的风险应用</string>
+    <string name="antivirus_hero_clear">当前没有发现问题</string>
+    <string name="antivirus_subtitle_all_clear">本次扫描未发现需要处理的问题</string>
     <string name="app_virus_content">检测到恶意应用，可能损害设备或窃取数据</string>
     <string name="check">检查</string>
     <string name="dangerous_app">敏感权限</string>
