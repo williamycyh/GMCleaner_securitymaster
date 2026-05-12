@@ -37,6 +37,15 @@
 
     <string name="antivirus_des">Scansiona e proteggi il tuo telefono in tempo reale</string>
 
+    <string name="antivirus_scan_result_title">Risultato della scansione</string>
+    <string name="antivirus_stat_scanned_line">App analizzate: %d</string>
+    <string name="antivirus_stat_safe_line">App sicure: %d</string>
+    <string name="antivirus_stat_suspicious_line">App sospette: %d</string>
+    <string name="antivirus_hero_clear">Tutto a posto</string>
+    <string name="antivirus_subtitle_all_clear">L\'ultima scansione non ha rilevato problemi aperti.</string>
+    <string name="antivirus_all_clear_card_title">Scansione completata</string>
+    <string name="antivirus_all_clear_continue">Fine</string>
+
     <string name="memory_used">Memoria utilizzata</string>
     <string name="storage_used">Spazio di archiviazione utilizzato</string>
     <string name="percent">%</string>

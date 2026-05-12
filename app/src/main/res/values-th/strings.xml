@@ -34,6 +34,14 @@
     <string name="notification_manager_des">ข้อความส่วนตัวจะได้รับการปกป้องและเก็บไว้ที่นี่</string>
     <string name="junk_files_des">ลบข้อมูล ไฟล์ ซ้ำซ้อน โฆษณาที่ไม่จำเป็น</string>
     <string name="antivirus_des">สแกนและปกป้องโทรศัพท์ของคุณแบบเรียลไทม์</string>
+    <string name="antivirus_scan_result_title">ผลการสแกน</string>
+    <string name="antivirus_stat_scanned_line">แอปที่สแกนแล้ว: %d</string>
+    <string name="antivirus_stat_safe_line">แอปที่ปลอดภัย: %d</string>
+    <string name="antivirus_stat_suspicious_line">แอปที่น่าสงสัย: %d</string>
+    <string name="antivirus_hero_clear">ไม่พบปัญหา</string>
+    <string name="antivirus_subtitle_all_clear">การสแกนล่าสุดไม่พบปัญหาที่ต้องดำเนินการ</string>
+    <string name="antivirus_all_clear_card_title">สแกนเสร็จสมบูรณ์</string>
+    <string name="antivirus_all_clear_continue">เสร็จสิ้น</string>
     <string name="memory_used">หน่วยความจำที่ใช้</string>
     <string name="storage_used">พื้นที่เก็บข้อมูลที่ใช้</string>
     <string name="percent">%</string>

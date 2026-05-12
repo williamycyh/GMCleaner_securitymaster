@@ -44,6 +44,14 @@
     <string name="notification_manager_des">Tin nhắn riêng tư sẽ được bảo vệ và lưu trữ tại đây</string>
     <string name="junk_files_des">Xóa dữ liệu không cần thiết, tệp dư thừa và quảng cáo</string>
     <string name="antivirus_des">Quét và bảo vệ điện thoại theo thời gian thực</string>
+    <string name="antivirus_scan_result_title">Kết quả quét</string>
+    <string name="antivirus_stat_scanned_line">Ứng dụng đã quét: %d</string>
+    <string name="antivirus_stat_safe_line">Ứng dụng an toàn: %d</string>
+    <string name="antivirus_stat_suspicious_line">Ứng dụng đáng ngờ: %d</string>
+    <string name="antivirus_hero_clear">Không phát hiện vấn đề</string>
+    <string name="antivirus_subtitle_all_clear">Lần quét gần nhất không có vấn đề cần xử lý.</string>
+    <string name="antivirus_all_clear_card_title">Quét hoàn tất</string>
+    <string name="antivirus_all_clear_continue">Hoàn tất</string>
     <string name="memory_used">Bộ nhớ đã dùng</string>
     <string name="storage_used">Dung lượng đã dùng</string>
     <string name="percent">%</string>

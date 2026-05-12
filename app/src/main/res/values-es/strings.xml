@@ -35,6 +35,14 @@
     <string name="junk_files_des">Elimina datos innecesarios, archivos de caché, redundancia, anuncios</string>
 
     <string name="antivirus_des">Analiza y protege tu teléfono en tiempo real</string>
+    <string name="antivirus_scan_result_title">Resultado del análisis</string>
+    <string name="antivirus_stat_scanned_line">Aplicaciones analizadas: %d</string>
+    <string name="antivirus_stat_safe_line">Aplicaciones seguras: %d</string>
+    <string name="antivirus_stat_suspicious_line">Aplicaciones sospechosas: %d</string>
+    <string name="antivirus_hero_clear">Todo en orden</string>
+    <string name="antivirus_subtitle_all_clear">El último análisis no muestra problemas pendientes.</string>
+    <string name="antivirus_all_clear_card_title">Análisis completado</string>
+    <string name="antivirus_all_clear_continue">Listo</string>
     <string name="memory_used">Memoria usada</string>
     <string name="storage_used">Almacenamiento usado</string>
     <string name="percent">%</string>

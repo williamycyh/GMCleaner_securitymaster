@@ -37,6 +37,15 @@
 
     <string name="antivirus_des">Сканируйте и защищайте свой телефон в режиме реального времени</string>
 
+    <string name="antivirus_scan_result_title">Результат проверки</string>
+    <string name="antivirus_stat_scanned_line">Проверено приложений: %d</string>
+    <string name="antivirus_stat_safe_line">Безопасных приложений: %d</string>
+    <string name="antivirus_stat_suspicious_line">Подозрительных приложений: %d</string>
+    <string name="antivirus_hero_clear">Всё в порядке</string>
+    <string name="antivirus_subtitle_all_clear">Последняя проверка не выявила нерешённых проблем.</string>
+    <string name="antivirus_all_clear_card_title">Проверка завершена</string>
+    <string name="antivirus_all_clear_continue">Готово</string>
+
     <string name="memory_used">Используемая память</string>
     <string name="storage_used">Используемое хранилище</string>
     <string name="percent">%</string>

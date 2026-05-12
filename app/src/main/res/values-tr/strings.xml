@@ -45,6 +45,14 @@
     <string name="notification_manager_des">Özel mesajlar korunacak ve burada saklanacaktır</string>
     <string name="junk_files_des">Gereksiz verileri, dosyaları, yinelenenleri ve reklamları silin</string>
     <string name="antivirus_des">Telefonunuzu gerçek zamanlı olarak tarayın ve koruyun</string>
+    <string name="antivirus_scan_result_title">Tarama sonucu</string>
+    <string name="antivirus_stat_scanned_line">Taranan uygulamalar: %d</string>
+    <string name="antivirus_stat_safe_line">Güvenli uygulamalar: %d</string>
+    <string name="antivirus_stat_suspicious_line">Şüpheli uygulamalar: %d</string>
+    <string name="antivirus_hero_clear">Sorun bulunamadı</string>
+    <string name="antivirus_subtitle_all_clear">Son taramada bekleyen bir sorun yok.</string>
+    <string name="antivirus_all_clear_card_title">Tarama tamamlandı</string>
+    <string name="antivirus_all_clear_continue">Bitti</string>
     <string name="memory_used">Kullanılan bellek</string>
     <string name="storage_used">Kullanılan depolama</string>
     <string name="percent">%</string>

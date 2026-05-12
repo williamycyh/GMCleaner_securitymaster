@@ -44,6 +44,14 @@
     <string name="notification_manager_des">ব্যক্তিগত বার্তা এখানে সুরক্ষিত থাকবে</string>
     <string name="junk_files_des">অপ্রয়োজনীয় ডেটা, ফাইল, পুনরাবৃত্তি ও বিজ্ঞাপন মুছুন</string>
     <string name="antivirus_des">রিয়েল-টাইমে আপনার ফোন স্ক্যান ও সুরক্ষা দিন</string>
+    <string name="antivirus_scan_result_title">স্ক্যানের ফল</string>
+    <string name="antivirus_stat_scanned_line">স্ক্যান করা অ্যাপ: %d</string>
+    <string name="antivirus_stat_safe_line">নিরাপদ অ্যাপ: %d</string>
+    <string name="antivirus_stat_suspicious_line">সন্দেহজনক অ্যাপ: %d</string>
+    <string name="antivirus_hero_clear">কোনো সমস্যা পাওয়া যায়নি</string>
+    <string name="antivirus_subtitle_all_clear">সর্বশেষ স্ক্যানে মোকাবেলার মতো কোনো সমস্যা নেই।</string>
+    <string name="antivirus_all_clear_card_title">স্ক্যান সম্পন্ন</string>
+    <string name="antivirus_all_clear_continue">সম্পন্ন</string>
     <string name="memory_used">ব্যবহৃত মেমরি</string>
     <string name="storage_used">ব্যবহৃত স্টোরেজ</string>
     <string name="percent">%</string>

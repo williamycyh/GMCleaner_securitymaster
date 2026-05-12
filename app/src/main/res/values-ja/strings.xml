@@ -32,6 +32,14 @@
     <string name="notification_manager_des">乱雑な通知バーを再び新鮮にします</string>
     <string name="junk_files_des">不要なデータ、キャッシュ ファイル、冗長性、広告を削除します</string>
     <string name="antivirus_des">電話をリアルタイムでスキャンして保護します</string>
+    <string name="antivirus_scan_result_title">スキャン結果</string>
+    <string name="antivirus_stat_scanned_line">スキャンしたアプリ：%d 件</string>
+    <string name="antivirus_stat_safe_line">安全なアプリ：%d 件</string>
+    <string name="antivirus_stat_suspicious_line">疑わしいアプリ：%d 件</string>
+    <string name="antivirus_hero_clear">問題は見つかりませんでした</string>
+    <string name="antivirus_subtitle_all_clear">直近のスキャンで対応が必要な問題はありません。</string>
+    <string name="antivirus_all_clear_card_title">スキャン完了</string>
+    <string name="antivirus_all_clear_continue">完了</string>
     <string name="memory_used">使用メモリ</string>
     <string name="storage_used">使用ストレージ</string>
     <string name="percent">%</string>
