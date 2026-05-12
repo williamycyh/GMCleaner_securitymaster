@@ -160,17 +160,6 @@
                             tools:text="Suspicious apps: 2" />
 
                         <TextView
-                            android:id="@+id/tv_antivirus_all_clear_hint"
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:layout_marginTop="@dimen/_10sdp"
-                            android:lineSpacingExtra="4dp"
-                            android:text="@string/antivirus_all_clear_card_hint"
-                            android:textColor="@color/antivirus_stat_safe"
-                            android:textSize="@dimen/_12sdp"
-                            android:visibility="gone" />
-
-                        <TextView
                             android:id="@+id/tv_check_virus"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"

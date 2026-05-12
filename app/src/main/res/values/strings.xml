@@ -238,7 +238,6 @@
     <string name="antivirus_hero_clear">You\'re all set</string>
     <string name="antivirus_subtitle_all_clear">Latest scan shows no outstanding issues.</string>
     <string name="antivirus_all_clear_card_title">Scan complete</string>
-    <string name="antivirus_all_clear_card_hint">No malware was found and device security checks passed. You can safely continue using your phone.</string>
     <string name="antivirus_all_clear_continue">Done</string>
     <string name="app_virus_content">Malicious apps found that may harm your device or steal data</string>
     <string name="check">Check</string>

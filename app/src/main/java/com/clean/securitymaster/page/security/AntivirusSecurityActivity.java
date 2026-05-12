@@ -77,8 +77,6 @@ public class AntivirusSecurityActivity extends BaseActivity {
     View flAntivirusHeroIcon;
     @BindView(R.id.im_antivirus_hero)
     ImageView imAntivirusHero;
-    @BindView(R.id.tv_antivirus_all_clear_hint)
-    TextView tvAntivirusAllClearHint;
     @BindView(R.id.tv_check_virus)
     TextView tvCheckVirus;
     @BindView(R.id.tv_antivirus_continue)
@@ -642,21 +640,25 @@ public class AntivirusSecurityActivity extends BaseActivity {
     }
 
     /**
-     * 顶部「发现 N 个问题」的数字：优先可处理病毒数；否则云摘要可疑数；再叠加签名与设备项，
-     * 避免仅有设备/签名问题时仍显示 0。
+     * 顶部「发现 N 个问题」：病毒列表条数 + 签名问题数 + **实际展示的设备安全卡片数**（1 或 2）。
+     * 设备列表可能多于 2 条，但界面最多只渲染两张卡片，不能再按 {@code checks.size()} 加总，否则会翻倍。
+     * 云摘要 {@link #mSummarySuspiciousCount} 仅在「列表为空且无任何签名/设备卡片」时作为问题数。
      */
     private int computeHeadlineIssueCount() {
-        int n = !lstAppVirus.isEmpty() ? lstAppVirus.size() : mSummarySuspiciousCount;
+        int n = lstAppVirus.size();
+
         if (sign_error_layout.getVisibility() == View.VISIBLE && lstAppSuspiciousError != null) {
             n += lstAppSuspiciousError.size();
         }
-        List<SecurityStatus.SecurityBean> checks = trustlookScanMode
-                ? TaskScanPrivacy.mSecurityCheck
-                : TaskScanAntivirus.mSecurityCheck;
-        if ((devices_error_layout_1.getVisibility() == View.VISIBLE
-                || devices_error_layout_2.getVisibility() == View.VISIBLE)
-                && checks != null && !checks.isEmpty()) {
-            n += checks.size();
+        if (devices_error_layout_1.getVisibility() == View.VISIBLE) {
+            n += 1;
+        }
+        if (devices_error_layout_2.getVisibility() == View.VISIBLE) {
+            n += 1;
+        }
+
+        if (n == 0 && mSummarySuspiciousCount > 0) {
+            n = mSummarySuspiciousCount;
         }
         return n;
     }
@@ -682,8 +684,6 @@ public class AntivirusSecurityActivity extends BaseActivity {
             flAntivirusHeroIcon.setBackgroundResource(R.drawable.bg_antivirus_icon_success_soft);
             imAntivirusHero.setImageResource(R.drawable.ic_antivirus_success_badge);
             tvScanResultTitle.setText(R.string.antivirus_all_clear_card_title);
-            tvAntivirusAllClearHint.setVisibility(View.VISIBLE);
-            tvScanResultSuspicious.setVisibility(View.GONE);
             tvCheckVirus.setVisibility(View.GONE);
             tvAntivirusContinue.setVisibility(View.VISIBLE);
         } else {
@@ -694,8 +694,6 @@ public class AntivirusSecurityActivity extends BaseActivity {
             flAntivirusHeroIcon.setBackgroundResource(R.drawable.bg_antivirus_icon_soft);
             imAntivirusHero.setImageResource(R.drawable.ic_antivirus_scan_hero);
             tvScanResultTitle.setText(R.string.antivirus_scan_result_title);
-            tvAntivirusAllClearHint.setVisibility(View.GONE);
-            tvScanResultSuspicious.setVisibility(View.VISIBLE);
             tvCheckVirus.setVisibility(View.VISIBLE);
             tvAntivirusContinue.setVisibility(View.GONE);
         }
