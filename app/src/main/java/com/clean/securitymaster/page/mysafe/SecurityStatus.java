@@ -25,7 +25,7 @@ public class SecurityStatus {
         if(!SecurityCheckUtil.isScreenLockSecure(context)) warnings.add(new SecurityBean(2,context.getString(R.string.no_lock_pass)));
 
         if (SecurityCheckUtil.isDeviceRooted() || AdvancedSecurityCheckUtil.isRootedByCommand()) warnings.add(new SecurityBean(3,context.getString(R.string.root_devices)));
-        if (SecurityCheckUtil.isUsingProxy()) warnings.add(new SecurityBean(4,context.getString(R.string.proxy_running)));
+//        if (SecurityCheckUtil.isUsingProxy()) warnings.add(new SecurityBean(4,context.getString(R.string.proxy_running)));
         if (SecurityCheckUtil.isVpnConnected(context)) warnings.add(new SecurityBean(5,context.getString(R.string.vpn_running)));
 //        if (SecurityCheckUtil.isAppDebuggable(context)) warnings.add("应用为 Debuggable 版本");
         if (SecurityCheckUtil.isRunningOnEmulator()) warnings.add(new SecurityBean(6,context.getString(R.string.emulator_detected)));
