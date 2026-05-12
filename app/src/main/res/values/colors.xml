@@ -78,6 +78,9 @@
     <color name="antivirus_stat_muted">#5C6578</color>
     <color name="antivirus_stat_safe">#1B7A3C</color>
     <color name="antivirus_stat_risk">#C2410C</color>
+    <color name="antivirus_success_gradient_start">#1B5E20</color>
+    <color name="antivirus_success_gradient_end">#2E7D32</color>
+    <color name="antivirus_success_icon_soft">#C8E6C9</color>
 
     <color name="color_00b6c5">#00b6c5</color>
     <color name="color_3f7af8">#3f7af8</color>

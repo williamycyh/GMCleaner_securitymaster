@@ -26,11 +26,13 @@
             android:paddingBottom="@dimen/_6sdp">
 
             <FrameLayout
+                android:id="@+id/fl_antivirus_hero_icon"
                 android:layout_width="@dimen/_52sdp"
                 android:layout_height="@dimen/_52sdp"
                 android:background="@drawable/bg_antivirus_icon_soft">
 
                 <ImageView
+                    android:id="@+id/im_antivirus_hero"
                     android:layout_width="@dimen/_28sdp"
                     android:layout_height="@dimen/_28sdp"
                     android:layout_gravity="center"
@@ -158,6 +160,17 @@
                             tools:text="Suspicious apps: 2" />
 
                         <TextView
+                            android:id="@+id/tv_antivirus_all_clear_hint"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_10sdp"
+                            android:lineSpacingExtra="4dp"
+                            android:text="@string/antivirus_all_clear_card_hint"
+                            android:textColor="@color/antivirus_stat_safe"
+                            android:textSize="@dimen/_12sdp"
+                            android:visibility="gone" />
+
+                        <TextView
                             android:id="@+id/tv_check_virus"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
@@ -172,6 +185,23 @@
                             android:textColor="@color/colorPrimaryDark"
                             android:textSize="@dimen/_13sdp"
                             android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tv_antivirus_continue"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_14sdp"
+                            android:background="@drawable/btn_primary_round"
+                            android:gravity="center"
+                            android:minHeight="@dimen/_42sdp"
+                            android:paddingTop="@dimen/_10sdp"
+                            android:paddingBottom="@dimen/_10sdp"
+                            android:text="@string/antivirus_all_clear_continue"
+                            android:textAllCaps="false"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/_14sdp"
+                            android:textStyle="bold"
+                            android:visibility="gone" />
                     </LinearLayout>
 
                     <!-- Native ad -->

@@ -73,6 +73,18 @@ public class AntivirusSecurityActivity extends BaseActivity {
     TextView tvTotalIssues;
     @BindView(R.id.tv_antivirus_hero_title)
     TextView tvAntivirusHeroTitle;
+    @BindView(R.id.fl_antivirus_hero_icon)
+    View flAntivirusHeroIcon;
+    @BindView(R.id.im_antivirus_hero)
+    ImageView imAntivirusHero;
+    @BindView(R.id.tv_antivirus_all_clear_hint)
+    TextView tvAntivirusAllClearHint;
+    @BindView(R.id.tv_check_virus)
+    TextView tvCheckVirus;
+    @BindView(R.id.tv_antivirus_continue)
+    TextView tvAntivirusContinue;
+    @BindView(R.id.tv_scan_result_title)
+    TextView tvScanResultTitle;
     @BindView(R.id.ll_virus)
     View llVirus;
     @BindView(R.id.ll_dangerous)
@@ -133,6 +145,9 @@ public class AntivirusSecurityActivity extends BaseActivity {
 
     public List<TaskInfo> lstAppSuspiciousError = new ArrayList<>();
 
+    /** 当前是否展示「病毒 + 设备安全」全无问题的结果页（用于返回键与完成按钮一致收尾） */
+    private boolean mShowingAllClearResult;
+
     @Override
     protected void onCreate(@Nullable Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -186,6 +201,7 @@ public class AntivirusSecurityActivity extends BaseActivity {
         mTrustCloudResultCount = 0;
         mSummarySafeCount = 0;
         mSummarySuspiciousCount = 0;
+        mShowingAllClearResult = false;
         mAntivirusScanView.setVisibility(View.VISIBLE);
         mAntivirusScanView.startAnimationScan();
         isScanningComplete = false;
@@ -572,7 +588,7 @@ public class AntivirusSecurityActivity extends BaseActivity {
         }
     }
 
-    @OnClick({R.id.tv_check_virus, R.id.tv_check_dangerous, R.id.tv_skip_dangerous,
+    @OnClick({R.id.tv_check_virus, R.id.tv_antivirus_continue, R.id.tv_check_dangerous, R.id.tv_skip_dangerous,
             R.id.id_menu_toolbar, R.id.tv_check_dangerous_sign})
     void click(View mView) {
         switch (mView.getId()) {
@@ -587,6 +603,10 @@ public class AntivirusSecurityActivity extends BaseActivity {
                 break;
             case R.id.tv_check_virus:
                 onScanResultCheckClick();
+                break;
+            case R.id.tv_antivirus_continue:
+                openScreenResult(Config.FUNCTION.ANTIVIRUS);
+                finish();
                 break;
             case R.id.tv_check_dangerous:
                 addFragmentWithTag(ListAppDangerousFragment.getInstance(() -> {
@@ -655,18 +675,29 @@ public class AntivirusSecurityActivity extends BaseActivity {
         boolean allClear = lstAppVirus.isEmpty() && mSummarySuspiciousCount == 0 && !hasDeviceWarning && !hasSignCard;
 
         if (allClear) {
-            llBackground.setBackgroundColor(getResources().getColor(R.color.color_ffa800));
+            mShowingAllClearResult = true;
+            llBackground.setBackgroundResource(R.drawable.bg_antivirus_success_gradient);
             tvAntivirusHeroTitle.setText(R.string.antivirus_hero_clear);
             tvTotalIssues.setText(R.string.antivirus_subtitle_all_clear);
+            flAntivirusHeroIcon.setBackgroundResource(R.drawable.bg_antivirus_icon_success_soft);
+            imAntivirusHero.setImageResource(R.drawable.ic_antivirus_success_badge);
+            tvScanResultTitle.setText(R.string.antivirus_all_clear_card_title);
+            tvAntivirusAllClearHint.setVisibility(View.VISIBLE);
+            tvScanResultSuspicious.setVisibility(View.GONE);
+            tvCheckVirus.setVisibility(View.GONE);
+            tvAntivirusContinue.setVisibility(View.VISIBLE);
         } else {
+            mShowingAllClearResult = false;
             llBackground.setBackgroundColor(getResources().getColor(R.color.color_f66051));
             tvAntivirusHeroTitle.setText(R.string.in_danger);
             tvTotalIssues.setText(getString(R.string.issues_found, String.valueOf(total)));
-        }
-
-        if (allClear) {
-            openScreenResult(Config.FUNCTION.ANTIVIRUS);
-            finish();
+            flAntivirusHeroIcon.setBackgroundResource(R.drawable.bg_antivirus_icon_soft);
+            imAntivirusHero.setImageResource(R.drawable.ic_antivirus_scan_hero);
+            tvScanResultTitle.setText(R.string.antivirus_scan_result_title);
+            tvAntivirusAllClearHint.setVisibility(View.GONE);
+            tvScanResultSuspicious.setVisibility(View.VISIBLE);
+            tvCheckVirus.setVisibility(View.VISIBLE);
+            tvAntivirusContinue.setVisibility(View.GONE);
         }
     }
 
@@ -679,6 +710,9 @@ public class AntivirusSecurityActivity extends BaseActivity {
             if(getSupportFragmentManager().getBackStackEntryCount() > 0){
                 super.onBackPressed();
             } else {
+                if (mShowingAllClearResult) {
+                    openScreenResult(Config.FUNCTION.ANTIVIRUS);
+                }
                 MainActivity.setCanMainFullShow(true);
                 super.onBackPressed();
             }
