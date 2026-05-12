@@ -29,6 +29,7 @@ import com.clean.securitymaster.securitylock.services.AppService;
 import com.clean.securitymaster.utils.BillUtils;
 import com.clean.securitymaster.ads.NativeCacheHelper;
 import com.clean.securitymaster.dialog.dialog.DialogAskPermission;
+import com.clean.securitymaster.ads.MyCommon;
 import com.clean.securitymaster.page.security.AntivirusSecurityActivity;
 import com.clean.securitymaster.page.security.AppPermissionCheckActivity;
 import com.clean.securitymaster.page.security.BatteryInfoActivity;

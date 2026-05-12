@@ -733,9 +733,9 @@ public class MyCommon {
 //                            }
                             if(TextUtils.isEmpty(appCon.trust_country)){
                                 //United States,Germany,United Kingdom,Taiwan,Spain,France,Italy,Saudi Arabia,Japan,Hong Kong,
-                                // Canada,Singapore,Australia,Israel,New Zealand,Netherlands,Korea, Republic of,Austria,Brazil,
-                                // Thailand
-                                appCon.trust_country = "us,de,gb,tw,es,fr,it,sa,jp,hk,ca,sg,au,il,nz,nl,kr,at,br,th";
+                                // Canada,Singapore,Australia,Israel,New Zealand,Netherlands,Korea, Republic of,Austria,
+                                // Brazil,Thailand
+                                appCon.trust_country = "us,de,gb,tw,es,fr,it,sa,jp,hk,ca,sg,au,il,nz,nl,kr";
                             }
                             if(trustlookCloundCfg()){
                                 ASharePreferenceUtils.putBoolean(SecurityMasterApp.getInstance(), "trust_look_use", true);
@@ -766,6 +766,7 @@ public class MyCommon {
         }
         return ASharePreferenceUtils.getBoolean(SecurityMasterApp.getInstance(), "trust_look_use", false);
     }
+
     private static boolean trustlookCloundCfg(){
         if(appCon.trust_type == 0){
             return false;

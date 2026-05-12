@@ -86,6 +86,10 @@
         android:theme="@style/Theme.AppCompat.Translucent"
         tools:replace="android:theme">
 
+        <meta-data
+            android:value="466d1f59694a7fcbd76f972260e9f3d38bf6fcbebf46240b94cbfc1c"
+            android:name="com.trustlook.ApiKey" />
+
 <!--        <meta-data android:name="com.facebook.sdk.ApplicationId" android:value="@string/facebook_app_id"/>-->
 
         <uses-library
