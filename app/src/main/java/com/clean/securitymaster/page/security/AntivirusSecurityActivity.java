@@ -141,6 +141,9 @@ public class AntivirusSecurityActivity extends BaseActivity {
     private int mSummarySafeCount;
     private int mSummarySuspiciousCount;
 
+    /** 云扫 {@link CloudScanListener#onScanError} 时置位；收尾时把「安全」与「已扫」对齐，避免三方异常时摘要全 0。 */
+    private boolean mTrustlookCloudScanError;
+
     public List<TaskInfo> lstAppSuspiciousError = new ArrayList<>();
 
     /** 当前是否展示「病毒 + 设备安全」全无问题的结果页（用于返回键与完成按钮一致收尾） */
@@ -199,6 +202,7 @@ public class AntivirusSecurityActivity extends BaseActivity {
         mTrustCloudResultCount = 0;
         mSummarySafeCount = 0;
         mSummarySuspiciousCount = 0;
+        mTrustlookCloudScanError = false;
         mShowingAllClearResult = false;
         mAntivirusScanView.setVisibility(View.VISIBLE);
         mAntivirusScanView.startAnimationScan();
@@ -338,9 +342,10 @@ public class AntivirusSecurityActivity extends BaseActivity {
                     mAntivirusScanView.setContent(errorMessage);
                     // lab 此处不结束扫描会卡在等待云扫；仍结束以便并行 TaskScanPrivacy 结果能展示
                     isScanAppComplete = true;
+                    mTrustlookCloudScanError = true;
                     mTrustCloudResultCount = 0;
-                    mSummarySafeCount = 0;
                     mSummarySuspiciousCount = 0;
+                    lstAppVirus.clear();
                     onTrustlookScansFinished();
                 });
             }
@@ -358,6 +363,7 @@ public class AntivirusSecurityActivity extends BaseActivity {
             @Override
             public void onScanFinished(List<AppInfo> results) {
                 runOnUiThread(() -> {
+                    mTrustlookCloudScanError = false;
                     mTrustCloudResultCount = results != null ? results.size() : 0;
                     applyTrustSummaryCountsFromCloud(results);
                     loadNative();
@@ -417,6 +423,10 @@ public class AntivirusSecurityActivity extends BaseActivity {
         sign_error_layout.setVisibility(View.GONE);
 
         mScannedAppCount = Math.max(mTrustPrivacyScannedCount, mTrustCloudResultCount);
+        if (mTrustlookCloudScanError) {
+            mSummarySafeCount = mScannedAppCount;
+            mSummarySuspiciousCount = 0;
+        }
 
         updateDevicesCheck();
         updateData();
