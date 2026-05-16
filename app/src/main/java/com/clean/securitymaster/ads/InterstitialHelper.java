@@ -3,6 +3,7 @@ package com.clean.securitymaster.ads;
 import android.app.Activity;
 import android.app.Dialog;
 import android.content.Context;
+import android.os.Build;
 import android.os.Handler;
 import android.os.Looper;
 import android.util.Log;
@@ -66,10 +67,31 @@ public final class InterstitialHelper {
     @Nullable
     private Runnable timeoutR;
 
+    /** showDialog=true 时延迟 show 的任务；新一次 doShow 或 Activity 失效时必须取消，否则会「过几秒突然弹」 */
+    @Nullable
+    private Runnable pendingShowRunnable;
+
     private void log(String msg) {
         if (enableLog) {
             Log.d(TAG, msg);
         }
+    }
+
+    private void cancelPendingDelayedShow() {
+        if (pendingShowRunnable != null) {
+            handler.removeCallbacks(pendingShowRunnable);
+            pendingShowRunnable = null;
+        }
+    }
+
+    private boolean isActivityInvalid(@Nullable Activity activity) {
+        if (activity == null) {
+            return true;
+        }
+        if (activity.isFinishing()) {
+            return true;
+        }
+        return Build.VERSION.SDK_INT >= 17 && activity.isDestroyed();
     }
 
     public InterstitialHelper(Context ctx, String unitId) {
@@ -157,6 +179,15 @@ public final class InterstitialHelper {
     }
 
     private void doShow(@Nullable AdCallback cb, Activity activity, boolean showDialog) {
+        boolean hadPendingDelayedShow = pendingShowRunnable != null;
+        cancelPendingDelayedShow();
+        dismissDialog();
+        if (hadPendingDelayedShow && pendingCb != null) {
+            log("doShow: superseded pending interstitial callback");
+            pendingCb.onFinish(false);
+            pendingCb = null;
+        }
+
         if (!MyCommon.isAdShow() || !MyCommon.canShowFullAd(activity)) {
             log("doShow: not show");
             if (cb != null) cb.onFinish(false);
@@ -174,8 +205,18 @@ public final class InterstitialHelper {
 
         if (showDialog) {
             showLoadingDialog(activity);
-            handler.postDelayed(() -> {
+            pendingShowRunnable = () -> {
+                pendingShowRunnable = null;
                 dismissDialog();
+                if (isActivityInvalid(activity)) {
+                    log("doShow: delayed show cancelled (activity invalid)");
+                    if (pendingCb != null) {
+                        pendingCb.onFinish(false);
+                        pendingCb = null;
+                    }
+                    loadAd();
+                    return;
+                }
                 if (interAd != null) {
                     interAd.show(activity);
                 } else {
@@ -185,7 +226,8 @@ public final class InterstitialHelper {
                     }
                     loadAd();
                 }
-            }, 800);
+            };
+            handler.postDelayed(pendingShowRunnable, 800);
         } else {
             interAd.show(activity);
         }
@@ -234,6 +276,7 @@ public final class InterstitialHelper {
 
     private void finish(boolean shown) {
         cancelTimeout();
+        cancelPendingDelayedShow();
         if (pendingCb != null) {
             pendingCb.onFinish(shown);
             pendingCb = null;

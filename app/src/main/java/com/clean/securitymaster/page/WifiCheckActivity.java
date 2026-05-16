@@ -12,6 +12,7 @@ import android.net.wifi.ScanResult;
 import android.net.wifi.WifiInfo;
 import android.net.wifi.WifiManager;
 import android.os.AsyncTask;
+import android.os.Build;
 import android.os.Bundle;
 import android.provider.Settings;
 import android.text.TextUtils;
@@ -201,7 +202,19 @@ public class WifiCheckActivity extends BaseActivity {
     public void onRequestPermissionsResult(int requestCode, @NonNull String[] permissions, @NonNull int[] grantResults) {
         super.onRequestPermissionsResult(requestCode, permissions, grantResults);
         if (requestCode == 100) {
-            checkSecurityWifi();
+            if (grantResults.length == 0) {
+                return;
+            }
+            boolean allGranted = true;
+            for (int r : grantResults) {
+                if (r != PackageManager.PERMISSION_GRANTED) {
+                    allGranted = false;
+                    break;
+                }
+            }
+            if (allGranted) {
+                checkSecurityWifi();
+            }
         }
     }
 
@@ -212,8 +225,31 @@ public class WifiCheckActivity extends BaseActivity {
 
     public boolean isScanComplete = false;
 
+    /** Wi‑Fi 扫描任务；页面销毁时必须 cancel，避免后台跑完仍打开结果页 */
+    private ScanWIFIFiles wifiScanTask;
+
+    @Override
+    protected void onDestroy() {
+        if (wifiScanTask != null) {
+            wifiScanTask.cancel(true);
+            wifiScanTask = null;
+        }
+        super.onDestroy();
+    }
+
     private void checkSecurityWifi() {
-        new ScanWIFIFiles(result -> {
+        if (wifiScanTask != null) {
+            wifiScanTask.cancel(true);
+            wifiScanTask = null;
+        }
+        wifiScanTask = new ScanWIFIFiles(result -> {
+            wifiScanTask = null;
+            if (isFinishing()) {
+                return;
+            }
+            if (Build.VERSION.SDK_INT >= 17 && isDestroyed()) {
+                return;
+            }
             isScanComplete = true;
             if(score >= 100){
                 // 安全 Wi‑Fi：保持按钮不可用或隐藏
@@ -244,7 +280,8 @@ public class WifiCheckActivity extends BaseActivity {
                 wifi_layout_result.setBackgroundColor(getResources().getColor(R.color.red));
             }
             stopAnimationScan();
-        }).executeOnExecutor(AsyncTask.THREAD_POOL_EXECUTOR);;
+        });
+        wifiScanTask.executeOnExecutor(AsyncTask.THREAD_POOL_EXECUTOR);
 
 
 
@@ -282,6 +319,9 @@ public class WifiCheckActivity extends BaseActivity {
         @Override
         protected void onProgressUpdate(String... values) {
             super.onProgressUpdate(values);
+            if (isCancelled()) {
+                return;
+            }
             if (!TextUtils.isEmpty(values[0])){
                 if("0".equals(values[0])){
                     if(!TextUtils.isEmpty(values[1]) && !WifiManager.UNKNOWN_SSID.equals(values[1])){
@@ -345,11 +385,13 @@ public class WifiCheckActivity extends BaseActivity {
             Log.d("WiFiCheck", "wifi info: " + ssid + " " + bssid +" " + ipAddress);
 
             publishProgress("0",ssid);
-            int score = 100;
 
             @SuppressLint("MissingPermission")
             List<ScanResult> scanResults = wifiManager.getScanResults();
             for (ScanResult result : scanResults) {
+                if (isCancelled()) {
+                    return checkResult;
+                }
                 if (!TextUtils.isEmpty(result.SSID) && !TextUtils.isEmpty(ssid) &&
                         result.SSID.replace("\"","").equals(ssid.replace("\"",""))) {
                     String capabilities = result.capabilities;
@@ -368,7 +410,11 @@ public class WifiCheckActivity extends BaseActivity {
             try {
                 Thread.sleep(800);
             } catch (InterruptedException e) {
-                e.printStackTrace();
+                Thread.currentThread().interrupt();
+                return checkResult;
+            }
+            if (isCancelled()) {
+                return checkResult;
             }
 
             // 检测是否为公共 WiFi
@@ -391,7 +437,11 @@ public class WifiCheckActivity extends BaseActivity {
             try {
                 Thread.sleep(800);
             } catch (InterruptedException e) {
-                e.printStackTrace();
+                Thread.currentThread().interrupt();
+                return checkResult;
+            }
+            if (isCancelled()) {
+                return checkResult;
             }
 
             //检测是否存在中间人攻击
@@ -411,6 +461,9 @@ public class WifiCheckActivity extends BaseActivity {
                 e.printStackTrace();
                 Log.d("WiFiCheck", e.getMessage());
             }
+            if (isCancelled()) {
+                return checkResult;
+            }
             if(fakedns){
                 publishProgress("3","1");
                 checkResult.put("dns", 1);
@@ -422,14 +475,20 @@ public class WifiCheckActivity extends BaseActivity {
             try {
                 Thread.sleep(1000);
             } catch (InterruptedException e) {
-                e.printStackTrace();
+                Thread.currentThread().interrupt();
+                return checkResult;
+            }
+            if (isCancelled()) {
+                return checkResult;
             }
 
             //检测 HTTPS 证书劫持
-            boolean httpfake = false;
+            HttpsURLConnection conn = null;
             try {
                 URL url = new URL("https://www.google.com");
-                HttpsURLConnection conn = (HttpsURLConnection) url.openConnection();
+                conn = (HttpsURLConnection) url.openConnection();
+                conn.setConnectTimeout(8000);
+                conn.setReadTimeout(8000);
                 conn.connect();
 
                 Certificate cert = conn.getServerCertificates()[0];
@@ -450,6 +509,10 @@ public class WifiCheckActivity extends BaseActivity {
                 Log.d("WiFiCheck", e.getMessage());
                 checkResult.put("http", 3);
                 publishProgress("4","1");
+            } finally {
+                if (conn != null) {
+                    conn.disconnect();
+                }
             }
 
             return checkResult;
@@ -457,6 +520,15 @@ public class WifiCheckActivity extends BaseActivity {
 
         @Override
         protected void onPostExecute(Map result) {
+            if (isCancelled()) {
+                return;
+            }
+            if (WifiCheckActivity.this.isFinishing()) {
+                return;
+            }
+            if (Build.VERSION.SDK_INT >= 17 && WifiCheckActivity.this.isDestroyed()) {
+                return;
+            }
             if (mOnScanLargeFilesListener != null) {
                 mOnScanLargeFilesListener.onScanCompleted(result);
             }

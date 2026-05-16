@@ -69,8 +69,17 @@ public final class InterstitialAdPool {
         }
     }
     public static void showBackFullscreen(@Nullable InterstitialHelper.AdCallback cb,
-                                          Activity activity){
-        show(AdUnit.ADUNIT_FULLSCREEN_BACK, cb, activity, true);
+                                          Activity activity) {
+        showBackFullscreen(cb, activity, true);
+    }
+
+    /**
+     * @param showDialog true：Loading + 约 800ms 后 show；false：就绪则立即 show（推荐首页 onResume）。
+     */
+    public static void showBackFullscreen(@Nullable InterstitialHelper.AdCallback cb,
+                                          Activity activity,
+                                          boolean showDialog) {
+        show(AdUnit.ADUNIT_FULLSCREEN_BACK, cb, activity, showDialog);
     }
 
 

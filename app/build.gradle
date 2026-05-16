@@ -146,13 +146,11 @@ dependencies {
     implementation("com.google.android.play:review:2.0.2")
     implementation "org.jetbrains.kotlin:kotlin-stdlib-jdk7:$kotlin_version"
 
-    // Google AdMob + mediation（与 GMPhoneCleaner_lab 一致）
+    // Google AdMob + mediation
     implementation("com.google.android.gms:play-services-ads:24.8.0")
     implementation("com.google.ads.mediation:inmobi:11.1.0.0")
-    implementation("com.google.ads.mediation:facebook:6.20.0.0")
     implementation("com.google.ads.mediation:unity:4.16.1.0")
     implementation("com.google.ads.mediation:vungle:7.5.1.0")
-    implementation("com.google.ads.mediation:ironsource:8.11.0.0")
     implementation("com.google.ads.mediation:mintegral:16.9.91.0")
 
     //Firebase Analytics
