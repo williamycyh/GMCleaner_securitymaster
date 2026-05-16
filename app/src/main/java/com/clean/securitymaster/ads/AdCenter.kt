@@ -43,8 +43,6 @@ abstract class AdCenter {
                 Log.d(TAG, "AdMob Initialized")
                 logAdapterStatus(initializationStatus)
                 InterstitialAdPool.loadBackFullscreen(activity)
-                InterstitialAdPool.loadScanFullscreen(activity)
-                NativeCacheHelper.preloadMainNative(activity)
             }
         }
 
