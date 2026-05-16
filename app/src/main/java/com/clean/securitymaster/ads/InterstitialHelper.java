@@ -13,15 +13,17 @@ import androidx.annotation.Nullable;
 import com.clean.securitymaster.SecurityMasterApp;
 import com.clean.securitymaster.R;
 import com.clean.securitymaster.dialog.dialog.DialogSubClass;
-import com.unity3d.mediation.LevelPlayAdError;
-import com.unity3d.mediation.LevelPlayAdInfo;
-import com.unity3d.mediation.interstitial.LevelPlayInterstitialAd;
-import com.unity3d.mediation.interstitial.LevelPlayInterstitialAdListener;
+import com.google.android.gms.ads.AdError;
+import com.google.android.gms.ads.AdRequest;
+import com.google.android.gms.ads.FullScreenContentCallback;
+import com.google.android.gms.ads.LoadAdError;
+import com.google.android.gms.ads.interstitial.InterstitialAd;
+import com.google.android.gms.ads.interstitial.InterstitialAdLoadCallback;
 
 import static com.clean.securitymaster.ads.MyCommon.enableLog;
 
 /**
- * 插屏封装：行为对齐 lab 的 InterstitialHelper（超时、重试、Loading 弹窗、预加载回调），底层使用 LevelPlay 插屏。
+ * 插屏封装：与 GMPhoneCleaner_lab 的 InterstitialHelper 一致（AdMob），含超时、重试、Loading、预加载回调。
  */
 public final class InterstitialHelper {
 
@@ -37,9 +39,7 @@ public final class InterstitialHelper {
     private int retryCount = 0;
 
     public boolean isReady() {
-        return pendingCb == null
-                && interAd != null
-                && interAd.isAdReady();
+        return pendingCb == null && interAd != null;
     }
 
     public void show(@Nullable AdCallback cb, Activity activity, boolean showDialog) {
@@ -53,11 +53,12 @@ public final class InterstitialHelper {
             return;
         }
         retryCount = 0;
-        tryLoadAd();
+        loadAd();
     }
 
-    private LevelPlayInterstitialAd interAd;
+    private InterstitialAd interAd;
     private final Handler handler = new Handler(Looper.getMainLooper());
+    private final Context context;
     private final String unitId;
 
     @Nullable
@@ -72,42 +73,61 @@ public final class InterstitialHelper {
     }
 
     public InterstitialHelper(Context ctx, String unitId) {
+        this.context = ctx.getApplicationContext();
         this.unitId = unitId;
         if (MyCommon.isAdShow()) {
-            tryLoadAd();
+            loadAd();
         }
     }
 
-    private void tryLoadAd() {
-        handler.post(this::loadAdInternal);
-    }
-
-    private void loadAdInternal() {
-        if (!MyCommon.isAdShow() || !MyCommon.canShowFullAd(SecurityMasterApp.getInstance())) {
-            return;
-        }
-        if (!AdCenter.Companion.getLevelPlayInited()) {
-            handler.postDelayed(this::loadAdInternal, 200);
-            return;
-        }
-        if (unitId == null || unitId.isEmpty()) {
-            return;
-        }
-        if (interAd != null) {
-            if (interAd.isAdReady()) {
+    private void loadAd() {
+        if (interAd == null) {
+            if (!AdCenter.Companion.getLevelPlayInited()) {
+                handler.postDelayed(this::loadAd, 200);
                 return;
             }
-            interAd.loadAd();
-            return;
-        }
-        log("loadAd: creating LevelPlay interstitial");
-        try {
-            interAd = new LevelPlayInterstitialAd(unitId);
-            interAd.setListener(new LevelPlayInterstitialAdListener() {
+            if (unitId == null || unitId.isEmpty()) {
+                return;
+            }
+            if (!MyCommon.isAdShow() || !MyCommon.canShowFullAd(SecurityMasterApp.getInstance())) {
+                return;
+            }
+            log("loadAd: loading");
+            AdRequest adRequest = new AdRequest.Builder().build();
+            InterstitialAd.load(context, unitId, adRequest, new InterstitialAdLoadCallback() {
                 @Override
-                public void onAdLoaded(LevelPlayAdInfo levelPlayAdInfo) {
+                public void onAdLoaded(InterstitialAd interstitialAd) {
                     log("loaded");
-                    retryCount = 0;
+                    interAd = interstitialAd;
+                    interAd.setFullScreenContentCallback(new FullScreenContentCallback() {
+                        @Override
+                        public void onAdShowedFullScreenContent() {
+                            log("listener onAdDisplayed");
+                            startTimeout();
+                            interAd = null;
+                            loadAd();
+                        }
+
+                        @Override
+                        public void onAdDismissedFullScreenContent() {
+                            log("listener onAdHidden");
+                            interAd = null;
+                            finish(true);
+                        }
+
+                        @Override
+                        public void onAdFailedToShowFullScreenContent(AdError adError) {
+                            log("display fail " + adError.getMessage());
+                            interAd = null;
+                            finish(false);
+                        }
+
+                        @Override
+                        public void onAdClicked() {
+                            log("onAdClicked");
+                        }
+                    });
+
                     Runnable cb = onAdLoadedCallback;
                     if (cb != null) {
                         if (!MyCommon.isAdShow() || !MyCommon.canShowFullAd(SecurityMasterApp.getInstance())) {
@@ -117,12 +137,13 @@ public final class InterstitialHelper {
                             cb.run();
                         }
                     }
+                    retryCount = 0;
                 }
 
                 @Override
-                public void onAdLoadFailed(LevelPlayAdError levelPlayAdError) {
-                    String em = levelPlayAdError != null ? levelPlayAdError.getErrorMessage() : "";
-                    log("listener load fail " + em);
+                public void onAdFailedToLoad(LoadAdError loadAdError) {
+                    log("listener load fail " + loadAdError.getMessage());
+                    interAd = null;
                     onAdLoadedCallback = null;
                     if (retryCount < MAX_RETRY_TIMES) {
                         retryCount++;
@@ -131,91 +152,42 @@ public final class InterstitialHelper {
                         log("Max retry attempts reached. Stop retrying.");
                     }
                 }
-
-                @Override
-                public void onAdDisplayed(LevelPlayAdInfo levelPlayAdInfo) {
-                    log("listener onAdDisplayed");
-                    startTimeout();
-                }
-
-                @Override
-                public void onAdDisplayFailed(LevelPlayAdError levelPlayAdError, LevelPlayAdInfo levelPlayAdInfo) {
-                    String em = levelPlayAdError != null ? levelPlayAdError.getErrorMessage() : "";
-                    log("display fail " + em);
-                    finish(false);
-                    preloadNextIfNeeded();
-                }
-
-                @Override
-                public void onAdClicked(LevelPlayAdInfo levelPlayAdInfo) {
-                    log("onAdClicked");
-                }
-
-                @Override
-                public void onAdClosed(LevelPlayAdInfo levelPlayAdInfo) {
-                    log("listener onAdClosed");
-                    finish(true);
-                    preloadNextIfNeeded();
-                }
-
-                @Override
-                public void onAdInfoChanged(LevelPlayAdInfo levelPlayAdInfo) {
-                }
             });
-            interAd.loadAd();
-        } catch (Exception e) {
-            log("loadAd exception " + e.getMessage());
-            interAd = null;
-            if (retryCount < MAX_RETRY_TIMES) {
-                retryCount++;
-                retryLoad();
-            }
         }
     }
 
-    private void preloadNextIfNeeded() {
-        if (interAd == null || !MyCommon.isAdShow() || !MyCommon.canShowFullAd(SecurityMasterApp.getInstance())) {
-            return;
-        }
-        handler.post(() -> {
-            if (interAd != null && !interAd.isAdReady()) {
-                interAd.loadAd();
-            }
-        });
-    }
-
-    private void doShow(@Nullable AdCallback cb, Activity activity, boolean dialogShow) {
+    private void doShow(@Nullable AdCallback cb, Activity activity, boolean showDialog) {
         if (!MyCommon.isAdShow() || !MyCommon.canShowFullAd(activity)) {
             log("doShow: not show");
             if (cb != null) cb.onFinish(false);
             return;
         }
 
-        if (interAd == null || !interAd.isAdReady()) {
+        if (interAd == null) {
             log("doShow fail not ready");
             if (cb != null) cb.onFinish(false);
-            tryLoadAd();
+            loadAd();
             return;
         }
 
         pendingCb = cb;
 
-        if (dialogShow) {
+        if (showDialog) {
             showLoadingDialog(activity);
             handler.postDelayed(() -> {
                 dismissDialog();
-                if (interAd != null && interAd.isAdReady()) {
-                    interAd.showAd(activity);
+                if (interAd != null) {
+                    interAd.show(activity);
                 } else {
                     if (pendingCb != null) {
                         pendingCb.onFinish(false);
                         pendingCb = null;
                     }
-                    tryLoadAd();
+                    loadAd();
                 }
             }, 800);
         } else {
-            interAd.showAd(activity);
+            interAd.show(activity);
         }
 
         log("doShow success");
@@ -249,7 +221,6 @@ public final class InterstitialHelper {
         timeoutR = () -> {
             log("show timeout");
             finish(false);
-            preloadNextIfNeeded();
         };
         handler.postDelayed(timeoutR, SHOW_TIMEOUT_MS);
     }
@@ -267,14 +238,15 @@ public final class InterstitialHelper {
             pendingCb.onFinish(shown);
             pendingCb = null;
         }
+        if (interAd == null) {
+            loadAd();
+        }
     }
 
     private void retryLoad() {
         handler.postDelayed(() -> {
             if (interAd == null) {
-                loadAdInternal();
-            } else if (!interAd.isAdReady()) {
-                interAd.loadAd();
+                loadAd();
             }
         }, LOAD_RETRY_DELAY_MS);
     }

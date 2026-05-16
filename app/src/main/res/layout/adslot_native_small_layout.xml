@@ -1,4 +1,5 @@
-<com.ironsource.mediationsdk.ads.nativead.NativeAdLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.gms.ads.nativead.NativeAdView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="wrap_content">
 
@@ -92,7 +93,7 @@
                     android:layout_marginRight="20dp"
                     android:textSize="12sp" />
 
-                <com.ironsource.mediationsdk.ads.nativead.LevelPlayMediaView
+                <com.google.android.gms.ads.nativead.MediaView
                     android:id="@+id/ad_media"
                     android:layout_width="0dp"
                     android:layout_height="0dp"
@@ -130,4 +131,4 @@
             </LinearLayout>
         </LinearLayout>
     </LinearLayout>
-</com.ironsource.mediationsdk.ads.nativead.NativeAdLayout>
+</com.google.android.gms.ads.nativead.NativeAdView>

@@ -3,13 +3,16 @@ package com.clean.securitymaster.ads
 import android.app.Activity
 import android.content.Context
 import android.util.Log
-import com.unity3d.mediation.LevelPlayAdError
-import com.unity3d.mediation.LevelPlayAdInfo
-import com.unity3d.mediation.interstitial.LevelPlayInterstitialAd
-import com.unity3d.mediation.interstitial.LevelPlayInterstitialAdListener
+import com.google.android.gms.ads.AdError
+import com.google.android.gms.ads.AdRequest
+import com.google.android.gms.ads.FullScreenContentCallback
+import com.google.android.gms.ads.LoadAdError
+import com.google.android.gms.ads.interstitial.InterstitialAd
+import com.google.android.gms.ads.interstitial.InterstitialAdLoadCallback
 
-class AdFullScreenAd: AdCenter() {
-    private var interstitialAd: LevelPlayInterstitialAd? = null
+/** 备用全屏插屏（AdMob）；主流程使用 {@link InterstitialAdPool}。 */
+class AdFullScreenAd : AdCenter() {
+    private var interstitialAd: InterstitialAd? = null
     private var adUnitId: String = ""
     private var failCount: Int = 0
 
@@ -36,72 +39,64 @@ class AdFullScreenAd: AdCenter() {
     fun loadFullScreen(context: Context, adUnitId: String) {
         if (!isAdShow() || adUnitId.isEmpty()) return
         this.adUnitId = adUnitId
-        if (!LevelPlayInited) return
-        loadInternal()
+        if (!AdCenter.LevelPlayInited) return
+        loadInternal(context.applicationContext)
     }
 
-    fun isReady(): Boolean = interstitialAd?.isAdReady() == true
+    fun isReady(): Boolean = interstitialAd != null
 
     fun showAd(activity: Activity): Boolean {
-        val ad = interstitialAd
-        if (ad != null && ad.isAdReady()) {
-            ad.showAd(activity)
-            return true
-        }
-        return false
+        val ad = interstitialAd ?: return false
+        ad.show(activity)
+        return true
     }
 
-    private fun loadInternal() {
-        try {
-            interstitialAd = LevelPlayInterstitialAd(adUnitId)
-            interstitialAd?.setListener(object : LevelPlayInterstitialAdListener {
-                override fun onAdLoaded(levelPlayAdInfo: LevelPlayAdInfo) {
+    private fun loadInternal(context: Context) {
+        val id = adUnitId
+        InterstitialAd.load(
+            context,
+            id,
+            AdRequest.Builder().build(),
+            object : InterstitialAdLoadCallback() {
+                override fun onAdLoaded(ad: InterstitialAd) {
                     failCount = 0
+                    interstitialAd = ad
+                    ad.fullScreenContentCallback = object : FullScreenContentCallback() {
+                        override fun onAdDismissedFullScreenContent() {
+                            interstitialAd = null
+                            loadResult?.onAdHidden()
+                            loadInternal(context)
+                        }
+
+                        override fun onAdFailedToShowFullScreenContent(error: AdError) {
+                            interstitialAd = null
+                            loadResult?.onAdDisplayFailed()
+                        }
+
+                        override fun onAdShowedFullScreenContent() {
+                            loadResult?.onAdDisplayed()
+                        }
+
+                        override fun onAdClicked() {
+                            loadResult?.onAdClicked()
+                        }
+                    }
                     loadResult?.onAdLoaded()
                     onAdLoadedCallback?.run()
                     onAdLoadedCallback = null
                 }
 
-                override fun onAdLoadFailed(levelPlayAdError: LevelPlayAdError) {
+                override fun onAdFailedToLoad(error: LoadAdError) {
                     failCount++
                     loadResult?.onAdLoadFailed()
                     if (failCount < 3) {
-                        interstitialAd?.loadAd()
+                        loadInternal(context)
                     }
                 }
-
-                override fun onAdDisplayed(levelPlayAdInfo: LevelPlayAdInfo) {
-                    loadResult?.onAdDisplayed()
-                }
-
-                override fun onAdDisplayFailed(
-                    levelPlayAdError: LevelPlayAdError,
-                    levelPlayAdInfo: LevelPlayAdInfo
-                ) {
-                    loadResult?.onAdDisplayFailed()
-                }
-
-                override fun onAdClicked(levelPlayAdInfo: LevelPlayAdInfo) {
-                    loadResult?.onAdClicked()
-                }
-
-                override fun onAdClosed(levelPlayAdInfo: LevelPlayAdInfo) {
-                    loadResult?.onAdHidden()
-                    interstitialAd?.loadAd()
-                }
-
-                override fun onAdInfoChanged(levelPlayAdInfo: LevelPlayAdInfo) {
-                    Log.d("AdFullScreenAd", "onAdInfoChanged")
-                }
-            })
-            interstitialAd?.loadAd()
-        } catch (e: Exception) {
-            Log.e("AdFullScreenAd", "LevelPlay interstitial load error", e)
-            loadResult?.onAdLoadFailed()
-        }
+            }
+        )
     }
 
     override fun initQueue() {
-
     }
 }

@@ -9,22 +9,24 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.Button;
 import android.widget.ImageView;
+import android.widget.RatingBar;
 import android.widget.TextView;
 
 import com.clean.securitymaster.R;
-import com.ironsource.mediationsdk.adunit.adapter.utility.AdInfo;
-import com.ironsource.mediationsdk.ads.nativead.LevelPlayMediaView;
-import com.ironsource.mediationsdk.ads.nativead.LevelPlayNativeAd;
-import com.ironsource.mediationsdk.ads.nativead.LevelPlayNativeAdListener;
-import com.ironsource.mediationsdk.ads.nativead.NativeAdLayout;
-import com.ironsource.mediationsdk.logger.IronSourceError;
+import com.google.android.gms.ads.AdLoader;
+import com.google.android.gms.ads.AdRequest;
+import com.google.android.gms.ads.LoadAdError;
+import com.google.android.gms.ads.VideoController;
+import com.google.android.gms.ads.nativead.MediaView;
+import com.google.android.gms.ads.nativead.NativeAd;
+import com.google.android.gms.ads.nativead.NativeAdView;
 
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.Map;
 import java.util.Set;
 
-/** 单广告位缓存 + 自动挂起渲染 + 有效期控制(30min)，底层使用 LevelPlay Native。 */
+/** 单广告位缓存 + 自动挂起渲染 + 有效期控制(30min)，与 GMPhoneCleaner_lab 一致（AdMob Native）。 */
 public class NativeCacheHelper {
 
     public static final int TYPE_SMALL = 1;
@@ -34,9 +36,8 @@ public class NativeCacheHelper {
     private static final long CACHE_DURATION_MS = 30 * 60 * 1000;
 
     private static final Handler MAIN_HANDLER = new Handler(Looper.getMainLooper());
-    private static final long LEVELPLAY_BIND_RETRY_MS = 200L;
-    /** 最长约 30s，等待 LevelPlay 初始化后再 bind（避免首页 onResume 早于 init 成功） */
-    private static final int LEVELPLAY_BIND_MAX_TRIES = 150;
+    private static final long ADS_BIND_RETRY_MS = 200L;
+    private static final int ADS_BIND_MAX_TRIES = 150;
 
     public interface NativeAdCallback {
         void onBindSuccess();
@@ -85,31 +86,22 @@ public class NativeCacheHelper {
         if (isAdCached(adUnitId) || loadingSet.contains(adUnitId)) return;
         loadingSet.add(adUnitId);
 
-        LevelPlayNativeAd ad = buildNativeAd(context, adUnitId, new LevelPlayNativeAdListener() {
-            @Override
-            public void onAdLoaded(LevelPlayNativeAd nativeAd, AdInfo adInfo) {
-                MyCommon.log("NativeCacheHelper", "preload native onNativeAdLoaded");
-                cacheAd(adUnitId, nativeAd);
-                loadingSet.remove(adUnitId);
-            }
+        AdLoader adLoader = new AdLoader.Builder(context, adUnitId)
+                .forNativeAd(nativeAd -> {
+                    MyCommon.log("NativeCacheHelper", "preload native onNativeAdLoaded");
+                    cacheAd(adUnitId, nativeAd);
+                    loadingSet.remove(adUnitId);
+                })
+                .withAdListener(new com.google.android.gms.ads.AdListener() {
+                    @Override
+                    public void onAdFailedToLoad(LoadAdError loadAdError) {
+                        MyCommon.log("NativeCacheHelper", "preload native onNativeAdLoadFailed:" + loadAdError.getMessage());
+                        loadingSet.remove(adUnitId);
+                    }
+                })
+                .build();
 
-            @Override
-            public void onAdLoadFailed(LevelPlayNativeAd nativeAd, IronSourceError error) {
-                MyCommon.log("NativeCacheHelper", "preload native onNativeAdLoadFailed:" + (error == null ? "" : error.getErrorMessage()));
-                loadingSet.remove(adUnitId);
-            }
-
-            @Override
-            public void onAdClicked(LevelPlayNativeAd nativeAd, AdInfo adInfo) {}
-
-            @Override
-            public void onAdImpression(LevelPlayNativeAd nativeAd, AdInfo adInfo) {}
-        });
-        if (ad != null) {
-            ad.loadAd();
-        } else {
-            loadingSet.remove(adUnitId);
-        }
+        adLoader.loadAd(new AdRequest.Builder().build());
     }
 
     public static void bind(Activity activity, ViewGroup container, String adUnitId, int type, NativeAdCallback callback) {
@@ -123,19 +115,19 @@ public class NativeCacheHelper {
             return;
         }
         if (!AdCenter.Companion.getLevelPlayInited()) {
-            MyCommon.log("NativeCacheHelper", "bind native: LevelPlay not ready, will retry");
-            scheduleBindWhenLevelPlayReady(activity, container, adUnitId, type, callback, 0);
+            MyCommon.log("NativeCacheHelper", "bind native: Ads SDK not ready, will retry");
+            scheduleBindWhenAdsReady(activity, container, adUnitId, type, callback, 0);
             return;
         }
 
         bindInternal(activity, container, adUnitId, type, callback);
     }
 
-    private static void scheduleBindWhenLevelPlayReady(
+    private static void scheduleBindWhenAdsReady(
             Activity activity, ViewGroup container, String adUnitId, int type,
             NativeAdCallback callback, int attempt) {
-        if (attempt >= LEVELPLAY_BIND_MAX_TRIES) {
-            MyCommon.log("NativeCacheHelper", "bind native failed: LevelPlay init timeout");
+        if (attempt >= ADS_BIND_MAX_TRIES) {
+            MyCommon.log("NativeCacheHelper", "bind native failed: Ads SDK init timeout");
             callback.onBindFail();
             return;
         }
@@ -145,16 +137,16 @@ public class NativeCacheHelper {
                 return;
             }
             if (activity.isFinishing() || activity.isDestroyed()) {
-                MyCommon.log("NativeCacheHelper", "bind native failed: activity gone while waiting LevelPlay");
+                MyCommon.log("NativeCacheHelper", "bind native failed: activity gone while waiting Ads SDK");
                 callback.onBindFail();
                 return;
             }
             if (!AdCenter.Companion.getLevelPlayInited()) {
-                scheduleBindWhenLevelPlayReady(activity, container, adUnitId, type, callback, attempt + 1);
+                scheduleBindWhenAdsReady(activity, container, adUnitId, type, callback, attempt + 1);
                 return;
             }
             bindInternal(activity, container, adUnitId, type, callback);
-        }, LEVELPLAY_BIND_RETRY_MS);
+        }, ADS_BIND_RETRY_MS);
     }
 
     private static void bindInternal(Activity activity, ViewGroup container, String adUnitId, int type, NativeAdCallback callback) {
@@ -162,72 +154,43 @@ public class NativeCacheHelper {
         CachedAd cached = cacheMap.get(adUnitId);
         if (cached != null && !isExpired(cached)) {
             MyCommon.log("NativeCacheHelper", "bind native cached");
-
-            if (renderIntoContainer(activity, container, cached.nativeAd, type)) {
-                cacheMap.remove(adUnitId);
-                callback.onBindSuccess();
-                preload(activity, adUnitId, type);
-            } else {
-                callback.onBindFail();
-            }
+            NativeAdView adView = createNativeAdView(activity, type);
+            populateNativeAdView(cached.nativeAd, adView, type);
+            container.removeAllViews();
+            container.addView(adView);
+            cacheMap.remove(adUnitId);
+            callback.onBindSuccess();
+            preload(activity, adUnitId, type);
             return;
         }
 
-        LevelPlayNativeAd ad = buildNativeAd(activity, adUnitId, new LevelPlayNativeAdListener() {
-            @Override
-            public void onAdLoaded(LevelPlayNativeAd nativeAd, AdInfo adInfo) {
-                MyCommon.log("NativeCacheHelper", "bind native onNativeAdLoaded");
-
-                if (activity.isFinishing() || activity.isDestroyed()) {
-                    MyCommon.log("NativeCacheHelper", "Activity is finishing/destroyed, skip binding ad");
-                    nativeAd.destroyAd();
-                    callback.onBindFail();
-                    return;
-                }
-
-                if (renderIntoContainer(activity, container, nativeAd, type)) {
+        AdLoader adLoader = new AdLoader.Builder(activity, adUnitId)
+                .forNativeAd(nativeAd -> {
+                    MyCommon.log("NativeCacheHelper", "bind native onNativeAdLoaded");
+                    if (activity.isFinishing() || activity.isDestroyed()) {
+                        MyCommon.log("NativeCacheHelper", "Activity is finishing/destroyed, skip binding ad");
+                        nativeAd.destroy();
+                        callback.onBindFail();
+                        return;
+                    }
+                    NativeAdView adView = createNativeAdView(activity, type);
+                    populateNativeAdView(nativeAd, adView, type);
+                    container.removeAllViews();
+                    container.addView(adView);
                     callback.onBindSuccess();
-                } else {
-                    callback.onBindFail();
-                }
+                    preload(activity, adUnitId, type);
+                })
+                .withAdListener(new com.google.android.gms.ads.AdListener() {
+                    @Override
+                    public void onAdFailedToLoad(LoadAdError loadAdError) {
+                        MyCommon.log("NativeCacheHelper", "bind native onNativeAdLoadFailed:");
+                        callback.onBindFail();
+                        preload(activity, adUnitId, type);
+                    }
+                })
+                .build();
 
-                preload(activity, adUnitId, type);
-            }
-
-            @Override
-            public void onAdLoadFailed(LevelPlayNativeAd nativeAd, IronSourceError error) {
-                MyCommon.log("NativeCacheHelper", "bind native onNativeAdLoadFailed:");
-                callback.onBindFail();
-                preload(activity, adUnitId, type);
-            }
-
-            @Override
-            public void onAdClicked(LevelPlayNativeAd nativeAd, AdInfo adInfo) {}
-
-            @Override
-            public void onAdImpression(LevelPlayNativeAd nativeAd, AdInfo adInfo) {}
-        });
-
-        if (ad != null) {
-            ad.loadAd();
-        } else {
-            callback.onBindFail();
-        }
-    }
-
-    private static LevelPlayNativeAd buildNativeAd(Context context, String adUnitId, LevelPlayNativeAdListener listener) {
-        try {
-            LevelPlayNativeAd.Builder builder = new LevelPlayNativeAd.Builder()
-                    .withPlacementName(adUnitId)
-                    .withListener(listener);
-            if (context instanceof Activity) {
-                builder.withActivity((Activity) context);
-            }
-            return builder.build();
-        } catch (Throwable e) {
-            MyCommon.log("NativeCacheHelper", "build native exception");
-            return null;
-        }
+        adLoader.loadAd(new AdRequest.Builder().build());
     }
 
     public static boolean isAdCached(String adUnitId) {
@@ -235,10 +198,10 @@ public class NativeCacheHelper {
         return cached != null && !isExpired(cached);
     }
 
-    public static void cacheAd(String adUnitId, LevelPlayNativeAd nativeAd) {
+    public static void cacheAd(String adUnitId, NativeAd nativeAd) {
         CachedAd old = cacheMap.put(adUnitId, new CachedAd(nativeAd, System.currentTimeMillis()));
         if (old != null && old.nativeAd != null) {
-            old.nativeAd.destroyAd();
+            old.nativeAd.destroy();
         }
     }
 
@@ -246,88 +209,118 @@ public class NativeCacheHelper {
         return System.currentTimeMillis() - cached.timestamp > CACHE_DURATION_MS;
     }
 
-    private static NativeAdLayout createNativeAdView(Context context, int type) {
+    private static NativeAdView createNativeAdView(Context context, int type) {
         LayoutInflater inflater = LayoutInflater.from(context);
         if (type == TYPE_SMALL) {
-            return (NativeAdLayout) inflater.inflate(R.layout.adslot_native_small_layout, null);
+            return (NativeAdView) inflater.inflate(R.layout.adslot_native_small_layout, null);
         } else {
-            return (NativeAdLayout) inflater.inflate(R.layout.adslot_native_big_layout, null);
+            return (NativeAdView) inflater.inflate(R.layout.adslot_native_big_layout, null);
         }
     }
 
-    private static boolean renderIntoContainer(Activity activity, ViewGroup container, LevelPlayNativeAd nativeAd, int type) {
-        try {
-            NativeAdLayout adView = createNativeAdView(activity, type);
-            TextView title = adView.findViewById(R.id.ad_headline);
-            TextView body = adView.findViewById(R.id.ad_body);
-            TextView advertiser = adView.findViewById(R.id.ad_advertiser);
-            Button cta = adView.findViewById(R.id.ad_call_to_action);
-            ImageView icon = adView.findViewById(R.id.ad_app_icon);
-            LevelPlayMediaView media = adView.findViewById(R.id.ad_media);
+    private static void populateNativeAdView(NativeAd nativeAd, NativeAdView adView, int type) {
+        MediaView mediaView = adView.findViewById(R.id.ad_media);
+        adView.setMediaView(mediaView);
 
-            adView.setTitleView(title);
-            adView.setBodyView(body);
-            adView.setAdvertiserView(advertiser);
-            adView.setCallToActionView(cta);
-            adView.setIconView(icon);
-            if (media != null) {
-                adView.setMediaView(media);
-                media.setVisibility(type == TYPE_SMALL ? View.GONE : View.VISIBLE);
-            }
+        adView.setHeadlineView(adView.findViewById(R.id.ad_headline));
+        adView.setBodyView(adView.findViewById(R.id.ad_body));
+        adView.setCallToActionView(adView.findViewById(R.id.ad_call_to_action));
+        adView.setIconView(adView.findViewById(R.id.ad_app_icon));
+        adView.setPriceView(adView.findViewById(R.id.ad_price));
+        adView.setStarRatingView(adView.findViewById(R.id.ad_stars));
+        adView.setStoreView(adView.findViewById(R.id.ad_store));
+        adView.setAdvertiserView(adView.findViewById(R.id.ad_advertiser));
 
-            if (title != null) title.setText(nativeAd.getTitle());
-            if (body != null) {
-                String text = nativeAd.getBody();
-                if (text == null || text.isEmpty()) {
-                    body.setVisibility(View.GONE);
-                } else {
-                    body.setVisibility(View.VISIBLE);
-                    body.setText(text);
-                }
-            }
-            if (advertiser != null) {
-                String text = nativeAd.getAdvertiser();
-                if (text == null || text.isEmpty()) {
-                    advertiser.setVisibility(View.GONE);
-                } else {
-                    advertiser.setVisibility(View.VISIBLE);
-                    advertiser.setText(text);
-                }
-            }
-            if (cta != null) {
-                String text = nativeAd.getCallToAction();
-                if (text == null || text.isEmpty()) {
-                    cta.setVisibility(View.GONE);
-                } else {
-                    cta.setVisibility(View.VISIBLE);
-                    cta.setText(text);
-                }
-            }
-            if (icon != null) {
-                LevelPlayNativeAd nativeData = nativeAd;
-                if (nativeData.getIcon() != null && nativeData.getIcon().getDrawable() != null) {
-                    icon.setVisibility(View.VISIBLE);
-                    icon.setImageDrawable(nativeData.getIcon().getDrawable());
-                } else {
-                    icon.setVisibility(View.GONE);
-                }
-            }
+        if (adView.getHeadlineView() instanceof TextView) {
+            ((TextView) adView.getHeadlineView()).setText(nativeAd.getHeadline());
+        }
+        if (type != TYPE_SMALL && mediaView != null && nativeAd.getMediaContent() != null) {
+            mediaView.setMediaContent(nativeAd.getMediaContent());
+        }
 
-            container.removeAllViews();
-            container.addView(adView);
-            adView.registerNativeAdViews(nativeAd);
-            return true;
-        } catch (Throwable e) {
-            MyCommon.log("NativeCacheHelper", "render native exception");
-            return false;
+        if (nativeAd.getBody() == null || adView.getBodyView() == null) {
+            if (adView.getBodyView() != null) {
+                adView.getBodyView().setVisibility(View.INVISIBLE);
+            }
+        } else {
+            adView.getBodyView().setVisibility(View.VISIBLE);
+            ((TextView) adView.getBodyView()).setText(nativeAd.getBody());
+        }
+
+        if (nativeAd.getCallToAction() == null || adView.getCallToActionView() == null) {
+            if (adView.getCallToActionView() != null) {
+                adView.getCallToActionView().setVisibility(View.INVISIBLE);
+            }
+        } else {
+            adView.getCallToActionView().setVisibility(View.VISIBLE);
+            ((Button) adView.getCallToActionView()).setText(nativeAd.getCallToAction());
+        }
+
+        if (nativeAd.getIcon() == null || adView.getIconView() == null) {
+            if (adView.getIconView() != null) {
+                adView.getIconView().setVisibility(View.GONE);
+            }
+        } else {
+            ((ImageView) adView.getIconView()).setImageDrawable(nativeAd.getIcon().getDrawable());
+            adView.getIconView().setVisibility(View.VISIBLE);
+        }
+
+        if (nativeAd.getPrice() == null || adView.getPriceView() == null) {
+            if (adView.getPriceView() != null) {
+                adView.getPriceView().setVisibility(View.INVISIBLE);
+            }
+        } else {
+            adView.getPriceView().setVisibility(View.VISIBLE);
+            ((TextView) adView.getPriceView()).setText(nativeAd.getPrice());
+        }
+
+        if (nativeAd.getStore() == null || adView.getStoreView() == null) {
+            if (adView.getStoreView() != null) {
+                adView.getStoreView().setVisibility(View.INVISIBLE);
+            }
+        } else {
+            adView.getStoreView().setVisibility(View.VISIBLE);
+            ((TextView) adView.getStoreView()).setText(nativeAd.getStore());
+        }
+
+        if (nativeAd.getStarRating() == null || adView.getStarRatingView() == null) {
+            if (adView.getStarRatingView() != null) {
+                adView.getStarRatingView().setVisibility(View.INVISIBLE);
+            }
+        } else {
+            ((RatingBar) adView.getStarRatingView()).setRating(nativeAd.getStarRating().floatValue());
+            adView.getStarRatingView().setVisibility(View.VISIBLE);
+        }
+
+        if (nativeAd.getAdvertiser() == null || adView.getAdvertiserView() == null) {
+            if (adView.getAdvertiserView() != null) {
+                adView.getAdvertiserView().setVisibility(View.INVISIBLE);
+            }
+        } else {
+            ((TextView) adView.getAdvertiserView()).setText(nativeAd.getAdvertiser());
+            adView.getAdvertiserView().setVisibility(View.VISIBLE);
+        }
+
+        adView.setNativeAd(nativeAd);
+
+        if (nativeAd.getMediaContent() != null) {
+            VideoController vc = nativeAd.getMediaContent().getVideoController();
+            if (nativeAd.getMediaContent().hasVideoContent()) {
+                vc.setVideoLifecycleCallbacks(new VideoController.VideoLifecycleCallbacks() {
+                    @Override
+                    public void onVideoEnd() {
+                        super.onVideoEnd();
+                    }
+                });
+            }
         }
     }
 
     private static class CachedAd {
-        LevelPlayNativeAd nativeAd;
+        NativeAd nativeAd;
         long timestamp;
 
-        CachedAd(LevelPlayNativeAd nativeAd, long time) {
+        CachedAd(NativeAd nativeAd, long time) {
             this.nativeAd = nativeAd;
             this.timestamp = time;
         }

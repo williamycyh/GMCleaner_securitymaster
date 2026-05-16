@@ -2,27 +2,20 @@ package com.clean.securitymaster.ads
 
 import android.content.Context
 import android.util.Log
-import android.text.TextUtils
-import com.unity3d.mediation.LevelPlay
-import com.unity3d.mediation.LevelPlayConfiguration
-import com.unity3d.mediation.LevelPlayInitError
-import com.unity3d.mediation.LevelPlayInitListener
-import com.unity3d.mediation.LevelPlayInitRequest
-import android.util.Base64
-import java.io.UnsupportedEncodingException
+import com.clean.securitymaster.utils.BillUtils
+import com.google.android.gms.ads.MobileAds
+import com.google.android.gms.ads.initialization.InitializationStatus
 import java.util.LinkedList
 import java.util.Queue
 
-
 abstract class AdCenter {
     var queue: Queue<Int> = LinkedList<Int>()
-    companion object{
+    companion object {
         val TAG = "AdCenter"
 
-        fun isAdShow(): Boolean{
+        fun isAdShow(): Boolean {
             return MyCommon.isAdShow()
         }
-
 
         val Ad_Type_Admob = 1
         val Ad_Type_Facebook = 2
@@ -33,69 +26,37 @@ abstract class AdCenter {
 
         var MoPubInited = false
         var InmobiInited = false
+
+        /** Mobile Ads SDK 初始化完成后为 true（沿用历史命名，供 Java 侧 {@code AdCenter.Companion.getLevelPlayInited()}）。 */
         var LevelPlayInited = false
 
-        fun initMaxSDKGDPR(activity: Context){
-            if(!isAdShow()){
+        fun initMaxSDKGDPR(activity: Context) {
+            if (BillUtils.isProVersion()) {
                 return
             }
-            initLevelPlay(activity)
-        }
-
-        private fun initLevelPlay(context: Context){
-            val appKey = AdUnit.LEVELPLAY_APP_KEY
-            if (TextUtils.isEmpty(appKey)) {
-                Log.e(TAG, "LevelPlay App Key is empty")
+            if (!isAdShow()) {
                 return
             }
-
-            LevelPlay.setMetaData("Vungle_coppa","false")
-            LevelPlay.setMetaData("Mintegral_COPPA","false")
-            LevelPlay.setMetaData("UnityAds_coppa","false")
-            LevelPlay.setMetaData("InMobi_AgeRestricted","false")
-
-            val initRequest = LevelPlayInitRequest.Builder(appKey).build()
-            LevelPlay.init(context, initRequest, object: LevelPlayInitListener {
-                override fun onInitFailed(error: LevelPlayInitError) {
-                    LevelPlayInited = false
-                    Log.e(TAG, "LevelPlay init failed: ${error.errorMessage}")
-                }
-
-                override fun onInitSuccess(configuration: LevelPlayConfiguration) {
-                    LevelPlayInited = true
-                    Log.d(TAG, "LevelPlay init success")
-                    InterstitialAdPool.loadScanFullscreen(context)
-                    InterstitialAdPool.loadBackFullscreen(context)
-                    NativeCacheHelper.preloadMainNative(context)
-                }
-            })
+            MobileAds.initialize(activity) { initializationStatus: InitializationStatus ->
+                MoPubInited = true
+                LevelPlayInited = true
+                Log.d(TAG, "AdMob Initialized")
+                logAdapterStatus(initializationStatus)
+                InterstitialAdPool.loadBackFullscreen(activity)
+                InterstitialAdPool.loadScanFullscreen(activity)
+                NativeCacheHelper.preloadMainNative(activity)
+            }
         }
 
-
-        fun MydecodeToString(str: String): String? {
-            try {
-                val mystr =
-                    String(Base64.decode(str.toByteArray(charset("UTF-8")), Base64.DEFAULT))
-                if (mystr.length > 4) {
-                    return mystr.substring(4)
-                }
-            } catch (e: UnsupportedEncodingException) {
-                e.printStackTrace()
+        private fun logAdapterStatus(initializationStatus: InitializationStatus) {
+            for ((adapterClass, status) in initializationStatus.adapterStatusMap) {
+                Log.d(
+                    TAG,
+                    "Adapter: $adapterClass, Status: ${status.description}, Latency: ${status.latency}ms"
+                )
             }
-            return ""
-        }
-
-        open fun decodeToString(str: String): String {
-            try {
-                return String(Base64.decode(str.toByteArray(charset("UTF-8")), Base64.DEFAULT))
-            } catch (e: UnsupportedEncodingException) {
-                e.printStackTrace()
-            }
-            return ""
         }
     }
 
     abstract fun initQueue()
-
-
 }
