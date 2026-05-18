@@ -325,25 +325,25 @@
     <string name="device_protection">Cihaz Koruması</string>
     <string name="automatic_junk">Otomatik Gereksiz Tarama</string>
 
-    <string name="root_devices">Cihazınız rootlanmış; bu veri güvenliği riskleri oluşturabilir.</string>
-    <string name="vpn_running">Bir VPN bağlantısı tespit edildi; bazı özellikler etkilenebilir.</string>
-    <string name="proxy_running">Ağ proxy’si tespit edildi. Güvenli bağlantı için devre dışı bırakın.</string>
-    <string name="emulator_detected">Emülatör ortamı tespit edildi; bazı işlemler desteklenmeyebilir.</string>
-    <string name="injection_detected">Üçüncü taraf enjeksiyon araçları tespit edildi; lütfen kapatıp tekrar deneyin.</string>
-    <string name="device_bootloader">Cihaz önyükleyicisi kilidi açık; sistem bütünlüğü tehlikeye girebilir.</string>
-    <string name="debuggable_check">Bu bir debug sürümüdür; güvenli bir deneyim için resmi sürümü yükleyin.</string>
-    <string name="no_lock_pass">Kilit ekranı parolası veya deseni ayarlı değil. Verilerinizi korumak için Ayarlar’dan etkinleştirin.</string>
+    <string name="root_devices">Telefon rootlu. Güvenlik daha zayıf—yüklediğiniz uygulamalara dikkat edin.</string>
+    <string name="vpn_running">VPN açık. İnternet trafiği önce harici bir sunucudan geçer. Gerek yoksa kapatıp yeniden tarayın.</string>
+    <string name="proxy_running">Ağ proxy\'si açık. Trafik harici bir yoldan gider. Gerek yoksa kapatıp yeniden tarayın.</string>
+    <string name="emulator_detected">Emülatördesiniz. Sonuçlar gerçek telefondan farklı olabilir.</string>
+    <string name="injection_detected">Debug araçları çalışıyor. Taramayı etkileyebilir—kapatıp tekrar tarayın.</string>
+    <string name="device_bootloader">Önyükleyici açık. Sistem normal telefona göre daha kolay değişir.</string>
+    <string name="debuggable_check">Test sürümü. Günlük kullanım için resmi sürümü yükleyin.</string>
+    <string name="no_lock_pass">Kilit ekranı yok. Herkes telefonu kullanabilir—Ayarlar\'dan şifre ekleyin.</string>
 
-    <string name="developer_options_enabled">Geliştirici seçenekleri şu anda etkin; bu, yetkisiz hata ayıklama veya yapılandırma değişikliklerine izin verebilir. Lütfen Ayarlar &gt; Geliştirici seçenekleri’nden devre dışı bırakın.</string>
-    <string name="usb_debugging_enabled">USB hata ayıklama şu anda etkin; bu, verilerinizi güvenlik risklerine maruz bırakabilir. Daha güvenli bir deneyim için Ayarlar &gt; Geliştirici seçenekleri’nden devre dışı bırakın.</string>
+    <string name="developer_options_enabled">Geliştirici seçenekleri açık. Gerek yoksa Ayarlar\'dan kapatın.</string>
+    <string name="usb_debugging_enabled">USB hata ayıklama açık. PC bağlamıyorsanız Ayarlar\'dan kapatın.</string>
 
     <string name="app_sign_suspicious">Doğrulanmamış imzalara sahip uygulamalar tespit edildi</string>
     <string name="suspicious_app_found">Şüpheli Uygulamalar</string>
     <string name="app_debugable_suspicious">Bu uygulama debug edilebilir ve güvenli değildir.</string>
     <string name="suspicious_signature">Şüpheli imza</string>
 
-    <string name="device_security_detect">Güvenlik Riski</string>
-    <string name="phone_security_detect">Güvenlik Riski</string>
+    <string name="device_security_detect">Cihaz ayarları</string>
+    <string name="phone_security_detect">Kullanım ortamı</string>
 
     <!-- Home new UI -->
     <string name="home_risk_title">Risk</string>

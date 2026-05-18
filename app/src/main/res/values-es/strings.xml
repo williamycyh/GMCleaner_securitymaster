@@ -330,6 +330,19 @@
     <string name="device_protection">Protección del dispositivo</string>
     <string name="automatic_junk">Escaneo automático de basura</string>
 
+    <string name="root_devices">Tu teléfono tiene root. La seguridad es más débil—cuidado con las apps que instalas.</string>
+    <string name="vpn_running">VPN activa. El tráfico pasa primero por un servidor externo. Si no la necesitas, desactívala y escanea de nuevo.</string>
+    <string name="proxy_running">Proxy activo. El tráfico se redirige por una vía externa. Si no lo necesitas, desactívalo y escanea de nuevo.</string>
+    <string name="emulator_detected">Estás en un emulador. Los resultados pueden diferir de un móvil real.</string>
+    <string name="injection_detected">Hay herramientas de debug activas. Pueden afectar el escaneo—ciérralas y escanea de nuevo.</string>
+    <string name="device_bootloader">Bootloader desbloqueado. El sistema se cambia más fácil que en un móvil normal.</string>
+    <string name="debuggable_check">Versión de prueba. Instala la oficial para el uso diario.</string>
+    <string name="no_lock_pass">Sin bloqueo de pantalla. Cualquiera puede usar tu móvil—añade contraseña en Ajustes.</string>
+    <string name="developer_options_enabled">Opciones de desarrollador activas. Desactívalas en Ajustes si no las necesitas.</string>
+    <string name="usb_debugging_enabled">Depuración USB activa. Desactívala en Ajustes si no conectas el PC.</string>
+    <string name="device_security_detect">Ajustes del dispositivo</string>
+    <string name="phone_security_detect">Entorno de uso</string>
+
     <string name="file_vault">Bóveda de fotos</string>
     <string name="file_vault_desc">Guarda tus fotos y Videos seguros</string>
 

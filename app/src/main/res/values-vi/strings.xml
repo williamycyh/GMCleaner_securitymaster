@@ -213,25 +213,25 @@
     <string name="device_protection">Bảo vệ thiết bị</string>
     <string name="automatic_junk">Tự động quét rác</string>
 
-    <string name="root_devices">Thiết bị của bạn đã bị root; điều này có thể gây rủi ro bảo mật dữ liệu.</string>
-    <string name="vpn_running">Đã phát hiện kết nối VPN; một số tính năng có thể bị ảnh hưởng.</string>
-    <string name="proxy_running">Đã phát hiện proxy mạng. Hãy tắt để đảm bảo kết nối an toàn.</string>
-    <string name="emulator_detected">Phát hiện môi trường giả lập; một số thao tác có thể không được hỗ trợ.</string>
-    <string name="injection_detected">Phát hiện công cụ can thiệp của bên thứ ba; vui lòng đóng và thử lại.</string>
-    <string name="device_bootloader">Bootloader của thiết bị đã mở khóa; tính toàn vẹn hệ thống có thể bị ảnh hưởng.</string>
-    <string name="debuggable_check">Đây là bản debug; vui lòng cài bản chính thức để đảm bảo an toàn.</string>
-    <string name="no_lock_pass">Chưa đặt mật khẩu hoặc mẫu khóa màn hình. Vào Cài đặt để bật nhằm bảo vệ dữ liệu.</string>
+    <string name="root_devices">Điện thoại đã root. Bảo mật yếu hơn, cẩn thận khi cài app.</string>
+    <string name="vpn_running">Đang dùng VPN. Lưu lượng mạng đi qua máy chủ bên ngoài trước. Nếu không cần, hãy tắt rồi quét lại.</string>
+    <string name="proxy_running">Đang dùng proxy mạng. Lưu lượng đi qua kênh bên ngoài. Nếu không cần, hãy tắt rồi quét lại.</string>
+    <string name="emulator_detected">Đang chạy trên giả lập. Kết quả có thể khác điện thoại thật.</string>
+    <string name="injection_detected">Có công cụ debug đang chạy. Có thể ảnh hưởng quét, tắt rồi quét lại sẽ chuẩn hơn.</string>
+    <string name="device_bootloader">Bootloader đã mở khóa. Hệ thống dễ bị thay đổi hơn điện thoại thường.</string>
+    <string name="debuggable_check">Đây là bản thử. Cài bản chính thức để dùng hàng ngày.</string>
+    <string name="no_lock_pass">Chưa có màn hình khóa. Vào Cài đặt thêm mật khẩu nhé.</string>
 
-    <string name="developer_options_enabled">Tùy chọn nhà phát triển đang bật, có thể cho phép gỡ lỗi hoặc thay đổi cấu hình trái phép. Vui lòng tắt tại Cài đặt &gt; Tùy chọn nhà phát triển.</string>
-    <string name="usb_debugging_enabled">Gỡ lỗi USB đang bật, có thể gây rủi ro bảo mật dữ liệu. Để an toàn hơn, hãy tắt tại Cài đặt &gt; Tùy chọn nhà phát triển.</string>
+    <string name="developer_options_enabled">Tùy chọn nhà phát triển đang bật. Không cần thì tắt trong Cài đặt.</string>
+    <string name="usb_debugging_enabled">Gỡ lỗi USB đang bật. Không cắm máy tính thì tắt trong Cài đặt.</string>
 
     <string name="app_sign_suspicious">Phát hiện ứng dụng có chữ ký chưa xác minh</string>
     <string name="suspicious_app_found">Ứng dụng đáng ngờ</string>
     <string name="app_debugable_suspicious">Ứng dụng này có thể gỡ lỗi và không an toàn.</string>
     <string name="suspicious_signature">Chữ ký đáng ngờ</string>
 
-    <string name="device_security_detect">Rủi ro bảo mật</string>
-    <string name="phone_security_detect">Rủi ro bảo mật</string>
+    <string name="device_security_detect">Cài đặt thiết bị</string>
+    <string name="phone_security_detect">Môi trường sử dụng</string>
 
     <!-- Home new UI -->
     <string name="home_risk_title">Rủi ro</string>

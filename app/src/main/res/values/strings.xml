@@ -377,25 +377,25 @@
     <string name="device_protection">Device Protection</string>
     <string name="automatic_junk">Automatic Junk Scan</string>
 
-    <string name="root_devices">Your device is rooted; this may pose data security risks.</string>
-    <string name="vpn_running">A VPN connection has been detected; some features may be affected.</string>
-    <string name="proxy_running">Network proxy detected. Disable to ensure secure connection</string>
-    <string name="emulator_detected">Emulator environment detected; some operations may not be supported.</string>
-    <string name="injection_detected">Third-party injection tools detected; please close them and retry.</string>
-    <string name="device_bootloader">The device bootloader is unlocked; system integrity may be compromised.</string>
-    <string name="debuggable_check">This is a debug build; please install the official release for a secure experience.</string>
-    <string name="no_lock_pass">No lock screen password or pattern is set. Go to Settings to turn it on to protect your data.</string>
+    <string name="root_devices">Your phone is rooted. Security is a bit weaker—watch where you install apps from.</string>
+    <string name="vpn_running">VPN is on. Your traffic goes through an external server first. If you don\'t need it, turn it off and scan again.</string>
+    <string name="proxy_running">A network proxy is on. Your traffic is routed through an external path. If you don\'t need it, turn it off and scan again.</string>
+    <string name="emulator_detected">Running on an emulator. Results may differ from a real phone.</string>
+    <string name="injection_detected">Debug tools are running. They may affect the scan—close them and scan again.</string>
+    <string name="device_bootloader">Bootloader is unlocked. The system can be changed more easily than on a normal phone.</string>
+    <string name="debuggable_check">This is a test build. Install the official version for everyday use.</string>
+    <string name="no_lock_pass">No lock screen yet. Anyone can use your phone—add a password in Settings.</string>
 
-    <string name="developer_options_enabled">Developer options are currently enabled on your device, which may allow unauthorized debugging or configuration changes. please disable in Settings > Developer options.</string>
-    <string name="usb_debugging_enabled">USB debugging is currently enabled on your device, which may expose your data to security risks. For a safer experience, please disable USB debugging in Settings > Developer options.</string>
+    <string name="developer_options_enabled">Developer mode is still on. Your phone is easier to debug and modify. Turn it off in Settings if you\'re not developing.</string>
+    <string name="usb_debugging_enabled">USB debugging is still on. Turn it off in Settings if you\'re not plugging into a PC.</string>
 
     <string name="app_sign_suspicious">Apps with unverified signatures detected</string>
     <string name="suspicious_app_found">Suspicious Apps</string>
     <string name="app_debugable_suspicious">This application is debuggable and not safe.</string>
     <string name="suspicious_signature">Suspicious signature</string>
 
-    <string name="device_security_detect">Security Risk</string>
-    <string name="phone_security_detect">Security Risk</string>
+    <string name="device_security_detect">Device settings</string>
+    <string name="phone_security_detect">Running environment</string>
     <!-- Home new UI -->
     <string name="home_risk_title">Risk</string>
     <string name="home_safe_title">Safe</string>

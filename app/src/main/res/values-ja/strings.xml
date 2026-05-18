@@ -313,13 +313,18 @@
     <string name="device_protection">デバイス保護</string>
     <string name="automatic_junk">自動ジャンクスキャン</string>
 
-    <string name="root_devices">お使いの端末はRoot化されています。データセキュリティにリスクがある可能性があります。</string>
-    <string name="vpn_running">VPN接続が検出されました。一部の機能に影響が出る可能性があります。</string>
-    <string name="proxy_running">ネットワークプロキシが検出されました。無効にしてから続行してください。</string>
-    <string name="emulator_detected">エミュレーター環境が検出されました。一部の操作がサポートされない可能性があります。</string>
-    <string name="injection_detected">サードパーティの動的注入ツールが検出されました。ツールを停止してから再試行してください。</string>
-    <string name="device_bootloader">デバイスのブートローダーがアンロックされています。システムの完全性が損なわれる可能性があります。</string>
-
+    <string name="root_devices">スマホがRoot化されています。保護が弱くなるので、アプリの入手先に注意してください。</string>
+    <string name="vpn_running">VPN使用中です。通信は外部サーバーを経由します。不要な場合はオフにしてから再スキャンしてください。</string>
+    <string name="proxy_running">プロキシ使用中です。通信は外部経由になります。不要な場合はオフにしてから再スキャンしてください。</string>
+    <string name="emulator_detected">エミュレーター上です。実機とは結果が違うことがあります。</string>
+    <string name="injection_detected">デバッグツールが動いています。スキャンに影響する場合があります。終了してから再スキャンしてください。</string>
+    <string name="device_bootloader">Bootloaderが解除されています。通常よりシステムを変更しやすい状態です。</string>
+    <string name="debuggable_check">テスト版です。通常使うなら正式版をインストールしてください。</string>
+    <string name="no_lock_pass">ロック画面がありません。設定からパスワードを追加してください。</string>
+    <string name="developer_options_enabled">開発者向けオプションがオンです。不要なら設定でオフにできます。</string>
+    <string name="usb_debugging_enabled">USBデバッグがオンです。PCに接続しないなら設定でオフにできます。</string>
+    <string name="device_security_detect">端末の設定</string>
+    <string name="phone_security_detect">利用環境</string>
 
     <string name="file_vault">フォトボールト</string>
     <string name="file_vault_desc">写真と動画を安全に保管</string>

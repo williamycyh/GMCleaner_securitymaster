@@ -311,6 +311,19 @@
     <string name="device_protection">डिवाइस सुरक्षा</string>
     <string name="automatic_junk">स्वचालित जंक स्कैन</string>
 
+    <string name="root_devices">फ़ोन रूट है। सुरक्षा कमज़ोर है—ऐप कहाँ से इंस्टॉल करते हैं, ध्यान रखें।</string>
+    <string name="vpn_running">VPN चालू है। इंटरनेट डेटा पहले बाहरी सर्वर से गुज़रता है। ज़रूरत न हो तो बंद करके फिर स्कैन करें।</string>
+    <string name="proxy_running">नेटवर्क प्रॉक्सी चालू है। डेटा बाहरी रास्ते से जाता है। ज़रूरत न हो तो बंद करके फिर स्कैन करें।</string>
+    <string name="emulator_detected">एमुलेटर पर हैं। नतीजे असली फ़ोन से अलग हो सकते हैं।</string>
+    <string name="injection_detected">डिबग टूल चल रहे हैं। स्कैन पर असर पड़ सकता है—बंद करके फिर स्कैन करें।</string>
+    <string name="device_bootloader">बूटलोडर अनलॉक है। सिस्टम आम फ़ोन से ज़्यादा आसानी से बदला जा सकता है।</string>
+    <string name="debuggable_check">टेस्ट वर्ज़न है। रोज़मर्रा के लिए ऑफिशियल वर्ज़न इंस्टॉल करें।</string>
+    <string name="no_lock_pass">लॉक स्क्रीन नहीं है। कोई भी फ़ोन इस्तेमाल कर सकता है—सेटिंग्स में पासवर्ड जोड़ें।</string>
+    <string name="developer_options_enabled">डेवलपर ऑप्शन चालू हैं। ज़रूरत न हो तो सेटिंग्स में बंद करें।</string>
+    <string name="usb_debugging_enabled">USB डिबगिंग चालू है। PC न जोड़ें तो सेटिंग्स में बंद करें।</string>
+    <string name="device_security_detect">डिवाइस सेटिंग्स</string>
+    <string name="phone_security_detect">उपयोग वातावरण</string>
+
     <string name="safe_apps">सुरक्षित ऐप्स: %s</string>
     <string name="system_app_exclude">(सिस्टम ऐप्स बहिष्कृत)</string>
     <string name="high_risk_app">उच्च जोखिम वाले ऐप्स: %s</string>

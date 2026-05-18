@@ -296,6 +296,19 @@
     <string name="device_protection">Protezione del dispositivo</string>
     <string name="automatic_junk">Scansione automatica della posta indesiderata</string>
 
+    <string name="root_devices">Telefono rootato. Sicurezza più debole—attenzione alle app che installi.</string>
+    <string name="vpn_running">VPN attiva. Il traffico passa prima da un server esterno. Se non ti serve, disattivala e scansiona di nuovo.</string>
+    <string name="proxy_running">Proxy attivo. Il traffico passa da un percorso esterno. Se non ti serve, disattivalo e scansiona di nuovo.</string>
+    <string name="emulator_detected">Sei su un emulatore. I risultati possono differire da un telefono reale.</string>
+    <string name="injection_detected">Strumenti di debug attivi. Possono influire sulla scansione—chiudili e scansiona di nuovo.</string>
+    <string name="device_bootloader">Bootloader sbloccato. Il sistema si modifica più facilmente del normale.</string>
+    <string name="debuggable_check">Versione di test. Installa quella ufficiale per l\'uso quotidiano.</string>
+    <string name="no_lock_pass">Nessun blocco schermo. Chiunque può usare il telefono—aggiungi un PIN nelle Impostazioni.</string>
+    <string name="developer_options_enabled">Opzioni sviluppatore attive. Disattivale nelle Impostazioni se non ti servono.</string>
+    <string name="usb_debugging_enabled">Debug USB attivo. Disattivalo nelle Impostazioni se non colleghi il PC.</string>
+    <string name="device_security_detect">Impostazioni dispositivo</string>
+    <string name="phone_security_detect">Ambiente d\'uso</string>
+
     <string name="file_vault">Cassaforte foto</string>
     <string name="file_vault_desc">Conserva le tue foto e Video sicuri</string>
 

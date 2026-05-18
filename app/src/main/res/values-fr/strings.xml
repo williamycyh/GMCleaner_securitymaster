@@ -209,25 +209,25 @@
     <string name="device_protection">Protection de l’appareil</string>
     <string name="automatic_junk">Analyse automatique des fichiers indésirables</string>
 
-    <string name="root_devices">Votre appareil est rooté ; cela peut présenter des risques pour la sécurité des données.</string>
-    <string name="vpn_running">Une connexion VPN a été détectée ; certaines fonctionnalités peuvent être affectées.</string>
-    <string name="proxy_running">Proxy réseau détecté. Désactivez-le pour garantir une connexion sécurisée.</string>
-    <string name="emulator_detected">Environnement d’émulateur détecté ; certaines opérations peuvent ne pas être prises en charge.</string>
-    <string name="injection_detected">Des outils d’injection tiers ont été détectés ; veuillez les fermer et réessayer.</string>
-    <string name="device_bootloader">Le bootloader de l’appareil est déverrouillé ; l’intégrité du système peut être compromise.</string>
-    <string name="debuggable_check">Il s’agit d’une version de débogage ; veuillez installer la version officielle pour une expérience sécurisée.</string>
-    <string name="no_lock_pass">Aucun mot de passe ou schéma de verrouillage n’est défini. Allez dans les paramètres pour protéger vos données.</string>
+    <string name="root_devices">Téléphone rooté. La sécurité est un peu plus faible—faites attention aux apps que vous installez.</string>
+    <string name="vpn_running">VPN activé. Votre trafic passe d\'abord par un serveur externe. Si vous n\'en avez pas besoin, désactivez-le et relancez l\'analyse.</string>
+    <string name="proxy_running">Proxy activé. Votre trafic passe par un relais externe. Si vous n\'en avez pas besoin, désactivez-le et relancez l\'analyse.</string>
+    <string name="emulator_detected">Vous êtes sur un émulateur. Les résultats peuvent différer d\'un vrai téléphone.</string>
+    <string name="injection_detected">Des outils de debug tournent. Ils peuvent fausser l\'analyse—fermez-les et relancez.</string>
+    <string name="device_bootloader">Bootloader déverrouillé. Le système se modifie plus facilement que sur un téléphone normal.</string>
+    <string name="debuggable_check">Version test. Installez la version officielle pour un usage quotidien.</string>
+    <string name="no_lock_pass">Pas de verrouillage. N\'importe qui peut utiliser votre téléphone—ajoutez un code dans Paramètres.</string>
 
-    <string name="developer_options_enabled">Les options développeur sont activées sur votre appareil, ce qui peut autoriser des modifications non autorisées. Veuillez les désactiver dans Paramètres > Options pour les développeurs.</string>
-    <string name="usb_debugging_enabled">Le débogage USB est activé, ce qui peut exposer vos données à des risques de sécurité. Désactivez-le dans Paramètres > Options pour les développeurs.</string>
+    <string name="developer_options_enabled">Options développeur activées. Désactivez-les dans Paramètres si vous n\'en avez pas besoin.</string>
+    <string name="usb_debugging_enabled">Débogage USB activé. Désactivez-le dans Paramètres si vous ne branchez pas votre PC.</string>
 
     <string name="app_sign_suspicious">Applications avec signatures non vérifiées détectées</string>
     <string name="suspicious_app_found">Applications suspectes</string>
     <string name="app_debugable_suspicious">Cette application est débogable et n’est pas sûre.</string>
     <string name="suspicious_signature">Signature suspecte</string>
 
-    <string name="device_security_detect">Risque de sécurité</string>
-    <string name="phone_security_detect">Risque de sécurité</string>
+    <string name="device_security_detect">Paramètres de l\'appareil</string>
+    <string name="phone_security_detect">Environnement d\'utilisation</string>
 
     <!-- Home new UI -->
     <string name="home_risk_title">Risque</string>

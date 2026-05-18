@@ -308,6 +308,19 @@
     <string name="device_protection">Protecção do dispositivo</string>
     <string name="automatic_junk">Verificação automática de lixo</string>
 
+    <string name="root_devices">Telemóvel com root. Segurança mais fraca—tenha cuidado com as apps que instala.</string>
+    <string name="vpn_running">VPN activa. O tráfego passa primeiro por um servidor externo. Se não precisar, desligue e analise de novo.</string>
+    <string name="proxy_running">Proxy activo. O tráfego é encaminhado por um caminho externo. Se não precisar, desligue e analise de novo.</string>
+    <string name="emulator_detected">Está num emulador. Os resultados podem diferir de um telemóvel real.</string>
+    <string name="injection_detected">Ferramentas de debug activas. Podem afectar a análise—feche e analise de novo.</string>
+    <string name="device_bootloader">Bootloader desbloqueado. O sistema muda mais facilmente que num telemóvel normal.</string>
+    <string name="debuggable_check">Versão de teste. Instale a oficial para uso diário.</string>
+    <string name="no_lock_pass">Sem ecrã de bloqueio. Qualquer pessoa pode usar o telemóvel—adicione palavra-passe nas Definições.</string>
+    <string name="developer_options_enabled">Opções de programador activas. Desactive nas Definições se não precisar.</string>
+    <string name="usb_debugging_enabled">Depuração USB activa. Desactive nas Definições se não ligar o PC.</string>
+    <string name="device_security_detect">Definições do dispositivo</string>
+    <string name="phone_security_detect">Ambiente de utilização</string>
+
     <string name="file_vault">Cofre fotográfico</string>
     <string name="file_vault_desc">Mantenha as suas fotografias e vídeos seguros</string>
 

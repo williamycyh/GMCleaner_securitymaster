@@ -317,25 +317,25 @@
     <string name="device_protection">การปกป้องอุปกรณ์</string>
     <string name="automatic_junk">สแกนขยะอัตโนมัติ</string>
 
-    <string name="root_devices">อุปกรณ์ของคุณถูกรูท อาจเสี่ยงต่อความปลอดภัยของข้อมูล</string>
-    <string name="vpn_running">ตรวจพบการเชื่อมต่อ VPN บางฟีเจอร์อาจได้รับผลกระทบ</string>
-    <string name="proxy_running">ตรวจพบพร็อกซีเครือข่าย กรุณาปิดเพื่อดำเนินการต่อ</string>
-    <string name="emulator_detected">ตรวจพบสภาพแวดล้อมอีมูเลเตอร์ บางฟีเจอร์อาจไม่รองรับ</string>
-    <string name="injection_detected">ตรวจพบเครื่องมือฉีดของบุคคลที่สาม กรุณาปิดและลองอีกครั้ง</string>
-    <string name="device_bootloader">บูตโหลดเดอร์อุปกรณ์ถูกปลดล็อก อาจส่งผลต่อความสมบูรณ์ของระบบ</string>
-    <string name="debuggable_check">นี่คือเวอร์ชันทดสอบ กรุณาติดตั้งเวอร์ชันทางการเพื่อประสบการณ์ที่ปลอดภัย</string>
-    <string name="no_lock_pass">ยังไม่มีการตั้งรหัสผ่านหรือรูปแบบล็อกหน้าจอ กรุณาไปที่การตั้งค่าเพื่อเปิดใช้งานเพื่อปกป้องข้อมูลของคุณ</string>
+    <string name="root_devices">โทรศัพท์ถูกรูท ความปลอดภัยอ่อนลง—ระวังแอปที่ติดตั้ง</string>
+    <string name="vpn_running">เปิด VPN อยู่ ทราฟฟิกจะผ่านเซิร์ฟเวอร์ภายนอกก่อน หากไม่จำเป็น ให้ปิดแล้วสแกนใหม่</string>
+    <string name="proxy_running">เปิดพร็อกซีอยู่ ทราฟฟิกจะถูกส่งผ่านช่องทางภายนอก หากไม่จำเป็น ให้ปิดแล้วสแกนใหม่</string>
+    <string name="emulator_detected">อยู่บนเอมูเลเตอร์ ผลอาจต่างจากโทรศัพท์จริง</string>
+    <string name="injection_detected">มีเครื่องมือดีบักทำงาน อาจกระทบการสแกน—ปิดแล้วสแกนใหม่</string>
+    <string name="device_bootloader">บูตโหลดเดอร์ปลดล็อกแล้ว ระบบเปลี่ยนได้ง่ายกว่าโทรศัพท์ปกติ</string>
+    <string name="debuggable_check">เป็นเวอร์ชันทดสอบ ติดตั้งเวอร์ชันทางการสำหรับใช้งานจริง</string>
+    <string name="no_lock_pass">ยังไม่มีหน้าจอล็อก ใครก็ใช้ได้—เพิ่มรหัสผ่านในการตั้งค่า</string>
 
-    <string name="developer_options_enabled">ตัวเลือกนักพัฒนาถูกเปิดใช้งานบนอุปกรณ์ของคุณ อาจเปิดโอกาสให้มีการดีบักหรือเปลี่ยนแปลงการตั้งค่าโดยไม่ได้รับอนุญาต กรุณาปิดที่ การตั้งค่า > ตัวเลือกนักพัฒนา</string>
-    <string name="usb_debugging_enabled">USB Debugging ถูกเปิดใช้งานบนอุปกรณ์ของคุณ ซึ่งอาจทำให้ข้อมูลของคุณเสี่ยงต่อการถูกโจมตี เพื่อความปลอดภัย กรุณาปิด USB Debugging ที่ การตั้งค่า > ตัวเลือกนักพัฒนา</string>
+    <string name="developer_options_enabled">เปิดตัวเลือกนักพัฒนาอยู่ ไม่ใช้ก็ปิดในการตั้งค่าได้</string>
+    <string name="usb_debugging_enabled">เปิด USB Debugging อยู่ ไม่ต่อคอมก็ปิดในการตั้งค่าได้</string>
 
     <string name="app_sign_suspicious">ลายเซ็นของแอปนี้น่าสงสัยและไม่ปลอดภัย</string>
     <string name="suspicious_app_found">พบแอปที่น่าสงสัย</string>
     <string name="app_debugable_suspicious">แอปนี้สามารถดีบักได้และไม่ปลอดภัย</string>
     <string name="suspicious_signature">ลายเซ็นน่าสงสัย</string>
 
-    <string name="device_security_detect">ตรวจพบปัญหาความปลอดภัยของอุปกรณ์</string>
-    <string name="phone_security_detect">ปัญหาความปลอดภัยโทรศัพท์</string>
+    <string name="device_security_detect">การตั้งค่าอุปกรณ์</string>
+    <string name="phone_security_detect">สภาพแวดล้อมการใช้งาน</string>
 
 
     <string name="file_vault">คลังรูปภาพ</string>

@@ -302,6 +302,19 @@
     <string name="device_protection">裝置保護</string>
     <string name="automatic_junk">自動垃圾掃描</string>
 
+    <string name="root_devices">手機已 Root，系統保護會變弱，裝 App 時注意一下來源。</string>
+    <string name="vpn_running">目前正在使用 VPN，上網流量會先經過外部伺服器。若非常用場景，建議關閉後再掃描。</string>
+    <string name="proxy_running">目前已啟用網路代理，上網流量會經外部通道中轉。若非常用場景，建議關閉後再掃描。</string>
+    <string name="emulator_detected">目前是模擬器，掃描結果和真機可能不一樣。</string>
+    <string name="injection_detected">有偵錯工具在執行，可能影響掃描，關掉後再掃一次更準。</string>
+    <string name="device_bootloader">Bootloader 已解鎖，系統比普通手機更容易被改動。</string>
+    <string name="debuggable_check">這是測試版，正式版才是正常使用的版本。</string>
+    <string name="no_lock_pass">還沒設鎖定密碼，別人拿到手機可以直接用，去設定裡加一個吧。</string>
+    <string name="developer_options_enabled">開發者模式目前仍是開啟狀態，系統更容易被除錯和改動。若非開發用途，建議前往設定關閉。</string>
+    <string name="usb_debugging_enabled">USB 偵錯還開著，不連電腦的話可以去設定裡關掉。</string>
+    <string name="device_security_detect">裝置設定</string>
+    <string name="phone_security_detect">使用環境</string>
+
     <string name="file_vault">照片庫</string>
     <string name="file_vault_desc">保留您的照片 &amp;影片安全性</string>
 

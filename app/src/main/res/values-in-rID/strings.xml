@@ -320,6 +320,19 @@
     <string name="device_protection">Perlindungan Perangkat</string>
     <string name="automatic_junk">Pemindaian Sampah Otomatis</string>
 
+    <string name="root_devices">Ponsel di-root. Keamanan lebih lemah—hati-hati saat instal aplikasi.</string>
+    <string name="vpn_running">VPN aktif. Lalu lintas internet melewati server eksternal dulu. Jika tidak perlu, matikan lalu pindai ulang.</string>
+    <string name="proxy_running">Proxy jaringan aktif. Lalu lintas dialihkan lewat jalur eksternal. Jika tidak perlu, matikan lalu pindai ulang.</string>
+    <string name="emulator_detected">Anda di emulator. Hasil bisa beda dari ponsel asli.</string>
+    <string name="injection_detected">Alat debug sedang jalan. Bisa ganggu pemindaian—tutup lalu pindai lagi.</string>
+    <string name="device_bootloader">Bootloader terbuka. Sistem lebih mudah diubah dari ponsel biasa.</string>
+    <string name="debuggable_check">Versi uji coba. Instal versi resmi untuk pemakaian sehari-hari.</string>
+    <string name="no_lock_pass">Belum ada layar kunci. Siapa saja bisa pakai ponsel—tambah kata sandi di Pengaturan.</string>
+    <string name="developer_options_enabled">Opsi pengembang aktif. Matikan di Pengaturan kalau tidak perlu.</string>
+    <string name="usb_debugging_enabled">USB debugging aktif. Matikan di Pengaturan kalau tidak sambung ke PC.</string>
+    <string name="device_security_detect">Pengaturan perangkat</string>
+    <string name="phone_security_detect">Lingkungan penggunaan</string>
+
     <string name="file_vault">Gudang Foto</string>
     <string name="file_vault_desc">Simpan foto &amp; video aman</string>
 

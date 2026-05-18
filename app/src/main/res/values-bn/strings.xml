@@ -193,25 +193,25 @@
     <string name="device_protection">ডিভাইস সুরক্ষা</string>
     <string name="automatic_junk">স্বয়ংক্রিয় জাঙ্ক স্ক্যান</string>
 
-    <string name="root_devices">আপনার ডিভাইস রুট করা হয়েছে, এতে ডেটা নিরাপত্তার ঝুঁকি থাকতে পারে।</string>
-    <string name="vpn_running">VPN সংযোগ শনাক্ত হয়েছে; কিছু ফিচার প্রভাবিত হতে পারে।</string>
-    <string name="proxy_running">নেটওয়ার্ক প্রক্সি শনাক্ত হয়েছে। নিরাপদ সংযোগের জন্য বন্ধ করুন।</string>
-    <string name="emulator_detected">এমুলেটর পরিবেশ শনাক্ত হয়েছে; কিছু অপারেশন সমর্থিত নাও হতে পারে।</string>
-    <string name="injection_detected">থার্ড-পার্টি ইনজেকশন টুল শনাক্ত হয়েছে; অনুগ্রহ করে বন্ধ করে পুনরায় চেষ্টা করুন।</string>
-    <string name="device_bootloader">ডিভাইস বুটলোডার আনলক করা হয়েছে; সিস্টেম নিরাপত্তা ক্ষতিগ্রস্ত হতে পারে।</string>
-    <string name="debuggable_check">এটি একটি ডিবাগ বিল্ড; নিরাপদ অভিজ্ঞতার জন্য অফিসিয়াল সংস্করণ ইনস্টল করুন।</string>
-    <string name="no_lock_pass">লক স্ক্রিন পাসওয়ার্ড বা প্যাটার্ন সেট করা নেই। ডেটা সুরক্ষার জন্য সেটিংসে গিয়ে চালু করুন।</string>
+    <string name="root_devices">ফোন রুট করা। সুরক্ষা দুর্বল—অ্যাপ কোথা থেকে ইনস্টল করছেন খেয়াল রাখুন।</string>
+    <string name="vpn_running">VPN চালু আছে। ইন্টারনেট ট্রাফিক আগে বাইরের সার্ভার দিয়ে যায়। দরকার না হলে বন্ধ করে আবার স্ক্যান করুন।</string>
+    <string name="proxy_running">নেটওয়ার্ক প্রক্সি চালু আছে। ট্রাফিক বাইরের পথে যায়। দরকার না হলে বন্ধ করে আবার স্ক্যান করুন।</string>
+    <string name="emulator_detected">এমুলেটরে আছেন। ফলাফল আসল ফোনের মতো নাও হতে পারে।</string>
+    <string name="injection_detected">ডিবাগ টুল চলছে। স্ক্যানে প্রভাব পড়তে পারে—বন্ধ করে আবার স্ক্যান করুন।</string>
+    <string name="device_bootloader">বুটলোডার আনলক। সাধারণ ফোনের চেয়ে সিস্টেম সহজে বদলানো যায়।</string>
+    <string name="debuggable_check">টেস্ট ভার্সন। প্রতিদিন ব্যবহারের জন্য অফিসিয়াল ভার্সন ইনস্টল করুন।</string>
+    <string name="no_lock_pass">লক স্ক্রিন নেই। যে কেউ ফোন ব্যবহার করতে পারে—সেটিংসে পাসওয়ার্ড যোগ করুন।</string>
 
-    <string name="developer_options_enabled">ডেভেলপার অপশন চালু আছে, যা অননুমোদিত ডিবাগিংয়ের সুযোগ দিতে পারে। সেটিংস > ডেভেলপার অপশন থেকে বন্ধ করুন।</string>
-    <string name="usb_debugging_enabled">USB ডিবাগিং চালু আছে, যা নিরাপত্তা ঝুঁকি তৈরি করতে পারে। নিরাপত্তার জন্য বন্ধ করুন।</string>
+    <string name="developer_options_enabled">ডেভেলপার অপশন চালু। দরকার না হলে সেটিংসে বন্ধ করুন।</string>
+    <string name="usb_debugging_enabled">USB ডিবাগিং চালু। PC সংযুক্ত না করলে সেটিংসে বন্ধ করুন।</string>
 
     <string name="app_sign_suspicious">অযাচাইকৃত সিগনেচারযুক্ত অ্যাপ শনাক্ত হয়েছে</string>
     <string name="suspicious_app_found">সন্দেহজনক অ্যাপ</string>
     <string name="app_debugable_suspicious">এই অ্যাপটি ডিবাগযোগ্য এবং নিরাপদ নয়।</string>
     <string name="suspicious_signature">সন্দেহজনক সিগনেচার</string>
 
-    <string name="device_security_detect">নিরাপত্তা ঝুঁকি</string>
-    <string name="phone_security_detect">নিরাপত্তা ঝুঁকি</string>
+    <string name="device_security_detect">ডিভাইস সেটিংস</string>
+    <string name="phone_security_detect">ব্যবহারের পরিবেশ</string>
 
     <string name="home_risk_title">ঝুঁকি</string>
     <string name="home_safe_title">নিরাপদ</string>

@@ -322,6 +322,19 @@
     <string name="device_protection">Защита устройства</string>
     <string name="automatic_junk">Автоматическое мусорное сканирование</string>
 
+    <string name="root_devices">Телефон с root. Защита слабее—осторожнее с установкой приложений.</string>
+    <string name="vpn_running">VPN включён. Трафик сначала идёт через внешний сервер. Если не нужен — отключите и просканируйте снова.</string>
+    <string name="proxy_running">Прокси включён. Трафик идёт через внешний канал. Если не нужен — отключите и просканируйте снова.</string>
+    <string name="emulator_detected">Вы на эмуляторе. Результаты могут отличаться от реального телефона.</string>
+    <string name="injection_detected">Работают отладочные инструменты. Могут мешать сканированию—закройте и просканируйте снова.</string>
+    <string name="device_bootloader">Загрузчик разблокирован. Систему проще изменить, чем на обычном телефоне.</string>
+    <string name="debuggable_check">Тестовая версия. Для повседневного использования установите официальную.</string>
+    <string name="no_lock_pass">Нет блокировки экрана. Любой может пользоваться телефоном—добавьте пароль в Настройках.</string>
+    <string name="developer_options_enabled">Параметры разработчика включены. Отключите в Настройках, если не нужны.</string>
+    <string name="usb_debugging_enabled">Отладка USB включена. Отключите в Настройках, если не подключаете ПК.</string>
+    <string name="device_security_detect">Настройки устройства</string>
+    <string name="phone_security_detect">Среда использования</string>
+
     <string name="file_vault">Фотохранилище</string>
     <string name="file_vault_desc">Сохраните свои фотографии и видео безопасны</string>
 

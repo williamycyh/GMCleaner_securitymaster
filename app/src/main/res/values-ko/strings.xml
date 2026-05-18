@@ -313,12 +313,18 @@
     <string name="device_protection">기기 보호</string>
     <string name="automatic_junk">자동 정크 스캔</string>
 
-    <string name="root_devices">기기가 루팅되어 있습니다. 데이터 보안에 위험이 있을 수 있습니다.</string>
-    <string name="vpn_running">VPN 연결이 감지되었습니다. 일부 기능에 영향을 줄 수 있습니다.</string>
-    <string name="proxy_running">네트워크 프록시가 감지되었습니다. 해제한 후 계속 진행해 주세요.</string>
-    <string name="emulator_detected">에뮬레이터 환경이 감지되었습니다. 일부 작업이 지원되지 않을 수 있습니다.</string>
-    <string name="injection_detected">현재 디버그 빌드입니다. 보안상의 이유로 정식 릴리스 버전을 설치해 주세요.</string>
-    <string name="device_bootloader">기기의 부트로더가 언락되어 있습니다. 시스템 무결성이 손상될 수 있습니다.</string>
+    <string name="root_devices">휴대폰이 루팅되었습니다. 보안이 약해지니 앱 출처에 주의하세요.</string>
+    <string name="vpn_running">VPN 사용 중입니다. 인터넷 트래픽이 외부 서버를 먼저 거칩니다. 필요 없다면 끄고 다시 스캔하세요.</string>
+    <string name="proxy_running">네트워크 프록시가 켜져 있습니다. 트래픽이 외부 경로로 우회됩니다. 필요 없다면 끄고 다시 스캔하세요.</string>
+    <string name="emulator_detected">에뮬레이터에서 실행 중입니다. 실제 기기와 결과가 다를 수 있습니다.</string>
+    <string name="injection_detected">디버그 도구가 실행 중입니다. 스캔에 영향을 줄 수 있으니 종료 후 다시 스캔하세요.</string>
+    <string name="device_bootloader">부트로더가 해제되었습니다. 일반 기기보다 시스템을 바꾸기 쉽습니다.</string>
+    <string name="debuggable_check">테스트 버전입니다. 일반 사용은 정식 버전을 설치하세요.</string>
+    <string name="no_lock_pass">잠금 화면이 없습니다. 설정에서 비밀번호를 추가하세요.</string>
+    <string name="developer_options_enabled">개발자 옵션이 켜져 있습니다. 필요 없으면 설정에서 끄세요.</string>
+    <string name="usb_debugging_enabled">USB 디버깅이 켜져 있습니다. PC에 연결하지 않으면 설정에서 끄세요.</string>
+    <string name="device_security_detect">기기 설정</string>
+    <string name="phone_security_detect">사용 환경</string>
 
     <string name="file_vault">사진 보관함</string>
     <string name="file_vault_desc">사진과 동영상을 안전하게 보관하세요</string>
