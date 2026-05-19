@@ -22,6 +22,8 @@
             android:orientation="vertical"
             android:paddingBottom="@dimen/_10sdp">
 
+            <include layout="@layout/section_setting_premium" />
+
             <include layout="@layout/section_setting_notify" />
 
             <include layout="@layout/section_junk_reminder" />

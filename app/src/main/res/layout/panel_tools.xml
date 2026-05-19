@@ -18,6 +18,11 @@
             android:layout_height="wrap_content"
             android:orientation="vertical">
 
+            <include
+                android:id="@+id/pro_layout_tools"
+                layout="@layout/section_pro_entry"
+                android:visibility="gone" />
+
             <!-- 系统信息卡片：电池 / 存储空间 / RAM 使用 -->
             <LinearLayout
                 android:layout_width="match_parent"

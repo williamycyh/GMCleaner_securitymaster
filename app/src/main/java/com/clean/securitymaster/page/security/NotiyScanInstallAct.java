@@ -24,6 +24,7 @@ import com.clean.securitymaster.page.BaseActivity;
 import com.clean.securitymaster.page.ExitActivity;
 import com.clean.securitymaster.page.main.MainActivity;
 import com.clean.securitymaster.pro.PurchaseActivity;
+import com.clean.securitymaster.utils.BillUtils;
 import com.clean.securitymaster.service.NotificationUtil;
 import com.clean.securitymaster.utils.Config;
 import com.daimajia.androidanimations.library.Techniques;
@@ -113,10 +114,14 @@ public class NotiyScanInstallAct extends BaseActivity {
         YoYo.with(Techniques.Flash).duration(2000).repeat(1000).playOn(imIconApp);
 
         View scan_all_suggest = findViewById(R.id.scan_all_suggest);
-        if(scan_all_suggest != null){
+        if (scan_all_suggest != null) {
+            if (BillUtils.isProVersion()) {
+                scan_all_suggest.setVisibility(View.GONE);
+            } else {
+                scan_all_suggest.setVisibility(View.VISIBLE);
+            }
             scan_all_suggest.setOnClickListener(view -> {
                 PurchaseActivity.startMe(this);
-
                 finish();
             });
         }

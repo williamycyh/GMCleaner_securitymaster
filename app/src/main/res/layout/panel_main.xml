@@ -319,7 +319,10 @@
 <!--            android:layout_width="match_parent"-->
 <!--            android:layout_height="4dp" />-->
 
-        <!-- Maximize your protection / Pro 开关区已移除 -->
+        <include
+            android:id="@+id/pro_card"
+            layout="@layout/section_pro_entry"
+            android:visibility="gone" />
 
         <View
             android:layout_width="match_parent"

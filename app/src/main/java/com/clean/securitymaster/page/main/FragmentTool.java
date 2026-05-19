@@ -19,7 +19,9 @@ import androidx.recyclerview.widget.RecyclerView;
 import com.clean.securitymaster.R;
 import com.clean.securitymaster.myadapter.FunctionAdapter;
 import com.clean.securitymaster.page.BaseFragment;
+import com.clean.securitymaster.pro.PurchaseActivity;
 import com.clean.securitymaster.utils.AppUtil;
+import com.clean.securitymaster.utils.BillUtils;
 import com.clean.securitymaster.utils.AppLog;
 import com.clean.securitymaster.utils.Config;
 import com.clean.securitymaster.utils.SDCardInfo;
@@ -59,8 +61,8 @@ public class FragmentTool extends BaseFragment implements FunctionAdapter.ClickI
     @BindView(R.id.memory_info_layout)
     View memory_info_layout;
 
-//    @BindView(R.id.pro_layout_tools)
-//    View pro_layout_tools;
+    @BindView(R.id.pro_layout_tools)
+    View pro_layout_tools;
 
     private FunctionAdapter mFunctionCleanBoost;
     private FunctionAdapter mFunctionSecurity;
@@ -125,21 +127,35 @@ public class FragmentTool extends BaseFragment implements FunctionAdapter.ClickI
         super.onResume();
         loadNative();
         updateSystemInfo();
+        updateProEntryVisibility();
     }
 
     private void initView() {
-//        if(BillCommon.isProVersion()){
-//            pro_layout_tools.setVisibility(View.GONE);
-//        } else {
-//            pro_layout_tools.setVisibility(View.VISIBLE);
-//            btn_tools_upgrade.setOnClickListener(new View.OnClickListener() {
-//                @Override
-//                public void onClick(View v) {
-//                    ProActivity.startMe(getActivity());
-//                }
-//            });
-//
-//        }
+        updateProEntryVisibility();
+        if (pro_layout_tools != null) {
+            pro_layout_tools.setOnClickListener(v -> openPro());
+            View upgradeBtn = pro_layout_tools.findViewById(R.id.btn_tools_upgrade);
+            if (upgradeBtn != null) {
+                upgradeBtn.setOnClickListener(v -> openPro());
+            }
+        }
+    }
+
+    private void updateProEntryVisibility() {
+        if (pro_layout_tools == null) {
+            return;
+        }
+        if (BillUtils.isProVersion()) {
+            pro_layout_tools.setVisibility(View.GONE);
+        } else {
+            pro_layout_tools.setVisibility(View.VISIBLE);
+        }
+    }
+
+    private void openPro() {
+        if (getActivity() != null) {
+            PurchaseActivity.startMe(getActivity());
+        }
     }
 
     FunctionAdapter mFunctionToolsAdapter;

@@ -19,6 +19,8 @@ import com.clean.securitymaster.page.NoDisrbActivity;
 import com.clean.securitymaster.securitylock.services.BackgroundManager;
 import com.clean.securitymaster.securitylock.services.AppService;
 import com.clean.securitymaster.page.BaseActivity;
+import com.clean.securitymaster.pro.PurchaseActivity;
+import com.clean.securitymaster.utils.BillUtils;
 //import com.clean.securitymaster.service.ServiceManager;
 import com.clean.securitymaster.utils.AlarmUtils;
 import com.clean.securitymaster.utils.AppLog;
@@ -79,6 +81,10 @@ public class SettingActivity extends BaseActivity {
         imBack.setColorFilter(getResources().getColor(R.color.color_222222), PorterDuff.Mode.SRC_IN);
         tvToolbar.setText(getString(R.string.settings));
         tvToolbar.setTextColor(getResources().getColor(R.color.color_222222));
+        View premiumRow = findViewById(R.id.premium_version);
+        if (premiumRow != null) {
+            premiumRow.setVisibility(BillUtils.isProVersion() ? View.GONE : View.VISIBLE);
+        }
         switch (PreferenceUtils.getTimeRemindJunkFile()) {
             case 0:
                 tvTimeRemind.setText(getString(R.string.never_reminder));
@@ -116,10 +122,13 @@ public class SettingActivity extends BaseActivity {
     @Override
     public void onResume() {
         super.onResume();
-//        tvTimeDnd.setText(Toolbox.intTimeOff(PreferenceUtils.getDNDStart()) + " - " + Toolbox.intTimeOn(PreferenceUtils.getDNDEnd()));
+        View premiumRow = findViewById(R.id.premium_version);
+        if (premiumRow != null) {
+            premiumRow.setVisibility(BillUtils.isProVersion() ? View.GONE : View.VISIBLE);
+        }
     }
 
-    @OnClick({R.id.ll_ignore_list, R.id.ll_junk_reminder
+    @OnClick({R.id.ll_ignore_list, R.id.ll_junk_reminder, R.id.premium_version
             , R.id.sw_protection_real_time, R.id.sw_notificaiton_toggle
             })
     void click(View mView) {
@@ -171,11 +180,14 @@ public class SettingActivity extends BaseActivity {
 //                    }
 //                }
 //                break;
+            case R.id.premium_version:
+                PurchaseActivity.startMe(this);
+                break;
             case R.id.sw_protection_real_time:
-//                if(!BillCommon.isProVersion()){
-//                    ProActivity.startMe(this);
-//                    return;
-//                }
+                if (!BillUtils.isProVersion()) {
+                    PurchaseActivity.startMe(this);
+                    return;
+                }
                 if (PreferenceUtils.isProtectionRealTime()) {
                     PreferenceUtils.setProtectionRealTime(false);
                 } else {
