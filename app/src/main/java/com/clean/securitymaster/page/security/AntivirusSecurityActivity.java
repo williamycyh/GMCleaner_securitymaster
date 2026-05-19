@@ -10,6 +10,9 @@ import android.content.pm.PackageManager;
 import android.net.Uri;
 import android.os.AsyncTask;
 import android.os.Bundle;
+import android.os.Handler;
+import android.os.Looper;
+import android.os.SystemClock;
 import android.provider.Settings;
 import android.text.TextUtils;
 import android.util.Log;
@@ -144,6 +147,35 @@ public class AntivirusSecurityActivity extends BaseActivity {
     /** 云扫 {@link CloudScanListener#onScanError} 时置位；收尾时把「安全」与「已扫」对齐，避免三方异常时摘要全 0。 */
     private boolean mTrustlookCloudScanError;
 
+    /** 与 GMPhoneCleaner_lab 一致：云扫 + {@link TaskScanPrivacy} 都结束后，扫描 UI 至少展示该时长（毫秒） */
+    private static final long TRUSTLOOK_MIN_SCAN_UI_MS = 10_000L;
+    /** 云扫 + 隐私扫若长期无回调，强制收尾，避免一直停在扫描动画 */
+    private static final long TRUSTLOOK_SCAN_WATCHDOG_MS = 120_000L;
+    /**
+     * 与 {@link com.clean.securitymaster.dialog.widget.AntivirusScanView} 三圈对应：
+     * 0–30% 病毒、30–60% 漏洞、60–100% 隐私。云扫只应占前两圈，第三圈留给 TaskScanPrivacy。
+     */
+    private static final int TRUSTLOOK_OVERALL_CLOUD_MAX = 59;
+    private static final int TRUSTLOOK_OVERALL_PRIVACY_START = 60;
+    /** 进结果页前最高到 98%，100% 仅在 {@link #applyTrustlookFinishUi} 瞬间展示 */
+    private static final int TRUSTLOOK_OVERALL_BEFORE_RESULT = 98;
+    /** 每次 UI 刷新最多涨 4%，避免 5% 直接跳到 98% */
+    private static final int TRUSTLOOK_PROGRESS_STEP = 4;
+    private static final long TRUSTLOOK_PROGRESS_STEP_MS = 55L;
+    /** Trust 路径下 TaskScanPrivacy 略放慢，便于 onProgress 分段上报 */
+    private static final long TRUSTLOOK_PRIVACY_SCAN_SLEEP_MS = 12L;
+
+    private long mTrustlookScanStartElapsedRealtime;
+    private int mTrustlookDisplayedProgress = 5;
+    private int mTrustlookProgressTarget = 5;
+    private Runnable mTrustlookProgressStepRunnable;
+    private final Handler mTrustlookHandler = new Handler(Looper.getMainLooper());
+    private Runnable mTrustlookFinishRunnable;
+    private Runnable mTrustlookWatchdogRunnable;
+    private boolean mTrustlookFinishUiDone;
+    @Nullable
+    private List<AppInfo> mLastTrustCloudResults;
+
     public List<TaskInfo> lstAppSuspiciousError = new ArrayList<>();
 
     /** 当前是否展示「病毒 + 设备安全」全无问题的结果页（用于返回键与完成按钮一致收尾） */
@@ -160,6 +192,12 @@ public class AntivirusSecurityActivity extends BaseActivity {
         initView();
         initData();
         loadNative();
+    }
+
+    @Override
+    protected void onDestroy() {
+        cancelTrustlookScanTimers();
+        super.onDestroy();
     }
 
 //    MyCommon myCommon = new MyCommon();
@@ -259,6 +297,12 @@ public class AntivirusSecurityActivity extends BaseActivity {
 
     /** Trustlook 云扫 + 并行 {@link TaskScanPrivacy}（仅设备安全项；已不做敏感权限扫描）。 */
     private void startAntivirusScanTrustlook() {
+        cancelTrustlookScanTimers();
+        mTrustlookFinishUiDone = false;
+        mLastTrustCloudResults = null;
+        mTrustlookScanStartElapsedRealtime = SystemClock.elapsedRealtime();
+        mTrustlookDisplayedProgress = 5;
+        mTrustlookProgressTarget = 5;
         isScanAppComplete = false;
         isScanPrivacyComplete = false;
         isScanAppStarted = false;
@@ -278,32 +322,17 @@ public class AntivirusSecurityActivity extends BaseActivity {
 
             @Override
             public void onScanProgress(int curr, int total, AppInfo result) {
+                if (result == null) {
+                    return;
+                }
+                final String pkg = result.getPackageName() != null ? result.getPackageName() : "";
+                final int score = result.getScore();
                 runOnUiThread(() -> {
                     isScanAppStarted = true;
                     if (total <= 0) {
                         return;
                     }
-                    float temp = curr / (float) total;
-                    int progress;
-                    if (curr == total) {
-                        progress = 100;
-                    } else {
-                        progress = (int) (temp * 100);
-                    }
-                    if (progress <= 5) {
-                        progress = 5;
-                    }
-                    if (progress >= 90 && !isScanPrivacyComplete) {
-                        progress = 90;
-                    }
-                    mAntivirusScanView.setContent(result.getPackageName());
-                    mAntivirusScanView.setProgress(progress);
-
-                    if (result.getScore() >= 8) {
-                        mAntivirusScanView.showBgVirus();
-                    } else if (result.getScore() >= 6) {
-                        mAntivirusScanView.showBgDangerous();
-                    }
+                    flushTrustlookScanProgressUi(curr, total, pkg, score);
                 });
             }
 
@@ -352,18 +381,27 @@ public class AntivirusSecurityActivity extends BaseActivity {
 
             @Override
             public void onScanCanceled() {
-                runOnUiThread(() -> Toast.makeText(AntivirusSecurityActivity.this,
-                        "startQuickScan onScanCanceled", Toast.LENGTH_LONG).show());
+                runOnUiThread(() -> {
+                    Toast.makeText(AntivirusSecurityActivity.this,
+                            "startQuickScan onScanCanceled", Toast.LENGTH_LONG).show();
+                    isScanAppComplete = true;
+                    onTrustlookScansFinished();
+                });
             }
 
             @Override
             public void onScanInterrupt() {
+                runOnUiThread(() -> {
+                    isScanAppComplete = true;
+                    onTrustlookScansFinished();
+                });
             }
 
             @Override
             public void onScanFinished(List<AppInfo> results) {
                 runOnUiThread(() -> {
                     mTrustlookCloudScanError = false;
+                    mLastTrustCloudResults = results;
                     mTrustCloudResultCount = results != null ? results.size() : 0;
                     applyTrustSummaryCountsFromCloud(results);
                     loadNative();
@@ -373,16 +411,146 @@ public class AntivirusSecurityActivity extends BaseActivity {
                     }
                     PreferenceUtils.setLastAntivirusTime(System.currentTimeMillis());
                     isScanAppComplete = true;
+                    if (isScanPrivacyComplete) {
+                        setTrustlookOverallProgress(TRUSTLOOK_OVERALL_BEFORE_RESULT);
+                    } else {
+                        setTrustlookOverallProgress(TRUSTLOOK_OVERALL_CLOUD_MAX);
+                    }
                     onTrustlookScansFinished();
                 });
             }
         });
+        scheduleTrustlookScanWatchdog();
+    }
+
+    private void scheduleTrustlookScanWatchdog() {
+        cancelTrustlookWatchdog();
+        mTrustlookWatchdogRunnable = () -> {
+            mTrustlookWatchdogRunnable = null;
+            if (isFinishing() || mTrustlookFinishUiDone) {
+                return;
+            }
+            isScanAppComplete = true;
+            if (!isScanPrivacyComplete) {
+                isScanPrivacyComplete = true;
+            }
+            applyTrustlookFinishUi();
+        };
+        mTrustlookHandler.postDelayed(mTrustlookWatchdogRunnable, TRUSTLOOK_SCAN_WATCHDOG_MS);
+    }
+
+    private void cancelTrustlookWatchdog() {
+        if (mTrustlookWatchdogRunnable != null) {
+            mTrustlookHandler.removeCallbacks(mTrustlookWatchdogRunnable);
+            mTrustlookWatchdogRunnable = null;
+        }
+    }
+
+    private void cancelTrustlookScanTimers() {
+        cancelTrustlookWatchdog();
+        if (mTrustlookFinishRunnable != null) {
+            mTrustlookHandler.removeCallbacks(mTrustlookFinishRunnable);
+            mTrustlookFinishRunnable = null;
+        }
+        if (mTrustlookProgressStepRunnable != null) {
+            mTrustlookHandler.removeCallbacks(mTrustlookProgressStepRunnable);
+            mTrustlookProgressStepRunnable = null;
+        }
+    }
+
+    /**
+     * @param forceTarget true：云扫阶段按 SDK 实时进度更新（允许目标比预扫描阶段低一点）；
+     *                    false：预扫描阶段只增不减，避免数字来回跳
+     */
+    private void setTrustlookOverallProgress(int target, boolean forceTarget) {
+        target = Math.max(5, Math.min(TRUSTLOOK_OVERALL_BEFORE_RESULT, target));
+        if (forceTarget || target > mTrustlookProgressTarget) {
+            mTrustlookProgressTarget = target;
+        }
+        if (mTrustlookProgressStepRunnable != null) {
+            return;
+        }
+        scheduleTrustlookProgressStep();
+    }
+
+    private void setTrustlookOverallProgress(int target) {
+        setTrustlookOverallProgress(target, true);
+    }
+
+    private void scheduleTrustlookProgressStep() {
+        if (isFinishing() || mTrustlookDisplayedProgress >= mTrustlookProgressTarget) {
+            mTrustlookProgressStepRunnable = null;
+            return;
+        }
+        int next = Math.min(mTrustlookProgressTarget, mTrustlookDisplayedProgress + TRUSTLOOK_PROGRESS_STEP);
+        mTrustlookDisplayedProgress = next;
+        mAntivirusScanView.setProgress(next);
+        if (next < mTrustlookProgressTarget) {
+            mTrustlookProgressStepRunnable = this::runTrustlookProgressStepTick;
+            mTrustlookHandler.postDelayed(mTrustlookProgressStepRunnable, TRUSTLOOK_PROGRESS_STEP_MS);
+        } else {
+            mTrustlookProgressStepRunnable = null;
+        }
+    }
+
+    private void runTrustlookProgressStepTick() {
+        mTrustlookProgressStepRunnable = null;
+        scheduleTrustlookProgressStep();
+    }
+
+    private void snapTrustlookScanProgressToDone() {
+        mTrustlookDisplayedProgress = 100;
+        mTrustlookProgressTarget = 100;
+        mAntivirusScanView.setProgress(100);
+    }
+
+    private int mapCloudScanToOverallProgress(int curr, int total) {
+        if (total <= 0) {
+            return 5;
+        }
+        float temp = curr / (float) total;
+        int progress = (int) (temp * TRUSTLOOK_OVERALL_CLOUD_MAX);
+        return Math.max(5, Math.min(TRUSTLOOK_OVERALL_CLOUD_MAX, progress));
+    }
+
+    private int mapPrivacyScanToOverallProgress(int privacyPercent) {
+        int span = TRUSTLOOK_OVERALL_BEFORE_RESULT - TRUSTLOOK_OVERALL_PRIVACY_START;
+        int progress = TRUSTLOOK_OVERALL_PRIVACY_START + (privacyPercent * span / 100);
+        return Math.max(TRUSTLOOK_OVERALL_PRIVACY_START,
+                Math.min(TRUSTLOOK_OVERALL_BEFORE_RESULT, progress));
+    }
+
+    /** 云扫尚未开始回调时，用隐私扫进度先带动前两圈（5%–58%） */
+    private int mapPreCloudPrivacyProgress(int privacyPercent) {
+        int span = TRUSTLOOK_OVERALL_CLOUD_MAX - 6;
+        return Math.max(5, Math.min(TRUSTLOOK_OVERALL_CLOUD_MAX - 1, 5 + privacyPercent * span / 100));
+    }
+
+    private void flushTrustlookScanProgressUi(int curr, int total, String packageName, int score) {
+        if (total <= 0) {
+            return;
+        }
+        int progress;
+        if (!isScanAppComplete) {
+            progress = mapCloudScanToOverallProgress(curr, total);
+        } else if (!isScanPrivacyComplete) {
+            progress = TRUSTLOOK_OVERALL_CLOUD_MAX;
+        } else {
+            progress = TRUSTLOOK_OVERALL_BEFORE_RESULT;
+        }
+        mAntivirusScanView.setContent(packageName);
+        setTrustlookOverallProgress(progress, true);
+        if (score >= 8) {
+            mAntivirusScanView.showBgVirus();
+        } else if (score >= 6) {
+            mAntivirusScanView.showBgDangerous();
+        }
     }
 
     /* ---------- Trustlook：并行隐私扫、收尾、云结果转 TaskInfo ---------- */
 
     private void startPrivacyScanForTrust() {
-        new TaskScanPrivacy(this, 0L, new TaskScanPrivacy.OnTaskListListener() {
+        new TaskScanPrivacy(this, TRUSTLOOK_PRIVACY_SCAN_SLEEP_MS, new TaskScanPrivacy.OnTaskListListener() {
             @Override
             public void OnResult(List<TaskInfo> lstDangerous, List<TaskInfo> lstVirus, int scannedAppsTotal) {
                 runOnUiThread(() -> {
@@ -390,6 +558,9 @@ public class AntivirusSecurityActivity extends BaseActivity {
                     mTrustPrivacyScannedCount = scannedAppsTotal;
                     lstAppDangerous.clear();
                     lstAppDangerous.addAll(lstDangerous);
+                    if (isScanAppComplete) {
+                        setTrustlookOverallProgress(TRUSTLOOK_OVERALL_BEFORE_RESULT);
+                    }
                     onTrustlookScansFinished();
                 });
             }
@@ -397,22 +568,52 @@ public class AntivirusSecurityActivity extends BaseActivity {
             @Override
             public void onProgress(String appName, String virusName, String dangerousSize, String progress) {
                 runOnUiThread(() -> {
-                    if (isScanAppComplete) {
-                        mAntivirusScanView.setProgress(99);
+                    int privacyPercent = 0;
+                    try {
+                        privacyPercent = Integer.parseInt(progress);
+                    } catch (NumberFormatException ignored) {
                     }
+                    mAntivirusScanView.setContent(appName);
                     if (!isScanAppStarted) {
-                        mAntivirusScanView.setContent(appName);
-                        mAntivirusScanView.setProgress(5);
+                        setTrustlookOverallProgress(mapPreCloudPrivacyProgress(privacyPercent), false);
+                    } else if (isScanAppComplete && !isScanPrivacyComplete) {
+                        setTrustlookOverallProgress(mapPrivacyScanToOverallProgress(privacyPercent), true);
                     }
                 });
             }
         }).executeOnExecutor(AsyncTask.THREAD_POOL_EXECUTOR);
     }
 
+    /**
+     * 必须云扫与 {@link TaskScanPrivacy} 都完成才收尾；并保证扫描 UI 最短展示 {@link #TRUSTLOOK_MIN_SCAN_UI_MS}。
+     */
     private void onTrustlookScansFinished() {
+        if (mTrustlookFinishUiDone) {
+            return;
+        }
         if (!isScanPrivacyComplete || !isScanAppComplete) {
             return;
         }
+        if (mTrustlookFinishRunnable != null) {
+            return;
+        }
+        long delayMs = Math.max(0L, TRUSTLOOK_MIN_SCAN_UI_MS
+                - (SystemClock.elapsedRealtime() - mTrustlookScanStartElapsedRealtime));
+        mTrustlookFinishRunnable = () -> {
+            mTrustlookFinishRunnable = null;
+            applyTrustlookFinishUi();
+        };
+        mTrustlookHandler.postDelayed(mTrustlookFinishRunnable, delayMs);
+    }
+
+    private void applyTrustlookFinishUi() {
+        if (mTrustlookFinishUiDone || isFinishing()) {
+            return;
+        }
+        mTrustlookFinishUiDone = true;
+        cancelTrustlookScanTimers();
+        snapTrustlookScanProgressToDone();
+
         YoYo.with(Techniques.FadeOut).duration(1000).playOn(mAntivirusScanView);
         tvToolbar.setVisibility(View.INVISIBLE);
         isScanningComplete = true;

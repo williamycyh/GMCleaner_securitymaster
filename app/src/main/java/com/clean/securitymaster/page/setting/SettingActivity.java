@@ -13,6 +13,7 @@ import android.widget.TextView;
 import androidx.annotation.Nullable;
 import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.widget.SwitchCompat;
+import androidx.core.content.ContextCompat;
 
 import com.clean.securitymaster.R;
 import com.clean.securitymaster.page.NoDisrbActivity;
@@ -77,10 +78,14 @@ public class SettingActivity extends BaseActivity {
 //        } else {
 //            tvTimeRemind.setVisibility(View.GONE);
 //        }
+        View llToolbar = findViewById(R.id.ll_toolbar);
+        if (llToolbar != null) {
+            llToolbar.setBackgroundColor(ContextCompat.getColor(this, R.color.colorPrimary));
+        }
         imBack.setVisibility(View.VISIBLE);
-        imBack.setColorFilter(getResources().getColor(R.color.color_222222), PorterDuff.Mode.SRC_IN);
+        imBack.setColorFilter(ContextCompat.getColor(this, R.color.white), PorterDuff.Mode.SRC_IN);
         tvToolbar.setText(getString(R.string.settings));
-        tvToolbar.setTextColor(getResources().getColor(R.color.color_222222));
+        tvToolbar.setTextColor(ContextCompat.getColor(this, R.color.white));
         View premiumRow = findViewById(R.id.premium_version);
         if (premiumRow != null) {
             premiumRow.setVisibility(BillUtils.isProVersion() ? View.GONE : View.VISIBLE);
