@@ -12,7 +12,10 @@ import androidx.fragment.app.Fragment;
 import androidx.viewpager.widget.ViewPager;
 
 import com.clean.securitymaster.SecurityScanWorker;
+import com.clean.securitymaster.SecurityMasterApp;
+import com.clean.securitymaster.ads.GoogleMobileAdsConsentManager;
 import com.clean.securitymaster.ads.InterstitialAdPool;
+import com.clean.securitymaster.ads.NativeCacheHelper;
 //import com.clean.securitymaster.service.ServiceManager;
 import com.clean.securitymaster.page.security.NotiyScanUninstallAct;
 import com.clean.securitymaster.page.security.NotiyScanInstallAct;
@@ -82,6 +85,23 @@ public class MainActivity extends BaseActivity implements ObserverInterface {
 
         startNotifyAlertShow();
         SecurityScanWorker.AppInitializer.scheduleVirusJunkScan(this);
+
+        requestUmpConsent();
+    }
+
+    private void requestUmpConsent() {
+        GoogleMobileAdsConsentManager consentManager =
+                GoogleMobileAdsConsentManager.getInstance(getApplicationContext());
+        consentManager.gatherConsent(
+                this,
+                consentError -> {
+                    if (GoogleMobileAdsConsentManager.getInstance(SecurityMasterApp.getInstance())
+                            .canRequestAds()) {
+                        NativeCacheHelper.preloadBigNative(this);
+                        NativeCacheHelper.preloadMinNative(this);
+                        InterstitialAdPool.loadScanFullscreen(this);
+                    }
+                });
     }
 
     @Override

@@ -393,6 +393,7 @@
     <string name="junk_notify_desc">立即清理释放空间</string>
 
     <string name="go_premium">升级专业版</string>
+    <string name="manage_privacy_settings">管理广告隐私设置</string>
     <string name="use_free_with_ads">免费使用（含广告）</string>
 
     <!-- 首页新 UI -->

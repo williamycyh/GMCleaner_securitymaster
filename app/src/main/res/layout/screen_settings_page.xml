@@ -29,6 +29,8 @@
 
             <include layout="@layout/section_setting_notify" />
 
+            <include layout="@layout/section_setting_privacy" />
+
             <include layout="@layout/section_junk_reminder" />
 
             <include layout="@layout/section_setting_noti" />

@@ -360,6 +360,7 @@
     <string name="pro_version_title">Maximize your protection</string>
     <string name="pro_version_desc">Unlock all premium features for maximum protection privacy and security.</string>
     <string name="premium_version">Professional Edition</string>
+    <string name="manage_privacy_settings">Manage ad privacy settings</string>
     <string name="purchases_desc">(You can cancel your paid subscription at any time)</string>
     <string name="have_purchased">You already purchased</string>
     <string name="have_pending">Your purchase is pending</string>

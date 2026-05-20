@@ -15,7 +15,12 @@ import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.widget.SwitchCompat;
 import androidx.core.content.ContextCompat;
 
+import com.google.android.ump.ConsentInformation;
+import com.google.android.ump.ConsentRequestParameters;
+import com.google.android.ump.UserMessagingPlatform;
+
 import com.clean.securitymaster.R;
+import com.clean.securitymaster.ads.GoogleMobileAdsConsentManager;
 import com.clean.securitymaster.page.NoDisrbActivity;
 import com.clean.securitymaster.securitylock.services.BackgroundManager;
 import com.clean.securitymaster.securitylock.services.AppService;
@@ -106,9 +111,12 @@ public class SettingActivity extends BaseActivity {
 
 //        AppLovinSdkConfiguration appLovinSdkConfiguration = AppLovinSdk.getInstance( this ).getConfiguration();
 
-//        if(appLovinSdkConfiguration.getConsentFlowUserGeography() == AppLovinSdkConfiguration.ConsentFlowUserGeography.GDPR){
-//            findViewById(R.id.ll_manage_privacy).setVisibility(View.VISIBLE);
-//        }
+        ConsentInformation consentInformation = UserMessagingPlatform.getConsentInformation(this);
+        View managePrivacy = findViewById(R.id.ll_manage_privacy);
+        if (managePrivacy != null
+                && consentInformation.getConsentStatus() != ConsentInformation.ConsentStatus.NOT_REQUIRED) {
+            managePrivacy.setVisibility(View.VISIBLE);
+        }
     }
 
     public void initData() {
@@ -127,7 +135,7 @@ public class SettingActivity extends BaseActivity {
         super.onResume();
     }
 
-    @OnClick({R.id.ll_ignore_list, R.id.ll_junk_reminder
+    @OnClick({R.id.ll_ignore_list, R.id.ll_junk_reminder, R.id.ll_manage_privacy
             , R.id.sw_protection_real_time, R.id.sw_notificaiton_toggle
             })
     void click(View mView) {
@@ -250,6 +258,19 @@ public class SettingActivity extends BaseActivity {
 //                break;
             case R.id.ll_junk_reminder:
                 selectTimeJunkFile();
+                break;
+            case R.id.ll_manage_privacy:
+                GoogleMobileAdsConsentManager consentManager =
+                        GoogleMobileAdsConsentManager.getInstance(this);
+                if (consentManager.isPrivacyOptionsRequired()) {
+                    consentManager.showPrivacyOptionsForm(this, formError -> { });
+                } else {
+                    ConsentInformation consentInfo = UserMessagingPlatform.getConsentInformation(this);
+                    ConsentRequestParameters params = new ConsentRequestParameters.Builder().build();
+                    consentInfo.requestConsentInfoUpdate(this, params,
+                            () -> UserMessagingPlatform.loadAndShowConsentFormIfRequired(this, formError -> { }),
+                            formError -> { });
+                }
                 break;
 //            case R.id.ll_dissturb:
 //                startActivity(new Intent(this, NoDisrbActivity.class));

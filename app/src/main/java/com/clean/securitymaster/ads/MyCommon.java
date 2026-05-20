@@ -842,6 +842,10 @@ public class MyCommon {
         if(BillUtils.isProVersion()){
             return false;
         }
+        if (!GoogleMobileAdsConsentManager.getInstance(SecurityMasterApp.getInstance()).canRequestAds()) {
+            log("AdCenter", "canRequestAds false");
+            return false;
+        }
         return true;
     }
 
