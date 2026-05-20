@@ -15,8 +15,6 @@ import com.clean.securitymaster.ads.MyCommon;
 import com.clean.securitymaster.ads.NativeCacheHelper;
 import com.clean.securitymaster.page.BaseFragment;
 import com.clean.securitymaster.R;
-import com.clean.securitymaster.pro.PurchaseActivity;
-import com.clean.securitymaster.utils.BillUtils;
 import com.clean.securitymaster.utils.AppUtil;
 import com.clean.securitymaster.utils.Config;
 import com.clean.securitymaster.utils.PreferenceUtils;
@@ -73,9 +71,6 @@ public class FragmentMainPage extends BaseFragment {
     @BindView(R.id.card_applock)
     View cardApplock;
 
-    @BindView(R.id.pro_card)
-    View proCard;
-
     private InfoViewHolder cpuViewholder;
 
     Context mContext;
@@ -109,19 +104,7 @@ public class FragmentMainPage extends BaseFragment {
 //                sw_automatic_junk,  tools_junk_view,
 //                sw_lock_apps,  tools_applock_view);
         updateRiskStatus();
-        updateProEntryVisibility();
         return view;
-    }
-
-    private void updateProEntryVisibility() {
-        if (proCard == null) {
-            return;
-        }
-        if (BillUtils.isProVersion()) {
-            proCard.setVisibility(View.GONE);
-        } else {
-            proCard.setVisibility(View.VISIBLE);
-        }
     }
 
     private void initViewHolder(View view){
@@ -175,7 +158,6 @@ public class FragmentMainPage extends BaseFragment {
 //        fillData();
         loadNative();
         updateRiskStatus();
-        updateProEntryVisibility();
     }
 
     @Override
@@ -345,13 +327,8 @@ public class FragmentMainPage extends BaseFragment {
     }
 
 
-    @OnClick({R.id.pro_card, R.id.btn_tools_upgrade})
-    void openProV() {
-        if (getActivity() != null) {
-            PurchaseActivity.startMe(getActivity());
-        }
-    }
-
+//    @OnClick({R.id.pro_card})
+//    void openProV() { }
 
     @OnClick({R.id.card_applock})
     void cardApplock() {

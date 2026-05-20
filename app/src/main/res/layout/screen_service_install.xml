@@ -169,8 +169,8 @@
         </RelativeLayout>
 
         <LinearLayout
-            android:id="@+id/scan_all_suggest"
             android:visibility="gone"
+            android:id="@+id/scan_all_suggest"
             android:layout_width="fill_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="10dp"

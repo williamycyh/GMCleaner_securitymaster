@@ -18,6 +18,7 @@
             android:layout_height="wrap_content"
             android:orientation="vertical">
 
+            <!-- Pro 入口暂不开放 -->
             <include
                 android:id="@+id/pro_layout_tools"
                 layout="@layout/section_pro_entry"
