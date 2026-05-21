@@ -13,7 +13,13 @@ import java.util.List;
  * Internally delegates to the existing BillUtils implementation.
  */
 public final class PurchaseUtils {
+    public static final String SUBS_PRODUCT_ID = BillUtils.SUBS_PRODUCT_ID;
+    public static final String BASE_PLAN_MONTHLY = BillUtils.BASE_PLAN_MONTHLY;
+    public static final String BASE_PLAN_YEARLY = BillUtils.BASE_PLAN_YEARLY;
+
+    /** @deprecated Use {@link #SUBS_PRODUCT_ID} */
     public static final String ONE_MONTH_PRO = BillUtils.ONE_MONTH_PRO;
+    /** @deprecated Use {@link #BASE_PLAN_YEARLY} */
     public static final String ONE_YEAR_PRO = BillUtils.ONE_YEAR_PRO;
 
     private static final PurchaseUtils INSTANCE = new PurchaseUtils();
@@ -54,5 +60,9 @@ public final class PurchaseUtils {
 
     public static boolean isProVersion() {
         return BillUtils.isProVersion();
+    }
+
+    public static String getBasePlanIdFromPurchase(Purchase purchase) {
+        return BillUtils.getBasePlanIdFromPurchase(purchase);
     }
 }

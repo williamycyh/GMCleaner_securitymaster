@@ -50,8 +50,8 @@ public class PurchaseActivity extends AppCompatActivity implements View.OnClickL
     private TextView subscribedExpireTv;
     private TextView subscribedCycleTv;
 
-    private static final String ONE_MONTH = "one-month-sub-base-plan";
-    private static final String ONE_YEAR = "one-year-subs-base-plan";
+    private static final String BASE_PLAN_MONTHLY = PurchaseUtils.BASE_PLAN_MONTHLY;
+    private static final String BASE_PLAN_YEARLY = PurchaseUtils.BASE_PLAN_YEARLY;
 
     private ProductDetails.SubscriptionOfferDetails oneYearDetail;
     private ProductDetails.SubscriptionOfferDetails oneMonthDetail;
@@ -103,10 +103,10 @@ public class PurchaseActivity extends AppCompatActivity implements View.OnClickL
         Purchase pendingItem = PurchaseUtils.getInstance().getPurchasePendingItem();
         if (purchasedItem != null || pendingItem != null) {
             showSubscribedLayout();
-            if (purchasedItem != null && !purchasedItem.getProducts().isEmpty()) {
-                String sku = purchasedItem.getProducts().get(0);
-                subscribedCycleTv.setText(getSubscribedCycle(sku));
-                String expireDate = calculateExpireDate(purchasedItem.getPurchaseTime(), sku);
+            if (purchasedItem != null) {
+                String basePlanId = PurchaseUtils.getBasePlanIdFromPurchase(purchasedItem);
+                subscribedCycleTv.setText(getSubscribedCycle(basePlanId));
+                String expireDate = calculateExpireDate(purchasedItem.getPurchaseTime(), basePlanId);
                 if (expireDate != null) {
                     subscribedExpireTv.setText(expireDate);
                 } else {
@@ -144,15 +144,15 @@ public class PurchaseActivity extends AppCompatActivity implements View.OnClickL
 //        purchasedLayout.setVisibility(View.GONE);
     }
 
-    private String calculateExpireDate(long purchaseTime, String sku) {
-        if (purchaseTime <= 0 || sku == null) {
+    private String calculateExpireDate(long purchaseTime, String basePlanId) {
+        if (purchaseTime <= 0 || basePlanId == null) {
             return null;
         }
         Calendar calendar = Calendar.getInstance();
         calendar.setTimeInMillis(purchaseTime);
-        if (PurchaseUtils.ONE_MONTH_PRO.equalsIgnoreCase(sku)) {
+        if (BASE_PLAN_MONTHLY.equalsIgnoreCase(basePlanId)) {
             calendar.add(Calendar.MONTH, 1);
-        } else if (PurchaseUtils.ONE_YEAR_PRO.equalsIgnoreCase(sku)) {
+        } else if (BASE_PLAN_YEARLY.equalsIgnoreCase(basePlanId)) {
             calendar.add(Calendar.YEAR, 1);
         } else {
             return null;
@@ -160,11 +160,11 @@ public class PurchaseActivity extends AppCompatActivity implements View.OnClickL
         return new SimpleDateFormat("yyyy-MM-dd", Locale.getDefault()).format(new Date(calendar.getTimeInMillis()));
     }
 
-    private String getSubscribedCycle(String sku) {
-        if (PurchaseUtils.ONE_MONTH_PRO.equalsIgnoreCase(sku)) {
+    private String getSubscribedCycle(String basePlanId) {
+        if (BASE_PLAN_MONTHLY.equalsIgnoreCase(basePlanId)) {
             return getString(R.string.pro_monthly_plan);
         }
-        if (PurchaseUtils.ONE_YEAR_PRO.equalsIgnoreCase(sku)) {
+        if (BASE_PLAN_YEARLY.equalsIgnoreCase(basePlanId)) {
             return getString(R.string.pro_yearly_plan);
         }
         return getString(R.string.pro_subscribed_expire_unknown);
@@ -250,16 +250,25 @@ public class PurchaseActivity extends AppCompatActivity implements View.OnClickL
             if (detailsList == null || detailsList.isEmpty()) {
                 return;
             }
-            subsDetails = detailsList.get(0);
+            subsDetails = null;
+            for (ProductDetails details : detailsList) {
+                if (PurchaseUtils.SUBS_PRODUCT_ID.equals(details.getProductId())) {
+                    subsDetails = details;
+                    break;
+                }
+            }
+            if (subsDetails == null) {
+                subsDetails = detailsList.get(0);
+            }
             if (subsDetails == null || subsDetails.getSubscriptionOfferDetails() == null || subsDetails.getSubscriptionOfferDetails().isEmpty()) {
                 return;
             }
             for (ProductDetails.SubscriptionOfferDetails details : subsDetails.getSubscriptionOfferDetails()) {
-                if (ONE_MONTH.equals(details.getBasePlanId())) {
+                if (BASE_PLAN_MONTHLY.equals(details.getBasePlanId())) {
                     oneMonthDetail = details;
                     monthMoneyTv.setText(details.getPricingPhases().getPricingPhaseList().get(0).getFormattedPrice());
                 }
-                if (ONE_YEAR.equals(details.getBasePlanId())) {
+                if (BASE_PLAN_YEARLY.equals(details.getBasePlanId())) {
                     oneYearDetail = details;
                     yearMoneyTv.setText(details.getPricingPhases().getPricingPhaseList().get(0).getFormattedPrice());
                 }
