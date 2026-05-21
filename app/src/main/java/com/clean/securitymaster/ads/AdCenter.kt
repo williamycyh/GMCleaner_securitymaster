@@ -2,6 +2,7 @@ package com.clean.securitymaster.ads
 
 import android.content.Context
 import android.util.Log
+import com.clean.securitymaster.BuildConfig
 import com.clean.securitymaster.utils.BillUtils
 import com.google.android.gms.ads.MobileAds
 import com.google.android.gms.ads.initialization.InitializationStatus
@@ -34,7 +35,7 @@ abstract class AdCenter {
             if (BillUtils.isProVersion()) {
                 return
             }
-            if (!isAdShow()) {
+            if (BuildConfig.DEBUG) {
                 return
             }
             MobileAds.initialize(activity) { initializationStatus: InitializationStatus ->

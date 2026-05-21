@@ -39,8 +39,8 @@ android {
         applicationId "com.cleanmaster.security.master"
         minSdkVersion 24
         targetSdkVersion 36
-        versionCode 60007238
-        versionName "6.0.7"
+        versionCode 60009238
+        versionName "6.0.9"
         vectorDrawables.useSupportLibrary = true
         setProperty("archivesBaseName", "SecurityMaster-$versionName")
     }
