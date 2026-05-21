@@ -319,11 +319,9 @@
 <!--            android:layout_width="match_parent"-->
 <!--            android:layout_height="4dp" />-->
 
-        <!-- Pro 入口暂不开放 -->
         <include
             android:id="@+id/pro_card"
-            layout="@layout/section_pro_entry"
-            android:visibility="gone" />
+            layout="@layout/section_pro_entry" />
 
         <View
             android:layout_width="match_parent"

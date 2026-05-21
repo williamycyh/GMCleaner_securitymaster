@@ -1,8 +1,10 @@
 package com.clean.securitymaster.page.main;
 
+import android.app.AlertDialog;
 import android.app.ComponentCaller;
 import android.content.Intent;
 import android.os.Bundle;
+import android.view.LayoutInflater;
 import android.view.View;
 import android.widget.TextView;
 
@@ -28,8 +30,11 @@ import com.clean.securitymaster.observer.ObserverPartener.ObserverInterface;
 import com.clean.securitymaster.observer.ObserverPartener.ObserverUtils;
 import com.clean.securitymaster.observer.ObserverPartener.eventModel.EvbCheckLoadAds;
 import com.clean.securitymaster.observer.ObserverPartener.eventModel.EvbOpenFunc;
+import com.clean.securitymaster.ads.ASharePreferenceUtils;
 import com.clean.securitymaster.page.BaseActivity;
 import com.clean.securitymaster.page.ExitActivity;
+import com.clean.securitymaster.pro.PurchaseActivity;
+import com.clean.securitymaster.utils.BillUtils;
 import com.clean.securitymaster.service.NotificationUtil;
 //import com.clean.securitymaster.service.ServiceManager;
 import com.clean.securitymaster.utils.Config;
@@ -127,7 +132,12 @@ public class MainActivity extends BaseActivity implements ObserverInterface {
         }
         View proView = findViewById(R.id.id_go_pro);
         if (proView != null) {
-            proView.setVisibility(View.GONE);
+            if (BillUtils.isProVersion()) {
+                proView.setVisibility(View.GONE);
+            } else {
+                proView.setVisibility(View.VISIBLE);
+                proView.setOnClickListener(v -> PurchaseActivity.startMe(MainActivity.this));
+            }
         }
 
         mCustomFragmentPagerAdapter = new CustomFragmentPagerAdapter(getSupportFragmentManager());
@@ -175,8 +185,42 @@ public class MainActivity extends BaseActivity implements ObserverInterface {
 //        }
 //    }
 
-//    AlertDialog proDialog = null;
-//    private boolean proVersionDialog() { ... }
+    private AlertDialog proDialog = null;
+
+    private boolean proVersionDialog() {
+        if (BillUtils.isProVersion()) {
+            return false;
+        }
+        if (proDialog != null && proDialog.isShowing()) {
+            return false;
+        }
+        if (!BillUtils.getInstance().dataGotSuccess()) {
+            return false;
+        }
+        if (ASharePreferenceUtils.getBoolean(this, "pro_dialog_showed", false)) {
+            return false;
+        }
+
+        AlertDialog.Builder builder = new AlertDialog.Builder(this);
+        View view = LayoutInflater.from(this).inflate(R.layout.modal_pro_dialog, null);
+        builder.setView(view);
+        builder.setCancelable(false);
+
+        view.findViewById(R.id.sub_dialog_cancel).setOnClickListener(v -> {
+            InterstitialAdPool.showBackFullscreen(shown -> {
+            }, MainActivity.this);
+            proDialog.dismiss();
+        });
+        view.findViewById(R.id.sub_dialog_now).setOnClickListener(v -> {
+            PurchaseActivity.startMe(MainActivity.this);
+            proDialog.dismiss();
+        });
+        proDialog = builder.create();
+        proDialog.show();
+        ASharePreferenceUtils.putBoolean(this, "pro_dialog_showed", true);
+        return true;
+    }
+
     private void initData() {
         mBottomNavigationView.setOnNavigationItemSelectedListener(menuItem -> {
             switch (menuItem.getItemId()) {
@@ -288,6 +332,15 @@ public class MainActivity extends BaseActivity implements ObserverInterface {
     protected void onResume() {
         super.onResume();
 
+        View proView = findViewById(R.id.id_go_pro);
+        if (proView != null) {
+            if (BillUtils.isProVersion()) {
+                proView.setVisibility(View.GONE);
+            } else {
+                proView.setVisibility(View.VISIBLE);
+            }
+        }
+
         //show main ad
         if(canMainFullShow){
             long currentTime = System.currentTimeMillis();
@@ -309,6 +362,7 @@ public class MainActivity extends BaseActivity implements ObserverInterface {
     }
 
     private void showDialog() {
+        proVersionDialog();
     }
 
     @Override

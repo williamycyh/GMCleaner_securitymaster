@@ -12,6 +12,7 @@ import androidx.appcompat.widget.SwitchCompat;
 import androidx.fragment.app.Fragment;
 
 import com.clean.securitymaster.R;
+import com.clean.securitymaster.pro.PurchaseActivity;
 import com.clean.securitymaster.utils.BillUtils;
 import com.clean.securitymaster.utils.Config;
 import com.clean.securitymaster.utils.PreferenceUtils;
@@ -95,8 +96,16 @@ public class BaseFragment extends Fragment {
                 }
             });
 
-//            tools_adfree_view.setOnClickListener(v -> startPro());
-//            ad_free_exp.setOnTouchListener(...);
+            tools_adfree_view.setOnClickListener(v -> startPro());
+            ad_free_exp.setOnTouchListener(new View.OnTouchListener() {
+                @Override
+                public boolean onTouch(View v, MotionEvent event) {
+                    if (event.getAction() == MotionEvent.ACTION_UP) {
+                        startPro();
+                    }
+                    return true;
+                }
+            });
 
         }
     }
@@ -105,5 +114,6 @@ public class BaseFragment extends Fragment {
         if(getActivity() == null){
             return;
         }
+        PurchaseActivity.startMe(getActivity());
     }
 }
