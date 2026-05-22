@@ -190,23 +190,20 @@ public class FragmentMainPage extends BaseFragment {
 
 //    MyCommon myCommon = new MyCommon();
     private void loadNative(){
-        if(main_native_framelayout != null && main_native_framelayout.getChildCount() <= 0){
-//            if(getActivity() != null){
-//                myCommon.loadBigNative(getActivity(), main_native_framelayout, native_ad_layout, MyCommon.getNativeUnit());
-//            }
-            NativeCacheHelper.bindMainNativePage(getActivity(), main_native_framelayout, new NativeCacheHelper.NativeAdCallback() {
-                @Override
-                public void onBindSuccess() {
-                    main_native_framelayout.setVisibility(View.VISIBLE);
-                    native_ad_layout.setVisibility(View.VISIBLE);
-                }
-                @Override
-                public void onBindFail() {
-                    main_native_framelayout.setVisibility(View.GONE);
-                    native_ad_layout.setVisibility(View.GONE);
-                }
-            });
-        }
+//        if(main_native_framelayout != null && main_native_framelayout.getChildCount() <= 0){
+//            NativeCacheHelper.bindMainNativePage(getActivity(), main_native_framelayout, new NativeCacheHelper.NativeAdCallback() {
+//                @Override
+//                public void onBindSuccess() {
+//                    main_native_framelayout.setVisibility(View.VISIBLE);
+//                    native_ad_layout.setVisibility(View.VISIBLE);
+//                }
+//                @Override
+//                public void onBindFail() {
+//                    main_native_framelayout.setVisibility(View.GONE);
+//                    native_ad_layout.setVisibility(View.GONE);
+//                }
+//            });
+//        }
     }
 
 //    private void fillData() {
