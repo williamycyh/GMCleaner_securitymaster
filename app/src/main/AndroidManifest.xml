@@ -101,7 +101,7 @@
 
         <meta-data
             android:name="com.google.android.gms.ads.APPLICATION_ID"
-            android:value="ca-app-pub-4553141884220416~9260310901"/>
+            android:value="ca-app-pub-5295480527446367~2818781786"/>
 
         <activity
             android:name="com.clean.securitymaster.page.SplashActivity"
