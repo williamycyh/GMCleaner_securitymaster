@@ -720,7 +720,9 @@ public class MyCommon {
                         }
                         appCon.pro_trust = firebaseRemoteConfig.getLong("pro_trust");
 
-                        appCon.trustlook_cloud_enabled = firebaseRemoteConfig.getLong("trustlook_cloud_enabled");
+                        if (firebaseRemoteConfig.getAll().containsKey("trustlook_cloud_enabled")) {
+                            appCon.trustlook_cloud_enabled = firebaseRemoteConfig.getLong("trustlook_cloud_enabled");
+                        }
 
                         appCon.result_full_ad = firebaseRemoteConfig.getLong("result_full_ad");
                         appCon.speed_test = firebaseRemoteConfig.getLong("speed_test");
@@ -764,7 +766,7 @@ public class MyCommon {
     /**
      * 是否使用 Trustlook 云扫路径。需同时满足：
      * <ol>
-     *   <li>Remote Config {@code trustlook_cloud_enabled == 1}（总开关，未下发或为 0 时一律本地扫）</li>
+     *   <li>Remote Config {@code trustlook_cloud_enabled == 1}（总开关，本地默认 1；控制台设为 0 时走本地扫）</li>
      *   <li>原有 Pro / 地区 {@code trust_look_use} 等逻辑</li>
      * </ol>
      */

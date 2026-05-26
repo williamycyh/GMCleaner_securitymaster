@@ -40,8 +40,8 @@ public class AppCon {
 
     /**
      * Firebase Remote Config：是否允许走 Trustlook 云扫全流程。
-     * 0（默认）= 关闭，上线未开通官方前保持本地扫；控制台设为 1 后全量开启。
+     * 1（默认）= 开启；控制台设为 0 时关闭，走本地扫。
      * 参数名：<code>trustlook_cloud_enabled</code>，类型 Long（0 / 1）。
      */
-    public long trustlook_cloud_enabled = 0;
+    public long trustlook_cloud_enabled = 1;
 }
