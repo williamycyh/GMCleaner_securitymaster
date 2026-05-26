@@ -4,7 +4,6 @@ package com.clean.securitymaster.ads;
  * AdMob 广告位 ID（与 {@link MyCommon#getFullscreenUnit()} / {@link MyCommon#getNativeUnit()} 及
  * Remote Config 覆盖逻辑保持一致）。<br>
  * 以下为 Google 官方<strong>测试</strong>单元，便于联调；上架前请在 AdMob 控制台为应用
- * {@code ca-app-pub-4553141884220416} 创建正式单元并替换。<br>
  * 原 LevelPlay 占位（已弃用）：scan {@code 3bnfu48gyur9wfz3}，back {@code ro3nhp9u4ggy2slm}，
  * native {@code fxmywvqknvu0vnt4}。
  */
