@@ -107,7 +107,7 @@ public class JunkCleanActivity extends BaseActivity {
         setContentView(R.layout.screen_page_junk);
         ButterKnife.bind(this);
         InterstitialAdPool.loadScanFullscreen(this);
-        NativeCacheHelper.preloadMainNative(this);
+//        NativeCacheHelper.preloadMainNative(this);
 
         initView();
         initData();

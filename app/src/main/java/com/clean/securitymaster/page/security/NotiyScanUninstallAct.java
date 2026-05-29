@@ -66,8 +66,8 @@ public class NotiyScanUninstallAct extends BaseActivity {
         loadNative();
         NotificationUtil.getInstance().cancelNotificationClean(NotificationUtil.ID_NOTIFICATTION_UNINSTALL);
         initData();
-        InterstitialAdPool.loadScanFullscreen(this);
-        InterstitialAdPool.loadBackFullscreen(this);
+//        InterstitialAdPool.loadScanFullscreen(this);
+//        InterstitialAdPool.loadBackFullscreen(this);
     }
 
 //    MyCommon myCommon = new MyCommon();

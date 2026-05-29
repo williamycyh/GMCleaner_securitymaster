@@ -85,8 +85,8 @@ public class NotiyScanInstallAct extends BaseActivity {
         } catch (PackageManager.NameNotFoundException e) {
             e.printStackTrace();
         }
-        InterstitialAdPool.loadScanFullscreen(this);
-        InterstitialAdPool.loadBackFullscreen(this);
+//        InterstitialAdPool.loadScanFullscreen(this);
+//        InterstitialAdPool.loadBackFullscreen(this);
     }
 
 //    MyCommon myCommon = new MyCommon();

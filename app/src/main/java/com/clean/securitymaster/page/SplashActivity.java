@@ -32,11 +32,11 @@ public class SplashActivity extends BaseActivity {
         MyCommon.versionCheck(this);
 
         //preload
-        NativeCacheHelper.preloadMainNative(this);
+//        NativeCacheHelper.preloadMainNative(this);
 
 //        SecurityMasterApp.getInstance().getSplashOpenAdManager().loadAd();
 
-        InterstitialAdPool.loadScanFullscreen(this);
+//        InterstitialAdPool.loadScanFullscreen(this);
     }
 
     private void initView() {

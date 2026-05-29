@@ -43,7 +43,7 @@ abstract class AdCenter {
                 LevelPlayInited = true
                 Log.d(TAG, "AdMob Initialized")
                 logAdapterStatus(initializationStatus)
-                InterstitialAdPool.loadBackFullscreen(activity)
+//                InterstitialAdPool.loadBackFullscreen(activity)
             }
         }
 
