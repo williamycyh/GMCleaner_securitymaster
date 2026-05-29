@@ -922,7 +922,7 @@ public class AntivirusSecurityActivity extends BaseActivity {
                 if (mShowingAllClearResult) {
                     openScreenResult(Config.FUNCTION.ANTIVIRUS);
                 }
-                MainActivity.setCanMainFullShow(true);
+//                MainActivity.setCanMainFullShow(true);
                 super.onBackPressed();
             }
 //        }
