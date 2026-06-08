@@ -91,13 +91,14 @@ public final class InterstitialAdPool {
     }
     public static void showScanFullscreen(@Nullable InterstitialHelper.AdCallback cb,
                                           Activity activity){
-        if(isReady(MyCommon.getFullscreenUnit())){
-            show(MyCommon.getFullscreenUnit(), cb, activity, true);
-        } else {
-            showBackFullscreen(cb, activity);
-
-            loadScanFullscreen(activity);
+        if (!AdCenter.Companion.isAdShow()) {
+            if (cb != null) {
+                cb.onFinish(false);
+            }
+            return;
         }
+        // 确保 Helper 已创建；show() 会 reset retry，未就绪时走 loadAd 补货
+        with(activity, MyCommon.getFullscreenUnit()).show(cb, activity, true);
     }
 
     //TODO：注意被覆盖

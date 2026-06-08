@@ -798,7 +798,7 @@ public class AntivirusSecurityActivity extends BaseActivity {
     }
 
     @OnClick({R.id.tv_check_virus, R.id.tv_antivirus_continue, R.id.tv_check_dangerous, R.id.tv_skip_dangerous,
-            R.id.id_menu_toolbar, R.id.tv_check_dangerous_sign})
+            R.id.id_menu_toolbar, R.id.tv_check_dangerous_sign, R.id.tv_resolve_all})
     void click(View mView) {
         switch (mView.getId()) {
             case R.id.id_menu_toolbar:
@@ -809,6 +809,15 @@ public class AntivirusSecurityActivity extends BaseActivity {
                     return true;
                 });
                 popupMenu.show();
+                break;
+            case R.id.tv_resolve_all:
+                if (!lstAppVirus.isEmpty()) {
+                    startResolve = lstAppVirus.size() - 1;
+                    uninstall(startResolve);
+                } else {
+                    openScreenResult(Config.FUNCTION.ANTIVIRUS);
+                    finish();
+                }
                 break;
             case R.id.tv_check_virus:
                 onScanResultCheckClick();
@@ -876,7 +885,7 @@ public class AntivirusSecurityActivity extends BaseActivity {
 
     public void updateData() {
         llVirus.setVisibility(View.VISIBLE);
-        findViewById(R.id.tv_resolve_all).setVisibility(View.GONE);
+        findViewById(R.id.tv_resolve_all).setVisibility(View.VISIBLE);
         llDangerous.setVisibility(View.GONE);
 
         bindScanResultSummary();
@@ -964,8 +973,12 @@ public class AntivirusSecurityActivity extends BaseActivity {
                 lstAppVirus.remove(startResolve);
                 updateData();
                 startResolve--;
-                if (startResolve >= 0)
+                if (startResolve >= 0) {
                     uninstall(startResolve);
+                } else {
+                    openScreenResult(Config.FUNCTION.ANTIVIRUS);
+                    finish();
+                }
             }
         }
     }

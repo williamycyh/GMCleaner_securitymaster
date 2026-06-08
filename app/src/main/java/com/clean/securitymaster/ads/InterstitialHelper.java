@@ -35,9 +35,14 @@ public final class InterstitialHelper {
     private static final String TAG = "BackInterstitialHelper";
     private static final long SHOW_TIMEOUT_MS = 10_000;
     private static final long LOAD_RETRY_DELAY_MS = 3_000;
-    private static final int MAX_RETRY_TIMES = 4;
+    /** 失败后再重试 2 次，整轮最多 3 次请求（间隔 3s） */
+    private static final int MAX_RETRY_TIMES = 2;
 
     private int retryCount = 0;
+    /** 防止同一广告位并发多次 InterstitialAd.load */
+    private boolean isLoading = false;
+    /** 是否已安排失败重试（等待 postDelayed） */
+    private boolean retryPending = false;
 
     public boolean isReady() {
         return pendingCb == null && interAd != null;
@@ -53,7 +58,14 @@ public final class InterstitialHelper {
             log("no load");
             return;
         }
-        retryCount = 0;
+        // 已有缓存、正在加载、或已排重试：不重复发起（也不重置 retryCount）
+        if (interAd != null || isLoading || retryPending) {
+            return;
+        }
+        // 本轮重试已耗尽：等展示结束后的 preload 再开新一轮
+        if (retryCount >= MAX_RETRY_TIMES) {
+            return;
+        }
         loadAd();
     }
 
@@ -97,28 +109,29 @@ public final class InterstitialHelper {
     public InterstitialHelper(Context ctx, String unitId) {
         this.context = ctx.getApplicationContext();
         this.unitId = unitId;
-        if (MyCommon.isAdShow()) {
-            loadAd();
-        }
     }
 
     private void loadAd() {
-        if (interAd == null) {
-            if (!AdCenter.Companion.getLevelPlayInited()) {
-                handler.postDelayed(this::loadAd, 200);
-                return;
-            }
-            if (unitId == null || unitId.isEmpty()) {
-                return;
-            }
-            if (!MyCommon.isAdShow() || !MyCommon.canShowFullAd(SecurityMasterApp.getInstance())) {
-                return;
-            }
-            log("loadAd: loading");
-            AdRequest adRequest = new AdRequest.Builder().build();
-            InterstitialAd.load(context, unitId, adRequest, new InterstitialAdLoadCallback() {
+        if (interAd != null || isLoading) {
+            return;
+        }
+        if (!AdCenter.Companion.getLevelPlayInited()) {
+            handler.postDelayed(this::loadAd, 200);
+            return;
+        }
+        if (unitId == null || unitId.isEmpty()) {
+            return;
+        }
+        if (!MyCommon.isAdShow() || !MyCommon.canShowFullAd(SecurityMasterApp.getInstance())) {
+            return;
+        }
+        log("loadAd: loading");
+        isLoading = true;
+        AdRequest adRequest = new AdRequest.Builder().build();
+        InterstitialAd.load(context, unitId, adRequest, new InterstitialAdLoadCallback() {
                 @Override
                 public void onAdLoaded(InterstitialAd interstitialAd) {
+                    isLoading = false;
                     log("loaded");
                     interAd = interstitialAd;
                     interAd.setFullScreenContentCallback(new FullScreenContentCallback() {
@@ -164,6 +177,7 @@ public final class InterstitialHelper {
 
                 @Override
                 public void onAdFailedToLoad(LoadAdError loadAdError) {
+                    isLoading = false;
                     log("listener load fail " + loadAdError.getMessage());
                     interAd = null;
                     onAdLoadedCallback = null;
@@ -175,7 +189,6 @@ public final class InterstitialHelper {
                     }
                 }
             });
-        }
     }
 
     private void doShow(@Nullable AdCallback cb, Activity activity, boolean showDialog) {
@@ -282,13 +295,19 @@ public final class InterstitialHelper {
             pendingCb = null;
         }
         if (interAd == null) {
+            retryCount = 0;
             loadAd();
         }
     }
 
     private void retryLoad() {
+        if (retryPending) {
+            return;
+        }
+        retryPending = true;
         handler.postDelayed(() -> {
-            if (interAd == null) {
+            retryPending = false;
+            if (interAd == null && !isLoading) {
                 loadAd();
             }
         }, LOAD_RETRY_DELAY_MS);
