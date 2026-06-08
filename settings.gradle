@@ -25,7 +25,7 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "GMPhoneCleaner_lab"
+rootProject.name = "Cleaner_securitymaster"
 
 // 包含主工程及各个库/模块
 include ':app'

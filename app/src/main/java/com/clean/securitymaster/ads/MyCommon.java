@@ -109,12 +109,12 @@ public class MyCommon {
         return AdUnit.ADUNIT_FULLSCREEN_SCAN;
     }
 
-    public static String getNativeUnit(){
-        if(!TextUtils.isEmpty(appCon.remote_native)){
-            return appCon.remote_native;
-        }
-        return AdUnit.ADUNIT_NATIVE;
-    }
+//    public static String getNativeUnit(){
+//        if(!TextUtils.isEmpty(appCon.remote_native)){
+//            return appCon.remote_native;
+//        }
+//        return AdUnit.ADUNIT_NATIVE;
+//    }
 
     /////////////////////////////
 //    public static void loadFullScreenAction(Activity activity){

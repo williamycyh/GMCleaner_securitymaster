@@ -18,7 +18,10 @@
 .cxx
 gpresource/en/Google Play 20250313_2.psd
 gpresource/en/Google Play 20250313.psd
+gpresource/en/Google Play 20250313_3.psd
 gpresource/en/datu.psd
+gpresource/**/*.psd
+gpresource/**/*.zip
 /.safedk/api/SafeDKAndroid-6.8.2.jar
 /.safedk/api/SafeDKAndroid-6.8.3.jar
 /.safedk/api/SafeDKAndroid-6.8.4.jar

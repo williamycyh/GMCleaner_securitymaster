@@ -45,82 +45,82 @@ public class NativeCacheHelper {
         void onBindFail();
     }
 
-    private static String nativeMinUnitId() {
-        if (AdUnit.ADUNIT_NATIVE_MIN != null && !AdUnit.ADUNIT_NATIVE_MIN.isEmpty()) {
-            return AdUnit.ADUNIT_NATIVE_MIN;
-        }
-        return MyCommon.getNativeUnit();
-    }
+//    private static String nativeMinUnitId() {
+//        if (AdUnit.ADUNIT_NATIVE_MIN != null && !AdUnit.ADUNIT_NATIVE_MIN.isEmpty()) {
+//            return AdUnit.ADUNIT_NATIVE_MIN;
+//        }
+//        return MyCommon.getNativeUnit();
+//    }
 
     public static void preloadBigNative(Context activity) {
-        preload(activity, MyCommon.getNativeUnit(), TYPE_BIG);
+//        preload(activity, MyCommon.getNativeUnit(), TYPE_BIG);
     }
 
     public static void preloadMinNative(Context activity) {
-        preload(activity, nativeMinUnitId(), TYPE_SMALL);
+//        preload(activity, nativeMinUnitId(), TYPE_SMALL);
     }
 
     public static void preloadMainNative(Context activity) {
-        preloadBigNative(activity);
+//        preloadBigNative(activity);
     }
 
     public static void bindMinNativePage(Activity activity, ViewGroup container, NativeAdCallback callback) {
-        bind(activity, container, nativeMinUnitId(), TYPE_SMALL, callback);
+//        bind(activity, container, nativeMinUnitId(), TYPE_SMALL, callback);
     }
 
     public static void bindMainNativePage(Activity activity, ViewGroup container, NativeAdCallback callback) {
-        bind(activity, container, MyCommon.getNativeUnit(), TYPE_BIG, callback);
+//        bind(activity, container, MyCommon.getNativeUnit(), TYPE_BIG, callback);
     }
 
     public static void bindNativeFunctionPage(Activity activity, ViewGroup container, NativeAdCallback callback) {
-        bind(activity, container, MyCommon.getNativeUnit(), TYPE_BIG, callback);
+//        bind(activity, container, MyCommon.getNativeUnit(), TYPE_BIG, callback);
     }
 
     private static final Set<String> loadingSet = new HashSet<>();
 
     private static void preload(Context context, String adUnitId, int type) {
-        if (!MyCommon.isAdShow() || !AdCenter.Companion.getLevelPlayInited()) {
-            return;
-        }
-        MyCommon.log("NativeCacheHelper", "preload native");
-        if (isAdCached(adUnitId) || loadingSet.contains(adUnitId)) return;
-        loadingSet.add(adUnitId);
-
-        AdLoader adLoader = new AdLoader.Builder(context, adUnitId)
-                .forNativeAd(nativeAd -> {
-                    MyCommon.log("NativeCacheHelper", "preload native onNativeAdLoaded");
-                    cacheAd(adUnitId, nativeAd);
-                    loadingSet.remove(adUnitId);
-                })
-                .withAdListener(new com.google.android.gms.ads.AdListener() {
-                    @Override
-                    public void onAdFailedToLoad(LoadAdError loadAdError) {
-                        MyCommon.log("NativeCacheHelper", "preload native onNativeAdLoadFailed:" + loadAdError.getMessage());
-                        loadingSet.remove(adUnitId);
-                    }
-                })
-                .build();
-
-        adLoader.loadAd(new AdRequest.Builder().build());
+//        if (!MyCommon.isAdShow() || !AdCenter.Companion.getLevelPlayInited()) {
+//            return;
+//        }
+//        MyCommon.log("NativeCacheHelper", "preload native");
+//        if (isAdCached(adUnitId) || loadingSet.contains(adUnitId)) return;
+//        loadingSet.add(adUnitId);
+//
+//        AdLoader adLoader = new AdLoader.Builder(context, adUnitId)
+//                .forNativeAd(nativeAd -> {
+//                    MyCommon.log("NativeCacheHelper", "preload native onNativeAdLoaded");
+//                    cacheAd(adUnitId, nativeAd);
+//                    loadingSet.remove(adUnitId);
+//                })
+//                .withAdListener(new com.google.android.gms.ads.AdListener() {
+//                    @Override
+//                    public void onAdFailedToLoad(LoadAdError loadAdError) {
+//                        MyCommon.log("NativeCacheHelper", "preload native onNativeAdLoadFailed:" + loadAdError.getMessage());
+//                        loadingSet.remove(adUnitId);
+//                    }
+//                })
+//                .build();
+//
+//        adLoader.loadAd(new AdRequest.Builder().build());
     }
 
     public static void bind(Activity activity, ViewGroup container, String adUnitId, int type, NativeAdCallback callback) {
-        if (!MyCommon.isAdShow()) {
-            callback.onBindFail();
-            return;
-        }
-        if (activity == null || activity.isFinishing() || activity.isDestroyed()) {
-            MyCommon.log("NativeCacheHelper", "bind native failed: activity invalid");
-            callback.onBindFail();
-            return;
-        }
-        if (!AdCenter.Companion.getLevelPlayInited()) {
-            MyCommon.log("NativeCacheHelper", "bind native: Ads SDK not ready, will retry");
-            scheduleBindWhenAdsReady(activity, container, adUnitId, type, callback, 0);
-            return;
-        }
-
-        bindInternal(activity, container, adUnitId, type, callback);
+//        if (!MyCommon.isAdShow()) {
+//            callback.onBindFail();
+//            return;
+//        }
+//        if (activity == null || activity.isFinishing() || activity.isDestroyed()) {
+//            MyCommon.log("NativeCacheHelper", "bind native failed: activity invalid");
+//            callback.onBindFail();
+//            return;
+//        }
+//        if (!AdCenter.Companion.getLevelPlayInited()) {
+//            MyCommon.log("NativeCacheHelper", "bind native: Ads SDK not ready, will retry");
+//            scheduleBindWhenAdsReady(activity, container, adUnitId, type, callback, 0);
+//            return;
+//        }
+//
+//        bindInternal(activity, container, adUnitId, type, callback);
     }
 
     private static void scheduleBindWhenAdsReady(

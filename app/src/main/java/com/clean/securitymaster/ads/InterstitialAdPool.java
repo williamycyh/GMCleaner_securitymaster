@@ -63,10 +63,10 @@ public final class InterstitialAdPool {
 
     /// //
     public static void loadBackFullscreen(Context context){
-        log("loadBackFullscreen");
-        if(!isReady(AdUnit.ADUNIT_FULLSCREEN_BACK)){
-            load(context, AdUnit.ADUNIT_FULLSCREEN_BACK);
-        }
+//        log("loadBackFullscreen");
+//        if(!isReady(AdUnit.ADUNIT_FULLSCREEN_BACK)){
+//            load(context, AdUnit.ADUNIT_FULLSCREEN_BACK);
+//        }
     }
     public static void showBackFullscreen(@Nullable InterstitialHelper.AdCallback cb,
                                           Activity activity) {
@@ -79,7 +79,7 @@ public final class InterstitialAdPool {
     public static void showBackFullscreen(@Nullable InterstitialHelper.AdCallback cb,
                                           Activity activity,
                                           boolean showDialog) {
-        show(AdUnit.ADUNIT_FULLSCREEN_BACK, cb, activity, showDialog);
+//        show(AdUnit.ADUNIT_FULLSCREEN_BACK, cb, activity, showDialog);
     }
 
 
