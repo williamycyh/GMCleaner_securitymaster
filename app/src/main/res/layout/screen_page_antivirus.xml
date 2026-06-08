@@ -64,17 +64,19 @@
                 tools:text="3 issues found" />
         </LinearLayout>
 
-        <!-- Scrollable content sheet -->
+        <!-- Scrollable content sheet + 底部 Resolve all（与 GMPhoneCleaner_lab 一致，按钮在 sheet 内） -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="0dp"
             android:layout_weight="1"
-            android:background="@drawable/bg_antivirus_sheet_top"
+            android:background="@color/color_f9f8fd"
+            android:gravity="bottom"
             android:orientation="vertical">
 
             <androidx.core.widget.NestedScrollView
                 android:layout_width="match_parent"
-                android:layout_height="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
                 android:clipToPadding="false"
                 android:fillViewport="true"
                 android:overScrollMode="never"
@@ -204,7 +206,8 @@
                         android:paddingStart="@dimen/_12sdp"
                         android:paddingTop="@dimen/_10sdp"
                         android:paddingEnd="@dimen/_12sdp"
-                        android:paddingBottom="@dimen/_12sdp">
+                        android:paddingBottom="@dimen/_12sdp"
+                        android:visibility="gone">
 
                         <TextView
                             android:layout_width="wrap_content"
@@ -220,7 +223,8 @@
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:layout_gravity="center"
-                            android:layout_marginTop="@dimen/_12sdp" />
+                            android:layout_marginTop="@dimen/_12sdp"
+                            android:visibility="gone" />
                     </FrameLayout>
 
                     <!-- Device security 1 -->
@@ -544,26 +548,22 @@
                     </LinearLayout>
                 </LinearLayout>
             </androidx.core.widget.NestedScrollView>
-        </LinearLayout>
 
-        <TextView
-            android:id="@+id/tv_resolve_all"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginStart="@dimen/_16sdp"
-            android:layout_marginTop="@dimen/_8sdp"
-            android:layout_marginEnd="@dimen/_16sdp"
-            android:layout_marginBottom="@dimen/_16sdp"
-            android:background="@drawable/btn_primary_round"
-            android:gravity="center"
-            android:paddingTop="@dimen/_14sdp"
-            android:paddingBottom="@dimen/_14sdp"
-            android:text="@string/resolve_all"
-            android:textAllCaps="false"
-            android:textColor="@color/white"
-            android:textSize="@dimen/_14sdp"
-            android:textStyle="bold"
-            android:visibility="gone" />
+            <TextView
+                android:id="@+id/tv_resolve_all"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/_10sdp"
+                android:background="@drawable/btn_primary_round"
+                android:gravity="center"
+                android:padding="@dimen/_10sdp"
+                android:text="@string/resolve_all"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_14sdp"
+                android:textStyle="bold"
+                android:visibility="gone" />
+        </LinearLayout>
     </LinearLayout>
 
     <com.clean.securitymaster.dialog.widget.AntivirusScanView

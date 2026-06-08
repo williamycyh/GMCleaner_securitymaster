@@ -175,9 +175,9 @@
                     android:orientation="horizontal"
                     android:id="@+id/main_native_framelayout"
                     android:layout_width="match_parent"
-                    android:gravity="center_horizontal"
                     android:layout_height="wrap_content"
-                    />
+                    android:gravity="center_horizontal"
+                    android:visibility="gone" />
             </FrameLayout>
         </LinearLayout>
 

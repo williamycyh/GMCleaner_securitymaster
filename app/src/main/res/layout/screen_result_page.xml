@@ -106,7 +106,8 @@
                     android:layout_marginBottom="12dp"
                     android:paddingLeft="18dp"
                     android:paddingRight="18dp"
-                    android:paddingBottom="10dp">
+                    android:paddingBottom="10dp"
+                    android:visibility="gone">
 
                     <TextView
                         android:layout_width="match_parent"
@@ -116,12 +117,12 @@
                         android:textSize="16sp"
                         android:text="Ad Loading"/>
                     <FrameLayout
-                        android:orientation="horizontal"
                         android:id="@+id/result_native_framelayout"
                         android:layout_width="match_parent"
-                        android:gravity="center_horizontal"
                         android:layout_height="wrap_content"
-                        />
+                        android:gravity="center_horizontal"
+                        android:orientation="horizontal"
+                        android:visibility="gone" />
                 </FrameLayout>
 
                 <!-- 分隔线 -->
