@@ -140,7 +140,7 @@ public final class InterstitialHelper {
                             log("listener onAdDisplayed");
                             startTimeout();
                             interAd = null;
-                            loadAd();
+//                            loadAd();
                         }
 
                         @Override
