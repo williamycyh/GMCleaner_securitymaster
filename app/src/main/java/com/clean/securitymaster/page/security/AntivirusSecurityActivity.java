@@ -277,8 +277,8 @@ public class AntivirusSecurityActivity extends BaseActivity {
                 updateDevicesCheck();
                 updateData();
 //                MyCommon.showFullScreen(AntivirusActivity.this);
-                InterstitialAdPool.showScanFullscreen(shown -> {},
-                        AntivirusSecurityActivity.this);
+//                InterstitialAdPool.showScanFullscreen(shown -> {},
+//                        AntivirusSecurityActivity.this);
             }
 
             @Override
