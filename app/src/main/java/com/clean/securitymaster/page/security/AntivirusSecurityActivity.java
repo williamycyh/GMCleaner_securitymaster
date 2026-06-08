@@ -631,8 +631,8 @@ public class AntivirusSecurityActivity extends BaseActivity {
 
         updateDevicesCheck();
         updateData();
-        InterstitialAdPool.showScanFullscreen(shown -> {},
-                AntivirusSecurityActivity.this);
+//        InterstitialAdPool.showScanFullscreen(shown -> {},
+//                AntivirusSecurityActivity.this);
     }
 
     private void addToVirusListFromTrust(List<AppInfo> results) {
