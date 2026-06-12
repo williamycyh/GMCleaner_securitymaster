@@ -79,8 +79,8 @@ public class MainActivity extends BaseActivity implements ObserverInterface {
         ObserverUtils.getInstance().registerObserver(this);
 
 //        NativeAdPool.load(this, AdUnit.ADUNIT_NATIVE_2);
-        InterstitialAdPool.loadBackFullscreen(this);
-        InterstitialAdPool.loadScanFullscreen(this);
+//        InterstitialAdPool.loadBackFullscreen(this);
+//        InterstitialAdPool.loadScanFullscreen(this);
 
         initView();
         initData();
@@ -102,9 +102,9 @@ public class MainActivity extends BaseActivity implements ObserverInterface {
                 consentError -> {
                     if (GoogleMobileAdsConsentManager.getInstance(SecurityMasterApp.getInstance())
                             .canRequestAds()) {
-                        NativeCacheHelper.preloadBigNative(this);
+//                        NativeCacheHelper.preloadBigNative(this);
 //                        NativeCacheHelper.preloadMinNative(this);
-                        InterstitialAdPool.loadScanFullscreen(this);
+//                        InterstitialAdPool.loadScanFullscreen(this);
                     }
                 });
     }

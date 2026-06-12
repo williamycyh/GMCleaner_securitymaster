@@ -13,6 +13,7 @@ import androidx.core.widget.NestedScrollView;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.clean.securitymaster.ads.InterstitialAdPool;
+import com.clean.securitymaster.ads.MyCommon;
 import com.clean.securitymaster.ads.NativeCacheHelper;
 import com.airbnb.lottie.LottieAnimationView;
 import com.clean.securitymaster.SecurityMasterApp;
@@ -77,8 +78,10 @@ public class FunResultPageAcitvity extends BaseActivity {
         initData();
         loadNative();
 
-        InterstitialAdPool.showScanFullscreen(shown -> {},
-                FunResultPageAcitvity.this);
+        if (mFunction != Config.FUNCTION.ANTIVIRUS || MyCommon.canAntivirusFullAd()) {
+            InterstitialAdPool.showScanFullscreen(shown -> {},
+                    FunResultPageAcitvity.this);
+        }
     }
 
 //    MyCommon myCommon = new MyCommon();

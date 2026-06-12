@@ -14,6 +14,13 @@ public class AppCon {
 
     public long result_full_ad = 0; //1:show 2: donnot show
 
+    /**
+     * Firebase Remote Config：病毒扫描插屏与结果页跳转。
+     * 2 = 不 load/不展示插屏，并隐藏底部按钮、不跳转结果页；其他值正常 load/展示。
+     * 参数名：<code>antivirus_full_ad</code>，类型 Long。
+     */
+    public long antivirus_full_ad = 1;
+
     public String remote_fullscreen = "";
     public String remote_native = "";
 

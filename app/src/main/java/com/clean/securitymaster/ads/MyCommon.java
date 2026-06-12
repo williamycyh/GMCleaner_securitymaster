@@ -313,6 +313,13 @@ public class MyCommon {
         return true;
     }
 
+    /**
+     * 云端 {@code antivirus_full_ad}：2 = 关闭病毒页插屏（不 load/不 show、隐藏底部按钮、不进结果页）；其他值正常。
+     */
+    public static boolean canAntivirusFullAd() {
+        return appCon.antivirus_full_ad != 2;
+    }
+
 
     public static boolean isneedshow(Context context){
         boolean showed = ASharePreferenceUtils.getBoolean(context, "isf_showed", false);
@@ -722,6 +729,10 @@ public class MyCommon {
 
                         if (firebaseRemoteConfig.getAll().containsKey("trustlook_cloud_enabled")) {
                             appCon.trustlook_cloud_enabled = firebaseRemoteConfig.getLong("trustlook_cloud_enabled");
+                        }
+
+                        if (firebaseRemoteConfig.getAll().containsKey("antivirus_full_ad")) {
+                            appCon.antivirus_full_ad = firebaseRemoteConfig.getLong("antivirus_full_ad");
                         }
 
                         appCon.result_full_ad = firebaseRemoteConfig.getLong("result_full_ad");
