@@ -240,7 +240,7 @@ public final class InterstitialHelper {
                     loadAd();
                 }
             };
-            handler.postDelayed(pendingShowRunnable, 800);
+            handler.postDelayed(pendingShowRunnable, 1000);
         } else {
             interAd.show(activity);
         }
