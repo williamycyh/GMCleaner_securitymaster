@@ -28,6 +28,7 @@ import androidx.core.app.ActivityCompat;
 
 import com.airbnb.lottie.LottieAnimationView;
 import com.clean.securitymaster.R;
+import com.clean.securitymaster.ads.NativeCacheHelper;
 import com.clean.securitymaster.page.main.MainActivity;
 import com.clean.securitymaster.dialog.widget.RotateLoading;
 import com.clean.securitymaster.utils.Config;
@@ -555,23 +556,20 @@ public class WifiCheckActivity extends BaseActivity {
     FrameLayout main_native_framelayout;
 
     public void loadNative(){
-//       MyCommon myCommon = new MyCommon();
-//       myCommon.loadBigNative(this, main_native_framelayout, native_ad_layout, AdUnit.ADUNIT_NATIVE_2);
+        if(main_native_framelayout.getChildCount() <= 0){
+            NativeCacheHelper.bindNativeFunctionPage(this, main_native_framelayout, new NativeCacheHelper.NativeAdCallback() {
+                @Override
+                public void onBindSuccess() {
+                    main_native_framelayout.setVisibility(View.VISIBLE);
+                    native_ad_layout.setVisibility(View.VISIBLE);
+                }
 
-//        if(main_native_framelayout.getChildCount() <= 0){
-//            NativeCacheHelper.bindNativeFunctionPage(this, main_native_framelayout, new NativeCacheHelper.NativeAdCallback() {
-//                @Override
-//                public void onBindSuccess() {
-//                    main_native_framelayout.setVisibility(View.VISIBLE);
-//                    native_ad_layout.setVisibility(View.VISIBLE);
-//                }
-//
-//                @Override
-//                public void onBindFail() {
-//                    main_native_framelayout.setVisibility(View.GONE);
-//                    native_ad_layout.setVisibility(View.GONE);
-//                }
-//            });
-//        }
+                @Override
+                public void onBindFail() {
+                    main_native_framelayout.setVisibility(View.GONE);
+                    native_ad_layout.setVisibility(View.GONE);
+                }
+            });
+        }
     }
 }

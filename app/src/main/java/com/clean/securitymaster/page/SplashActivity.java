@@ -32,7 +32,7 @@ public class SplashActivity extends BaseActivity {
         MyCommon.versionCheck(this);
 
         //preload
-//        NativeCacheHelper.preloadMainNative(this);
+        NativeCacheHelper.preloadMainNative(this);
 
 //        SecurityMasterApp.getInstance().getSplashOpenAdManager().loadAd();
 

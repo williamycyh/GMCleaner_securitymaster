@@ -17,7 +17,7 @@ public class AdUnit {
 
     /** 原生：大卡片（测试） */
 //    public static String Test_NATIVE = "ca-app-pub-3940256099942544/2247696110";
-//    public static String ADUNIT_NATIVE = "ca-app-pub-5295480527446367/8379064370";
+    public static String ADUNIT_NATIVE = "ca-app-pub-5295480527446367/9716480550";
 
     /** 小样式 native；空则 NativeCacheHelper 回退为 {@link #ADUNIT_NATIVE} / 远程配置 */
 //    public static String ADUNIT_NATIVE_MIN = "ca-app-pub-5295480527446367/8379064370";

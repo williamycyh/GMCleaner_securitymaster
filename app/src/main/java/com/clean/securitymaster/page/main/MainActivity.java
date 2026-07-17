@@ -102,9 +102,7 @@ public class MainActivity extends BaseActivity implements ObserverInterface {
                 consentError -> {
                     if (GoogleMobileAdsConsentManager.getInstance(SecurityMasterApp.getInstance())
                             .canRequestAds()) {
-//                        NativeCacheHelper.preloadBigNative(this);
-//                        NativeCacheHelper.preloadMinNative(this);
-//                        InterstitialAdPool.loadScanFullscreen(this);
+                        NativeCacheHelper.preloadBigNative(this);
                     }
                 });
     }
