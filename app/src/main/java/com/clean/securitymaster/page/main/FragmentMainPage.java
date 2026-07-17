@@ -190,9 +190,19 @@ public class FragmentMainPage extends BaseFragment {
 
     private void loadNative(){
         if(main_native_framelayout != null && main_native_framelayout.getChildCount() <= 0){
+            // 先展示 Ad Loading 占位，避免广告突然出现导致误点
+            View loading = getView() != null ? getView().findViewById(R.id.native_ad_loading) : null;
+            native_ad_layout.setVisibility(View.VISIBLE);
+            if (loading != null) {
+                loading.setVisibility(View.VISIBLE);
+            }
+            main_native_framelayout.setVisibility(View.GONE);
             NativeCacheHelper.bindMainNativePage(getActivity(), main_native_framelayout, new NativeCacheHelper.NativeAdCallback() {
                 @Override
                 public void onBindSuccess() {
+                    if (loading != null) {
+                        loading.setVisibility(View.GONE);
+                    }
                     main_native_framelayout.setVisibility(View.VISIBLE);
                     native_ad_layout.setVisibility(View.VISIBLE);
                 }

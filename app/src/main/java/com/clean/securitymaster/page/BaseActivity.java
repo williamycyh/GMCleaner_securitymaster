@@ -313,9 +313,19 @@ public class BaseActivity extends AppCompatActivity {
 
             @Override
             public void onLoadNative(Activity activity, FrameLayout containner, FrameLayout containerParent) {
+                // 先展示 Ad Loading 占位，避免广告突然出现导致误点
+                View loading = containerParent.findViewById(R.id.native_ad_loading);
+                containerParent.setVisibility(View.VISIBLE);
+                if (loading != null) {
+                    loading.setVisibility(View.VISIBLE);
+                }
+                containner.setVisibility(View.GONE);
                 NativeCacheHelper.bindNativeFunctionPage(activity, containner, new NativeCacheHelper.NativeAdCallback() {
                     @Override
                     public void onBindSuccess() {
+                        if (loading != null) {
+                            loading.setVisibility(View.GONE);
+                        }
                         containner.setVisibility(View.VISIBLE);
                         containerParent.setVisibility(View.VISIBLE);
                     }

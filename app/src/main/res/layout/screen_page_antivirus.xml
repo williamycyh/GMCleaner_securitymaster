@@ -200,6 +200,7 @@
                         android:id="@+id/native_ad_layout"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_14sdp"
                         android:layout_marginBottom="@dimen/_10sdp"
                         android:background="@drawable/bg_antivirus_section_card"
                         android:minHeight="@dimen/_100sdp"
@@ -217,6 +218,15 @@
                             android:textAllCaps="true"
                             android:textColor="@color/color_a8a8a8"
                             android:textSize="@dimen/_9sdp" />
+
+                        <TextView
+                            android:id="@+id/native_ad_loading"
+                            android:layout_width="match_parent"
+                            android:layout_height="250dp"
+                            android:gravity="center"
+                            android:text="Ad Loading"
+                            android:textColor="#333333"
+                            android:textSize="16sp" />
 
                         <FrameLayout
                             android:id="@+id/antivirus_native_framelayout"

@@ -110,7 +110,7 @@ public class WifiCheckActivity extends BaseActivity {
         startImageLoading();
         startWifiAnim();
 
-        loadNative();
+//        loadNative();
     }
 
     @Override
@@ -556,20 +556,23 @@ public class WifiCheckActivity extends BaseActivity {
     FrameLayout main_native_framelayout;
 
     public void loadNative(){
-        if(main_native_framelayout.getChildCount() <= 0){
-            NativeCacheHelper.bindNativeFunctionPage(this, main_native_framelayout, new NativeCacheHelper.NativeAdCallback() {
-                @Override
-                public void onBindSuccess() {
-                    main_native_framelayout.setVisibility(View.VISIBLE);
-                    native_ad_layout.setVisibility(View.VISIBLE);
-                }
-
-                @Override
-                public void onBindFail() {
-                    main_native_framelayout.setVisibility(View.GONE);
-                    native_ad_layout.setVisibility(View.GONE);
-                }
-            });
-        }
+        // WiFi 页暂不展示 Native
+//        if(main_native_framelayout.getChildCount() <= 0){
+//            native_ad_layout.setVisibility(View.VISIBLE);
+//            main_native_framelayout.setVisibility(View.GONE);
+//            NativeCacheHelper.bindNativeFunctionPage(this, main_native_framelayout, new NativeCacheHelper.NativeAdCallback() {
+//                @Override
+//                public void onBindSuccess() {
+//                    main_native_framelayout.setVisibility(View.VISIBLE);
+//                    native_ad_layout.setVisibility(View.VISIBLE);
+//                }
+//
+//                @Override
+//                public void onBindFail() {
+//                    main_native_framelayout.setVisibility(View.GONE);
+//                    native_ad_layout.setVisibility(View.GONE);
+//                }
+//            });
+//        }
     }
 }

@@ -357,12 +357,14 @@
                 android:background="@drawable/dupicate_card_bg"
                 android:id="@+id/native_ad_layout"
                 android:layout_width="match_parent"
-                android:layout_height="282dp"
+                android:layout_height="wrap_content"
                 android:layout_marginTop="8dp"
                 android:layout_marginStart="8dp"
-                android:layout_marginEnd="8dp">
+                android:layout_marginEnd="8dp"
+                android:minHeight="120dp">
 
                 <TextView
+                    android:id="@+id/native_ad_loading"
                     android:layout_width="match_parent"
                     android:layout_height="250dp"
                     android:gravity="center"

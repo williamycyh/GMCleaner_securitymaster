@@ -73,10 +73,19 @@ public class NotiyScanUninstallAct extends BaseActivity {
 //    MyCommon myCommon = new MyCommon();
     private void loadNative(){
         imBackToolbar.setVisibility(View.VISIBLE);
-//        myCommon.loadBigNative(this, main_native_framelayout, native_ad_layout, AdUnit.ADUNIT_NATIVE_2);
+        // 先展示 Ad Loading 占位，避免广告突然出现导致误点
+        View loading = findViewById(R.id.native_ad_loading);
+        native_ad_layout.setVisibility(View.VISIBLE);
+        if (loading != null) {
+            loading.setVisibility(View.VISIBLE);
+        }
+        main_native_framelayout.setVisibility(View.GONE);
         NativeCacheHelper.bindNativeFunctionPage(this, main_native_framelayout, new NativeCacheHelper.NativeAdCallback() {
             @Override
             public void onBindSuccess() {
+                if (loading != null) {
+                    loading.setVisibility(View.GONE);
+                }
                 main_native_framelayout.setVisibility(View.VISIBLE);
                 native_ad_layout.setVisibility(View.VISIBLE);
             }

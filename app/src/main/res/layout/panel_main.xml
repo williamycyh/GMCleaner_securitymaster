@@ -149,37 +149,42 @@
                 <include layout="@layout/cell_home_card_2" />
 
             </LinearLayout>
-            <View
-                android:layout_width="match_parent"
-                android:layout_height="1px"
-                android:background="@color/colorPrimary"/>
-            <FrameLayout
-
-                android:id="@+id/native_ad_layout"
-                android:layout_width="match_parent"
-                android:visibility="gone"
-                android:layout_height="282dp"
-                android:layout_marginTop="16dp"
-                android:paddingLeft="10dp"
-                android:paddingRight="10dp"
-                android:paddingBottom="10dp">
-
-                <TextView
-                    android:layout_width="match_parent"
-                    android:layout_height="250dp"
-                    android:gravity="center"
-                    android:textColor="#333333"
-                    android:textSize="16sp"
-                    android:text="Ad Loading"/>
-                <FrameLayout
-                    android:orientation="horizontal"
-                    android:id="@+id/main_native_framelayout"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:gravity="center_horizontal"
-                    android:visibility="gone" />
-            </FrameLayout>
         </LinearLayout>
+
+        <!-- Native 与功能区拆开，独立卡片，降低误点 -->
+        <FrameLayout
+            android:id="@+id/native_ad_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginEnd="6dp"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/m_bg_main_card"
+            android:minHeight="120dp"
+            android:paddingLeft="10dp"
+            android:paddingTop="10dp"
+            android:paddingRight="10dp"
+            android:paddingBottom="10dp"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/native_ad_loading"
+                android:layout_width="match_parent"
+                android:layout_height="250dp"
+                android:gravity="center"
+                android:text="Ad Loading"
+                android:textColor="#333333"
+                android:textSize="16sp" />
+
+            <FrameLayout
+                android:id="@+id/main_native_framelayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:orientation="horizontal"
+                android:visibility="gone" />
+        </FrameLayout>
 
         <include
             android:id="@+id/pro_card"

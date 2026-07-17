@@ -109,14 +109,16 @@
                         android:background="@drawable/m_bg_main_card"
                         android:id="@+id/native_ad_layout"
                         android:layout_width="match_parent"
-                        android:layout_height="282dp"
+                        android:layout_height="wrap_content"
                         android:layout_marginStart="@dimen/_10sdp"
                         android:layout_marginEnd="@dimen/_10sdp"
                         android:layout_marginTop="@dimen/_5sdp"
                         android:layout_marginBottom="@dimen/_5sdp"
+                        android:minHeight="@dimen/_100sdp"
                         android:visibility="gone">
 
                         <TextView
+                            android:id="@+id/native_ad_loading"
                             android:layout_width="match_parent"
                             android:layout_height="250dp"
                             android:gravity="center"

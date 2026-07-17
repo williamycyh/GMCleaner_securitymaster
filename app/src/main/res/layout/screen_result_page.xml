@@ -56,66 +56,68 @@
             android:layout_width="match_parent"
             android:layout_height="match_parent">
 
-            <!-- 外层大卡片，样式参考 activity_dupicate_main -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_margin="6dp"
-                android:background="@drawable/m_bg_main_card"
-                android:orientation="vertical"
-                android:padding="10dp">
+                android:orientation="vertical">
 
-                <!-- 顶部结果动画 + 标题区域（整体稍微缩小） -->
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:gravity="center"
+                    android:layout_margin="6dp"
+                    android:background="@drawable/m_bg_main_card"
                     android:orientation="vertical"
-                    android:paddingTop="@dimen/_10sdp"
-                    android:paddingBottom="@dimen/_12sdp">
-                    <TextView
-                        android:id="@+id/tv_title"
-                        android:layout_width="wrap_content"
+                    android:padding="10dp">
+
+                    <!-- 顶部结果动画 + 标题区域（整体稍微缩小） -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:layout_gravity="center_horizontal"
-                        android:layout_marginTop="8dp"
-                        android:layout_marginBottom="2dp"
-                        tools:text="@string/sm_edge_device_optimized"
-                        android:textColor="@color/app_text_color"
-                        android:textSize="@dimen/_14sdp"
-                        android:textStyle="bold" />
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:paddingTop="@dimen/_10sdp"
+                        android:paddingBottom="@dimen/_12sdp">
+                        <TextView
+                            android:id="@+id/tv_title"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center_horizontal"
+                            android:layout_marginTop="8dp"
+                            android:layout_marginBottom="2dp"
+                            android:textColor="@color/app_text_color"
+                            android:textSize="@dimen/_14sdp"
+                            android:textStyle="bold"
+                            tools:text="@string/sm_edge_device_optimized" />
+                    </LinearLayout>
 
                 </LinearLayout>
 
-                <!-- 分隔线 -->
-                <View
-                    android:layout_width="match_parent"
-                    android:layout_height="1px"
-                    android:layout_marginTop="6dp"
-                    android:layout_marginStart="15dp"
-                    android:layout_marginEnd="15dp"
-                    android:background="@color/colorPrimary" />
 
-
-                <!-- 广告区域，放在“更多工具”上方 -->
+                <!-- Native 与结果内容拆开，独立卡片，降低误点 -->
                 <FrameLayout
                     android:id="@+id/native_ad_layout"
                     android:layout_width="match_parent"
-                    android:layout_height="282dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
                     android:layout_marginTop="12dp"
+                    android:layout_marginEnd="6dp"
                     android:layout_marginBottom="12dp"
+                    android:background="@drawable/m_bg_main_card"
+                    android:minHeight="120dp"
                     android:paddingLeft="18dp"
+                    android:paddingTop="10dp"
                     android:paddingRight="18dp"
                     android:paddingBottom="10dp"
                     android:visibility="gone">
 
                     <TextView
+                        android:id="@+id/native_ad_loading"
                         android:layout_width="match_parent"
                         android:layout_height="250dp"
                         android:gravity="center"
+                        android:text="Ad Loading"
                         android:textColor="#333333"
-                        android:textSize="16sp"
-                        android:text="Ad Loading"/>
+                        android:textSize="16sp" />
                     <FrameLayout
                         android:id="@+id/result_native_framelayout"
                         android:layout_width="match_parent"
@@ -125,35 +127,37 @@
                         android:visibility="gone" />
                 </FrameLayout>
 
-                <!-- 分隔线 -->
-                <View
-                    android:layout_width="match_parent"
-                    android:layout_height="1px"
-                    android:layout_marginTop="4dp"
-                    android:layout_marginStart="15dp"
-                    android:layout_marginEnd="15dp"
-                    android:background="@color/colorPrimary" />
-
-                <!-- 推荐功能列表标题 -->
-                <TextView
+                <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
-                    android:layout_marginBottom="4dp"
-                    android:text="@string/more_tools"
-                    android:textColor="@color/color_222222"
-                    android:textSize="@dimen/_13sdp"
-                    android:textStyle="bold" />
-
-                <!-- 推荐功能列表 -->
-                <androidx.recyclerview.widget.RecyclerView
-                    android:id="@+id/rcv_funtion_suggest"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:nestedScrollingEnabled="false"
+                    android:layout_marginStart="6dp"
+                    android:layout_marginEnd="6dp"
+                    android:layout_marginBottom="6dp"
+                    android:background="@drawable/m_bg_main_card"
                     android:orientation="vertical"
-                    app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
-                    tools:listitem="@layout/cell_fun_sug" />
+                    android:padding="10dp">
+
+                    <!-- 推荐功能列表标题 -->
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:layout_marginBottom="4dp"
+                        android:text="@string/more_tools"
+                        android:textColor="@color/color_222222"
+                        android:textSize="@dimen/_13sdp"
+                        android:textStyle="bold" />
+
+                    <!-- 推荐功能列表 -->
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/rcv_funtion_suggest"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:nestedScrollingEnabled="false"
+                        android:orientation="vertical"
+                        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                        tools:listitem="@layout/cell_fun_sug" />
+                </LinearLayout>
             </LinearLayout>
         </androidx.core.widget.NestedScrollView>
     </RelativeLayout>

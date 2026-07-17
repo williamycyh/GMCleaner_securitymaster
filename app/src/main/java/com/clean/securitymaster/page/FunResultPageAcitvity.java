@@ -87,10 +87,19 @@ public class FunResultPageAcitvity extends BaseActivity {
 //    MyCommon myCommon = new MyCommon();
     private void loadNative(){
         if(result_native_framelayout.getChildCount() <= 0){
-//            myCommon.loadBigNative(this, result_native_framelayout, native_ad_layout, MyCommon.getNativeUnit());
+            // 先展示 Ad Loading 占位，避免广告突然出现导致误点
+            View loading = findViewById(R.id.native_ad_loading);
+            native_ad_layout.setVisibility(View.VISIBLE);
+            if (loading != null) {
+                loading.setVisibility(View.VISIBLE);
+            }
+            result_native_framelayout.setVisibility(View.GONE);
             NativeCacheHelper.bindMainNativePage(this, result_native_framelayout, new NativeCacheHelper.NativeAdCallback() {
                 @Override
                 public void onBindSuccess() {
+                    if (loading != null) {
+                        loading.setVisibility(View.GONE);
+                    }
                     result_native_framelayout.setVisibility(View.VISIBLE);
                     native_ad_layout.setVisibility(View.VISIBLE);
                 }
