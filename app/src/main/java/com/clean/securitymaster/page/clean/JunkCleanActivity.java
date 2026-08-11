@@ -364,8 +364,8 @@ public class JunkCleanActivity extends BaseActivity {
             mBtnCleanUp.setAlpha(1.0f);
             mAdapter.notifyDataSetChanged();
 
-//            InterstitialAdPool.showScanFullscreen(shown -> {},
-//                    JunkCleanActivity.this);
+            InterstitialAdPool.showScanFullscreen(shown -> {},
+                    JunkCleanActivity.this);
         } else {
             mRecyclerView.setVisibility(View.GONE);
             mBtnCleanUp.setVisibility(View.GONE);

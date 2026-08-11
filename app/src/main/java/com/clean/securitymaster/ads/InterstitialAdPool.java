@@ -70,7 +70,7 @@ public final class InterstitialAdPool {
     }
     public static void showBackFullscreen(@Nullable InterstitialHelper.AdCallback cb,
                                           Activity activity) {
-        showBackFullscreen(cb, activity, true);
+        showScanFullscreen(cb, activity);
     }
 
     /**
@@ -79,7 +79,7 @@ public final class InterstitialAdPool {
     public static void showBackFullscreen(@Nullable InterstitialHelper.AdCallback cb,
                                           Activity activity,
                                           boolean showDialog) {
-//        show(AdUnit.ADUNIT_FULLSCREEN_BACK, cb, activity, showDialog);
+        showScanFullscreen(cb, activity);
     }
 
 

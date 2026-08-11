@@ -13,7 +13,6 @@ import androidx.core.widget.NestedScrollView;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.clean.securitymaster.ads.InterstitialAdPool;
-import com.clean.securitymaster.ads.MyCommon;
 import com.clean.securitymaster.ads.NativeCacheHelper;
 import com.airbnb.lottie.LottieAnimationView;
 import com.clean.securitymaster.SecurityMasterApp;
@@ -78,7 +77,8 @@ public class FunResultPageAcitvity extends BaseActivity {
         initData();
         loadNative();
 
-        if (mFunction != Config.FUNCTION.ANTIVIRUS || MyCommon.canAntivirusFullAd()) {
+        // 与 lab 一致：垃圾/病毒扫完已弹过，结果页不再弹
+        if (mFunction != Config.FUNCTION.ANTIVIRUS && mFunction != Config.FUNCTION.JUNK_FILES) {
             InterstitialAdPool.showScanFullscreen(shown -> {},
                     FunResultPageAcitvity.this);
         }
@@ -193,10 +193,9 @@ public class FunResultPageAcitvity extends BaseActivity {
 
     @Override
     public void onBackPressed() {
-//        if (mFunction == Config.FUNCTION.DEEP_CLEAN) {
-//            ObserverUtils.getInstance().notifyObservers(new EvbOpenFunc(mFunction));
-//            finish();
-//        } else
+        if (mFunction == Config.FUNCTION.ANTIVIRUS || mFunction == Config.FUNCTION.JUNK_FILES) {
+            MainActivity.setCanMainFullShow(true);
+        }
         if (mFunction == null) {
 //            ExitActivity.exitApplicationAndRemoveFromRecent(this);
             Intent intent = new Intent(this, MainActivity.class);

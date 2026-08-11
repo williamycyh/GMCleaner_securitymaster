@@ -288,9 +288,10 @@ public class AntivirusSecurityActivity extends BaseActivity {
                 mSummarySafeCount = Math.max(0, mScannedAppCount - lstAppVirus.size());
                 updateDevicesCheck();
                 updateData();
-//                MyCommon.showFullScreen(AntivirusActivity.this);
-//                InterstitialAdPool.showScanFullscreen(shown -> {},
-//                        AntivirusSecurityActivity.this);
+                if (MyCommon.canAntivirusFullAd()) {
+                    InterstitialAdPool.showScanFullscreen(shown -> {},
+                            AntivirusSecurityActivity.this);
+                }
             }
 
             @Override
@@ -643,8 +644,10 @@ public class AntivirusSecurityActivity extends BaseActivity {
 
         updateDevicesCheck();
         updateData();
-//        InterstitialAdPool.showScanFullscreen(shown -> {},
-//                AntivirusSecurityActivity.this);
+        if (MyCommon.canAntivirusFullAd()) {
+            InterstitialAdPool.showScanFullscreen(shown -> {},
+                    AntivirusSecurityActivity.this);
+        }
     }
 
     private void addToVirusListFromTrust(List<AppInfo> results) {
@@ -947,8 +950,9 @@ public class AntivirusSecurityActivity extends BaseActivity {
             } else {
                 if (mShowingAllClearResult && MyCommon.canAntivirusFullAd()) {
                     openScreenResult(Config.FUNCTION.ANTIVIRUS);
+                } else {
+                    MainActivity.setCanMainFullShow(true);
                 }
-//                MainActivity.setCanMainFullShow(true);
                 super.onBackPressed();
             }
 //        }
