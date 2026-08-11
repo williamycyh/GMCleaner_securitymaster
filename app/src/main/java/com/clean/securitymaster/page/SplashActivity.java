@@ -36,7 +36,7 @@ public class SplashActivity extends BaseActivity {
 
 //        SecurityMasterApp.getInstance().getSplashOpenAdManager().loadAd();
 
-//        InterstitialAdPool.loadScanFullscreen(this);
+        InterstitialAdPool.loadScanFullscreen(this);
     }
 
     private void initView() {

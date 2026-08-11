@@ -205,8 +205,8 @@ public class MainActivity extends BaseActivity implements ObserverInterface {
         builder.setCancelable(false);
 
         view.findViewById(R.id.sub_dialog_cancel).setOnClickListener(v -> {
-            InterstitialAdPool.showBackFullscreen(shown -> {
-            }, MainActivity.this);
+//            InterstitialAdPool.showBackFullscreen(shown -> {
+//            }, MainActivity.this);
             proDialog.dismiss();
         });
         view.findViewById(R.id.sub_dialog_now).setOnClickListener(v -> {
