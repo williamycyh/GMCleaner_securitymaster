@@ -4,8 +4,9 @@ import android.content.Context
 import android.util.Log
 import com.clean.securitymaster.BuildConfig
 import com.clean.securitymaster.utils.BillUtils
-import com.google.android.gms.ads.MobileAds
-import com.google.android.gms.ads.initialization.InitializationStatus
+import com.google.android.libraries.ads.mobile.sdk.MobileAds
+import com.google.android.libraries.ads.mobile.sdk.initialization.InitializationConfig
+import com.google.android.libraries.ads.mobile.sdk.initialization.InitializationStatus
 import java.util.LinkedList
 import java.util.Queue
 
@@ -13,9 +14,40 @@ abstract class AdCenter {
     var queue: Queue<Int> = LinkedList<Int>()
     companion object {
         val TAG = "AdCenter"
+        private val pendingInitActions = mutableListOf<Runnable>()
 
         fun isAdShow(): Boolean {
             return MyCommon.isAdShow()
+        }
+
+        @JvmStatic
+        fun isAdMobInitialized(): Boolean = MoPubInited
+
+        /** Next-Gen requires initialize() before load; queue until init completes. */
+        @JvmStatic
+        fun runWhenInitialized(action: Runnable) {
+            if (MoPubInited) {
+                action.run()
+                return
+            }
+            synchronized(pendingInitActions) {
+                if (MoPubInited) {
+                    action.run()
+                } else {
+                    pendingInitActions.add(action)
+                }
+            }
+        }
+
+        private fun flushPendingInitActions() {
+            val actions: List<Runnable>
+            synchronized(pendingInitActions) {
+                actions = ArrayList(pendingInitActions)
+                pendingInitActions.clear()
+            }
+            for (action in actions) {
+                action.run()
+            }
         }
 
         val Ad_Type_Admob = 1
@@ -38,12 +70,16 @@ abstract class AdCenter {
             if (BuildConfig.DEBUG) {
                 return
             }
-            MobileAds.initialize(activity) { initializationStatus: InitializationStatus ->
+            // App ID 与 Manifest APPLICATION_ID 保持一致，勿改
+            val initConfig = InitializationConfig.Builder(
+                "ca-app-pub-5295480527446367~2818781786"
+            ).build()
+            MobileAds.initialize(activity, initConfig) { initializationStatus: InitializationStatus ->
                 MoPubInited = true
                 LevelPlayInited = true
                 Log.d(TAG, "AdMob Initialized")
                 logAdapterStatus(initializationStatus)
-//                InterstitialAdPool.loadBackFullscreen(activity)
+                flushPendingInitActions()
             }
         }
 

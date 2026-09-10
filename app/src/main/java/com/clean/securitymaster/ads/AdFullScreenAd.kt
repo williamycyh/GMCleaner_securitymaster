@@ -2,15 +2,14 @@ package com.clean.securitymaster.ads
 
 import android.app.Activity
 import android.content.Context
-import android.util.Log
-import com.google.android.gms.ads.AdError
-import com.google.android.gms.ads.AdRequest
-import com.google.android.gms.ads.FullScreenContentCallback
-import com.google.android.gms.ads.LoadAdError
-import com.google.android.gms.ads.interstitial.InterstitialAd
-import com.google.android.gms.ads.interstitial.InterstitialAdLoadCallback
+import com.google.android.libraries.ads.mobile.sdk.common.AdLoadCallback
+import com.google.android.libraries.ads.mobile.sdk.common.AdRequest
+import com.google.android.libraries.ads.mobile.sdk.common.FullScreenContentError
+import com.google.android.libraries.ads.mobile.sdk.common.LoadAdError
+import com.google.android.libraries.ads.mobile.sdk.interstitial.InterstitialAd
+import com.google.android.libraries.ads.mobile.sdk.interstitial.InterstitialAdEventCallback
 
-/** 备用全屏插屏（AdMob）；主流程使用 {@link InterstitialAdPool}。 */
+/** 备用全屏插屏（GMA Next-Gen）；主流程使用 {@link InterstitialAdPool}。 */
 class AdFullScreenAd : AdCenter() {
     private var interstitialAd: InterstitialAd? = null
     private var adUnitId: String = ""
@@ -39,8 +38,9 @@ class AdFullScreenAd : AdCenter() {
     fun loadFullScreen(context: Context, adUnitId: String) {
         if (!isAdShow() || adUnitId.isEmpty()) return
         this.adUnitId = adUnitId
-        if (!AdCenter.LevelPlayInited) return
-        loadInternal(context.applicationContext)
+        AdCenter.runWhenInitialized {
+            loadInternal()
+        }
     }
 
     fun isReady(): Boolean = interstitialAd != null
@@ -51,24 +51,23 @@ class AdFullScreenAd : AdCenter() {
         return true
     }
 
-    private fun loadInternal(context: Context) {
+    private fun loadInternal() {
         val id = adUnitId
+        if (id.isEmpty()) return
         InterstitialAd.load(
-            context,
-            id,
-            AdRequest.Builder().build(),
-            object : InterstitialAdLoadCallback() {
+            AdRequest.Builder(id).build(),
+            object : AdLoadCallback<InterstitialAd> {
                 override fun onAdLoaded(ad: InterstitialAd) {
                     failCount = 0
                     interstitialAd = ad
-                    ad.fullScreenContentCallback = object : FullScreenContentCallback() {
+                    ad.adEventCallback = object : InterstitialAdEventCallback {
                         override fun onAdDismissedFullScreenContent() {
                             interstitialAd = null
                             loadResult?.onAdHidden()
-                            loadInternal(context)
+                            loadInternal()
                         }
 
-                        override fun onAdFailedToShowFullScreenContent(error: AdError) {
+                        override fun onAdFailedToShowFullScreenContent(error: FullScreenContentError) {
                             interstitialAd = null
                             loadResult?.onAdDisplayFailed()
                         }
@@ -90,7 +89,7 @@ class AdFullScreenAd : AdCenter() {
                     failCount++
                     loadResult?.onAdLoadFailed()
                     if (failCount < 3) {
-                        loadInternal(context)
+                        loadInternal()
                     }
                 }
             }

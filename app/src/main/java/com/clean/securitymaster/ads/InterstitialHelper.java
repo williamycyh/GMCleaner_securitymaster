@@ -14,17 +14,17 @@ import androidx.annotation.Nullable;
 import com.clean.securitymaster.SecurityMasterApp;
 import com.clean.securitymaster.R;
 import com.clean.securitymaster.dialog.dialog.DialogSubClass;
-import com.google.android.gms.ads.AdError;
-import com.google.android.gms.ads.AdRequest;
-import com.google.android.gms.ads.FullScreenContentCallback;
-import com.google.android.gms.ads.LoadAdError;
-import com.google.android.gms.ads.interstitial.InterstitialAd;
-import com.google.android.gms.ads.interstitial.InterstitialAdLoadCallback;
+import com.google.android.libraries.ads.mobile.sdk.common.AdLoadCallback;
+import com.google.android.libraries.ads.mobile.sdk.common.AdRequest;
+import com.google.android.libraries.ads.mobile.sdk.common.FullScreenContentError;
+import com.google.android.libraries.ads.mobile.sdk.common.LoadAdError;
+import com.google.android.libraries.ads.mobile.sdk.interstitial.InterstitialAd;
+import com.google.android.libraries.ads.mobile.sdk.interstitial.InterstitialAdEventCallback;
 
 import static com.clean.securitymaster.ads.MyCommon.enableLog;
 
 /**
- * 插屏封装：与 GMPhoneCleaner_lab 的 InterstitialHelper 一致（AdMob），含超时、重试、Loading、预加载回调。
+ * 插屏封装：GMA Next-Gen SDK，含超时、重试、Loading、预加载回调。
  */
 public final class InterstitialHelper {
 
@@ -115,8 +115,17 @@ public final class InterstitialHelper {
         if (interAd != null || isLoading) {
             return;
         }
-        if (!AdCenter.Companion.getLevelPlayInited()) {
-            handler.postDelayed(this::loadAd, 200);
+        if (unitId == null || unitId.isEmpty()) {
+            return;
+        }
+        if (!MyCommon.isAdShow() || !MyCommon.canShowFullAd(SecurityMasterApp.getInstance())) {
+            return;
+        }
+        AdCenter.runWhenInitialized(this::loadAdInternal);
+    }
+
+    private void loadAdInternal() {
+        if (interAd != null || isLoading) {
             return;
         }
         if (unitId == null || unitId.isEmpty()) {
@@ -127,34 +136,40 @@ public final class InterstitialHelper {
         }
         log("loadAd: loading");
         isLoading = true;
-        AdRequest adRequest = new AdRequest.Builder().build();
-        InterstitialAd.load(context, unitId, adRequest, new InterstitialAdLoadCallback() {
-                @Override
-                public void onAdLoaded(InterstitialAd interstitialAd) {
+        AdRequest adRequest = new AdRequest.Builder(unitId).build();
+        InterstitialAd.load(adRequest, new AdLoadCallback<InterstitialAd>() {
+            @Override
+            public void onAdLoaded(InterstitialAd interstitialAd) {
+                handler.post(() -> {
                     isLoading = false;
                     log("loaded");
                     interAd = interstitialAd;
-                    interAd.setFullScreenContentCallback(new FullScreenContentCallback() {
+                    interAd.setAdEventCallback(new InterstitialAdEventCallback() {
                         @Override
                         public void onAdShowedFullScreenContent() {
-                            log("listener onAdDisplayed");
-                            startTimeout();
-                            interAd = null;
-//                            loadAd();
+                            handler.post(() -> {
+                                log("listener onAdDisplayed");
+                                startTimeout();
+                                interAd = null;
+                            });
                         }
 
                         @Override
                         public void onAdDismissedFullScreenContent() {
-                            log("listener onAdHidden");
-                            interAd = null;
-                            finish(true);
+                            handler.post(() -> {
+                                log("listener onAdHidden");
+                                interAd = null;
+                                finish(true);
+                            });
                         }
 
                         @Override
-                        public void onAdFailedToShowFullScreenContent(AdError adError) {
-                            log("display fail " + adError.getMessage());
-                            interAd = null;
-                            finish(false);
+                        public void onAdFailedToShowFullScreenContent(FullScreenContentError adError) {
+                            handler.post(() -> {
+                                log("display fail " + adError.getMessage());
+                                interAd = null;
+                                finish(false);
+                            });
                         }
 
                         @Override
@@ -173,10 +188,12 @@ public final class InterstitialHelper {
                         }
                     }
                     retryCount = 0;
-                }
+                });
+            }
 
-                @Override
-                public void onAdFailedToLoad(LoadAdError loadAdError) {
+            @Override
+            public void onAdFailedToLoad(LoadAdError loadAdError) {
+                handler.post(() -> {
                     isLoading = false;
                     log("listener load fail " + loadAdError.getMessage());
                     interAd = null;
@@ -187,8 +204,9 @@ public final class InterstitialHelper {
                     } else {
                         log("Max retry attempts reached. Stop retrying.");
                     }
-                }
-            });
+                });
+            }
+        });
     }
 
     private void doShow(@Nullable AdCallback cb, Activity activity, boolean showDialog) {
